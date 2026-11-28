@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-28T12:45:42Z",
- "lastCheckBr": "28/11/2026 09:45",
- "added": 26,
+ "lastCheckAt": "2026-11-28T13:55:24Z",
+ "lastCheckBr": "28/11/2026 10:55",
+ "added": 28,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -31,7 +30,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 7,
+   "found": 6,
    "new": 0
   },
   {
@@ -44,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 100,
-   "new": 21
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 7,
-   "new": 5
+   "found": 8,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "736d7a26afd1",
+   "date": "2026-11-28",
+   "title": "Infográfico: Calendário para definição da alíquota da CBS",
+   "resumo": "Calendário para definição da alíquota da CBS Confira o que já foi deliberado e os próximos passos ConcluídoEm cursoÀ frenteCondicional Arraste o gráfico para o lado para ver todos os meses",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/infografico-calendario-para-definicao-da-aliquota-da-cbs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-28T13:55:24Z",
+   "tries": 1
+  },
   {
    "id": "f6a0910be6df",
    "date": "2026-11-27",
@@ -1960,19 +1972,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-25T05:51:05Z",
-   "tries": 1
-  },
-  {
-   "id": "4917bd463c5d",
-   "date": "2026-11-24",
-   "title": "Reforma Tributária para empresas: como se preparar para as mudanças",
-   "resumo": "",
-   "link": "https://www.sicredi.com.br/site/blog/empresas/reforma-tributaria-para-empresas-preparar-para-mudancas/",
-   "source": "Sicredi",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-28T12:45:42Z",
    "tries": 1
   }
  ]

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-28T14:38:56Z",
- "lastCheckBr": "28/11/2026 11:38",
- "added": 24,
+ "lastCheckAt": "2026-11-28T15:36:53Z",
+ "lastCheckBr": "28/11/2026 12:36",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 6,
+   "found": 5,
    "new": 0
   },
   {
@@ -44,7 +44,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 98,
-   "new": 18
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "d1d597382560",
+   "date": "2026-11-28",
+   "title": "Confederações pedem ao STF adiamento de nova etapa da reforma tributária",
+   "resumo": "Entidades alegam falta de regras e sistemas necessários para a cobrança da CBS e do IBS em 2027 e pedem que a transição só avance após período de adaptação.",
+   "link": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-11-28T15:36:53Z",
+   "tries": 1
+  },
   {
    "id": "736d7a26afd1",
    "date": "2026-11-28",
@@ -1960,19 +1973,6 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-25T09:58:59Z",
-   "tries": 1
-  },
-  {
-   "id": "0fbdaf093295",
-   "date": "2026-11-25",
-   "title": "Senado debate redução da sonegação para diminuir alíquota da CBS; Proposta pode levar tributo de 11,3% para menos de 10%",
-   "resumo": "A Comissão de Assuntos Econômicos do Senado debateu a redução da alíquota da CBS por meio do combate à sonegação fiscal. Eduardo Braga defendeu hiato de conformidade de 12,5%, enquanto TCU e Receita Federal apresentaram estimativas diferentes. A audiência…",
-   "link": "https://jornalgrandebahia.com.br/2026/11/senado-debate-reducao-da-sonegacao-para-diminuir-aliquota-da-cbs-proposta-pode-levar-tributo-de-113-para-menos-de-10/",
-   "source": "Jornal Grande Bahia",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-25T05:51:05Z",
    "tries": 1
   }
  ]

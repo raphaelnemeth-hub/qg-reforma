@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T15:34:43Z",
- "lastCheckBr": "29/11/2026 12:34",
- "added": 26,
+ "lastCheckAt": "2026-11-29T16:36:48Z",
+ "lastCheckBr": "29/11/2026 13:36",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -44,7 +44,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 98,
-   "new": 21
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1433,7 +1433,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-29T15:34:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8c41211050c0",

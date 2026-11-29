@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T03:17:59Z",
- "lastCheckBr": "29/11/2026 00:17",
- "added": 27,
+ "lastCheckAt": "2026-11-29T04:29:19Z",
+ "lastCheckBr": "29/11/2026 01:29",
+ "added": 28,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,9 +17,10 @@
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -42,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
-   "new": 21
+   "found": 99,
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -77,6 +78,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-28T13:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "57a56bd3e671",
+   "date": "2026-11-27",
+   "title": "STJ cria observatório para monitorar reforma tributária e frear ações",
+   "resumo": "",
+   "link": "https://debatejuridico.com.br/stj-cria-observatorio-para-monitorar-reforma-tributaria-e-frear-acoes/",
+   "source": "Debate Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T04:29:19Z",
    "tries": 1
   },
   {
@@ -1959,19 +1973,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-25T10:56:05Z",
-   "tries": 1
-  },
-  {
-   "id": "e94aaaa4ce11",
-   "date": "2026-11-25",
-   "title": "Simples Nacional terá novas regras com a Reforma Tributária; entenda o que muda",
-   "resumo": "Reforma Tributária muda tabelas e regras do Simples Nacional; veja os prazos e as obrigações das empresas.",
-   "link": "https://timesbrasil.com.br/empresas-e-negocios/simples-nacional-tera-novas-regras-com-a-reforma-tributaria-entenda-o-que-muda/",
-   "source": "Times Brasil | CNBC",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-25T09:58:59Z",
    "tries": 1
   }
  ]

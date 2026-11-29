@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T04:29:19Z",
- "lastCheckBr": "29/11/2026 01:29",
- "added": 28,
+ "lastCheckAt": "2026-11-29T05:31:09Z",
+ "lastCheckBr": "29/11/2026 02:31",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -44,13 +44,13 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 99,
-   "new": 22
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 8,
-   "new": 6
+   "found": 7,
+   "new": 5
   }
  ],
  "items": [
@@ -84,14 +84,14 @@
    "id": "57a56bd3e671",
    "date": "2026-11-27",
    "title": "STJ cria observatório para monitorar reforma tributária e frear ações",
-   "resumo": "",
+   "resumo": "Grupo consultivo presidido pela ministra Regina Helena Costa acompanhará IBS, CBS e Imposto Seletivo na transição.",
    "link": "https://debatejuridico.com.br/stj-cria-observatorio-para-monitorar-reforma-tributaria-e-frear-acoes/",
    "source": "Debate Jurídico",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-29T04:29:19Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f6a0910be6df",

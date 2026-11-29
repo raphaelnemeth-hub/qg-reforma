@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T11:16:07Z",
- "lastCheckBr": "29/11/2026 08:16",
- "added": 0,
+ "lastCheckAt": "2026-11-29T12:14:14Z",
+ "lastCheckBr": "29/11/2026 09:14",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "new": 0
   },
   {
@@ -42,17 +42,15 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 98,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 7,
+   "new": 5
   }
  ],
  "items": [

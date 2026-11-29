@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T09:17:52Z",
- "lastCheckBr": "29/11/2026 06:17",
- "added": 28,
+ "lastCheckAt": "2026-11-29T10:19:45Z",
+ "lastCheckBr": "29/11/2026 07:19",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 99,
-   "new": 22
+   "found": 98,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -78,7 +78,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-29T09:17:52Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d1d597382560",

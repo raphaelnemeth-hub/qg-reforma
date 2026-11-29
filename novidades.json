@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-11-29T22:37:19Z",
- "lastCheckBr": "29/11/2026 19:37",
+ "lastCheckAt": "2026-11-29T23:35:15Z",
+ "lastCheckBr": "29/11/2026 20:35",
  "added": 25,
  "feeds": [
   {
@@ -1462,6 +1462,32 @@
    "tries": 1
   },
   {
+   "id": "7b21e60ae8b3",
+   "date": "2026-11-25",
+   "title": "Áudio: Sefaz-Ba promove debate on-line sobre o cadastro do IBSe da CBS no âmbito da reforma tributária",
+   "resumo": "&nbsp;A SEFAZ/ SECRETARIA DA FAZENDA DO ESTADO DA BAHIA/ POR MEIO DA SUA UNIVERSIDADE CORPORATIVA/ REALIZA NO DIA VINTE E SEIS DE NOVEMBRO/ MAIS UMA EDIÇÃO DO PROJETO CONVERSA SOBRE A REFORMA TRIBUTÁRIA// O ENCONTRO TERÁ COMO TEMA “CADASTRO DO IMPOSTO SOBRE…",
+   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-11/385898/audio-sefaz-ba-promove-debate-line-sobre-o-cadastro-do-ibse-da-cbs-no",
+   "source": "ba.gov.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T23:35:15Z",
+   "tries": 1
+  },
+  {
+   "id": "5ab04c093d98",
+   "date": "2026-11-25",
+   "title": "Imposto Seletivo: CLP propõe mudanças para reduzir danos",
+   "resumo": "CLP propõe tributar bebidas por açúcar e álcool e rever regras para tabaco e veículos. Entenda as sugestões e o que já está previsto para 2027.",
+   "link": "https://www.contabeis.com.br/noticias/81137/imposto-seletivo-clp-propoe-mudancas-para-reduzir-danos/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-29T23:35:15Z",
+   "tries": 1
+  },
+  {
    "id": "d1a28cdea850",
    "date": "2026-11-25",
    "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
@@ -1950,31 +1976,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-25T16:38:51Z",
    "tries": 1
-  },
-  {
-   "id": "1bb6fc57197d",
-   "date": "2026-11-25",
-   "title": "Reforma tributária deve impactar valores no mercado imobiliário",
-   "resumo": "Especialistas descrevem cenário de incertezas com provável aumento de valores nos imóveis, aluguéis e custos operacionais. Leia mais",
-   "link": "https://diariodocomercio.com.br/economia/marcado-imobiliario-reforma-tributaria/",
-   "source": "Diário do Comércio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T16:38:51Z",
-   "tries": 1
-  },
-  {
-   "id": "ee4c81527a8a",
-   "date": "2026-11-25",
-   "title": "Split payment no Pix desafia bancos com prazo de processamento",
-   "resumo": "Executivo do Santander aponta dificuldade de consultar dados fiscais e separar tributos sem comprometer a velocidade do Pix . Testes começaram em outubro. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81143/split-payment-no-pix-desafia-bancos-com-prazo-de-processamento/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-25T15:29:58Z"
   }
  ]
 }

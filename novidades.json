@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-11-29T02:01:44Z",
- "lastCheckBr": "28/11/2026 23:01",
+ "lastCheckAt": "2026-11-29T03:17:59Z",
+ "lastCheckBr": "29/11/2026 00:17",
  "added": 27,
  "feeds": [
   {
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -43,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 99,
+   "found": 98,
    "new": 21
   },
   {

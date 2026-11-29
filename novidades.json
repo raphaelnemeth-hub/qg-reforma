@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T13:32:32Z",
- "lastCheckBr": "29/11/2026 10:32",
- "added": 27,
+ "lastCheckAt": "2026-11-29T14:38:09Z",
+ "lastCheckBr": "29/11/2026 11:38",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,14 +43,14 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 99,
-   "new": 20
+   "found": 98,
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 8,
-   "new": 6
+   "found": 7,
+   "new": 5
   }
  ],
  "items": [
@@ -1423,6 +1423,19 @@
    "tries": 1
   },
   {
+   "id": "8c41211050c0",
+   "date": "2026-11-25",
+   "title": "Reforma Tributária: novas regras do Imposto Seletivo exigem revisão de preços e sistemas das empresas",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/11/25/reforma-tributaria-novas-regras-do-imposto-seletivo-exigem-revisao-de-precos-e-sistemas-das-empresas.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-29T14:38:09Z",
+   "tries": 1
+  },
+  {
    "id": "3a626e6175d0",
    "date": "2026-11-25",
    "title": "Reforma tributária: CBS de 11,3% pode estar superestimada, diz especialista; qual seria o valor ideal?",
@@ -1960,19 +1973,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-25T12:59:57Z"
-  },
-  {
-   "id": "c19a5f522c55",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: setor privado leva ao Congresso estudo para alíquota menor da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNlY5ejdzOXpLNlN2WTRhQ3R4QVNOc0xLcFA3Z0JLYkZTanl4TEZRT0MteTBQYy1jemlyNTd6UUZNNUJCU2ZicWg3Z1RDOHFpRWl6emlKYTNSYlE3dVdOR0R5UmNjb3NNY2lDR3FJbVhRTzNOODIyN2M0d3E5NmtjeV96RGpoVHFITXZiYlAyRDFDMXF5MC0zNXNMZVhHT2laU1pkLVpKNEREZjJUTWJ4QXRJMXotWDlDQUdUaGVKS2dFRGJVejRzX0huTlJPQUtEWGRCanJ6czh4Rm5IUWVuMmZRZE1SdUJneFVlT1dtT1hOUVVNczV2QmZzMmV6UHZhdmlvNldub3hUYjVIbm9BU2JZS0QtcTVNV2hpR1RZbjRzVGlZR2t0aTN3b07SAbsCQVVfeXFMUE9JbGx6UVJmZU9Ndm9GM3Z1bnJTcHVPMkxERVRYSk5xYmtlTV9kR1R0UTRObmZGTGxYdlFQWTBOSXBzWDBjaEZ2Z3ZINGtMOWdkYTZTUGd2dUxlamVrRVhIbEdNbUxpZTF1T3AyS0d6OWIweERFenVzVEpoWHN0TmVxR3hrM1c5RHJYQ0lsazFxVW85Z3BxSnFqdThnbl8zcmhHM1dFdDAxNDZNUU9hRllqWUo1T1NpUlVlelRyM0VPSjJNX1o4dVQ5RWI4cFQxYTlXNXlpNVBPdUFXTS1obWZ5c1k0Sk1yUWI0UVN3RFd5S0Njc0R0d2Y3aTdjLWVBaHRqRHIzUUU3aUhoWUtwck1hNjJ6TUItVGo0T09SMDVLY0QwVVJxWjVFLXhNc0JvR0FiNU44cHZrMlE0?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-25T12:59:57Z",
-   "tries": 2
   }
  ]
 }

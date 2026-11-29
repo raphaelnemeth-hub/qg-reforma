@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T20:39:49Z",
- "lastCheckBr": "29/11/2026 17:39",
- "added": 23,
+ "lastCheckAt": "2026-11-29T21:38:08Z",
+ "lastCheckBr": "29/11/2026 18:38",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
-   "new": 18
+   "found": 100,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,45 @@
   }
  ],
  "items": [
+  {
+   "id": "c17820437321",
+   "date": "2026-11-29",
+   "title": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
+   "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da...",
+   "link": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-11-29T21:38:08Z",
+   "tries": 1
+  },
+  {
+   "id": "b49f5475bb32",
+   "date": "2026-11-29",
+   "title": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd3JvdUNOX01YUmdkcVozUVpBYnprOGNmLTBRQXRrTmJtMWpsNXBzVHBMcWRwdGhSUmtkSmZYdm1CQUYxTmpIVXhMU2RhOG1mS20yVFVYZGFlSUVLaU9HSm45eVNid0QwcjJiU2ZkNUlvT194Zmp2SUJZZXJ4OWdlZDVaNVl4X0RlVWRMQ08yRlIwbUMtZ3JOem1zSUJjU0JXa2FMUFZzenRMc2ZnSGVic0NJVHFFdnRMRm9zc1p0NFRoZkpoQWhYR0hST0oyQkF0WlkzWGFPQUrSAecBQVVfeXFMTWtQU0NzbkdGVE02QU8xOHZaMUN3em0ta1pSTVNaQnIwNVAzZ0p2ak9uRTJnUG1Db3dacFdjX202dmxDa3VUM1RwclRLSTNCaTZxelhldG4zVEhxQWE5ZlppOVNiUkdrZUhFSTJUOGMwWVd0S3g0OGU0aTg5b1BKS3NRUzl6WHd3M0Q3T2R5a05kMENfc2YwSVRNS3VZMlpzcTNfUGFSZDdkRDd3WENfSVFINEhHU1B1VUV2TEFrYkxfc1hHM0NIc2FMVjdRTVJ4emNaQnE5N00zMEE5UXAzUzFwa19aTkdN?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T21:38:08Z",
+   "tries": 1
+  },
+  {
+   "id": "618156781f81",
+   "date": "2026-11-29",
+   "title": "Pendências na reforma tributária dificultam preparação das empresas para a CBS",
+   "resumo": "A pouco mais de um mês da implementação da CBS, empresas enfrentam dificuldades de adaptação. Segundo o RVC Advogados, 132 dos 136 itens que exigem normas complementares ainda não foram integralmente regulamentados.",
+   "link": "https://veronoticias.com/economia/pendencias-na-reforma-tributaria-dificultam-preparacao-das-empresas-para-a-cbs/",
+   "source": "Vero Notícias",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T21:38:08Z",
+   "tries": 1
+  },
   {
    "id": "8304281790e4",
    "date": "2026-11-29",
@@ -1935,45 +1974,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-25T14:22:44Z"
-  },
-  {
-   "id": "d1a28cdea850",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária traz novas regras para a tributação das operações intercompany, com impactos sobre os contratos de compartilhamento de custos.",
-   "link": "https://www.migalhas.com.br/depeso/468429/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T14:22:44Z",
-   "tries": 1
-  },
-  {
-   "id": "83e709152526",
-   "date": "2026-11-25",
-   "title": "Empresas incluem nos contratos garantia de adoção do split payment",
-   "resumo": "Mecanismo pode impactar companhias em até R$ 180 bilhões ao ano, diz a Reach Capital",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/11/25/empresas-incluem-nos-contratos-garantia-de-adocao-do-split-payment.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-25T14:22:44Z",
-   "tries": 1
-  },
-  {
-   "id": "d9a320ddee50",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: empresas de serviço podem pagar mais imposto a partir de janeiro com mudança na conta do Lucro Presumido em 2027",
-   "resumo": "Em Chapecó, uma empresa que faz manutenção de câmaras frias para os frigoríficos do Oeste de Santa Catarina, com números hipotéticos de R$ 6 milhões de",
-   "link": "https://www.nsctotal.com.br/colunista/antonio-noboa/reforma-tributaria-empresa-de-servico-perde-com-a-cbs-o-motivo-para-ficar-no-lucro-presumido-e-a-margem-decide/",
-   "source": "NSC Total",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T14:22:44Z",
-   "tries": 1
   }
  ]
 }

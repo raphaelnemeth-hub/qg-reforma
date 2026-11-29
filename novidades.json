@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T21:38:08Z",
- "lastCheckBr": "29/11/2026 18:38",
- "added": 26,
+ "lastCheckAt": "2026-11-29T22:37:19Z",
+ "lastCheckBr": "29/11/2026 19:37",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 100,
-   "new": 21
+   "found": 98,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -78,7 +78,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-29T21:38:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "618156781f81",
@@ -1462,6 +1462,32 @@
    "tries": 1
   },
   {
+   "id": "d1a28cdea850",
+   "date": "2026-11-25",
+   "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
+   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária traz novas regras para a tributação das operações intercompany, com impactos sobre os contratos de compartilhamento de custos.",
+   "link": "https://www.migalhas.com.br/depeso/468429/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T22:37:19Z",
+   "tries": 1
+  },
+  {
+   "id": "83e709152526",
+   "date": "2026-11-25",
+   "title": "Empresas incluem nos contratos garantia de adoção do split payment",
+   "resumo": "Mecanismo pode impactar companhias em até R$ 180 bilhões ao ano, diz a Reach Capital",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/11/25/empresas-incluem-nos-contratos-garantia-de-adocao-do-split-payment.ghtml",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-11-29T22:37:19Z",
+   "tries": 1
+  },
+  {
    "id": "c19a5f522c55",
    "date": "2026-11-25",
    "title": "Reforma Tributária: setor privado leva ao Congresso estudo para alíquota menor da CBS",
@@ -1949,31 +1975,6 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-11-25T15:29:58Z"
-  },
-  {
-   "id": "7b21e60ae8b3",
-   "date": "2026-11-25",
-   "title": "Áudio: Sefaz-Ba promove debate on-line sobre o cadastro do IBSe da CBS no âmbito da reforma tributária",
-   "resumo": "&nbsp;A SEFAZ/ SECRETARIA DA FAZENDA DO ESTADO DA BAHIA/ POR MEIO DA SUA UNIVERSIDADE CORPORATIVA/ REALIZA NO DIA VINTE E SEIS DE NOVEMBRO/ MAIS UMA EDIÇÃO DO PROJETO CONVERSA SOBRE A REFORMA TRIBUTÁRIA// O ENCONTRO TERÁ COMO TEMA “CADASTRO DO IMPOSTO SOBRE…",
-   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-11/385898/audio-sefaz-ba-promove-debate-line-sobre-o-cadastro-do-ibse-da-cbs-no",
-   "source": "ba.gov.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T15:29:58Z",
-   "tries": 1
-  },
-  {
-   "id": "4990eb07ad43",
-   "date": "2026-11-25",
-   "title": "Imposto Seletivo: CLP propõe mudanças para reduzir danos",
-   "resumo": "CLP propõe tributar bebidas por açúcar e álcool e rever regras para tabaco e veículos. Entenda as sugestões e o que já está previsto para 2027. Leia mais em https://www.contabeis.com.br/noticias/81137/imposto-seletivo-clp-propoe-mudancas-para-reduzir-danos/",
-   "link": "https://www.contabeis.com.br/noticias/81137/imposto-seletivo-clp-propoe-mudancas-para-reduzir-danos/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-25T14:22:44Z"
   }
  ]
 }

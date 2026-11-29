@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T10:19:45Z",
- "lastCheckBr": "29/11/2026 07:19",
- "added": 26,
+ "lastCheckAt": "2026-11-29T11:16:07Z",
+ "lastCheckBr": "29/11/2026 08:16",
+ "added": 0,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,15 +42,17 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": true,
-   "found": 98,
-   "new": 20
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": true,
-   "found": 8,
-   "new": 6
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   }
  ],
  "items": [

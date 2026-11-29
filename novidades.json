@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-11-29T00:40:54Z",
- "lastCheckBr": "28/11/2026 21:40",
+ "lastCheckAt": "2026-11-29T02:01:44Z",
+ "lastCheckBr": "28/11/2026 23:01",
  "added": 27,
  "feeds": [
   {
@@ -43,7 +43,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
+   "found": 99,
    "new": 21
   },
   {

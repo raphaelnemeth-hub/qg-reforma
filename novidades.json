@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T12:14:14Z",
- "lastCheckBr": "29/11/2026 09:14",
- "added": 26,
+ "lastCheckAt": "2026-11-29T13:32:32Z",
+ "lastCheckBr": "29/11/2026 10:32",
+ "added": 27,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,17 +43,42 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
-   "new": 21
+   "found": 99,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 7,
-   "new": 5
+   "found": 8,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "8304281790e4",
+   "date": "2026-11-29",
+   "title": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
+   "resumo": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas. Leia mais em https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T13:32:32Z"
+  },
+  {
+   "id": "acbaef4405a7",
+   "date": "2026-11-29",
+   "title": "STJ cria observatório para monitorar impactos da reforma tributária no Judiciário",
+   "resumo": "Comissão consultiva no STJ terá a atribuição de acompanhar a produção normativa relacionada ao IBS, à CBS e ao IS na reforma tributária",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-cria-observatorio-para-monitorar-impactos-da-reforma-tributaria-no-judiciario",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-29T13:32:32Z",
+   "tries": 1
+  },
   {
    "id": "353906d21764",
    "date": "2026-11-29",
@@ -1947,32 +1972,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-25T12:59:57Z",
-   "tries": 2
-  },
-  {
-   "id": "8c41211050c0",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: novas regras do Imposto Seletivo exigem revisão de preços e sistemas das empresas",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/11/25/reforma-tributaria-novas-regras-do-imposto-seletivo-exigem-revisao-de-precos-e-sistemas-das-empresas.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-25T11:52:38Z",
-   "tries": 2
-  },
-  {
-   "id": "b647c12f1929",
-   "date": "2026-11-25",
-   "title": "Setor privado leva ao Congresso estudos mostrando que alíquota da CBS pode cair pelo menos um ponto percentual sem perda de receitas",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNlY5ejdzOXpLNlN2WTRhQ3R4QVNOc0xLcFA3Z0JLYkZTanl4TEZRT0MteTBQYy1jemlyNTd6UUZNNUJCU2ZicWg3Z1RDOHFpRWl6emlKYTNSYlE3dVdOR0R5UmNjb3NNY2lDR3FJbVhRTzNOODIyN2M0d3E5NmtjeV96RGpoVHFITXZiYlAyRDFDMXF5MC0zNXNMZVhHT2laU1pkLVpKNEREZjJUTWJ4QXRJMXotWDlDQUdUaGVKS2dFRGJVejRzX0huTlJPQUtEWGRCanJ6czh4Rm5IUWVuMmZRZE1SdUJneFVlT1dtT1hOUVVNczV2QmZzMmV6UHZhdmlvNldub3hUYjVIbm9BU2JZS0QtcTVNV2hpR1RZbjRzVGlZR2t0aTN3b07SAbsCQVVfeXFMUE9JbGx6UVJmZU9Ndm9GM3Z1bnJTcHVPMkxERVRYSk5xYmtlTV9kR1R0UTRObmZGTGxYdlFQWTBOSXBzWDBjaEZ2Z3ZINGtMOWdkYTZTUGd2dUxlamVrRVhIbEdNbUxpZTF1T3AyS0d6OWIweERFenVzVEpoWHN0TmVxR3hrM1c5RHJYQ0lsazFxVW85Z3BxSnFqdThnbl8zcmhHM1dFdDAxNDZNUU9hRllqWUo1T1NpUlVlelRyM0VPSjJNX1o4dVQ5RWI4cFQxYTlXNXlpNVBPdUFXTS1obWZ5c1k0Sk1yUWI0UVN3RFd5S0Njc0R0d2Y3aTdjLWVBaHRqRHIzUUU3aUhoWUtwck1hNjJ6TUItVGo0T09SMDVLY0QwVVJxWjVFLXhNc0JvR0FiNU44cHZrMlE0?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-25T11:52:38Z",
    "tries": 2
   }
  ]

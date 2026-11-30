@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T16:53:08Z",
- "lastCheckBr": "30/11/2026 13:53",
- "added": 27,
+ "lastCheckAt": "2026-11-30T17:55:49Z",
+ "lastCheckBr": "30/11/2026 14:55",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,8 +31,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
-   "new": 0
+   "found": 6,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
-   "new": 22
+   "found": 96,
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,18 @@
   }
  ],
  "items": [
+  {
+   "id": "adadc61b2360",
+   "date": "2026-11-30",
+   "title": "Split payment: Serpro relata testes com 20 empresas",
+   "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+   "link": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-11-30T17:55:49Z"
+  },
   {
    "id": "c6e723baea37",
    "date": "2026-11-30",
@@ -65,7 +77,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "955fe8bbad48",
@@ -1768,7 +1780,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4bae85fda9ca",
@@ -1964,19 +1976,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-11-26T15:28:23Z",
    "tries": 2
-  },
-  {
-   "id": "02250cd011d2",
-   "date": "2026-11-25",
-   "title": "Conselheiro Domingos Taufner encabeça debates sobre a Reforma Tributária no Encontro Nacional de TCs",
-   "resumo": "Conselheiro capixaba é o presidente do Colegiado Nacional de Controle Externo do Comitê Gestor do IBS, novo imposto criado pela Reforma",
-   "link": "https://www.tcees.tc.br/noticias/conselheiro-domingos-taufner-encabeca-debates-sobre-a-reforma-tributaria-no-encontro-nacional-de-tcs/",
-   "source": "TCEES",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T05:51:14Z",
-   "tries": 1
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T22:58:08Z",
- "lastCheckBr": "30/11/2026 19:58",
- "added": 30,
+ "lastCheckAt": "2026-11-30T23:56:02Z",
+ "lastCheckBr": "30/11/2026 20:56",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
-   "new": 25
+   "found": 95,
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "580bdebab27c",
+   "date": "2026-11-30",
+   "title": "STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
+   "resumo": "Integrantes do recém-criado observatório da reforma tributária do STJ defendem que o critério de escolha para o local do litígio envolvendo CBS e IBS seja o valor da ação.",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T23:56:02Z",
+   "tries": 1
+  },
   {
    "id": "46cd6973542b",
    "date": "2026-11-30",
@@ -65,7 +78,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5b2b2b42671c",
@@ -78,7 +91,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "681b68743878",
@@ -91,7 +104,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "42a99a012534",
@@ -130,7 +143,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1fd43641ebe6",
@@ -719,7 +732,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "68898d4842b4",
@@ -1218,6 +1231,45 @@
    "tag": "Atualização",
    "addedAt": "2026-11-27T08:28:53Z",
    "tries": 2
+  },
+  {
+   "id": "589715e2c5f6",
+   "date": "2026-11-26",
+   "title": "NFS-e libera novas funções para testes da Reforma Tributária",
+   "resumo": "Release 2 da Nota Técnica 009 inclui campos, validações e ajustes para IBS, CBS e retenção do ISSQN.",
+   "link": "https://www.contabeis.com.br/noticias/81181/nfs-e-libera-novas-funcoes-para-testes-da-reforma-tributaria/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T23:56:02Z",
+   "tries": 1
+  },
+  {
+   "id": "3d01de742fb7",
+   "date": "2026-11-26",
+   "title": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
+   "resumo": "O que acontece com o crédito do adquirente quando o débito do fornecedor não está pago, mas também não está em atraso",
+   "link": "https://conjur.com.br/2026-nov-26/fornecedor-com-liminar-ou-deposito-adquirente-de-ibs-e-cbs-tem-direito-a-credito/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T23:56:02Z",
+   "tries": 1
+  },
+  {
+   "id": "c85ab5590b44",
+   "date": "2026-11-26",
+   "title": "CBS (e IBS) na importação de bens materiais: o art. 69 da LC nº 214/2025 e os acréscimos ao valor aduaneiro",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/cbs-e-ibs-na-importacao-de-bens-materiais-o-art-69-da-lc-no-214-2025-e-os-acrescimos-ao-valor-aduaneiro.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T23:56:02Z",
+   "tries": 1
   },
   {
    "id": "284018a26f87",
@@ -1925,55 +1977,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-26T14:19:52Z",
    "tries": 1
-  },
-  {
-   "id": "0df09b091170",
-   "date": "2026-11-26",
-   "title": "Receita Federal realiza live sobre o novo PGDAS no contexto da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/receita-federal-realiza-live-sobre-o-novo-pgdas-no-contexto-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-26T14:19:52Z",
-   "tries": 2
-  },
-  {
-   "id": "75d13f4a4b90",
-   "date": "2026-11-26",
-   "title": "Novo PGDAS: Receita faz live hoje sobre reforma tributária",
-   "resumo": "Receita Federal realiza live nesta quinta-feira (26), às 15h, sobre o novo PGDAS, a integração com IBS e CBS e as adaptações dos sistemas contábeis. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81183/novo-pgdas-receita-faz-live-hoje-sobre-reforma-tributaria/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T12:59:04Z"
-  },
-  {
-   "id": "ed8e81315d0d",
-   "date": "2026-11-26",
-   "title": "Entidades pedem adiamento da cobrança da reforma tributária em 2027",
-   "resumo": "CNA, CNC e CNT acionam o STF e apontam falta de regras para créditos tributários, alíquotas e adaptação das empresas. Leia mais em https://www.contabeis.com.br/noticias/81184/entidades-pedem-adiamento-da-cobranca-da-reforma-tributaria-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81184/entidades-pedem-adiamento-da-cobranca-da-reforma-tributaria-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T12:59:04Z"
-  },
-  {
-   "id": "ce1f7a14d3ec",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS: estudos contestam 11,3% do TCU para 2027",
-   "resumo": "Estudos técnicos contestam a alíquota de referência de 11,3% da CBS para 2027 e estimam percentuais menores. Senado deve definir o índice até 15 de dezembro. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81180/aliquota-da-cbs-estudos-contestam-11-3-do-tcu-para-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T12:59:04Z"
   }
  ]
 }

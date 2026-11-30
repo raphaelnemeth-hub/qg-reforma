@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T14:23:59Z",
- "lastCheckBr": "30/11/2026 11:23",
- "added": 25,
+ "lastCheckAt": "2026-11-30T15:35:33Z",
+ "lastCheckBr": "30/11/2026 12:35",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 19
+   "found": 97,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,32 @@
   }
  ],
  "items": [
+  {
+   "id": "20e4b45382d7",
+   "date": "2026-11-30",
+   "title": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
+   "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T15:35:33Z",
+   "tries": 1
+  },
+  {
+   "id": "6d83ebbb2703",
+   "date": "2026-11-30",
+   "title": "Reforma tributária e CBS: sete medidas que as empresas podem tomar antes da definição da alíquota",
+   "resumo": "Esperar o Senado definir a alíquota da CBS para rever preços e contratos pode deixar pouco tempo para ajustar as",
+   "link": "https://horacampinas.com.br/reforma-tributaria-e-cbs-sete-medidas-que-as-empresas-podem-tomar-antes-da-definicao-da-aliquota/",
+   "source": "Hora Campinas",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T15:35:33Z",
+   "tries": 1
+  },
   {
    "id": "e65493fe0f95",
    "date": "2026-11-30",
@@ -1690,7 +1716,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-30T14:23:59Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bb37091f224e",
@@ -1946,32 +1972,6 @@
    "resumo": "Transmissão ao vivo no YouTube aborda impactos do IBS e da CBS nos preços, fornecedores, contratos e capital de giro das empresas.",
    "link": "https://abcdoabc.com.br/acisa-promove-palestra-reforma-tributaria-negoc/",
    "source": "Portal ABC do ABC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T22:45:16Z",
-   "tries": 1
-  },
-  {
-   "id": "e2418e40f856",
-   "date": "2026-11-25",
-   "title": "Novas regras do Simples Nacional para a Reforma Tributária são publicadas pelo CGSN",
-   "resumo": "Entenda o Simples Nacional na Reforma Tributária e veja as regras de IBS e CBS, o fim do regime de caixa e os prazos de 2027.",
-   "link": "https://www.omie.com.br/blog/resolucao-cgsn-196-simples-nacional-reforma-tributaria/",
-   "source": "Omie",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-25T22:45:16Z",
-   "tries": 1
-  },
-  {
-   "id": "ae737ebc97fe",
-   "date": "2026-11-25",
-   "title": "ACISA promove live gratuita sobre impactos práticos da Reforma Tributária nas empresas em 9 de dezembro",
-   "resumo": "Associação Comercial de Santo André (ACISA) realiza live gratuita em 9 de dezembro sobre Reforma Tributária, IBS, CBS, preços, contratos e fluxo de caixa.",
-   "link": "https://abcagora.com.br/2026/11/25/acisa-tributaria-empresas-santo-andre/",
-   "source": "ABC Agora",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T19:58:22Z",
- "lastCheckBr": "30/11/2026 16:58",
- "added": 15,
+ "lastCheckAt": "2026-11-30T20:43:36Z",
+ "lastCheckBr": "30/11/2026 17:43",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -12,8 +12,8 @@
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Receita Federal",
@@ -31,8 +31,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 7,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -50,10 +50,59 @@
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 8,
-   "new": 6
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "8a241c873a1e",
+   "date": "2026-11-30",
+   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+   "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário",
+   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
+   "source": "Agência Câmara",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T20:43:36Z"
+  },
+  {
+   "id": "2895d07ee986",
+   "date": "2026-11-30",
+   "title": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+   "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T20:43:36Z"
+  },
+  {
+   "id": "8a5436365f46",
+   "date": "2026-11-30",
+   "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
+   "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T20:43:36Z"
+  },
+  {
+   "id": "3a6ef932be09",
+   "date": "2026-11-30",
+   "title": "Split payment: Serpro relata testes com 20 empresas, mas implantação depende de ato conjunto",
+   "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS.",
+   "link": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-11-30T20:43:36Z",
+   "tries": 1
+  },
   {
    "id": "6376642d14ff",
    "date": "2026-11-30",
@@ -1821,6 +1870,19 @@
    "tries": 1
   },
   {
+   "id": "3a626e6175d0",
+   "date": "2026-11-25",
+   "title": "Reforma tributária: CBS de 11,3% pode estar superestimada, diz especialista; qual seria o valor ideal?",
+   "resumo": "A alíquota de 11,3% da Contribuição sobre Bens e Serviços (CBS), calculada pelo Tribunal de Contas da União (TCU), pode estar acima do necessário para",
+   "link": "https://www.moneytimes.com.br/reforma-tributaria-cbs-de-113-pode-estar-superestimada-diz-especialista-qual-seria-o-valor-ideal/",
+   "source": "Money Times",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T20:43:36Z",
+   "tries": 1
+  },
+  {
    "id": "92c50600dd89",
    "date": "2026-11-25",
    "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
@@ -1831,7 +1893,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-30T19:58:22Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1355600839a7",
@@ -1844,7 +1906,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-30T19:58:22Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "25dd9605b9b9",
@@ -1910,71 +1972,6 @@
    "tag": "Split payment",
    "addedAt": "2026-11-30T00:46:35Z",
    "tries": 1
-  },
-  {
-   "id": "7b21e60ae8b3",
-   "date": "2026-11-25",
-   "title": "Áudio: Sefaz-Ba promove debate on-line sobre o cadastro do IBSe da CBS no âmbito da reforma tributária",
-   "resumo": "&nbsp;A SEFAZ/ SECRETARIA DA FAZENDA DO ESTADO DA BAHIA/ POR MEIO DA SUA UNIVERSIDADE CORPORATIVA/ REALIZA NO DIA VINTE E SEIS DE NOVEMBRO/ MAIS UMA EDIÇÃO DO PROJETO CONVERSA SOBRE A REFORMA TRIBUTÁRIA// O ENCONTRO TERÁ COMO TEMA “CADASTRO DO IMPOSTO SOBRE…",
-   "link": "https://www.ba.gov.br/comunicacao/noticias/2026-11/385898/audio-sefaz-ba-promove-debate-line-sobre-o-cadastro-do-ibse-da-cbs-no",
-   "source": "ba.gov.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T23:35:15Z",
-   "tries": 1
-  },
-  {
-   "id": "5ab04c093d98",
-   "date": "2026-11-25",
-   "title": "Imposto Seletivo: CLP propõe mudanças para reduzir danos",
-   "resumo": "CLP propõe tributar bebidas por açúcar e álcool e rever regras para tabaco e veículos. Entenda as sugestões e o que já está previsto para 2027.",
-   "link": "https://www.contabeis.com.br/noticias/81137/imposto-seletivo-clp-propoe-mudancas-para-reduzir-danos/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-29T23:35:15Z",
-   "tries": 1
-  },
-  {
-   "id": "d1a28cdea850",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária traz novas regras para a tributação das operações intercompany, com impactos sobre os contratos de compartilhamento de custos.",
-   "link": "https://www.migalhas.com.br/depeso/468429/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T22:37:19Z",
-   "tries": 1
-  },
-  {
-   "id": "83e709152526",
-   "date": "2026-11-25",
-   "title": "Empresas incluem nos contratos garantia de adoção do split payment",
-   "resumo": "Mecanismo pode impactar companhias em até R$ 180 bilhões ao ano, diz a Reach Capital",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/11/25/empresas-incluem-nos-contratos-garantia-de-adocao-do-split-payment.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-29T22:37:19Z",
-   "tries": 1
-  },
-  {
-   "id": "c19a5f522c55",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: setor privado leva ao Congresso estudo para alíquota menor da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNlY5ejdzOXpLNlN2WTRhQ3R4QVNOc0xLcFA3Z0JLYkZTanl4TEZRT0MteTBQYy1jemlyNTd6UUZNNUJCU2ZicWg3Z1RDOHFpRWl6emlKYTNSYlE3dVdOR0R5UmNjb3NNY2lDR3FJbVhRTzNOODIyN2M0d3E5NmtjeV96RGpoVHFITXZiYlAyRDFDMXF5MC0zNXNMZVhHT2laU1pkLVpKNEREZjJUTWJ4QXRJMXotWDlDQUdUaGVKS2dFRGJVejRzX0huTlJPQUtEWGRCanJ6czh4Rm5IUWVuMmZRZE1SdUJneFVlT1dtT1hOUVVNczV2QmZzMmV6UHZhdmlvNldub3hUYjVIbm9BU2JZS0QtcTVNV2hpR1RZbjRzVGlZR2t0aTN3b07SAbsCQVVfeXFMUE9JbGx6UVJmZU9Ndm9GM3Z1bnJTcHVPMkxERVRYSk5xYmtlTV9kR1R0UTRObmZGTGxYdlFQWTBOSXBzWDBjaEZ2Z3ZINGtMOWdkYTZTUGd2dUxlamVrRVhIbEdNbUxpZTF1T3AyS0d6OWIweERFenVzVEpoWHN0TmVxR3hrM1c5RHJYQ0lsazFxVW85Z3BxSnFqdThnbl8zcmhHM1dFdDAxNDZNUU9hRllqWUo1T1NpUlVlelRyM0VPSjJNX1o4dVQ5RWI4cFQxYTlXNXlpNVBPdUFXTS1obWZ5c1k0Sk1yUWI0UVN3RFd5S0Njc0R0d2Y3aTdjLWVBaHRqRHIzUUU3aUhoWUtwck1hNjJ6TUItVGo0T09SMDVLY0QwVVJxWjVFLXhNc0JvR0FiNU44cHZrMlE0?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-29T15:34:43Z",
-   "tries": 2
   }
  ]
 }

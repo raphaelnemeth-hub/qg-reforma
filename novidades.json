@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T06:45:07Z",
- "lastCheckBr": "30/11/2026 03:45",
- "added": 20,
+ "lastCheckAt": "2026-11-30T08:32:42Z",
+ "lastCheckBr": "30/11/2026 05:32",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,9 +17,10 @@
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -42,17 +43,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 100,
-   "new": 15
+   "found": 97,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 7,
-   "new": 5
+   "found": 6,
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "65badec38922",
+   "date": "2026-11-30",
+   "title": "Reforma tributária exige revisão de contratos e de regime nos shoppings",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObHRRS1V2eUhiMjdueDVPWjJiQjdxWUJIQ1RXd0luT0xFLURiZEIyRlhhekVrY3dMQ3FFSC02UzNDOGpQbmtCaDZRVHQyU0U1eHZoUzNtYjRMa3IyckVCRVRPZGpuaHhMeHM4aVNtdXlHbGlRMzhKejItdzdPZ0x1bFNReDJUOVBZbUFUMGI3c2pHZ1VSMTBaUGdubm1zN1NtTjQzSDdYUFNyWFlTZEFuME1OTjkwYmoxeXBfNVdqaWh4UF85M1lVaVVhYnppMTZ4STJBLVNXZkdqcUp2NS1DeUZ5N1B1NC1waHBJdHZ6d1_SAf8BQVVfeXFMT2loZlZlWEFrOXpKOVV1MFpDS2ExcUE2S2QwMWhzUWF1bUxUTVBXaGFhSGM4cjctNElLeG4yb09icHg5Yk1KS1lQSWdVV3RyVHUyUGVFZHJJR3oyTmd6RnIydHdtNHJaOWZwNm03SDhEWmNmU0x6NnR2Zk82Y0RQRC1TU2dmdFl0S2hsTU5oQXVudUs3RzJSS3JkYVNsbWJSZXRTajhmWGczUkpnb2ZVN21XVFRMUGV0Tzhya2xLakhqUXZWX1YzcjJQakN3VHpxUE9oVXV6d2JYWTFOYWYtWC1yNTU0YXZhT1EwV0pYb0hnX2V5SnBUV3FYQUhtcnc0?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T08:32:42Z",
+   "tries": 1
+  },
   {
    "id": "c17820437321",
    "date": "2026-11-29",
@@ -1961,19 +1975,6 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-25T17:42:38Z",
-   "tries": 1
-  },
-  {
-   "id": "ae2d61c77564",
-   "date": "2026-11-25",
-   "title": "CNI sugere novo período como base para cálculo da CBS",
-   "resumo": "Em audiência na Câmara dos Deputados, diretor de Desenvolvimento Industrial da CNI, Mario Sergio Telles, disse que marco temporal definido pela legislação não é o mais adequado para cálculo da carga tributária",
-   "link": "https://noticias.portaldaindustria.com.br/noticias/economia/cni-sugere-novo-periodo-como-base-para-calculo-da-cbs/",
-   "source": "Agência de Notícias da Indústria",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T16:38:51Z",
    "tries": 1
   }
  ]

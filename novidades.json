@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T15:35:33Z",
- "lastCheckBr": "30/11/2026 12:35",
- "added": 22,
+ "lastCheckAt": "2026-11-30T16:53:08Z",
+ "lastCheckBr": "30/11/2026 13:53",
+ "added": 27,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -44,16 +44,81 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 97,
-   "new": 18
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 6,
-   "new": 4
+   "found": 7,
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "c6e723baea37",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária exige atenção ao caixa e aos créditos no varejo",
+   "resumo": "",
+   "link": "https://sindilojas.rio/2026/11/30/reforma-tributaria-exige-atencao-ao-caixa-e-aos-creditos-no-varejo/",
+   "source": "SindilojasRio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
+  {
+   "id": "955fe8bbad48",
+   "date": "2026-11-30",
+   "title": "Alvos do Imposto Seletivo receberam R$ 3,3 bi em renúncias fiscais, aponta estudo da ACT Promoção da Saúde",
+   "resumo": "Fabricantes de refrigerantes, bebidas alcoólicas e cigarros seguem entre os beneficiários de incentivos federais",
+   "link": "https://www.jota.info/coberturas-especiais/alvos-do-imposto-seletivo-receberam-r-33-bi-em-renuncias-fiscais-aponta-estudo-da-act-promocao-da-saude",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
+  {
+   "id": "5bca4d795308",
+   "date": "2026-11-30",
+   "title": "Especialistas defendem alíquotas mais altas para Imposto Seletivo",
+   "resumo": "Em seminário na USP, juristas afirmam que o foco na saúde não impede o imposto de aumentar a arrecadação",
+   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-aliquotas-mais-altas-para-imposto-seletivo",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
+  {
+   "id": "6b5846d3e6e1",
+   "date": "2026-11-30",
+   "title": "Reforma tributária no agro: novas regras de IBS e CBS podem afetar preços, margens e renda do produtor rural",
+   "resumo": "Aproveitamento de créditos tributários e diferenças entre regimes fiscais podem alterar o preço pago pela produção agrícola, pressionar o capital de giro e impactar a competitividade de cooperativas e agroindústrias",
+   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/reforma-tributaria-no-agro-novas-regras-de-ibs-e-cbs-podem-afetar-precos-margens-e-renda-do-produtor-rural",
+   "source": "Portal do Agronegócio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
+  {
+   "id": "960113ca4a68",
+   "date": "2026-11-30",
+   "title": "OAB-RJ orienta sobre reforma tributária para bancas de advocacia",
+   "resumo": "Comissão Especial de Assuntos Tributários da OAB-RJ publicou uma cartilha com conceitos fiscais em exemplos práticos para as bancas",
+   "link": "https://conjur.com.br/2026-nov-30/oab-rj-lanca-cartilha-sobre-impactos-da-reforma-tributaria-na-advocacia/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
   {
    "id": "20e4b45382d7",
    "date": "2026-11-30",
@@ -1693,6 +1758,19 @@
    "tries": 1
   },
   {
+   "id": "25dd9605b9b9",
+   "date": "2026-11-25",
+   "title": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2xfYUZ4VDdHcnJQS0tRTDlIVG9hRjhtSEJyblY3cWVqanJWaElQeTNyYTB3WDlFRXIxSExTSWRqQVczVXJIZnlRY3pVS2dpbWswd0IxTy1yUldYajFOaWYyQ2FPWV9JOUlDOElTVmwtMVRscVRDdHVJQlF5X3VST25id1dodENpbkk3V3BQUVdhaVlLME9za3NEazNiWkdMOEhqY2ZSODMzRGswSXN1Q0RPeEZvNF9BNzBBMnQ1M2lidFk4N2N2SnFXUzl5eEYxMHdRWmFWdDBESFJCdjJsTGdZVWTSAeoBQVVfeXFMTkt4WlJva2d3a1lsZFJCSi1hRU5wUmZ4NlR1QjN4X3gyNThGOFBWUzY2NHBiZEZ3WEJUNjlvNlVKQzVmdUFRVlZoOEd0b2RXaXJ3YXFyczhPZHNWQ2NnYjdnUzdZZ2x5Z0ZoUVVRTWRGd2gySzNaZTMwaWNLcWU2aVJDSUphZFNwbXdYcHRPT05pQmY1WlJNRlhOTU1uaVRqQkR3VmVnOTByMXIwODRvNFZQOEZpQlZMeFhUR1FYMTgxcVozdkpYY1BIbnhJS0N2Z0JUd2RJbDIxdVY0dng5WFM1QWhidmlaMjBR?oc=5",
+   "source": "Fenafisco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T16:53:08Z",
+   "tries": 1
+  },
+  {
    "id": "4bae85fda9ca",
    "date": "2026-11-25",
    "title": "Reforma Tributária: Simples Nacional terá novas regras para IBS e CBS",
@@ -1898,84 +1976,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-26T05:51:14Z",
-   "tries": 1
-  },
-  {
-   "id": "5312c5daee59",
-   "date": "2026-11-25",
-   "title": "Confederações empresariais pedem ao STF o adiamento da reforma tributária",
-   "resumo": "Ação de CNA, CNC e CNT requer a suspenção da cobrança efetiva da CBS e das alíquotas do IBS previstas para janeiro de 2027",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/confederacoes-empresariais-pedem-ao-stf-o-adiamento-da-reforma-tributaria.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T03:25:56Z",
-   "tries": 1
-  },
-  {
-   "id": "9db4eee5fdbe",
-   "date": "2026-11-25",
-   "title": "Congresso deve instalar comissão para analisar Medida Provisória do Imposto Seletivo",
-   "resumo": "",
-   "link": "https://portalvv8.com.br/noticia/87605/congresso-deve-instalar-comissao-para-analisar-medida-provisoria-do-imposto-seletivo",
-   "source": "Portal VV8",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T03:25:56Z",
-   "tries": 2
-  },
-  {
-   "id": "992b91d64e8d",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: o que o Ato Técnico Conjunto CGIBS nº 1/2026 muda na emissão de notas fiscais da indústria?",
-   "resumo": "Entenda como o Ato Técnico Conjunto CGIBS nº 1/2026 afeta NF-e, IBS e CBS e por que a indústria deve revisar cadastros, faturamento e ERP",
-   "link": "https://portalerp.com/br/institucional/aoki-inova-desenvolvimento-implantacao-e-treinamento-de-sistemas-ltda/reforma-tributaria-o-que-o-ato-tecnico-conjunto-cgibs-n-1-2026-muda-na-emissao-de-notas-fiscais-da-industria",
-   "source": "Portal ERP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T02:12:37Z",
-   "tries": 1
-  },
-  {
-   "id": "53a012fc94bc",
-   "date": "2026-11-25",
-   "title": "Piloto da CBS: empresas já podem testar ferramentas",
-   "resumo": "Empresas de todo o Brasil podem acessar o Piloto da CBS. Entenda os requisitos, os limites do ambiente de testes e como preparar sistemas e procurações.",
-   "link": "https://www.contabeis.com.br/artigos/81161/piloto-da-cbs-empresas-ja-podem-testar-ferramentas/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T02:12:37Z",
-   "tries": 2
-  },
-  {
-   "id": "769a5d3f66f9",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: organização e planejamento ajudam produtores rurais a se prepararem para as mudanças",
-   "resumo": "",
-   "link": "https://www.sicredi.com.br/coop/altosdaserra/noticias/agro/reforma-tributaria-organizacao-e-planejamento-ajudam-produtores-rurais-a-se-prepararem-para-as-mudancas/",
-   "source": "Sicredi",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T23:40:34Z",
-   "tries": 2
-  },
-  {
-   "id": "ec25272855da",
-   "date": "2026-11-25",
-   "title": "ACISA promove palestra sobre Reforma Tributária nos negócios",
-   "resumo": "Transmissão ao vivo no YouTube aborda impactos do IBS e da CBS nos preços, fornecedores, contratos e capital de giro das empresas.",
-   "link": "https://abcdoabc.com.br/acisa-promove-palestra-reforma-tributaria-negoc/",
-   "source": "Portal ABC do ABC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T22:45:16Z",
    "tries": 1
   }
  ]

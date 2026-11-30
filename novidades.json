@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-11-30T20:43:36Z",
- "lastCheckBr": "30/11/2026 17:43",
+ "lastCheckAt": "2026-11-30T21:46:46Z",
+ "lastCheckBr": "30/11/2026 18:46",
  "added": 17,
  "feeds": [
   {
@@ -13,7 +13,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 7,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -44,7 +44,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 9
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "11536399dd46",
+   "date": "2026-11-30",
+   "title": "Diaristas podem ter que abrir CNPJ, emitir nota e pagar impostos da reforma tributária",
+   "resumo": "Reforma tributária pode exigir que diaristas tenham CNPJ, emitam notas fiscais e recolham novos impostos a partir de 2027.",
+   "link": "https://www.gazetadopovo.com.br/economia/diaristas-reforma-tributaria-cnpj-nota-fiscal/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T21:46:46Z",
+   "tries": 1
+  },
   {
    "id": "8a241c873a1e",
    "date": "2026-11-30",
@@ -370,6 +383,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T08:32:42Z",
    "tries": 2
+  },
+  {
+   "id": "21c93bb7e8dc",
+   "date": "2026-11-29",
+   "title": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026 | Legislação",
+   "resumo": "Com a entrada em vigor integral da CBS em janeiro, empresas precisam ajustar margens, escriturar saldos de PIS/Cofins e mapear riscos antes da virada do ano",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/11/29/reforma-tributaria-exige-revisao-de-contratos-precos-e-fornecedores-ainda-em-2026.ghtml",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T21:46:46Z",
+   "tries": 1
   },
   {
    "id": "f948c8b0fb13",
@@ -1023,6 +1049,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-27T08:28:53Z",
    "tries": 2
+  },
+  {
+   "id": "284018a26f87",
+   "date": "2026-11-26",
+   "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T21:46:46Z",
+   "tries": 1
   },
   {
    "id": "bced71e470c2",
@@ -1870,6 +1909,32 @@
    "tries": 1
   },
   {
+   "id": "c19a5f522c55",
+   "date": "2026-11-25",
+   "title": "Reforma Tributária: setor privado leva ao Congresso estudo para alíquota menor da CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNlY5ejdzOXpLNlN2WTRhQ3R4QVNOc0xLcFA3Z0JLYkZTanl4TEZRT0MteTBQYy1jemlyNTd6UUZNNUJCU2ZicWg3Z1RDOHFpRWl6emlKYTNSYlE3dVdOR0R5UmNjb3NNY2lDR3FJbVhRTzNOODIyN2M0d3E5NmtjeV96RGpoVHFITXZiYlAyRDFDMXF5MC0zNXNMZVhHT2laU1pkLVpKNEREZjJUTWJ4QXRJMXotWDlDQUdUaGVKS2dFRGJVejRzX0huTlJPQUtEWGRCanJ6czh4Rm5IUWVuMmZRZE1SdUJneFVlT1dtT1hOUVVNczV2QmZzMmV6UHZhdmlvNldub3hUYjVIbm9BU2JZS0QtcTVNV2hpR1RZbjRzVGlZR2t0aTN3b07SAbsCQVVfeXFMUE9JbGx6UVJmZU9Ndm9GM3Z1bnJTcHVPMkxERVRYSk5xYmtlTV9kR1R0UTRObmZGTGxYdlFQWTBOSXBzWDBjaEZ2Z3ZINGtMOWdkYTZTUGd2dUxlamVrRVhIbEdNbUxpZTF1T3AyS0d6OWIweERFenVzVEpoWHN0TmVxR3hrM1c5RHJYQ0lsazFxVW85Z3BxSnFqdThnbl8zcmhHM1dFdDAxNDZNUU9hRllqWUo1T1NpUlVlelRyM0VPSjJNX1o4dVQ5RWI4cFQxYTlXNXlpNVBPdUFXTS1obWZ5c1k0Sk1yUWI0UVN3RFd5S0Njc0R0d2Y3aTdjLWVBaHRqRHIzUUU3aUhoWUtwck1hNjJ6TUItVGo0T09SMDVLY0QwVVJxWjVFLXhNc0JvR0FiNU44cHZrMlE0?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T21:46:46Z",
+   "tries": 1
+  },
+  {
+   "id": "83e709152526",
+   "date": "2026-11-25",
+   "title": "Empresas incluem nos contratos garantia de adoção do split payment",
+   "resumo": "Mecanismo pode impactar companhias em até R$ 180 bilhões ao ano, diz a Reach Capital",
+   "link": "https://valor.globo.com/legislacao/noticia/2026/11/25/empresas-incluem-nos-contratos-garantia-de-adocao-do-split-payment.ghtml",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-11-30T21:46:46Z",
+   "tries": 1
+  },
+  {
    "id": "3a626e6175d0",
    "date": "2026-11-25",
    "title": "Reforma tributária: CBS de 11,3% pode estar superestimada, diz especialista; qual seria o valor ideal?",
@@ -1907,71 +1972,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-11-30T19:58:22Z",
    "tries": 2
-  },
-  {
-   "id": "25dd9605b9b9",
-   "date": "2026-11-25",
-   "title": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2xfYUZ4VDdHcnJQS0tRTDlIVG9hRjhtSEJyblY3cWVqanJWaElQeTNyYTB3WDlFRXIxSExTSWRqQVczVXJIZnlRY3pVS2dpbWswd0IxTy1yUldYajFOaWYyQ2FPWV9JOUlDOElTVmwtMVRscVRDdHVJQlF5X3VST25id1dodENpbkk3V3BQUVdhaVlLME9za3NEazNiWkdMOEhqY2ZSODMzRGswSXN1Q0RPeEZvNF9BNzBBMnQ1M2lidFk4N2N2SnFXUzl5eEYxMHdRWmFWdDBESFJCdjJsTGdZVWTSAeoBQVVfeXFMTkt4WlJva2d3a1lsZFJCSi1hRU5wUmZ4NlR1QjN4X3gyNThGOFBWUzY2NHBiZEZ3WEJUNjlvNlVKQzVmdUFRVlZoOEd0b2RXaXJ3YXFyczhPZHNWQ2NnYjdnUzdZZ2x5Z0ZoUVVRTWRGd2gySzNaZTMwaWNLcWU2aVJDSUphZFNwbXdYcHRPT05pQmY1WlJNRlhOTU1uaVRqQkR3VmVnOTByMXIwODRvNFZQOEZpQlZMeFhUR1FYMTgxcVozdkpYY1BIbnhJS0N2Z0JUd2RJbDIxdVY0dng5WFM1QWhidmlaMjBR?oc=5",
-   "source": "Fenafisco",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 2
-  },
-  {
-   "id": "4bae85fda9ca",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: Simples Nacional terá novas regras para IBS e CBS",
-   "resumo": "O Comitê Gestor do Simples Nacional (CGSN) publicou nesta terça-feira (24), no Diário Oficial da União (DOU), uma resolução que regulamenta a apuração, o recolhimento e o creditamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e…",
-   "link": "https://cbic.org.br/reforma-tributaria-simples-nacional-tera-novas-regras-para-ibs-e-cbs/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-30T14:23:59Z",
-   "tries": 1
-  },
-  {
-   "id": "767ade32a3f5",
-   "date": "2026-11-25",
-   "title": "Simples Nacional tem novas regras para adaptação à Reforma Tributária — Secretaria de Comunicação Social",
-   "resumo": "",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/simples-nacional-tem-novas-regras-para-adaptacao-a-reforma-tributaria",
-   "source": "www.gov.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-30T14:23:59Z",
-   "tries": 2
-  },
-  {
-   "id": "bb37091f224e",
-   "date": "2026-11-25",
-   "title": "Reforma tributária no campo: Não ser contribuinte pode custar mais ao produtor rural?",
-   "resumo": "Por Patrícia Campos de Lima. A escolha pelo regime regular pode influenciar o aproveitamento de créditos tributários, os custos de produção e a margem do produtor rural na comercialização da safra.",
-   "link": "https://www.migalhas.com.br/depeso/469268/reforma-tributaria-no-campo-nao-ser-contribuinte-pode-custar-mais",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T14:23:59Z",
-   "tries": 1
-  },
-  {
-   "id": "c7475cb96cdc",
-   "date": "2026-11-25",
-   "title": "Split payment no Pix desafia bancos com prazo de processamento",
-   "resumo": "Executivo do Santander aponta dificuldade de consultar dados fiscais e separar tributos sem comprometer a velocidade do Pix. Testes começaram em outubro.",
-   "link": "https://www.contabeis.com.br/noticias/81143/split-payment-no-pix-desafia-bancos-com-prazo-de-processamento/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-30T00:46:35Z",
-   "tries": 1
   }
  ]
 }

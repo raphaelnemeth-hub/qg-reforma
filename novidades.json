@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T11:31:54Z",
- "lastCheckBr": "30/11/2026 08:31",
- "added": 24,
+ "lastCheckAt": "2026-11-30T12:56:43Z",
+ "lastCheckBr": "30/11/2026 09:56",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,14 +25,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 3,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
-   "new": 20
+   "found": 100,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,70 @@
   }
  ],
  "items": [
+  {
+   "id": "14c785d7bd9b",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: pendências geram pedido de adiamento",
+   "resumo": "CNC, CNA e CNT acionaram o STF para adiar a cobrança da CBS e do IBS ; Receita mantém previsão de início em janeiro. Leia mais em https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+   "link": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T12:56:43Z"
+  },
+  {
+   "id": "91523a5bb9b9",
+   "date": "2026-11-30",
+   "title": "Prorrogação da reforma tributária na Constituição",
+   "resumo": "Adiar a reforma inteira para 2028 é decisão política, e exige emenda. Respeitar os 90 dias não é concessão de ninguém",
+   "link": "https://valor.globo.com/legislacao/coluna/prorrogacao-da-reforma-tributaria-na-constituicao.ghtml",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
+  },
+  {
+   "id": "a5c3b4ed578d",
+   "date": "2026-11-30",
+   "title": "Receita descarta adiamento e promete tolerância a erros para início da reforma tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/30/receita-descarta-adiamento-e-promete-tolerancia-a-erros-para-inicio-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
+  },
+  {
+   "id": "836ec84b17d6",
+   "date": "2026-11-30",
+   "title": "O Estado no seu caixa: a reforma tributária que o Brasil ainda pode corrigir",
+   "resumo": "O Brasil precisava de uma reforma tributária. A pergunta não é se o sistema devia mudar, mas a favor de quem. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/opiniao/artigos/o-estado-no-seu-caixa-a-reforma-tributaria-que-o-brasil-ainda-pode-corrigir/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
+  },
+  {
+   "id": "668e41575c87",
+   "date": "2026-11-30",
+   "title": "Reforma tributária deve mudar regras para Airbnb e elevar custos de locação",
+   "resumo": "Nova tributação vai atingir pessoas físicas com mais de três imóveis e receita anual superior a R$ 240 mil - Confira na íntegra no Portal PANROTAS!",
+   "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/11/reforma-tributaria-deve-mudar-regras-para-airbnb-e-elevar-custos-de-locacao_234072.html",
+   "source": "Panrotas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
+  },
   {
    "id": "5f8846882e04",
    "date": "2026-11-30",
@@ -92,6 +156,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T08:32:42Z",
    "tries": 2
+  },
+  {
+   "id": "f948c8b0fb13",
+   "date": "2026-11-29",
+   "title": "A prorrogação da Reforma Tributária e o STF",
+   "resumo": "",
+   "link": "https://fococidade.com.br/materia/72355/a-prorrogacao-da-reforma-tributaria-e-o-stf",
+   "source": "Foco Cidade",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
   },
   {
    "id": "c17820437321",
@@ -220,6 +297,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-28T13:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "68898d4842b4",
+   "date": "2026-11-27",
+   "title": "Estudos contestam alíquota de 11,3% da CBS e apontam percentual próximo de 10%",
+   "resumo": "",
+   "link": "https://www.abrafarma.com.br/noticias/estudos-contestam-aliquota-de-113-da-cbs-e-apontam-percentual-proximo-de-10",
+   "source": "Abrafarma",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T12:56:43Z",
    "tries": 1
   },
   {
@@ -706,6 +796,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-27T08:28:53Z",
    "tries": 2
+  },
+  {
+   "id": "ee027ea0a7ee",
+   "date": "2026-11-26",
+   "title": "Reforma tributária 62: Nano versos MEI",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/reforma-tributaria-62-nano-versos-mei.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T12:56:43Z",
+   "tries": 1
   },
   {
    "id": "8dee80dd8f31",
@@ -1873,109 +1976,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-11-25T20:44:47Z"
-  },
-  {
-   "id": "767ade32a3f5",
-   "date": "2026-11-25",
-   "title": "Simples Nacional tem novas regras para adaptação à Reforma Tributária — Secretaria de Comunicação Social",
-   "resumo": "",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/simples-nacional-tem-novas-regras-para-adaptacao-a-reforma-tributaria",
-   "source": "www.gov.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-25T20:44:47Z",
-   "tries": 2
-  },
-  {
-   "id": "bced71e470c2",
-   "date": "2026-11-25",
-   "title": "Reforma tributária empurra o mercado imobiliário para a profissionalização, dizem advogados",
-   "resumo": "A chegada da CBS e do IBS transforma a variável fiscal em etapa obrigatória do pré-negócio, exige revisão de contratos e obriga imobiliárias, proprietários e inquilinos a reavaliarem custos, créditos e controles operacionais",
-   "link": "https://portas.com.br/reforma-tributaria/reforma-tributaria-profissionalizacao-mercado-imobiliario/",
-   "source": "portas.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T20:44:47Z",
-   "tries": 1
-  },
-  {
-   "id": "4b41df940e14",
-   "date": "2026-11-25",
-   "title": "Reforma tributária não muda rota da Amazon, que ampliará centros logísticos em 2027",
-   "resumo": "Ricardo Pagani, Diretor de Operações da Amazon (Divulgação) \" data-image-caption=\" Ricardo Pagani, Diretor de Operações da Amazon (Divulgação) \"…",
-   "link": "https://www.infomoney.com.br/business/reforma-tributaria-nao-muda-rota-da-amazon-que-ampliara-centros-logisticos-em-2027/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T19:46:03Z"
-  },
-  {
-   "id": "bb37091f224e",
-   "date": "2026-11-25",
-   "title": "Reforma tributária no campo: Não ser contribuinte pode custar mais ao produtor rural?",
-   "resumo": "Por Patrícia Campos de Lima. A escolha pelo regime regular pode influenciar o aproveitamento de créditos tributários, os custos de produção e a margem do produtor rural na comercialização da safra.",
-   "link": "https://www.migalhas.com.br/depeso/469268/reforma-tributaria-no-campo-nao-ser-contribuinte-pode-custar-mais",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T19:46:03Z",
-   "tries": 1
-  },
-  {
-   "id": "25dd9605b9b9",
-   "date": "2026-11-25",
-   "title": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2xfYUZ4VDdHcnJQS0tRTDlIVG9hRjhtSEJyblY3cWVqanJWaElQeTNyYTB3WDlFRXIxSExTSWRqQVczVXJIZnlRY3pVS2dpbWswd0IxTy1yUldYajFOaWYyQ2FPWV9JOUlDOElTVmwtMVRscVRDdHVJQlF5X3VST25id1dodENpbkk3V3BQUVdhaVlLME9za3NEazNiWkdMOEhqY2ZSODMzRGswSXN1Q0RPeEZvNF9BNzBBMnQ1M2lidFk4N2N2SnFXUzl5eEYxMHdRWmFWdDBESFJCdjJsTGdZVWTSAeoBQVVfeXFMTkt4WlJva2d3a1lsZFJCSi1hRU5wUmZ4NlR1QjN4X3gyNThGOFBWUzY2NHBiZEZ3WEJUNjlvNlVKQzVmdUFRVlZoOEd0b2RXaXJ3YXFyczhPZHNWQ2NnYjdnUzdZZ2x5Z0ZoUVVRTWRGd2gySzNaZTMwaWNLcWU2aVJDSUphZFNwbXdYcHRPT05pQmY1WlJNRlhOTU1uaVRqQkR3VmVnOTByMXIwODRvNFZQOEZpQlZMeFhUR1FYMTgxcVozdkpYY1BIbnhJS0N2Z0JUd2RJbDIxdVY0dng5WFM1QWhidmlaMjBR?oc=5",
-   "source": "Fenafisco",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T19:46:03Z",
-   "tries": 2
-  },
-  {
-   "id": "4bae85fda9ca",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: Simples Nacional terá novas regras para IBS e CBS",
-   "resumo": "O Comitê Gestor do Simples Nacional (CGSN) publicou nesta terça-feira (24), no Diário Oficial da União (DOU), uma resolução que regulamenta a apuração, o recolhimento e o creditamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e…",
-   "link": "https://cbic.org.br/reforma-tributaria-simples-nacional-tera-novas-regras-para-ibs-e-cbs/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-25T18:40:28Z",
-   "tries": 1
-  },
-  {
-   "id": "c414f572b51e",
-   "date": "2026-11-25",
-   "title": "Imposto seletivo: MP define alíquotas para 2027 e traz novas regras de transição",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/25/imposto-seletivo-mp-define-aliquotas-para-2027-e-traz-novas-regras-de-transicao.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-25T18:40:28Z",
-   "tries": 2
-  },
-  {
-   "id": "07d17e496410",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: comércio deve se preparar para novas regras de cancelamento de notas fiscais em 2027",
-   "resumo": "",
-   "link": "https://sindilojas.rio/2026/11/25/reforma-tributaria-comercio-deve-se-preparar-para-novas-regras-de-cancelamento-de-notas-fiscais-em-2027/",
-   "source": "SindilojasRio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T18:40:28Z",
-   "tries": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T10:08:59Z",
- "lastCheckBr": "30/11/2026 07:08",
- "added": 21,
+ "lastCheckAt": "2026-11-30T11:31:54Z",
+ "lastCheckBr": "30/11/2026 08:31",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 100,
-   "new": 17
+   "found": 97,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -55,17 +55,30 @@
  ],
  "items": [
   {
+   "id": "5f8846882e04",
+   "date": "2026-11-30",
+   "title": "Imposto Seletivo e CBS devem ser avaliados em conjunto",
+   "resumo": "Para avaliar eventual aumento da carga tributária de produtos sujeitos ao IS, será preciso considerar a CBS",
+   "link": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/11/imposto-seletivo-e-cbs-devem-ser-avaliados-em-conjunto.ghtml",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T11:31:54Z",
+   "tries": 1
+  },
+  {
    "id": "95a83f73e481",
    "date": "2026-11-30",
    "title": "Reforma tributária pode aumentar custos de condomínios em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUZVa0NuUlFyRTEzNm5qeXgyZmhzdC0waFFtTmxqTkN2UzdQT3I5NWhkOTM3eC1YZ0hadjJ4MVpVM2dtR3hTM1hJMlBvdjZmMTZISTZ6U3Nvd2JZcUNOcHpoUHFtZ2gzamViSXktSzdfSGhLNVMtTFdDZWMzZUhadUhYUWJrSXJOMXNIekE3em43UzBtdk9iRmlZTG1mUG5lVEZ0NFhZdE5DZw?oc=5",
+   "resumo": "Novas regras devem encarecer serviços terceirizados e trazer novas obrigações fiscais. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-pode-aumentar-custos-de-condominios-em-2027/",
    "source": "Poder360",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T10:08:59Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "65badec38922",
@@ -1963,19 +1976,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-25T18:40:28Z",
    "tries": 2
-  },
-  {
-   "id": "7b27b7b5172b",
-   "date": "2026-11-25",
-   "title": "Reforma tributária 62: Nano versos MEI",
-   "resumo": "Por Rosa Maria Freitas. Trata de como essas categorias são abordadas na Refof.",
-   "link": "https://www.migalhas.com.br/depeso/468742/reforma-tibutaria-62-nano-versos-mei",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T18:40:28Z",
-   "tries": 1
   }
  ]
 }

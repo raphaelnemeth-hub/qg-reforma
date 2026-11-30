@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T18:55:26Z",
- "lastCheckBr": "30/11/2026 15:55",
- "added": 16,
+ "lastCheckAt": "2026-11-30T19:58:22Z",
+ "lastCheckBr": "30/11/2026 16:58",
+ "added": 15,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -44,16 +44,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 10
+   "new": 9
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 7,
-   "new": 5
+   "found": 8,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "6376642d14ff",
+   "date": "2026-11-30",
+   "title": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
+   "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD, conforme comunicado do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB)",
+   "link": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T19:58:22Z",
+   "tries": 1
+  },
   {
    "id": "f69700495f7b",
    "date": "2026-11-30",
@@ -1808,6 +1821,32 @@
    "tries": 1
   },
   {
+   "id": "92c50600dd89",
+   "date": "2026-11-25",
+   "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/25/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-11-30T19:58:22Z",
+   "tries": 1
+  },
+  {
+   "id": "1355600839a7",
+   "date": "2026-11-25",
+   "title": "Reforma tributária: CNA alerta para aumento de carga tributária com alíquota de 11,3% da CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGJtaU9RTzEtWmszZE9tY3M0d1ppd2l4RTZwdkV1X1ZaM29PUnJqa3BWUjhIOGt2U0MyZVRQaEVUSHVQS0JrVHRUZWhEbG5lcFNaSlBTQUZodHh0VW1TNUF3Q2VWV1JpRmJnSHI1eGRrV0toTXRVTzFYeXNIbUZIOGpfQjVvRHhFQVo4SWF2WTBLNVM3MnFhN0VNZ0xnWHJKc20zM3VSU3lCaWVjWEU2bWp0WFRxRDhlZ3RaNk1xRDYwX1lmc2RPQjVrbUF4dEtVblZmSm1rektIRlROSFFhTlE2SkNpQ1pETkpuV1Z2ckFDQdIB9wFBVV95cUxOd1VtM2ROX1lpSlFMdkZ3WS1rQmo1TDJPYkRDWjdyemc0NEF4ME1WWDlHMUtmQzFDdnc4RlRBR3FTWFNhTnlva1RCYnhZaS0zT3V5aWsyeTR1VzR5alNRX0lFbXFtV1Y2VVFwcGV0VHVIbHFqSDc3c0VFRzQ0ZFQ1b0ZZWVFkMjFycGFoWVFiZmg3MnI2ODNwcXRYQTcwYkNwbElHU0xZdzJ0RnF5RTYwVWF4V3I3YTJQVUduTDFqYjdGSEVRNVVlaWVSZmtCLUlVYWQ5UGVGT2RsNEtQUnQ3WDN5SUhnYW9ZZ1Z2elJhZU5GOXROUXZj?oc=5",
+   "source": "Notícias Agrícolas",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-11-30T19:58:22Z",
+   "tries": 1
+  },
+  {
    "id": "25dd9605b9b9",
    "date": "2026-11-25",
    "title": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos",
@@ -1936,45 +1975,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-11-29T15:34:43Z",
    "tries": 2
-  },
-  {
-   "id": "8c41211050c0",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: novas regras do Imposto Seletivo exigem revisão de preços e sistemas das empresas",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/11/25/reforma-tributaria-novas-regras-do-imposto-seletivo-exigem-revisao-de-precos-e-sistemas-das-empresas.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-29T14:38:09Z",
-   "tries": 2
-  },
-  {
-   "id": "3a626e6175d0",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: CBS de 11,3% pode estar superestimada, diz especialista; qual seria o valor ideal?",
-   "resumo": "A alíquota de 11,3% da Contribuição sobre Bens e Serviços (CBS), calculada pelo Tribunal de Contas da União (TCU), pode estar acima do necessário para",
-   "link": "https://www.moneytimes.com.br/reforma-tributaria-cbs-de-113-pode-estar-superestimada-diz-especialista-qual-seria-o-valor-ideal/",
-   "source": "Money Times",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T09:17:52Z",
-   "tries": 1
-  },
-  {
-   "id": "3631bd44b679",
-   "date": "2026-11-25",
-   "title": "Parlamentares vão à Fazenda na quinta-feira destravar impasses da reforma tributária",
-   "resumo": "Em reunião da Frente Parlamentar do Empreendedorismo nesta terça-feira, 24, tributaristas defenderam que a alíquota da CBS seja de no máximo 10% para manter a neutralidade IMAGEM: FPE/divulgação Parlamentares de...",
-   "link": "https://fenacon.org.br/reforma-tributaria/parlamentares-vao-a-fazenda-na-quinta-feira-destravar-impasses-da-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T14:15:39Z",
-   "tries": 1
   }
  ]
 }

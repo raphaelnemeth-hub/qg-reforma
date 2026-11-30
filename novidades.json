@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T08:32:42Z",
- "lastCheckBr": "30/11/2026 05:32",
- "added": 22,
+ "lastCheckAt": "2026-11-30T10:08:59Z",
+ "lastCheckBr": "30/11/2026 07:08",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
-   "new": 18
+   "found": 100,
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "95a83f73e481",
+   "date": "2026-11-30",
+   "title": "Reforma tributária pode aumentar custos de condomínios em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUZVa0NuUlFyRTEzNm5qeXgyZmhzdC0waFFtTmxqTkN2UzdQT3I5NWhkOTM3eC1YZ0hadjJ4MVpVM2dtR3hTM1hJMlBvdjZmMTZISTZ6U3Nvd2JZcUNOcHpoUHFtZ2gzamViSXktSzdfSGhLNVMtTFdDZWMzZUhadUhYUWJrSXJOMXNIekE3em43UzBtdk9iRmlZTG1mUG5lVEZ0NFhZdE5DZw?oc=5",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T10:08:59Z",
+   "tries": 1
+  },
   {
    "id": "65badec38922",
    "date": "2026-11-30",
@@ -65,7 +78,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T08:32:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c17820437321",
@@ -145,6 +158,19 @@
    "tries": 2
   },
   {
+   "id": "d4b369cd0e30",
+   "date": "2026-11-28",
+   "title": "Confederações pedem ao STF adiamento da reforma tributária prevista para 2027",
+   "resumo": "CNA, CNC e CNT recorrem ao STF para adiar a reforma tributária de 2027 por falta de regras. Confira os detalhes da ação e entenda os impactos no setor.",
+   "link": "https://jurinews.com.br/destaque-nacional/confederacoes-pedem-ao-stf-adiamento-da-reforma-tributaria-prevista-para-2027",
+   "source": "Jurinews",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-11-30T10:08:59Z",
+   "tries": 1
+  },
+  {
    "id": "433e16731b4d",
    "date": "2026-11-28",
    "title": "Reforma tributária muda dinâmica do mercado imobiliário, pode pressionar margens e encarecer imóveis",
@@ -181,6 +207,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-28T13:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "c31ecaf22121",
+   "date": "2026-11-27",
+   "title": "Safra que atravessa reforma: contratos de 2026, entregas de 2027 e CBS do produtor rural",
+   "resumo": "Produtor rural, pessoa física ou jurídica, com receita anual igual ou superior a R$ 3,6 mi torna-se contribuinte do regime regular do IBS/CBS",
+   "link": "https://conjur.com.br/2026-nov-27/safra-que-atravessa-reforma/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T10:08:59Z",
    "tries": 1
   },
   {
@@ -1936,45 +1975,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-25T18:40:28Z",
-   "tries": 1
-  },
-  {
-   "id": "b9fc07e79b74",
-   "date": "2026-11-25",
-   "title": "IBS/CBS e contratos intragrupo: aderência à realidade operacional",
-   "resumo": "Na prática empresarial é comum que os contratos firmados entre empresas do mesmo grupo não sejam objeto de revisões",
-   "link": "https://conjur.com.br/2026-nov-25/reforma-tributaria-e-contratos-intragrupo-aderencia-contratual-a-realidade-operacional/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T17:42:38Z",
-   "tries": 1
-  },
-  {
-   "id": "d368fbeedf4b",
-   "date": "2026-11-25",
-   "title": "Reforma tributária pode gerar nova desigualdade para pessoas com deficiência",
-   "resumo": "Listas fechadas de benefícios do IBS e da CBS na Lei Complementar 214/2025 deixam de fora bens e serviços essenciais à autonomia e transformam critérios aparentemente neutros em barreiras econômicas",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/reforma-tributaria-pode-gerar-nova-desigualdade-para-pessoas-com-deficiencia/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T17:42:38Z",
-   "tries": 1
-  },
-  {
-   "id": "66e852cf5782",
-   "date": "2026-11-25",
-   "title": "Simples Nacional tem regras atualizadas para transição da Reforma Tributária",
-   "resumo": "Comitê Gestor do Simples Nacional publica Resolução CGSN nº 196 e atualiza regras de receitas, contratos públicos, regime de caixa e Defis para 2027.",
-   "link": "https://anoticiadocaparao.com.br/brasil/simples-nacional-tem-regras-atualizadas-para-transicao-da-reforma-tributaria/",
-   "source": "A Notícia do Caparaó",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-25T17:42:38Z",
    "tries": 1
   }
  ]

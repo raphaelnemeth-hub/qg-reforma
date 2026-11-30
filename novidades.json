@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T21:46:46Z",
- "lastCheckBr": "30/11/2026 18:46",
- "added": 17,
+ "lastCheckAt": "2026-11-30T22:58:08Z",
+ "lastCheckBr": "30/11/2026 19:58",
+ "added": 30,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 12
+   "found": 97,
+   "new": 25
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,123 @@
   }
  ],
  "items": [
+  {
+   "id": "46cd6973542b",
+   "date": "2026-11-30",
+   "title": "Reforma tributária no agro: veja quem pagará CBS a partir de 2027",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/30/reforma-tributaria-no-agro-veja-quem-pagara-cbs-a-partir-de-2027.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "5b2b2b42671c",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária 2027: o que muda na prática e como evitar perdas no caixa",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSG9GY0hyWTRVN3ZNTTY0VkRzRllDWE9EUXZ4SWlVbDNsd2xBNlVoUHZrZGtlQ3pqWjNRc0pwYkh3WFFTSWYyVkh3bG5zZVZ4NWp6NWhuM1FhRnBabXYtbW1FR2lvOVJYZGZFR19GT0QtQ2w1ZWZEc2NBT3RGY1BfdFV1M2J1UWFqRF9YeUl6S0tmRy1LT2R3cHFrS2VxNVRJSTVzVVNVUnI4Zy1kNGJ2SzFxUzZycEFTNjRKZ0R2bWZFc3NYOEZQMUJ6ZnR1UTNPZ1Nsbm1uSXp3VURWMzJyc3BLVWs4RlhaNWdQeS1lSzVpREVjand2Z2NQQkk0cDNTM3BB0gGSAkFVX3lxTFBLbzJUWXc2WjVvRUotYjlRVTFPa2o4dFF1ZlVxamVtTUF1eEI5U2hnVXJGaS1uVmxGcGM5VUkxbTRYa25CTVRnODkyZ2Y2T3BCajROdElKUFdKSzVsTkhZek9oRW1ka2hHS2dxTG1Dak5BSExUallMelVmUUtnSG5rcFZLVFVKcV9FWGcwYUdRYzBKeXpyYXlGS1FuRWNBV01TLWFlTWUzaDJyVDlWWk8zZk5FNzFHak95MUVlYm5yQnh5c0V2X3pNc09NWDkyZkhfdGRkWU1EREVFSDRXNXhuWFRmWktGM0pOV1NMX1V2SktXYm1BWDZfMkFKTG9nMkJtUkVMWkNjMGVxWGd6X3pNemc?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "681b68743878",
+   "date": "2026-11-30",
+   "title": "Simples Nacional na Reforma Tributária: o que muda com a Resolução CGSN nº 196/2026",
+   "resumo": "",
+   "link": "https://www.rotajuridica.com.br/artigos/simples-nacional-na-reforma-tributaria-o-que-muda-com-a-resolucao-cgsn-no-196-2026/",
+   "source": "Rota Jurídica",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "42a99a012534",
+   "date": "2026-11-30",
+   "title": "Comissão de Finanças e Tributação debate regulamentação da reforma tributária",
+   "resumo": "O secretário Robinson Barreirinhas foi convidado para esclarecer alíquotas da CBS e impactos do Imposto Seletivo no setor produtivo.",
+   "link": "https://www.conexaoes.com.br/noticia/comissao-de-financas-e-tributacao-debate-regulamentacao-da-reforma-tributaria",
+   "source": "conexaoes.com.br",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "7fcdfdf23af0",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: Cegero orienta associados sobre mudanças na fatura de energia a partir de 2027",
+   "resumo": "A Cegero orienta associados a atualizar dados cadastrais e tributários antes das mudanças na fatura de energia previstas para 2027, quando a CBS substituirá PIS/Pasep e Cofins",
+   "link": "https://www.agrolink.com.br/noticias/reforma-tributaria--cegero-orienta-associados-sobre-mudancas-na-fatura-de-energia-a-partir-de-2027_521685.html",
+   "source": "Agrolink",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "d483402f42ef",
+   "date": "2026-11-30",
+   "title": "Reforma tributária: cashback na conta de água corre risco de atrasar, diz setor",
+   "resumo": "",
+   "link": "https://exame.com/brasil/infraestrutura/reforma-tributaria-cashback-na-conta-de-agua-corre-risco-de-atrasar-diz-setor/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "1fd43641ebe6",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: principais pendências que colocam empresas em alerta",
+   "resumo": "Entidades empresariais cobram soluções para problemas técnicos, documentos fiscais e regras de apuração antes da transição prevista para janeiro de 2027",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-principais-pendencias-que-colocam-empresas-em-alerta/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "c6059a9158a0",
+   "date": "2026-11-30",
+   "title": "Reforma tributária: o que muda no aluguel em 2027",
+   "resumo": "A reforma tributária traz novas regras para o mercado de locação em 2027, mas a maioria dos proprietários pessoa física não será afetada pela CBS e pelo IBS. A nova tributação vale para quem recebe mais de R$ 240 mil por ano com aluguel de mais de três…",
+   "link": "https://portal.comunique-se.com.br/341558-reforma-tributaria-o-que-muda-no-aluguel-em-2027/",
+   "source": "Portal Comunique-se",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "8f61dbef93ca",
+   "date": "2026-11-30",
+   "title": "ABRAS defende que 2027 seja dedicado aos testes da Reforma Tributária e propõe adiar cobrança da CBS para 2028",
+   "resumo": "A Associação Brasileira de Supermercados (ABRAS) reafirma seu apoio à Reforma Tributária sobre o consumo, reconhecendo sua importância para a simplificação do sistema, segurança jurídica, competitividade e o desenvolvimento econômico do País. Diante das…",
+   "link": "https://tribunadonorte.com.br/economia/abras-defende-que-2027-seja-dedicado-aos-testes-da-reforma-tributaria-e-propoe-adiar-cobranca-da-cbs-para-2028/",
+   "source": "Tribuna do Norte",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
   {
    "id": "11536399dd46",
    "date": "2026-11-30",
@@ -385,6 +502,32 @@
    "tries": 2
   },
   {
+   "id": "3717db993b71",
+   "date": "2026-11-29",
+   "title": "Reforma tributária aumenta responsabilidade de marketplaces por impostos de vendedores",
+   "resumo": "A partir de 2027, marketplaces poderão responder pelo pagamento de impostos de vendedores com irregularidades fiscais.",
+   "link": "https://timesbrasil.com.br/brasil/reforma-tributaria-aumenta-responsabilidade-de-marketplaces-por-impostos-de-vendedores/",
+   "source": "Times Brasil | CNBC",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
+   "id": "d1da4b8669af",
+   "date": "2026-11-29",
+   "title": "Reforma tributária tem 30 dias para evitar rombo de R$ 50 bilhões",
+   "resumo": "Com 90 pendências técnicas identificadas pelo TCU, entidades pedem adiar a cobrança da CBS para 2028.",
+   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/29/reforma-tributaria-30-dias-evitar-rombo-50-bilhoes",
+   "source": "TV Sim Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
    "id": "21c93bb7e8dc",
    "date": "2026-11-29",
    "title": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026 | Legislação",
@@ -488,6 +631,19 @@
    "tries": 2
   },
   {
+   "id": "08713d973557",
+   "date": "2026-11-28",
+   "title": "Reforma tributária pode elevar custos de condomínios em 2027",
+   "resumo": "Reforma tributária prevê cobrança de CBS e IBS sobre receitas de terceiros que ultrapassem 20% da arrecadação dos condomínios",
+   "link": "https://www.dm.com.br/economia/reforma-tributaria-pode-elevar-custos-de-condominios-em-2027/",
+   "source": "Diário da Manhã",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
+   "tries": 1
+  },
+  {
    "id": "505f1e0b287d",
    "date": "2026-11-28",
    "title": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’",
@@ -550,6 +706,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-28T13:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "fbee9c5c0024",
+   "date": "2026-11-27",
+   "title": "Reforma tributária na importação: o que muda com IBS e CBS",
+   "resumo": "",
+   "link": "https://www.dhl.com/discover/pt-br/assuntos-regulatorios/reforma-tributaria-importacao",
+   "source": "DHL",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T22:58:08Z",
    "tries": 1
   },
   {
@@ -1061,7 +1230,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bced71e470c2",
@@ -1805,173 +1974,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-26T12:59:04Z"
-  },
-  {
-   "id": "c4e1a8d6cf42",
-   "date": "2026-11-26",
-   "title": "NFS-e libera novas funções para testes da Reforma Tributária",
-   "resumo": "Foto: Glenn Carstens-Peters / Unsplash · Licença Unsplash Release 2 da Nota Técnica 009 inclui campos, validações e ajustes para IBS , CBS e retenção do ISSQN. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81181/nfs-e-libera-novas-funcoes-para-testes-da-reforma-tributaria/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T12:59:04Z"
-  },
-  {
-   "id": "c85ab5590b44",
-   "date": "2026-11-26",
-   "title": "CBS (e IBS) na importação de bens materiais: o art. 69 da LC nº 214/2025 e os acréscimos ao valor aduaneiro",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/cbs-e-ibs-na-importacao-de-bens-materiais-o-art-69-da-lc-no-214-2025-e-os-acrescimos-ao-valor-aduaneiro.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-26T12:59:04Z",
-   "tries": 2
-  },
-  {
-   "id": "641834b8def4",
-   "date": "2026-11-26",
-   "title": "Se o seu sistema contábil travar ou vazar amanhã, quem paga a conta?",
-   "resumo": "Entre a transição para o IBS e a CBS , o rigor da LGPD e a chegada definitiva dos agentes de IA, mais de 106 mil empresas contábeis brasileiras enfrentam uma escolha inadiável. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81124/se-o-seu-sistema-contabil-travar-ou-vazar-amanha-quem-paga-a-conta/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-26T11:50:13Z"
-  },
-  {
-   "id": "3d01de742fb7",
-   "date": "2026-11-26",
-   "title": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
-   "resumo": "O que acontece com o crédito do adquirente quando o débito do fornecedor não está pago, mas também não está em atraso",
-   "link": "https://conjur.com.br/2026-nov-26/fornecedor-com-liminar-ou-deposito-adquirente-de-ibs-e-cbs-tem-direito-a-credito/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T10:50:50Z",
-   "tries": 1
-  },
-  {
-   "id": "2aa73374994c",
-   "date": "2026-11-26",
-   "title": "Transparência na nota, clareza na gôndola e isonomia na concorrência: os pilares do varejo na Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.atribunamt.com.br/opiniao-do-leitor/2026/11/transparencia-na-nota-clareza-na-gondola-e-isonomia-na-concorrencia-os-pilares-do-varejo-na-reforma-tributaria/",
-   "source": "A Tribuna MT",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T10:50:50Z",
-   "tries": 2
-  },
-  {
-   "id": "bafa86877791",
-   "date": "2026-11-26",
-   "title": "Appy defende prorrogação de fase de teste da reforma tributária",
-   "resumo": "Parâmetro da alíquota da CBS contribui para a tendência de aumento da arrecadação",
-   "link": "https://valor.globo.com/brasil/noticia/2026/11/26/appy-defende-prorrogacao-de-fase-de-teste-da-reforma-tributaria.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T08:27:15Z",
-   "tries": 1
-  },
-  {
-   "id": "2d7352914fd6",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
-   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
-   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521.amp",
-   "source": "Brasil 61",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T06:57:34Z",
-   "tries": 1
-  },
-  {
-   "id": "82c2bacffc42",
-   "date": "2026-11-26",
-   "title": "CNC alerta para impactos da alíquota de 11,3% da CBS no setor de serviços",
-   "resumo": "Em audiência pública na Câmara dos Deputados, Confederação questionou critérios utilizados no cálculo da alíquota de referência para 2027 e defendeu maior segurança jurídica na implementação da reforma tributária Fotos:...",
-   "link": "https://fenacon.org.br/reforma-tributaria/cnc-alerta-para-impactos-da-aliquota-de-113-da-cbs-no-setor-de-servicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T04:35:23Z",
-   "tries": 1
-  },
-  {
-   "id": "c19a5f522c55",
-   "date": "2026-11-25",
-   "title": "Reforma Tributária: setor privado leva ao Congresso estudo para alíquota menor da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNlY5ejdzOXpLNlN2WTRhQ3R4QVNOc0xLcFA3Z0JLYkZTanl4TEZRT0MteTBQYy1jemlyNTd6UUZNNUJCU2ZicWg3Z1RDOHFpRWl6emlKYTNSYlE3dVdOR0R5UmNjb3NNY2lDR3FJbVhRTzNOODIyN2M0d3E5NmtjeV96RGpoVHFITXZiYlAyRDFDMXF5MC0zNXNMZVhHT2laU1pkLVpKNEREZjJUTWJ4QXRJMXotWDlDQUdUaGVKS2dFRGJVejRzX0huTlJPQUtEWGRCanJ6czh4Rm5IUWVuMmZRZE1SdUJneFVlT1dtT1hOUVVNczV2QmZzMmV6UHZhdmlvNldub3hUYjVIbm9BU2JZS0QtcTVNV2hpR1RZbjRzVGlZR2t0aTN3b07SAbsCQVVfeXFMUE9JbGx6UVJmZU9Ndm9GM3Z1bnJTcHVPMkxERVRYSk5xYmtlTV9kR1R0UTRObmZGTGxYdlFQWTBOSXBzWDBjaEZ2Z3ZINGtMOWdkYTZTUGd2dUxlamVrRVhIbEdNbUxpZTF1T3AyS0d6OWIweERFenVzVEpoWHN0TmVxR3hrM1c5RHJYQ0lsazFxVW85Z3BxSnFqdThnbl8zcmhHM1dFdDAxNDZNUU9hRllqWUo1T1NpUlVlelRyM0VPSjJNX1o4dVQ5RWI4cFQxYTlXNXlpNVBPdUFXTS1obWZ5c1k0Sk1yUWI0UVN3RFd5S0Njc0R0d2Y3aTdjLWVBaHRqRHIzUUU3aUhoWUtwck1hNjJ6TUItVGo0T09SMDVLY0QwVVJxWjVFLXhNc0JvR0FiNU44cHZrMlE0?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 1
-  },
-  {
-   "id": "83e709152526",
-   "date": "2026-11-25",
-   "title": "Empresas incluem nos contratos garantia de adoção do split payment",
-   "resumo": "Mecanismo pode impactar companhias em até R$ 180 bilhões ao ano, diz a Reach Capital",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/11/25/empresas-incluem-nos-contratos-garantia-de-adocao-do-split-payment.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 1
-  },
-  {
-   "id": "3a626e6175d0",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: CBS de 11,3% pode estar superestimada, diz especialista; qual seria o valor ideal?",
-   "resumo": "A alíquota de 11,3% da Contribuição sobre Bens e Serviços (CBS), calculada pelo Tribunal de Contas da União (TCU), pode estar acima do necessário para",
-   "link": "https://www.moneytimes.com.br/reforma-tributaria-cbs-de-113-pode-estar-superestimada-diz-especialista-qual-seria-o-valor-ideal/",
-   "source": "Money Times",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T20:43:36Z",
-   "tries": 1
-  },
-  {
-   "id": "92c50600dd89",
-   "date": "2026-11-25",
-   "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/25/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-30T19:58:22Z",
-   "tries": 2
-  },
-  {
-   "id": "1355600839a7",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: CNA alerta para aumento de carga tributária com alíquota de 11,3% da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGJtaU9RTzEtWmszZE9tY3M0d1ppd2l4RTZwdkV1X1ZaM29PUnJqa3BWUjhIOGt2U0MyZVRQaEVUSHVQS0JrVHRUZWhEbG5lcFNaSlBTQUZodHh0VW1TNUF3Q2VWV1JpRmJnSHI1eGRrV0toTXRVTzFYeXNIbUZIOGpfQjVvRHhFQVo4SWF2WTBLNVM3MnFhN0VNZ0xnWHJKc20zM3VSU3lCaWVjWEU2bWp0WFRxRDhlZ3RaNk1xRDYwX1lmc2RPQjVrbUF4dEtVblZmSm1rektIRlROSFFhTlE2SkNpQ1pETkpuV1Z2ckFDQdIB9wFBVV95cUxOd1VtM2ROX1lpSlFMdkZ3WS1rQmo1TDJPYkRDWjdyemc0NEF4ME1WWDlHMUtmQzFDdnc4RlRBR3FTWFNhTnlva1RCYnhZaS0zT3V5aWsyeTR1VzR5alNRX0lFbXFtV1Y2VVFwcGV0VHVIbHFqSDc3c0VFRzQ0ZFQ1b0ZZWVFkMjFycGFoWVFiZmg3MnI2ODNwcXRYQTcwYkNwbElHU0xZdzJ0RnF5RTYwVWF4V3I3YTJQVUduTDFqYjdGSEVRNVVlaWVSZmtCLUlVYWQ5UGVGT2RsNEtQUnQ3WDN5SUhnYW9ZZ1Z2elJhZU5GOXROUXZj?oc=5",
-   "source": "Notícias Agrícolas",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T19:58:22Z",
-   "tries": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T05:04:07Z",
- "lastCheckBr": "30/11/2026 02:04",
- "added": 24,
+ "lastCheckAt": "2026-11-30T06:45:07Z",
+ "lastCheckBr": "30/11/2026 03:45",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -43,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
-   "new": 19
+   "found": 100,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",

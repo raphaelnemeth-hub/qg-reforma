@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-29T23:35:15Z",
- "lastCheckBr": "29/11/2026 20:35",
- "added": 25,
+ "lastCheckAt": "2026-11-30T00:46:35Z",
+ "lastCheckBr": "29/11/2026 21:46",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -44,7 +44,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 98,
-   "new": 20
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1462,6 +1462,19 @@
    "tries": 1
   },
   {
+   "id": "c7475cb96cdc",
+   "date": "2026-11-25",
+   "title": "Split payment no Pix desafia bancos com prazo de processamento",
+   "resumo": "Executivo do Santander aponta dificuldade de consultar dados fiscais e separar tributos sem comprometer a velocidade do Pix. Testes começaram em outubro.",
+   "link": "https://www.contabeis.com.br/noticias/81143/split-payment-no-pix-desafia-bancos-com-prazo-de-processamento/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-11-30T00:46:35Z",
+   "tries": 1
+  },
+  {
    "id": "7b21e60ae8b3",
    "date": "2026-11-25",
    "title": "Áudio: Sefaz-Ba promove debate on-line sobre o cadastro do IBSe da CBS no âmbito da reforma tributária",
@@ -1958,19 +1971,6 @@
    "resumo": "Em audiência na Câmara dos Deputados, diretor de Desenvolvimento Industrial da CNI, Mario Sergio Telles, disse que marco temporal definido pela legislação não é o mais adequado para cálculo da carga tributária",
    "link": "https://noticias.portaldaindustria.com.br/noticias/economia/cni-sugere-novo-periodo-como-base-para-calculo-da-cbs/",
    "source": "Agência de Notícias da Indústria",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-25T16:38:51Z",
-   "tries": 1
-  },
-  {
-   "id": "c03c54049bbc",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: sua empresa pode ter crédito tributário, mas terá dinheiro em caixa?",
-   "resumo": "Com a chegada da CBS em 2027, fluxo de caixa deixa de ser uma ferramenta de gestão e passa a ser essencial para saúde financeira das empresas",
-   "link": "https://guiadafarmacia.com.br/reforma-tributaria-sua-empresa-pode-ter-credito-tributario-mas-tera-dinheiro-em-caixa/",
-   "source": "Guia da Farmácia",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

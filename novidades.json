@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T17:55:49Z",
- "lastCheckBr": "30/11/2026 14:55",
- "added": 17,
+ "lastCheckAt": "2026-11-30T18:55:26Z",
+ "lastCheckBr": "30/11/2026 15:55",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 11
+   "found": 95,
+   "new": 10
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,31 @@
   }
  ],
  "items": [
+  {
+   "id": "f69700495f7b",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: base de conhecimento evita que o escritório responda a mesma dúvida",
+   "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T18:55:26Z"
+  },
+  {
+   "id": "6e7c5df2a290",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: 86% dos documentos fiscais já destacam a CBS. O que isso significa para a indústria?",
+   "resumo": "Receita Federal aponta CBS em 86% dos documentos fiscais de contribuintes obrigados. Veja impactos na NF-e industrial e como preparar cadastros e processos.",
+   "link": "https://portalerp.com/br/institucional/aoki-inova-desenvolvimento-implantacao-e-treinamento-de-sistemas-ltda/reforma-tributaria-86-dos-documentos-fiscais-ja-destacam-a-cbs-o-que-isso-significa-para-a-industria",
+   "source": "Portal ERP",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T18:55:26Z",
+   "tries": 1
+  },
   {
    "id": "adadc61b2360",
    "date": "2026-11-30",
@@ -373,6 +398,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-29T08:07:42Z",
    "tries": 2
+  },
+  {
+   "id": "505f1e0b287d",
+   "date": "2026-11-28",
+   "title": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’",
+   "resumo": "Abrainc, CBIC e Secovi-SP solicitam prorrogação do período de testes e afirmam que há indefinição de pontos importantes do novo modelo",
+   "link": "https://www.estadao.com.br/economia/negocios/setor-imobiliario-reivindica-adiamento-da-reforma-tributaria-e-inaplicavel-neste-momento/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-11-30T18:55:26Z",
+   "tries": 1
   },
   {
    "id": "d4b369cd0e30",
@@ -1937,45 +1975,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-27T14:15:39Z",
    "tries": 1
-  },
-  {
-   "id": "92c50600dd89",
-   "date": "2026-11-25",
-   "title": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/25/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-26T23:44:33Z",
-   "tries": 2
-  },
-  {
-   "id": "84b56c62f61b",
-   "date": "2026-11-25",
-   "title": "Novas regras do Simples Nacional e da transição para a Reforma Tributária são publicadas",
-   "resumo": "As mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário O Comitê Gestor do Simples Nacional (CGSN) publicou...",
-   "link": "https://fenacon.org.br/reforma-tributaria/publicadas-as-novas-regras-para-o-simples-nacional-e-a-transicao-da-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "1355600839a7",
-   "date": "2026-11-25",
-   "title": "Reforma tributária: CNA alerta para aumento de carga tributária com alíquota de 11,3% da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGJtaU9RTzEtWmszZE9tY3M0d1ppd2l4RTZwdkV1X1ZaM29PUnJqa3BWUjhIOGt2U0MyZVRQaEVUSHVQS0JrVHRUZWhEbG5lcFNaSlBTQUZodHh0VW1TNUF3Q2VWV1JpRmJnSHI1eGRrV0toTXRVTzFYeXNIbUZIOGpfQjVvRHhFQVo4SWF2WTBLNVM3MnFhN0VNZ0xnWHJKc20zM3VSU3lCaWVjWEU2bWp0WFRxRDhlZ3RaNk1xRDYwX1lmc2RPQjVrbUF4dEtVblZmSm1rektIRlROSFFhTlE2SkNpQ1pETkpuV1Z2ckFDQdIB9wFBVV95cUxOd1VtM2ROX1lpSlFMdkZ3WS1rQmo1TDJPYkRDWjdyemc0NEF4ME1WWDlHMUtmQzFDdnc4RlRBR3FTWFNhTnlva1RCYnhZaS0zT3V5aWsyeTR1VzR5alNRX0lFbXFtV1Y2VVFwcGV0VHVIbHFqSDc3c0VFRzQ0ZFQ1b0ZZWVFkMjFycGFoWVFiZmg3MnI2ODNwcXRYQTcwYkNwbElHU0xZdzJ0RnF5RTYwVWF4V3I3YTJQVUduTDFqYjdGSEVRNVVlaWVSZmtCLUlVYWQ5UGVGT2RsNEtQUnQ3WDN5SUhnYW9ZZ1Z2elJhZU5GOXROUXZj?oc=5",
-   "source": "Notícias Agrícolas",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T15:28:23Z",
-   "tries": 2
   }
  ]
 }

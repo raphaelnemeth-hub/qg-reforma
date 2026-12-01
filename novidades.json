@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T10:59:04Z",
- "lastCheckBr": "01/12/2026 07:59",
- "added": 21,
+ "lastCheckAt": "2026-12-01T13:09:14Z",
+ "lastCheckBr": "01/12/2026 10:09",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,9 +17,10 @@
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -30,8 +31,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 7,
-   "new": 0
+   "found": 9,
+   "new": 3
   },
   {
    "name": "InfoMoney",
@@ -42,7 +43,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
+   "found": 93,
    "new": 17
   },
   {
@@ -53,6 +54,68 @@
   }
  ],
  "items": [
+  {
+   "id": "be6f31e18ed1",
+   "date": "2026-12-01",
+   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
+   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS . Propostas buscam evitar processos duplicados e decisões contraditórias. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T13:09:14Z"
+  },
+  {
+   "id": "b9c7236e6048",
+   "date": "2026-12-01",
+   "title": "Banco Central cria contas para CBS e IBS no Cosif em 2027",
+   "resumo": "IN BCB nº 790/2026 inclui rubricas para créditos, tributos diferidos, receitas e despesas das novas contribuições no padrão contábil. Leia mais em https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-01T13:09:14Z"
+  },
+  {
+   "id": "e913443ca462",
+   "date": "2026-12-01",
+   "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
+   "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
+   "link": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T13:09:14Z"
+  },
+  {
+   "id": "6b3945b2ef08",
+   "date": "2026-12-01",
+   "title": "Reforma tributária pode pressionar prestadoras de serviços do Simples Nacional, avalia CRCMG",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/reforma-tributaria-pode-pressionar-prestadoras-de-servicos-do-simples-nacional-avalia-crcmg.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-01T13:09:14Z",
+   "tries": 1
+  },
+  {
+   "id": "3f41152b5651",
+   "date": "2026-12-01",
+   "title": "Reforma Tributária: Imposto Seletivo entra em vigor em 2027 e exige revisão de preços, contratos e sistemas fiscais",
+   "resumo": "Medida Provisória 1.399/2026 estabelece regras e alíquotas do Imposto Seletivo para 2027; empresas devem antecipar ajustes operacionais e financeiros diante das incertezas sobre a carga tributária futura",
+   "link": "https://www.portaldoagronegocio.com.br/politica-rural/governo/noticias/reforma-tributaria-imposto-seletivo-entra-em-vigor-em-2027-e-exige-revisao-de-precos-contratos-e-sistemas-fiscais",
+   "source": "Portal do Agronegócio",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T13:09:14Z",
+   "tries": 1
+  },
   {
    "id": "c169056ae5be",
    "date": "2026-12-01",
@@ -1388,6 +1451,45 @@
    "tries": 2
   },
   {
+   "id": "43489fde15c7",
+   "date": "2026-11-26",
+   "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjZsOXd3amVpempVMnRUanpDangwNDdRMDNFZmJqeVdkZ0d1dVdwV0RiRXd4enEzM2FZN3Y3SldqUWM4RHNRN0VKS2xDWFg4T2tCZHBEMXgyNDhOSGo3Q25DdFBWRTlyWmtiVWhOT0oyLVJrZW5zNnkzeGNydlVVeWFzNGxWOXlLSG02bGVORm5NckhMV3hsRVdJQ3VGeUtVREp0NVdzWlAxT0FfdXNwcC1yU2J1NUFYMFNqX2k3WDdIMnBaaFJ1b3A2eFZvYXpPdjNxYTNEbjlWYi1VTUptNjlVdlDSAfMBQVVfeXFMT1lPeVpPVjhTbHRMQlZoM3ZSczY0OUN5ZHBreGVjZ3FfRDdxOGthTTlHY0xKeHV1dm92bUE4YngyU01WdDVRQ1UxSlJGSXp1cll6YktwOWN6aG43THo3SXFlWWFsRS1JV04yTWs5MURtRWhHRTduYk1Zc2FKM3RnZVRmVHhENm9udHhlSTlHLWlWMXFXVmhPaGdrRGctRHhkaF9iODh5THozbkRHdVRPREZKMFp2Zm1SNWNXRk9JUl9ZVjlpSnBYZnhVRnRhYXpWWWJsTFVadjBHY0Ywa2VkSHJ1cGV4eGNDSEJjVU9YMWdMc2Rn?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T13:09:14Z",
+   "tries": 1
+  },
+  {
+   "id": "6e7902b96410",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
+   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,34% para 5,67%",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T13:09:14Z",
+   "tries": 1
+  },
+  {
+   "id": "2d56dd867b34",
+   "date": "2026-11-26",
+   "title": "Split payment: empresas revisam contratos para garantir créditos",
+   "resumo": "Empresas negociam cláusulas para adotar o split payment e proteger o aproveitamento de créditos de IBS e CBS na Reforma Tributária.",
+   "link": "https://www.contabeis.com.br/noticias/81196/split-payment-empresas-revisam-contratos-para-garantir-creditos/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-01T13:09:14Z",
+   "tries": 1
+  },
+  {
    "id": "d30c186d2cc0",
    "date": "2026-11-26",
    "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
@@ -1877,109 +1979,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-26T18:44:59Z",
    "tries": 1
-  },
-  {
-   "id": "1d1f8bbf98c9",
-   "date": "2026-11-26",
-   "title": "Split payment: A inovação da Reforma que desafia o caixa das empresas",
-   "resumo": "Por Sandro Miguel Jr.. Recolhimento automático de tributos previsto na reforma tributária exigirá mudanças na gestão do caixa e no planejamento financeiro das empresas.",
-   "link": "https://www.congressoemfoco.com.br/artigo/131920/split-payment-a-inovacao-da-reforma-que-desafia-o-caixa-das-empresas",
-   "source": "Congresso em Foco",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 1
-  },
-  {
-   "id": "f0f264100d43",
-   "date": "2026-11-26",
-   "title": "Sem exceções da reforma tributária, alíquota da CBS seria de 7%, calcula IFI",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1JSdzVxbExiblozbDBFTllmWUl6alk2UmkzYW50WDRLaXo4UjNiemlMWUhNMEdRU1QyYWlnTTJqRjZhcmhCQzR3TE5fcThRWDNGOTZFX1g5cEdCRXFGYXZlZl9sazVkZTNmLTFYWFBoT1o0aFlLZ1RPR1ZwNTh4dzZhVTZ2YVZZekNRYng5X3lqM2xuX1oyY1hlQXJLTlZRS0tfSDM2NUx2eGdzSUstbWRwZFE0a1lGSGI3di16eU44aklnZWlzTzdMVWdsaWN6YUtLSDdQbUx2VW1L0gHrAUFVX3lxTE5zenZIU0lldW9DU2s0YjFRYlZsdzhJQVluaHBabFJFSEY1MnplR0RVRTUxNmpBb2xZMVlLbzJnZ0JrODZ3OU5iN2N3OTl1Y1dWRGxSdkhQQ2duOVJPdE5PclJqc1Bpb1djMlhJYk5tUlQ5Z0w1YmZQMDdyQ1FhZFVTWUotZzh6RTdjVzM0WEw1ZXBuc2pWMTlQczRaYXBad1E2ZlR2NF9XdzFvWm5KU2JpUkwzdWJuekp3ZHdLdjQxS0V6NnUzUnhad0QteXdYQWlfMXlLbTFjZ2x2d29sTXZ5WHN3eG5HdElBRDQ?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 2
-  },
-  {
-   "id": "725dfade0602",
-   "date": "2026-11-26",
-   "title": "Relator da CBS no Senado prevê revisão trimestral para analisar efeito da queda da sonegação",
-   "resumo": "Senador Eduardo Braga considera alta alíquota de 11,3%, e consultores estão rodando estudos",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/relator-da-cbs-no-senado-preve-revisao-trimestral-para-analisar-efeito-da-queda-da-sonegacao.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 1
-  },
-  {
-   "id": "be90d93c01f0",
-   "date": "2026-11-26",
-   "title": "Reforma tributária eleva CBS para 11,3% por causa de exceções",
-   "resumo": "Estudo da IFI mostra que isenções e benefícios elevam alíquota da CBS de 7% para 11,3%. Leia mais na Tribuna do Paraná.",
-   "link": "https://www.tribunapr.com.br/noticias/economia/reforma-tributaria-eleva-cbs-para-113-por-causa-de-excecoes/",
-   "source": "Tribuna do Paraná",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 1
-  },
-  {
-   "id": "de2bab09d683",
-   "date": "2026-11-26",
-   "title": "Assembleia de Mato Grosso do Sul vota nesta quinta a PEC que adapta a Constituição estadual à reforma tributária",
-   "resumo": "A Assembleia Legislativa de MS analisa, na sessão das 9h desta quinta, em primeira discussão, a PEC 01/2026, que trata do IBS, dos repasses aos 79 municípios e das regras das administrações tributárias.",
-   "link": "https://acritica.net/economia/alems-vota-pec-reforma-tributaria-constituicao-estadual/",
-   "source": "A Crítica de Campo Grande",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 1
-  },
-  {
-   "id": "eb6c73f321e9",
-   "date": "2026-11-26",
-   "title": "Simples Nacional tem novas regras para adaptação à Reforma Tributária",
-   "resumo": "Resolução estabelece mudanças que envolvem procedimentos de declaração, apuração de receitas e repartição dos tributos gov.br Secretaria de Comunicação Social Comitê Gestor do Simples Nacional (CGSN) publicou as novas regras do Simples Nacional para…",
-   "link": "https://www.sincovaganoticias.com.br/simples-nacional-tem-novas-regras-para-adaptacao-a-reforma-tributaria/",
-   "source": "Sincovaga Notícias",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 1
-  },
-  {
-   "id": "5b2b63f9dac1",
-   "date": "2026-11-26",
-   "title": "Sem exceções da reforma tributária, alíquota da CBS seria de 7% em vez de 11,3%, aponta IFI",
-   "resumo": "",
-   "link": "https://www.goias246.com.br/noticia/35611/economia-e-empresas/sem-excecoes-da-reforma-tributaria-aliquota-da-cbs-seria-de-7-em-vez-de-11-3-aponta-ifi.html",
-   "source": "Goiás 246",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T18:44:59Z",
-   "tries": 2
-  },
-  {
-   "id": "0ddf0bc82a76",
-   "date": "2026-11-26",
-   "title": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou nesta quinta-feira (26) à assessoria do senador Eduardo Braga (MDB-AM) uma Nota Técnica sobre a alíquota da Contribuição sobre Bens e Serviços (CBS), instituída pela Reforma Tributária. O texto tem o objetivo…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T17:47:51Z"
   }
  ]
 }

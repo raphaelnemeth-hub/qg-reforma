@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-11-30T23:56:02Z",
- "lastCheckBr": "30/11/2026 20:56",
- "added": 22,
+ "lastCheckAt": "2026-12-01T01:14:29Z",
+ "lastCheckBr": "30/11/2026 22:14",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,17 +43,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 17
+   "found": 94,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 8,
-   "new": 5
+   "found": 9,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "213d4718b244",
+   "date": "2026-11-30",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 22, DE 30 DE NOVEMBRO DE 2026 Dispõe, em caráte",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T01:14:29Z",
+   "tries": 1
+  },
   {
    "id": "580bdebab27c",
    "date": "2026-11-30",
@@ -1233,6 +1246,32 @@
    "tries": 2
   },
   {
+   "id": "8469f3dcbe54",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS: estudos contestam 11,3% do TCU para 2027",
+   "resumo": "Estudos técnicos contestam a alíquota de referência de 11,3% da CBS para 2027 e estimam percentuais menores. Senado deve definir o índice até 15 de dezembro.",
+   "link": "https://www.contabeis.com.br/noticias/81180/aliquota-da-cbs-estudos-contestam-11-3-do-tcu-para-2027/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T01:14:29Z",
+   "tries": 1
+  },
+  {
+   "id": "2d7352914fd6",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
+   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
+   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521",
+   "source": "Brasil 61",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T01:14:29Z",
+   "tries": 1
+  },
+  {
    "id": "589715e2c5f6",
    "date": "2026-11-26",
    "title": "NFS-e libera novas funções para testes da Reforma Tributária",
@@ -1269,7 +1308,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-11-30T23:56:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "284018a26f87",
@@ -1939,44 +1978,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-26T14:19:52Z"
-  },
-  {
-   "id": "bcc9dc0d61a0",
-   "date": "2026-11-26",
-   "title": "MEI: cancelada reunião para votar parecer sobre novo teto",
-   "resumo": "Comissão da Câmara cancela reunião sobre o PLP 108/2021. Entenda a tramitação e os limites do MEI previstos na LC 238/2026. Leia mais em https://www.contabeis.com.br/noticias/81187/mei-cancelada-reuniao-para-votar-parecer-sobre-novo-teto/",
-   "link": "https://www.contabeis.com.br/noticias/81187/mei-cancelada-reuniao-para-votar-parecer-sobre-novo-teto/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-11-26T14:19:52Z"
-  },
-  {
-   "id": "d30c186d2cc0",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T14:19:52Z",
-   "tries": 1
-  },
-  {
-   "id": "179d92425dd0",
-   "date": "2026-11-26",
-   "title": "Reforma tributária: CNA alerta que CBS de 11,3% pode elevar a carga sobre o agro",
-   "resumo": "Entidade defende incluir na estimativa os dados de cerca de 46 mil produtores rurais com receita anual acima de R$ 3,6 milhões. Segundo a CNA, a exclusão desse grupo pode elevar a alíquota projetada em 0,38 ponto percentual.",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-cna-alerta-que-cbs-de-11-3-pode-elevar-a-carga-sobre-o-agro",
-   "source": "Portal do Agronegócio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T14:19:52Z",
-   "tries": 1
   }
  ]
 }

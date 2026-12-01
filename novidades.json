@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T19:45:29Z",
- "lastCheckBr": "01/12/2026 16:45",
- "added": 23,
+ "lastCheckAt": "2026-12-01T21:49:33Z",
+ "lastCheckBr": "01/12/2026 18:49",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 18
+   "found": 93,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,58 @@
   }
  ],
  "items": [
+  {
+   "id": "2ce1ecdf9328",
+   "date": "2026-12-01",
+   "title": "Humberto Ávila debate impactos da reforma tributária em Aula Magna promovida pela PGE-RS",
+   "resumo": "Enquanto o Brasil se prepara para colocar em prática as mudanças trazidas pela reforma tributária, especialistas e gestores públicos buscam respostas para os desafios que acompanharão a transição do novo modelo de arrecadação. Com foco nesse debate, a Pr...",
+   "link": "https://www.pge.rs.gov.br/humberto-avila-debate-impactos-da-reforma-tributaria-em-aula-magna-promovida-pela-pge-rs",
+   "source": "Procuradoria-Geral do Estado do RS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "05b76dd3121d",
+   "date": "2026-12-01",
+   "title": "Entidades de tecnologia cobram prazo de 180 dias para adequação à Reforma Tributária",
+   "resumo": "Em carta conjunta, sete entidades alertam para o risco de descumprimento da legislação diante de pendências na regulamentação do IBS e da CBS.",
+   "link": "https://telesintese.com.br/entidades-de-tecnologia-cobram-prazo-de-180-dias-para-adequacao-a-reforma-tributaria/",
+   "source": "TeleSíntese",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "8de05c366d94",
+   "date": "2026-12-01",
+   "title": "Reforma tributária: setor digital teme descumprimento geral",
+   "resumo": "Em manifesto, entidades do setor de TI e ligadas às plataformas digitais pedem a divulgação de um calendário público das definições pendentes relacionadas à reforma tributária e um prazo de 180 dias para as adaptações necessárias. Risco de descumprimento…",
+   "link": "https://teletime.com.br/01/12/2026/reforma-tributaria-setor-digital/",
+   "source": "TELETIME News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "6475a98cfce9",
+   "date": "2026-12-01",
+   "title": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
+   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
+   "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
   {
    "id": "42e81784c821",
    "date": "2026-12-01",
@@ -128,7 +180,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c008778619ec",
@@ -407,6 +459,32 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "3830176271e4",
+   "date": "2026-11-30",
+   "title": "ADI questiona a cobrança da CBS e do IBS sem regulamentação completa e pede suspensão da nova etapa.",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdXdIQkdVemNvY1MwbmhDQk5jTVdsRXg1WlhiYWxMS0JjSkNoU3hnSlAxdnotbXo4SE5tUUcxODJZcE4wLXlGZUpzQzhGdDFrMFRnR2lJOWhzSkpjejlRcExyNE02eU9wNUtqMXYzbm1LQUpPQ2d4by1wdnkydHltZUlNMTI0QVhsQmRKMllHdmFNNmpCa2FibWcyUmw0VzAxMWN3N0duNEV0R19Id1RBR2NDTllCcDRKU1puNHdpaDk0bUQxX1ZYN0tZb1NNcGloZ3U1SXpXYmdDUTlwYUQtNNIB5gFBVV95cUxPamh4WTFmRHhUbGtES2cxSGdpME9HVXVudzNEVFR4SWFpV3FzWVd1VUlBOHk1cm5Rd0d2endJaENLWFdGdkJYeHRqdzlNYjlLYjJqdGxkZkhsNl9aX0R5a1R4cHQ1bms1M3FiODFZQl81cmJYY0Z1ZDBDSHZPZ1phSkhQbXFzVXUtWWJLdFgxVGZ1RmZjQ3BVX0lidVhjNGJYMzZuRmZGandLT0dBU3YtODJMb1N6N2ZjeVMzWkdCYl9OS2RmR0c2T3NGSHNqTnluaHBtdUhJdElNcDNaYTlyY2NWZ09FUQ?oc=5",
+   "source": "Tributário nos Bastidores",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "208e163a4732",
+   "date": "2026-11-30",
+   "title": "CBS em 2027: impactos na escolha do regime tributário",
+   "resumo": "Veja como a CBS muda o caixa, a escolha entre lucro presumido e real e o aproveitamento de créditos a partir de janeiro de 2027.",
+   "link": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
    "tries": 1
   },
   {
@@ -1744,6 +1822,84 @@
    "tries": 2
   },
   {
+   "id": "eedb72a6f539",
+   "date": "2026-11-26",
+   "title": "OAB aprova atuação no STF pelo adiamento de etapas da reforma tributária previstas para 2027",
+   "resumo": "A Ordem dos Advogados do Brasil é a entidade de representação e regulamentação da advocacia e defensora da Constituição Federal",
+   "link": "https://www.oab.org.br/noticia/64906/oab-aprova-atuacao-no-stf-pelo-adiamento-de-etapas-da-reforma-tributaria-previstas-para-2027",
+   "source": "OAB",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "5d8e3031747e",
+   "date": "2026-11-26",
+   "title": "NFS-e libera novas funções para testes de adequação à Reforma Tributária",
+   "resumo": "Release 2 da Nota Técnica 009 inclui campos, validações e ajustes para IBS, CBS e retenção do ISSQN.",
+   "link": "https://www.contabeis.com.br/noticias/81181/nfs-e-libera-novas-funcoes-para-testes-da-reforma-tributaria/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "94c1719d0270",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS: Revisão do ‘tax gap’ vira alvo no Senado",
+   "resumo": "Audiências públicas na CAE do Senado tiveram como foco a possibilidade de revisão da alíquota da CBS, calculada em 11,3% pelo TCU.",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-revisao-do-tax-gap-vira-alvo-no-senado",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "62ab8d0cf396",
+   "date": "2026-11-26",
+   "title": "CBS pode ter alíquota de 12,3% sem reduzir sonegação",
+   "resumo": "Sem considerar a redução da sonegação, a alíquota da CBS poderia chegar a 12,3%. Novos mecanismos de cobrança podem reduzir perdas tributárias.",
+   "link": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "5e17f9ac9052",
+   "date": "2026-11-26",
+   "title": "Entidades recorrem ao STF para adiar cobrança de tributos da reforma tributária",
+   "resumo": "CNA, CNC e CNT recorrem ao STF para adiar a cobrança de IBS, CBS e Imposto Seletivo por falta de regulamentação e violação à anterioridade",
+   "link": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
+   "id": "e87f7faf7671",
+   "date": "2026-11-26",
+   "title": "Como vai funcionar o cashback previsto na reforma tributária",
+   "resumo": "Com alcance estimado de 73 milhões de pessoas, cashback previsto na reforma tributária começa em janeiro de 2027 e terá implantação gradual.",
+   "link": "https://www.gazetadopovo.com.br/economia/cashback-reforma-tributaria-como-funciona/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T21:49:33Z",
+   "tries": 1
+  },
+  {
    "id": "3c3811c97b48",
    "date": "2026-11-26",
    "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
@@ -1820,162 +1976,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-01T17:44:27Z",
    "tries": 1
-  },
-  {
-   "id": "65012a26f72b",
-   "date": "2026-11-26",
-   "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária - TV Senado",
-   "resumo": "A IFI entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para o cálculo da CBS. O estudo estima que, sem isenções fiscais e mantida a arrecadação, a alíquota poderia cair de 11,3% para 7%. Veja também nesta edição: após apresentar o…",
-   "link": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
-  },
-  {
-   "id": "725dfade0602",
-   "date": "2026-11-26",
-   "title": "Relator da CBS no Senado prevê revisão trimestral para analisar efeito da queda da sonegação",
-   "resumo": "Senador Eduardo Braga considera alta alíquota de 11,3%, e consultores estão rodando estudos",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/relator-da-cbs-no-senado-preve-revisao-trimestral-para-analisar-efeito-da-queda-da-sonegacao.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
-  },
-  {
-   "id": "43489fde15c7",
-   "date": "2026-11-26",
-   "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjZsOXd3amVpempVMnRUanpDangwNDdRMDNFZmJqeVdkZ0d1dVdwV0RiRXd4enEzM2FZN3Y3SldqUWM4RHNRN0VKS2xDWFg4T2tCZHBEMXgyNDhOSGo3Q25DdFBWRTlyWmtiVWhOT0oyLVJrZW5zNnkzeGNydlVVeWFzNGxWOXlLSG02bGVORm5NckhMV3hsRVdJQ3VGeUtVREp0NVdzWlAxT0FfdXNwcC1yU2J1NUFYMFNqX2k3WDdIMnBaaFJ1b3A2eFZvYXpPdjNxYTNEbjlWYi1VTUptNjlVdlDSAfMBQVVfeXFMT1lPeVpPVjhTbHRMQlZoM3ZSczY0OUN5ZHBreGVjZ3FfRDdxOGthTTlHY0xKeHV1dm92bUE4YngyU01WdDVRQ1UxSlJGSXp1cll6YktwOWN6aG43THo3SXFlWWFsRS1JV04yTWs5MURtRWhHRTduYk1Zc2FKM3RnZVRmVHhENm9udHhlSTlHLWlWMXFXVmhPaGdrRGctRHhkaF9iODh5THozbkRHdVRPREZKMFp2Zm1SNWNXRk9JUl9ZVjlpSnBYZnhVRnRhYXpWWWJsTFVadjBHY0Ywa2VkSHJ1cGV4eGNDSEJjVU9YMWdMc2Rn?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 2
-  },
-  {
-   "id": "6e7902b96410",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
-   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,34% para 5,67%",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 1
-  },
-  {
-   "id": "2d56dd867b34",
-   "date": "2026-11-26",
-   "title": "Split payment: empresas revisam contratos para garantir créditos",
-   "resumo": "Empresas negociam cláusulas para adotar o split payment e proteger o aproveitamento de créditos de IBS e CBS na Reforma Tributária.",
-   "link": "https://www.contabeis.com.br/noticias/81196/split-payment-empresas-revisam-contratos-para-garantir-creditos/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 1
-  },
-  {
-   "id": "d30c186d2cc0",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-01T03:28:32Z",
-   "tries": 1
-  },
-  {
-   "id": "c5daeb3c389e",
-   "date": "2026-11-26",
-   "title": "Exceções da reforma tributária elevam alíquota da CBS de 7% para 11,3%, aponta estudo",
-   "resumo": "Estudo da IFI aponta que, sem alíquota zero, reduções e outras exceções da reforma tributária, a CBS seria de 7%. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/excecoes-da-reforma-tributaria-elevam-aliquota-da-cbs-de-7-para-113-aponta-estudo/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T03:28:32Z",
-   "tries": 1
-  },
-  {
-   "id": "8469f3dcbe54",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS: estudos contestam 11,3% do TCU para 2027",
-   "resumo": "Estudos técnicos contestam a alíquota de referência de 11,3% da CBS para 2027 e estimam percentuais menores. Senado deve definir o índice até 15 de dezembro.",
-   "link": "https://www.contabeis.com.br/noticias/81180/aliquota-da-cbs-estudos-contestam-11-3-do-tcu-para-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T01:14:29Z",
-   "tries": 1
-  },
-  {
-   "id": "2d7352914fd6",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
-   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
-   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521",
-   "source": "Brasil 61",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T01:14:29Z",
-   "tries": 1
-  },
-  {
-   "id": "589715e2c5f6",
-   "date": "2026-11-26",
-   "title": "NFS-e libera novas funções para testes da Reforma Tributária",
-   "resumo": "Release 2 da Nota Técnica 009 inclui campos, validações e ajustes para IBS, CBS e retenção do ISSQN.",
-   "link": "https://www.contabeis.com.br/noticias/81181/nfs-e-libera-novas-funcoes-para-testes-da-reforma-tributaria/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T23:56:02Z",
-   "tries": 1
-  },
-  {
-   "id": "3d01de742fb7",
-   "date": "2026-11-26",
-   "title": "Fornecedor com liminar ou depósito: adquirente de IBS e CBS tem direito a crédito?",
-   "resumo": "O que acontece com o crédito do adquirente quando o débito do fornecedor não está pago, mas também não está em atraso",
-   "link": "https://conjur.com.br/2026-nov-26/fornecedor-com-liminar-ou-deposito-adquirente-de-ibs-e-cbs-tem-direito-a-credito/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T23:56:02Z",
-   "tries": 1
-  },
-  {
-   "id": "c85ab5590b44",
-   "date": "2026-11-26",
-   "title": "CBS (e IBS) na importação de bens materiais: o art. 69 da LC nº 214/2025 e os acréscimos ao valor aduaneiro",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/cbs-e-ibs-na-importacao-de-bens-materiais-o-art-69-da-lc-no-214-2025-e-os-acrescimos-ao-valor-aduaneiro.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T23:56:02Z",
-   "tries": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T17:44:27Z",
- "lastCheckBr": "01/12/2026 14:44",
- "added": 26,
+ "lastCheckAt": "2026-12-01T19:45:29Z",
+ "lastCheckBr": "01/12/2026 16:45",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -13,7 +13,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -30,7 +30,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 10,
+   "found": 9,
    "new": 1
   },
   {
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 20
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,109 @@
   }
  ],
  "items": [
+  {
+   "id": "42e81784c821",
+   "date": "2026-12-01",
+   "title": "NF-e para não contribuinte do ICMS começa hoje (1º)",
+   "resumo": "Obrigatoriedade da NF-e para contribuintes do IBS e da CBS sem Inscrição Estadual começa em 1º de dezembro; veja quem precisa emitir. Leia mais em https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
+   "link": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-01T19:45:29Z"
+  },
+  {
+   "id": "f52619a08fdb",
+   "date": "2026-12-01",
+   "title": "Reforma Tributária: RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "b126d9fc309d",
+   "date": "2026-12-01",
+   "title": "IBS e CBS na base do ICMS",
+   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
+   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "0d6780450289",
+   "date": "2026-12-01",
+   "title": "Reforma tributária: avanços e ajustes para ter no radar em outubro",
+   "resumo": "Brazil's tax reform implementation continues with key developments in October 2026, including the Federal Court of Accounts' approval of the CBS reference rate…",
+   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-avan%C3%A7os-e-ajustes-para-ter-no-radar-em-outubro",
+   "source": "Legal 500",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "3b2ed622874e",
+   "date": "2026-12-01",
+   "title": "Duimp e Reforma Tributária: importadores enfrentam dupla transição na virada de 2027",
+   "resumo": "Desligamento da DI previsto para dezembro e novos campos de CBS e IBS exigem revisão dos cadastros e sistemas de importação. Da Redação Brasília – A reta final de 2026 reúne dois movimentos que exigem atenção das empresas importadoras: o avanço da Declaração…",
+   "link": "https://comexdobrasil.com/duimp-e-reforma-tributaria-importadores-enfrentam-dupla-transicao-na-virada-de-2027/",
+   "source": "Comex do Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "d38ea9272eca",
+   "date": "2026-12-01",
+   "title": "Reforma tributária: como a IA pode evitar gargalos operacionais nas grandes empresas",
+   "resumo": "",
+   "link": "https://exame.com/bussola/reforma-tributaria-como-a-ia-pode-evitar-gargalos-operacionais-nas-grandes-empresas/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "c008778619ec",
+   "date": "2026-12-01",
+   "title": "Reforma tributária zera impostos sobre carnes e muda regras para frigoríficos e pecuaristas",
+   "resumo": "Nova estrutura prevê crédito tributário na compra de animais e de insumos, desoneração das exportações e tratamento diferenciado para subprodutos.",
+   "link": "https://opresenterural.com.br/reforma-tributaria-zera-impostos-sobre-carnes-e-muda-regras-para-frigorificos-e-pecuaristas/",
+   "source": "O Presente Rural",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
+   "id": "77d99ffc9e3d",
+   "date": "2026-12-01",
+   "title": "Abras defende mudança no calendário legal para cobrança da CBS para 2028",
+   "resumo": "Associação Brasileira de Supermercados alerta para riscos operacionais, impactos sobre pequenos negócios ao pedir mais prazo",
+   "link": "https://veja.abril.com.br/economia/abras-defende-mudanca-no-calendario-legal-para-cobranca-da-cbs-para-2028/",
+   "source": "VEJA",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
   {
    "id": "d6644e990ff7",
    "date": "2026-12-01",
@@ -304,6 +407,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "3d42830b9cdb",
+   "date": "2026-11-30",
+   "title": "Receita Federal cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
    "tries": 1
   },
   {
@@ -1628,6 +1744,19 @@
    "tries": 2
   },
   {
+   "id": "3c3811c97b48",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
+   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
+   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+   "source": "www.gov.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T19:45:29Z",
+   "tries": 1
+  },
+  {
    "id": "61ea1a2ee6c2",
    "date": "2026-11-26",
    "title": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
@@ -1664,7 +1793,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0f63f80a378e",
@@ -1677,7 +1806,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1eb4cd7921b1",
@@ -1847,135 +1976,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-11-30T23:56:02Z",
    "tries": 2
-  },
-  {
-   "id": "284018a26f87",
-   "date": "2026-11-26",
-   "title": "Reforma tributária: IBS e da CBS nos contratos intercompany",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/reforma-tributaria-ibs-e-da-cbs-nos-contratos-intercompany.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 2
-  },
-  {
-   "id": "bced71e470c2",
-   "date": "2026-11-26",
-   "title": "Reforma tributária empurra o mercado imobiliário para a profissionalização, dizem advogados",
-   "resumo": "A chegada da CBS e do IBS transforma a variável fiscal em etapa obrigatória do pré-negócio, exige revisão de contratos e obriga imobiliárias, proprietários e inquilinos a reavaliarem custos, créditos e controles operacionais",
-   "link": "https://portas.com.br/reforma-tributaria/reforma-tributaria-profissionalizacao-mercado-imobiliario/",
-   "source": "portas.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T14:23:59Z",
-   "tries": 1
-  },
-  {
-   "id": "ee027ea0a7ee",
-   "date": "2026-11-26",
-   "title": "Reforma tributária 62: Nano versos MEI",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/reforma-tributaria-62-nano-versos-mei.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "8dee80dd8f31",
-   "date": "2026-11-26",
-   "title": "CBIC pede ao governo adiar para 2028 a cobrança da CBS no setor imobiliário",
-   "resumo": "A entidade que reúne a construção civil diz que Fisco e empresas não estão preparados e quer 2027 como ano de testes, contrariando o Ministério da Fazenda, que mantém o cronograma.",
-   "link": "https://portas.com.br/noticias/reforma-tributaria-cbic-adiamento-2028/",
-   "source": "portas.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T14:15:39Z",
-   "tries": 1
-  },
-  {
-   "id": "968e20c0075b",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária/RJ: Governo do Estado obtém aprovação da Alerj para novo programa de negociação de créditos tributários",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T08:28:53Z",
-   "tries": 1
-  },
-  {
-   "id": "0e7779e9c632",
-   "date": "2026-11-26",
-   "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária",
-   "resumo": "A IFI entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para o cálculo da CBS. O estudo estima que, sem isenções fiscais e mantida a arrecadação, a alíquota poderia cair de 11,3% para 7%. Veja também nesta edição: após apresentar o…",
-   "link": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T06:59:25Z",
-   "tries": 1
-  },
-  {
-   "id": "962a020201ec",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária mudará relações comerciais das empresas, aponta Cosec",
-   "resumo": "",
-   "link": "https://www.fiesp.com.br/mobile/noticias/?id",
-   "source": "Fiesp",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T05:53:44Z",
-   "tries": 2
-  },
-  {
-   "id": "e87f7faf7671",
-   "date": "2026-11-26",
-   "title": "Como vai funcionar o cashback previsto na reforma tributária",
-   "resumo": "Com alcance estimado de 73 milhões de pessoas, cashback previsto na reforma tributária começa em janeiro de 2027 e terá implantação gradual.",
-   "link": "https://www.gazetadopovo.com.br/economia/cashback-reforma-tributaria-como-funciona/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T04:36:29Z",
-   "tries": 1
-  },
-  {
-   "id": "94c1719d0270",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS: Revisão do ‘tax gap’ vira alvo no Senado",
-   "resumo": "Audiências públicas na CAE do Senado tiveram como foco a possibilidade de revisão da alíquota da CBS, calculada em 11,3% pelo TCU.",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-revisao-do-tax-gap-vira-alvo-no-senado",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T03:28:06Z",
-   "tries": 1
-  },
-  {
-   "id": "44c9aeec11a4",
-   "date": "2026-11-26",
-   "title": "CBS pode ter alíquota de 12,3% sem reduzir sonegação",
-   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Sem considerar a redução da sonegação, a alíquota da CBS poderia chegar a 12,3%. Novos mecanismos de cobrança podem reduzir perdas tributárias. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T02:15:59Z"
   }
  ]
 }

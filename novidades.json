@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T13:09:14Z",
- "lastCheckBr": "01/12/2026 10:09",
- "added": 24,
+ "lastCheckAt": "2026-12-01T15:39:18Z",
+ "lastCheckBr": "01/12/2026 12:39",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -32,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 3
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -54,6 +53,82 @@
   }
  ],
  "items": [
+  {
+   "id": "47c9e4e13063",
+   "date": "2026-12-01",
+   "title": "CGIBS cria Comissão de Ética e define prazos para novas normas",
+   "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
+   "link": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T15:39:18Z"
+  },
+  {
+   "id": "44ceff2abbb2",
+   "date": "2026-12-01",
+   "title": "CGIBS define regras para créditos suplementares no orçamento",
+   "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
+   "link": "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T15:39:18Z"
+  },
+  {
+   "id": "3bfbd87b91c8",
+   "date": "2026-12-01",
+   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
+   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
+  {
+   "id": "8204509156d0",
+   "date": "2026-12-01",
+   "title": "Câmara ouve Receita amanhã sobre alíquota da CBS, Imposto Seletivo e sistemas",
+   "resumo": "",
+   "link": "https://fenafisco.org.br/amp/01/12/2026/camara-ouve-receita-amanha-sobre-aliquota-da-cbs-imposto-seletivo-e-sistemas/",
+   "source": "Fenafisco",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
+  {
+   "id": "3653c71e657e",
+   "date": "2026-12-01",
+   "title": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
+  {
+   "id": "73fdd8385c41",
+   "date": "2026-12-01",
+   "title": "Da bebida láctea ao gelado comestível: por que a classificação fiscal será decisiva na Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/da-bebida-lactea-ao-gelado-comestivel-por-que-a-classificacao-fiscal-sera-decisiva-na-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
   {
    "id": "be6f31e18ed1",
    "date": "2026-12-01",
@@ -101,7 +176,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3f41152b5651",
@@ -1451,6 +1526,32 @@
    "tries": 2
   },
   {
+   "id": "65012a26f72b",
+   "date": "2026-11-26",
+   "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária - TV Senado",
+   "resumo": "A IFI entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para o cálculo da CBS. O estudo estima que, sem isenções fiscais e mantida a arrecadação, a alíquota poderia cair de 11,3% para 7%. Veja também nesta edição: após apresentar o…",
+   "link": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
+  {
+   "id": "725dfade0602",
+   "date": "2026-11-26",
+   "title": "Relator da CBS no Senado prevê revisão trimestral para analisar efeito da queda da sonegação",
+   "resumo": "Senador Eduardo Braga considera alta alíquota de 11,3%, e consultores estão rodando estudos",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/11/relator-da-cbs-no-senado-preve-revisao-trimestral-para-analisar-efeito-da-queda-da-sonegacao.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T15:39:18Z",
+   "tries": 1
+  },
+  {
    "id": "43489fde15c7",
    "date": "2026-11-26",
    "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
@@ -1461,7 +1562,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6e7902b96410",
@@ -1876,108 +1977,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "dd346d246416",
-   "date": "2026-11-26",
-   "title": "Agro, comércio e transporte pedem para STF adiar início da CBS",
-   "resumo": "Entidades querem manter em 2027 as regras de transição de 2026 até o governo concluir a regulamentação. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-justica/agro-comercio-e-transporte-pedem-ao-stf-adiar-a-cbs/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "0f63f80a378e",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS poderia ser de 7% sem exceções da reforma tributária, estima IFI",
-   "resumo": "",
-   "link": "https://exame.com/economia/cbs-poderia-ser-de-7-sem-excecoes-da-reforma-tributaria-estima-ifi/",
-   "source": "Exame",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T20:43:42Z",
-   "tries": 2
-  },
-  {
-   "id": "bf35ecb3d179",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: regra de créditos da CBS pode pressionar caixa das empresas em 2027",
-   "resumo": "Confirp alerta que a adoção do Recolhimento pelo Adquirente pode reduzir o intervalo de adaptação das empresas. Receita Federal prepara proposta para permitir o uso de créditos estimados na primeira apuração do tributo.",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/analise-de-mercado/noticias/reforma-tributaria-regra-de-creditos-da-cbs-pode-pressionar-caixa-das-empresas-em-2027",
-   "source": "Portal do Agronegócio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T19:54:36Z",
-   "tries": 1
-  },
-  {
-   "id": "1eb4cd7921b1",
-   "date": "2026-11-26",
-   "title": "780 mil empresas erram ao informar CBS na nota fiscal",
-   "resumo": "Falhas nas notas fiscais podem afetar créditos tributários de CBS e pagamentos entre empresas",
-   "link": "https://investnews.com.br/negocios/nota-fiscal-cbs-erros-comuns/",
-   "source": "InvestNews",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T19:54:36Z",
-   "tries": 1
-  },
-  {
-   "id": "28c0b06df3f6",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: quando reconhecer provisões",
-   "resumo": "Dúvidas sobre IBS e CBS não geram provisão automaticamente; o CPC 25 define os critérios contábeis",
-   "link": "https://www.contabeis.com.br/artigos/81198/reforma-tributaria-quando-reconhecer-provisoes/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T19:54:36Z",
-   "tries": 1
-  },
-  {
-   "id": "a0267d514923",
-   "date": "2026-11-26",
-   "title": "Davi recebe prefeitos e propõe debate sobre financiamento dos municípios",
-   "resumo": "O financiamento dos serviços públicos municipais, os impactos da mudança na jornada de trabalho e a distribuição de recursos entre União, estados e municípios estiveram entre os temas discutidos nesta quinta-feira (26) pelo presidente do Senado, Davi…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-recebe-prefeitos-e-propoe-debate-sobre-financiamento-dos-municipios",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "cap",
-   "tag": "Capacitação",
-   "addedAt": "2026-11-26T18:44:59Z"
-  },
-  {
-   "id": "585d301eeb11",
-   "date": "2026-11-26",
-   "title": "Entidades do agro, comércio e transporte acionam STF para adiar reforma tributária",
-   "resumo": "Estátua da Justiça em frente ao edifício-sede do Supremo Tribunal Federal (STF) (Foto: Marcello Casal Jr./Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=1170%2C700&quality=70&strip=all\"…",
-   "link": "https://www.infomoney.com.br/brasil/entidades-do-agro-comercio-e-transporte-acionam-stf-para-adiar-reforma-tributaria/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T18:44:59Z"
-  },
-  {
-   "id": "2eda7ac29bdf",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: risco à não cumulatividade mobiliza setor produtivo",
-   "resumo": "Sem o ‘split payment’ no início da implementação, crédito dependerá do recolhimento do tributo pelo fornecedor",
-   "link": "https://fecomercio.com.br/tributario/reforma-tributaria-risco-a-nao-cumulatividade-mobiliza-setor-produtivo/",
-   "source": "FecomercioSP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T18:44:59Z",
    "tries": 1
   }
  ]

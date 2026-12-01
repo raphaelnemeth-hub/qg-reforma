@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T15:39:18Z",
- "lastCheckBr": "01/12/2026 12:39",
- "added": 23,
+ "lastCheckAt": "2026-12-01T17:44:27Z",
+ "lastCheckBr": "01/12/2026 14:44",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -13,7 +13,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 1,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Receita Federal",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 9,
-   "new": 2
+   "found": 10,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 17
+   "found": 96,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,95 @@
   }
  ],
  "items": [
+  {
+   "id": "d6644e990ff7",
+   "date": "2026-12-01",
+   "title": "Cancelado debate sobre regulamentação da reforma tributária",
+   "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da…",
+   "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+   "source": "Agência Câmara",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T17:44:27Z"
+  },
+  {
+   "id": "8ad975b27dba",
+   "date": "2026-12-01",
+   "title": "NF-e ABI: nova versão chega à produção em dezembro",
+   "resumo": "Nota Técnica 2026.001 prevê implantação da NF-e ABI em produção em 14 de dezembro e atualiza eventos, QR Code, DANFE -ABI e regras de validação. Leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
+   "link": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-01T17:44:27Z"
+  },
+  {
+   "id": "69507ad4bfc4",
+   "date": "2026-12-01",
+   "title": "Reforma Tributária prevê alíquota zero de CBS e IBS para itens da cesta básica a partir de 2027; entenda o que muda",
+   "resumo": "Nova etapa da reforma começa em janeiro e prevê redução da tributação sobre alimentos essenciais; medida não zera todos os impostos nem garante queda automática nos preços",
+   "link": "https://africanizeoficial.com.br/reforma-tributaria-preve-aliquota-zero-de-cbs-e-ibs-para-itens-da-cesta-basica-a-partir-de-2027-entenda-o-que-muda",
+   "source": "africanizeoficial.com.br",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "fe5a55c7dbe7",
+   "date": "2026-12-01",
+   "title": "Reforma tributária: o que muda para seguros, corretores e intermediários? Veja perguntas e respostas",
+   "resumo": "A transição começa em 2027 e exige atenção às regras específicas do setor, à emissão de notas fiscais e às escolhas de empresas do Simples Nacional. A reforma tributária do consumo muda a forma de cobrar impostos sobre bens e serviços no Brasil. Para o setor…",
+   "link": "https://cqcs.com.br/noticia/reforma-tributaria-o-que-muda-para-seguros-corretores-e-intermediarios-veja-perguntas-e-respostas/",
+   "source": "CQCS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "c010f6cc8415",
+   "date": "2026-12-01",
+   "title": "Reforma tributária no agro: produtor rural pode vender com CPF até 2028, mas receita pode antecipar CNPJ",
+   "resumo": "Dispensa vale para produtores que permanecem fora do regime regular do IBS e da CBS. Para quem se enquadra pelo faturamento, a data da mudança depende de quanto a receita bruta ultrapassa o limite anual.",
+   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-no-agro-produtor-rural-pode-vender-com-cpf-ate-2028-mas-receita-pode-antecipar-cnpj",
+   "source": "Portal do Agronegócio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "4fd681664168",
+   "date": "2026-12-01",
+   "title": "REFORMA TRIBUTÁRIA: JERÔNIMO PROPÕE NOVAS REGRAS PARA DISTRIBUIÇÃO DE IMPOSTOS NA BAHIA",
+   "resumo": "Descubra como a Reforma Tributária vai transformar a arrecadação na Bahia e beneficiar os municípios. Acesse agora e entenda!",
+   "link": "https://bahiaeconomica.com.br/economia-e-politica/reforma-tributaria-jeronimo-propoe-novas-regras-para-distribuicao-de-impostos-na-bahia-213028",
+   "source": "Bahia Econômica",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "daec8c4d7936",
+   "date": "2026-12-01",
+   "title": "Reforma Tributária muda a lógica do negócio hoteleiro",
+   "resumo": "Entrevista com Phelippe Grande, Partner Brasil da EY, empresa global com forte atuação em auditoria, impostos, transações e consultoria",
+   "link": "https://revistahoteis.com.br/reforma-tributaria-muda-a-logica-do-negocio-hoteleiro/",
+   "source": "Revista Hotéis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
   {
    "id": "47c9e4e13063",
    "date": "2026-12-01",
@@ -101,7 +190,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3653c71e657e",
@@ -114,7 +203,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "73fdd8385c41",
@@ -127,7 +216,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "be6f31e18ed1",
@@ -215,6 +304,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "39573dd8e87c",
+   "date": "2026-11-30",
+   "title": "Agência de Comunicação - Reforma tributária: o que muda no aluguel em 2027",
+   "resumo": "Conteúdo estratégico para engajar seu público com a expertise do Estadão.",
+   "link": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/knewin-dino/reforma-tributaria-o-que-muda-no-aluguel-em-2027/",
+   "source": "Estadão Blue Studio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
    "tries": 1
   },
   {
@@ -1526,6 +1628,71 @@
    "tries": 2
   },
   {
+   "id": "61ea1a2ee6c2",
+   "date": "2026-11-26",
+   "title": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
+   "resumo": "A Instituição Fiscal Independente (IFI) entregou nesta quinta-feira (26) à assessoria do senador Eduardo Braga (MDB-AM) uma Nota Técnica sobre a alíquota da Contribuição sobre Bens e Serviços (CBS) , instituída pela Reforma Tributária. O texto tem o objetivo…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "2eda7ac29bdf",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: risco à não cumulatividade mobiliza setor produtivo",
+   "resumo": "Sem o ‘split payment’ no início da implementação, crédito dependerá do recolhimento do tributo pelo fornecedor",
+   "link": "https://fecomercio.com.br/tributario/reforma-tributaria-risco-a-nao-cumulatividade-mobiliza-setor-produtivo/",
+   "source": "FecomercioSP",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "f0f264100d43",
+   "date": "2026-11-26",
+   "title": "Sem exceções da reforma tributária, alíquota da CBS seria de 7%, calcula IFI",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1JSdzVxbExiblozbDBFTllmWUl6alk2UmkzYW50WDRLaXo4UjNiemlMWUhNMEdRU1QyYWlnTTJqRjZhcmhCQzR3TE5fcThRWDNGOTZFX1g5cEdCRXFGYXZlZl9sazVkZTNmLTFYWFBoT1o0aFlLZ1RPR1ZwNTh4dzZhVTZ2YVZZekNRYng5X3lqM2xuX1oyY1hlQXJLTlZRS0tfSDM2NUx2eGdzSUstbWRwZFE0a1lGSGI3di16eU44aklnZWlzTzdMVWdsaWN6YUtLSDdQbUx2VW1L0gHrAUFVX3lxTE5zenZIU0lldW9DU2s0YjFRYlZsdzhJQVluaHBabFJFSEY1MnplR0RVRTUxNmpBb2xZMVlLbzJnZ0JrODZ3OU5iN2N3OTl1Y1dWRGxSdkhQQ2duOVJPdE5PclJqc1Bpb1djMlhJYk5tUlQ5Z0w1YmZQMDdyQ1FhZFVTWUotZzh6RTdjVzM0WEw1ZXBuc2pWMTlQczRaYXBad1E2ZlR2NF9XdzFvWm5KU2JpUkwzdWJuekp3ZHdLdjQxS0V6NnUzUnhad0QteXdYQWlfMXlLbTFjZ2x2d29sTXZ5WHN3eG5HdElBRDQ?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "0f63f80a378e",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS poderia ser de 7% sem exceções da reforma tributária, estima IFI",
+   "resumo": "",
+   "link": "https://exame.com/economia/cbs-poderia-ser-de-7-sem-excecoes-da-reforma-tributaria-estima-ifi/",
+   "source": "Exame",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
+   "id": "1eb4cd7921b1",
+   "date": "2026-11-26",
+   "title": "780 mil empresas erram ao informar CBS na nota fiscal",
+   "resumo": "Falhas nas notas fiscais podem afetar créditos tributários de CBS e pagamentos entre empresas",
+   "link": "https://investnews.com.br/negocios/nota-fiscal-cbs-erros-comuns/",
+   "source": "InvestNews",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T17:44:27Z",
+   "tries": 1
+  },
+  {
    "id": "65012a26f72b",
    "date": "2026-11-26",
    "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária - TV Senado",
@@ -1809,175 +1976,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-27T02:15:59Z"
-  },
-  {
-   "id": "8fc44baafd25",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária – A exclusão do ICS e CBS das bases de cálculo do ISS e do ICMS no período de transição",
-   "resumo": "Find verified tax attorneys, CPAs and advisors in 250+ locations, with continuously updated tax data and expert insights.",
-   "link": "https://tributario.com.br/thlira88/reforma-tributaria-exclusao-ics-cbs-bases-calculo-iss-icms-no-periodo-transicao",
-   "source": "Tributário",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T02:15:59Z",
-   "tries": 1
-  },
-  {
-   "id": "051686ececff",
-   "date": "2026-11-26",
-   "title": "Susep apresenta orientações ao mercado sobre impactos da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/26/susep-apresenta-orientacoes-ao-mercado-sobre-impactos-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-27T02:15:59Z",
-   "tries": 2
-  },
-  {
-   "id": "068b35ef4825",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária em 2027: entenda o pedido de suspensão da CBS e do IBS e como agir",
-   "resumo": "Entenda o pedido ao STF para adiar a CBS e o IBS e saiba como preparar sua empresa para a Reforma Tributária em 2027 sem sustos.",
-   "link": "https://www.omie.com.br/blog/reforma-tributaria-2027-pedido-suspensao-cbs-ibs/",
-   "source": "Omie",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T02:15:59Z",
-   "tries": 1
-  },
-  {
-   "id": "8a1d4687cb3a",
-   "date": "2026-11-26",
-   "title": "CBS em 2027: como varejistas podem preparar a gestão",
-   "resumo": "A CBS substituirá PIS e Cofins em 2027. Veja como varejistas e franqueados podem revisar preços, margens, fluxo de caixa e dados.",
-   "link": "https://www.contabeis.com.br/artigos/81200/cbs-em-2027-como-varejistas-podem-preparar-a-gestao/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T00:54:21Z",
-   "tries": 1
-  },
-  {
-   "id": "eedb72a6f539",
-   "date": "2026-11-26",
-   "title": "OAB aprova atuação no STF pelo adiamento de etapas da reforma tributária previstas para 2027",
-   "resumo": "",
-   "link": "https://www.oab.org.br/noticia/64906/oab-aprova-atuacao-no-stf-pelo-adiamento-de-etapas-da-reforma-tributaria-previstas-para-2027",
-   "source": "OAB",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T23:44:33Z",
-   "tries": 2
-  },
-  {
-   "id": "9abfabe3af1d",
-   "date": "2026-11-26",
-   "title": "Fim do PIS e Cofins: Reforma Tributária altera impostos a partir de janeiro",
-   "resumo": "A Reforma Tributária do Consumo entra em uma nova fase a partir de 1º de janeiro de 2027, quando começam a valer a Contribuição sobre Bens e Serviços (CBS), de competência federal, e o Imposto sobre Bens e Serviços (IBS), compartilhado entre estados e…",
-   "link": "https://diariodorn.com.br/fim-do-pis-e-cofins-reforma-tributaria-altera-impostos-a-partir-de-janeiro/",
-   "source": "Portal Diário do RN",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T23:44:33Z",
-   "tries": 1
-  },
-  {
-   "id": "8e76c48e3e41",
-   "date": "2026-11-26",
-   "title": "STJ cria observatório para acompanhar disputas da reforma tributária",
-   "resumo": "Comissão do STJ presidida pela ministra Regina Helena Costa vai monitorar divergências na aplicação do IBS, da CBS e do Imposto Seletivo",
-   "link": "https://movimentoeconomico.com.br/economia/lei-de-incentivos/tributacao/reforma-tributaria/2026/11/26/stj-cria-observatorio-para-acompanhar-disputas-da-reforma-tributaria/",
-   "source": "Movimento Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T23:44:33Z",
-   "tries": 1
-  },
-  {
-   "id": "3c3811c97b48",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
-   "resumo": "",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
-   "source": "www.gov.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T22:45:04Z",
-   "tries": 2
-  },
-  {
-   "id": "10227eedf992",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: CNA, CNC e CNT em ação conjunta acionam STF para adiar início da cobrança efetiva da CBS",
-   "resumo": "A iniciativa representa um novo desdobramento da mobilização de entidades representativas do setor produtivo na queda de braço com o Governo federal Por SAMANTA SALLUM A Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do…",
-   "link": "https://blogs.correiobraziliense.com.br/capital-sa/2026/11/26/reforma-tributaria-cna-cnc-e-cnt-em-acao-conjunta-acionam-stf-para-adiar-inicio-da-cobranca-efetiva-da-cbs/",
-   "source": "Correio Braziliense",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T22:45:04Z",
-   "tries": 1
-  },
-  {
-   "id": "86b80fabec8f",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: entenda regras que passam a valer a partir de 2027",
-   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1",
-   "source": "Agência Gov",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "9c606e089d5a",
-   "date": "2026-11-26",
-   "title": "Deputados se reúnem com equipe técnica da Fazenda para discutir cálculo da CBS",
-   "resumo": "Parlamentares defenderam que a alíquota de referência da CBS fique abaixo dos 11,3% calculados pelo TCU",
-   "link": "https://valor.globo.com/politica/noticia/2026/11/26/deputados-se-renem-com-equipe-tcnica-da-fazenda-para-discutir-clculo-da-cbs.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "b91bdc7ee679",
-   "date": "2026-11-26",
-   "title": "CBS poderia ter alíquota de 7% sem benefícios tributários, diz IFI",
-   "resumo": "Nota técnica foi entregue ao relator da reforma tributária, Eduardo Braga (MDB-AM) na manhã desta 5ª feira. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/brasil/cbs-poderia-ter-aliquota-de-7-sem-beneficios-tributarios-diz-ifi/",
-   "source": "Poder360",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
-  },
-  {
-   "id": "5e17f9ac9052",
-   "date": "2026-11-26",
-   "title": "Entidades recorrem ao STF para adiar cobrança de tributos da reforma tributária",
-   "resumo": "CNA, CNC e CNT recorrem ao STF para adiar a cobrança de IBS, CBS e Imposto Seletivo por falta de regulamentação e violação à anterioridade",
-   "link": "https://conjur.com.br/2026-nov-26/confederacoes-recorrem-ao-stf-para-adiar-cobranca-de-tributos-previstos-na-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T21:42:35Z",
-   "tries": 1
   }
  ]
 }

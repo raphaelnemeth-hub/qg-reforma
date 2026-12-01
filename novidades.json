@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-01T03:28:32Z",
- "lastCheckBr": "01/12/2026 00:28",
+ "lastCheckAt": "2026-12-01T05:41:36Z",
+ "lastCheckBr": "01/12/2026 02:41",
  "added": 20,
  "feeds": [
   {
@@ -17,9 +17,10 @@
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -42,17 +43,56 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 14
+   "found": 96,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 10,
-   "new": 6
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "fbab72973c92",
+   "date": "2026-12-01",
+   "title": "Benefícios fiscais elevam em 4,3 pontos percentuais a alíquota de referência da CBS",
+   "resumo": "As isenções e os regimes diferenciados de tributação previstos na reforma tributária acrescentam 4,3 pontos percentuais à alíquota de referência da Contribuição sobre Bens e Serviços (CBS), segundo estudo da Instituição Fiscal Independente (IFI), vinculada ao…",
+   "link": "https://www.portalin.com.br/business/beneficios-fiscais-elevam-em-43-pontos-percentuais-a-aliquota-de-referencia-da-cbs/",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "7f39060dc6bd",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária em 2027: como o fim da fase de testes impacta o setor de serviços e o caixa das empresas",
+   "resumo": "Entenda o impacto da Reforma Tributária em 2027 no setor de serviços e prepare o caixa dos clientes para a cobrança da CBS.",
+   "link": "https://www.omie.com.br/blog/reforma-tributaria-2027-fim-fase-testes-servicos-caixa/",
+   "source": "Omie",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "ad68addf854a",
+   "date": "2026-11-30",
+   "title": "Como precificar serviços na Reforma Tributária sem perder margem de lucro",
+   "resumo": "Aprenda a precificar serviços na Reforma Tributária calculando créditos de CBS e IBS, impacto da folha e perfil de clientes na margem.",
+   "link": "https://www.omie.com.br/blog/precificar-servicos-reforma-tributaria-margem/",
+   "source": "Omie",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
   {
    "id": "31412f76e999",
    "date": "2026-11-30",
@@ -64,7 +104,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-01T03:28:32Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "213d4718b244",
@@ -1938,45 +1978,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-26T17:47:51Z",
-   "tries": 1
-  },
-  {
-   "id": "c26de1c610d1",
-   "date": "2026-11-26",
-   "title": "CBS seria de 7% sem exceções da reforma tributária, diz IFI",
-   "resumo": "Estudo da IFI aponta que, sem alíquota zero, reduções e outras exceções da reforma tributária, a CBS seria de 7%. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/excecoes-da-reforma-tributaria-elevam-aliquota-da-cbs-de-7-para-113-aponta-estudo/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T16:35:32Z",
-   "tries": 1
-  },
-  {
-   "id": "ddf802755128",
-   "date": "2026-11-26",
-   "title": "Confederações vão ao STF para adiar entrada da reforma tributária",
-   "resumo": "da Agência iNFRA Entidades do setor produtivo ingressaram com uma ação no STF (Supremo Tribunal Federal) pedindo o adiamento da implementação da reforma tributária, prevista para começar em janeiro de 2027. A ADI (Ação Direta de Inconstitucionalidade) foi…",
-   "link": "https://agenciainfra.com/blog/confederacoes-vao-ao-stf-para-adiar-entrada-da-reforma-tributaria/",
-   "source": "Agência iNFRA",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-26T16:35:32Z",
-   "tries": 1
-  },
-  {
-   "id": "42de552a44ce",
-   "date": "2026-11-26",
-   "title": "Assembleia de MS aprova em primeira discussão PEC que adapta a Constituição à Reforma Tributária",
-   "resumo": "A PEC que adapta a Constituição de Mato Grosso do Sul à Reforma Tributária foi aprovada em primeira discussão na ALEMS e prevê novas regras para dividir o IBS entre os municípios.",
-   "link": "https://acritica.net/politica/reforma-tributaria-ms-pec-ibs-repasses-municipios/",
-   "source": "A Crítica de Campo Grande",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T16:35:32Z",
    "tries": 1
   }
  ]

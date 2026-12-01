@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T08:08:14Z",
- "lastCheckBr": "01/12/2026 05:08",
- "added": 16,
+ "lastCheckAt": "2026-12-01T10:59:04Z",
+ "lastCheckBr": "01/12/2026 07:59",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -44,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 12
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "c169056ae5be",
+   "date": "2026-12-01",
+   "title": "Reforma tributária pode elevar custos e dificultar operações do agronegócio",
+   "resumo": "Indefinições sobre créditos, compras de matéria-prima e documentação fiscal preocupam indústria e produtores; setor defende diferimento para reduzir custos financeiros e evitar entraves na comercialização da safra",
+   "link": "https://dcomercio.com.br/publicacao/s/reforma-tributaria-pode-elevar-custos-e-dificultar-operacoes-do-agronegocio",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T10:59:04Z",
+   "tries": 1
+  },
   {
    "id": "fbab72973c92",
    "date": "2026-12-01",
@@ -65,6 +77,58 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "0cb54e5ea4e4",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária e Split Payment: Como a mudança vai impactar o dinheiro das empresas",
+   "resumo": "O novo sistema de impostos, com o recolhimento instantâneo do split payment, pode reduzir o capital de giro das companhias....",
+   "link": "https://www.bra1.com.br/economia/id-735872/reforma_tributaria_e_split_payment__como_a_mudanca_vai_impactar_o_dinheiro_das_empresas",
+   "source": "bra1.com.br",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-01T10:59:04Z",
+   "tries": 1
+  },
+  {
+   "id": "4458fc31e493",
+   "date": "2026-11-30",
+   "title": "Contrato de longo prazo e reforma tributária: o que prever para atravessar a transição até 2033",
+   "resumo": "A CBS, em 2027, é só a primeira etapa. Contrato assinado agora passa também pela troca do ICMS e do ISS pelo IBS, e a lei não criou regra de ajuste para acordos entre empresas",
+   "link": "https://panoramagocomunicacao.com.br/contrato-de-longo-prazo-e-reforma-tributaria-o-que-prever-para-atravessar-a-transicao-ate-2033/",
+   "source": "panoramagocomunicacao.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T10:59:04Z",
+   "tries": 1
+  },
+  {
+   "id": "8c40d7b285a9",
+   "date": "2026-11-30",
+   "title": "Comissão da Câmara debaterá alíquotas da reforma tributária",
+   "resumo": "Audiência discutirá a regulamentação da reforma e a alíquota de referência da CBS, que ainda depende de apreciação do Senado",
+   "link": "https://www.correiodamanha.com.br/economia/2026/11/339411-comissao-da-camara-debatera-aliquotas-da-reforma-tributaria.html",
+   "source": "www.correiodamanha.com.br",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T10:59:04Z",
+   "tries": 1
+  },
+  {
+   "id": "f667049a2042",
+   "date": "2026-11-30",
+   "title": "STF vai decidir sobre o adiamento da Reforma Tributária em 2027: o que muda para o Contador?",
+   "resumo": "Entenda o pedido ao STF para adiar a Reforma Tributária de 2027 e saiba como preparar sua Contabilidade com segurança.",
+   "link": "https://www.omie.com.br/blog/stf-adiamento-reforma-tributaria-2027-adi-8053/",
+   "source": "Omie",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-01T10:59:04Z",
    "tries": 1
   },
   {
@@ -591,6 +655,19 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T08:32:42Z",
    "tries": 2
+  },
+  {
+   "id": "af41102b3128",
+   "date": "2026-11-29",
+   "title": "STJ cria observatório para acompanhar Reforma Tributária",
+   "resumo": "STJ cria observatório para monitorar impactos da Reforma Tributária no Judiciário, mapear conflitos federativos e dar previsibilidade a empresas e fiscos.",
+   "link": "https://www.clickpb.com.br/blogs/click-jus/stj-observatorio-reforma-tributaria.html",
+   "source": "ClickPB",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-01T10:59:04Z",
+   "tries": 1
   },
   {
    "id": "3717db993b71",
@@ -1903,82 +1980,6 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-11-26T17:47:51Z"
-  },
-  {
-   "id": "e5f670658584",
-   "date": "2026-11-26",
-   "title": "Split payment: empresas revisam contratos para garantir créditos",
-   "resumo": "Foto: Amina Atar / Unsplash · Licença Unsplash Empresas negociam cláusulas para adotar o split payment e proteger o aproveitamento de créditos de IBS e CBS na Reforma Tributária . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81196/split-payment-empresas-revisam-contratos-para-garantir-creditos/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-26T17:47:51Z"
-  },
-  {
-   "id": "9bc396d2e4f4",
-   "date": "2026-11-26",
-   "title": "Reforma tributária e fim da escala 6×1: quais setores da Bolsa ganham e quais perdem?",
-   "resumo": "As medidas provocam choques distintos entre os setores da economia The post Reforma tributária e fim da escala 6×1: quais setores da Bolsa ganham e quais perdem? appeared first on InfoMoney .",
-   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-e-fim-da-escala-6x1-quais-setores-da-bolsa-ganham-e-quais-perdem/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T17:47:51Z"
-  },
-  {
-   "id": "6e7902b96410",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
-   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,3% para 5,65%",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T17:47:51Z",
-   "tries": 1
-  },
-  {
-   "id": "43489fde15c7",
-   "date": "2026-11-26",
-   "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjZsOXd3amVpempVMnRUanpDangwNDdRMDNFZmJqeVdkZ0d1dVdwV0RiRXd4enEzM2FZN3Y3SldqUWM4RHNRN0VKS2xDWFg4T2tCZHBEMXgyNDhOSGo3Q25DdFBWRTlyWmtiVWhOT0oyLVJrZW5zNnkzeGNydlVVeWFzNGxWOXlLSG02bGVORm5NckhMV3hsRVdJQ3VGeUtVREp0NVdzWlAxT0FfdXNwcC1yU2J1NUFYMFNqX2k3WDdIMnBaaFJ1b3A2eFZvYXpPdjNxYTNEbjlWYi1VTUptNjlVdlDSAfMBQVVfeXFMT1lPeVpPVjhTbHRMQlZoM3ZSczY0OUN5ZHBreGVjZ3FfRDdxOGthTTlHY0xKeHV1dm92bUE4YngyU01WdDVRQ1UxSlJGSXp1cll6YktwOWN6aG43THo3SXFlWWFsRS1JV04yTWs5MURtRWhHRTduYk1Zc2FKM3RnZVRmVHhENm9udHhlSTlHLWlWMXFXVmhPaGdrRGctRHhkaF9iODh5THozbkRHdVRPREZKMFp2Zm1SNWNXRk9JUl9ZVjlpSnBYZnhVRnRhYXpWWWJsTFVadjBHY0Ywa2VkSHJ1cGV4eGNDSEJjVU9YMWdMc2Rn?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T17:47:51Z",
-   "tries": 2
-  },
-  {
-   "id": "8056e7b309ab",
-   "date": "2026-11-26",
-   "title": "Relator da reforma tributária defende alíquota da CBS com ‘freio de arrumação’ a partir de 2027",
-   "resumo": "Eduardo Braga propõe cálculo de hiato da arrecadação a cada três meses para evitar cobrança excessiva de tributo",
-   "link": "https://www.estadao.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027/",
-   "source": "Estadão",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-26T17:47:51Z",
-   "tries": 1
-  },
-  {
-   "id": "25bf9bf2f866",
-   "date": "2026-11-26",
-   "title": "Reforma tributária e contratos: como preparar a revisão contratual antes de 2027",
-   "resumo": "Reforma Tributária exige revisão de contratos em 2027. Veja quais cláusulas revisar, como proteger margens e formalizar aditivos com segurança.",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-e-contratos-como-preparar-a-revisao-contratual-antes-de-2027/amp/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-26T17:47:51Z",
-   "tries": 1
   }
  ]
 }

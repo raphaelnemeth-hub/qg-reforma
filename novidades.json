@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-01T01:14:29Z",
- "lastCheckBr": "30/11/2026 22:14",
- "added": 21,
+ "lastCheckAt": "2026-12-01T03:28:32Z",
+ "lastCheckBr": "01/12/2026 00:28",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -44,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 15
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 9,
+   "found": 10,
    "new": 6
   }
  ],
  "items": [
+  {
+   "id": "31412f76e999",
+   "date": "2026-11-30",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 21, DE 30 DE NOVEMBRO DE 2026 Altera o Regimento",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-01T03:28:32Z",
+   "tries": 1
+  },
   {
    "id": "213d4718b244",
    "date": "2026-11-30",
@@ -65,7 +77,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-01T01:14:29Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "580bdebab27c",
@@ -1246,6 +1258,32 @@
    "tries": 2
   },
   {
+   "id": "d30c186d2cc0",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
+   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-01T03:28:32Z",
+   "tries": 1
+  },
+  {
+   "id": "c5daeb3c389e",
+   "date": "2026-11-26",
+   "title": "Exceções da reforma tributária elevam alíquota da CBS de 7% para 11,3%, aponta estudo",
+   "resumo": "Estudo da IFI aponta que, sem alíquota zero, reduções e outras exceções da reforma tributária, a CBS seria de 7%. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/excecoes-da-reforma-tributaria-elevam-aliquota-da-cbs-de-7-para-113-aponta-estudo/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-01T03:28:32Z",
+   "tries": 1
+  },
+  {
    "id": "8469f3dcbe54",
    "date": "2026-11-26",
    "title": "Alíquota da CBS: estudos contestam 11,3% do TCU para 2027",
@@ -1940,44 +1978,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-26T16:35:32Z",
    "tries": 1
-  },
-  {
-   "id": "b41bc794d1a5",
-   "date": "2026-11-26",
-   "title": "Entidades do setor produtivo pedem que STF adie reforma tributária",
-   "resumo": "CBS deve entrar em vigor em 2027, mas alíquota ainda deve ser definida pelo Senado. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/entidades-do-setor-produtivo-pedem-ao-stf-adiamento-da-reforma-tributaria/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T16:35:32Z",
-   "tries": 1
-  },
-  {
-   "id": "889470e12d81",
-   "date": "2026-11-26",
-   "title": "Reforma tributária para supermercados: guia completo para 2027",
-   "resumo": "Veja como adequar cadastros, sistemas, fornecedores e processos fiscais para evitar perdas com a reforma tributária para supermercados",
-   "link": "https://www.supervarejo.com.br/economia/reforma-tributaria-para-supermercados-guia-completo-para-2027",
-   "source": "SuperVarejo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T15:28:23Z",
-   "tries": 1
-  },
-  {
-   "id": "ee38227c77ed",
-   "date": "2026-11-26",
-   "title": "Cliente estrangeiro não garante exportação para IBS e CBS",
-   "resumo": "LC 214, atualizada pela LC 227/2026, exige verificar quem contrata, quem recebe e onde o serviço é consumido. Leia mais em https://www.contabeis.com.br/noticias/81190/cliente-estrangeiro-nao-garante-exportacao-para-ibs-e-cbs/",
-   "link": "https://www.contabeis.com.br/noticias/81190/cliente-estrangeiro-nao-garante-exportacao-para-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-26T14:19:52Z"
   }
  ]
 }

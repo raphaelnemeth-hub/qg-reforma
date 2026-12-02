@@ -92,6 +92,11 @@ h2{margin:2px 0 0;font-size:28px;letter-spacing:-.6px;color:var(--navy)}
 
 /* FEED */
 .feed{display:grid;gap:12px}
+#feed{max-height:640px;overflow-y:auto;overscroll-behavior:contain;padding:10px 10px 10px 2px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(#f7f9fc,#f7f9fc);box-shadow:inset 0 -14px 14px -14px rgba(11,37,69,.25)}
+#feed::-webkit-scrollbar{width:10px}#feed::-webkit-scrollbar-thumb{background:var(--gold);border-radius:8px;border:2px solid #f7f9fc}#feed::-webkit-scrollbar-track{background:#eef1f6;border-radius:8px}
+#feed{scrollbar-color:var(--gold) #eef1f6;scrollbar-width:thin}
+@media(max-width:700px){#feed{max-height:70vh}}
+@media print{#feed{max-height:none;overflow:visible}}
 .item{display:grid;grid-template-columns:96px 1fr;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--sh)}
 .item .when{border-right:2px solid var(--gold2);padding-right:12px}
 .item .when b{display:block;font-size:22px;color:var(--navy);line-height:1}
@@ -362,7 +367,8 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
       <button class="chip on" data-f="all">Tudo</button><button class="chip" data-f="lei">Legislação</button><button class="chip" data-f="nt">Notas técnicas</button><button class="chip" data-f="aliq">Alíquotas</button><button class="chip" data-f="pag">Split payment</button><button class="chip" data-f="simples">Simples</button><button class="chip" data-f="cont">Contabilidade</button><button class="chip" data-f="cap">Capacitação</button>
     </div></div>
   <div class="live" id="live"><span class="dot"></span><span id="liveTxt">Conectando às novidades automáticas…</span></div>
-  <div class="feed" id="feed">
+  <p class="thint" style="display:block;margin:0 0 8px">Role dentro do quadro para ver todas as notícias ↓</p>
+  <div class="feed" id="feed" tabindex="0" aria-label="Lista de notícias com rolagem">
 
     <article class="item" data-t="lei aliq pag cont"><div class="when"><b>11</b><span>nov/2026</span></div><div>
       <span class="tag warn">Novidade</span><h3>Receita anuncia Programa de Conformidade e regra opcional de transição da CBS</h3>
@@ -524,6 +530,16 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 </section>
 
 <!-- TEMAS -->
+<section id="modelos">
+  <div class="sh"><div><div class="n">05b</div><h2>Modelos de notas fiscais</h2><p class="lead">Esquemas XML (XSD), manuais e anexos vigentes dos documentos fiscais eletrônicos, direto das fontes oficiais. Conferidos em 02/12/2026.</p></div></div>
+  <div class="grid g2">
+<div class="card"><span class="tag gold">NF-e e NFC-e (modelos 55 e 65)</span><h3>Portal Nacional da NF-e</h3><p>Pacote de schemas vigente: Pacote de Liberação nº 010h v1.03 (NT 2026.005, 2026.006 e 2026.008), publicado em 13/11/2026. A página lista também os pacotes anteriores e os esquemas de eventos.</p><div style="display:grid;gap:6px;margin-top:8px"><a class="src" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=" target="_blank" rel="noopener noreferrer">Esquemas XML (XSD) da NF-e / NFC-e ↗</a><a class="src" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=" target="_blank" rel="noopener noreferrer">Manuais (MOC) ↗</a><a class="src" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" target="_blank" rel="noopener noreferrer">Notas Técnicas ↗</a></div></div>
+<div class="card"><span class="tag gold">NFS-e Nacional</span><h3>Documentação atual (produção)</h3><p>Esquemas XSD v1.01 (09/02/2026), anexos de leiaute e manuais de contribuintes e municípios. Documentos tratados pelo CGNFS-e como minutas até a homologação definitiva.</p><div style="display:grid;gap:6px;margin-top:8px"><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual" target="_blank" rel="noopener noreferrer">Página da documentação atual ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip" target="_blank" rel="noopener noreferrer">Esquemas XSD v1.01 (ZIP) ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.01-20260209.xlsx" target="_blank" rel="noopener noreferrer">Anexo I: leiaute da DPS (XLSX) ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf" target="_blank" rel="noopener noreferrer">Manual de Contribuintes, API ADN v1.1 (PDF) ↗</a></div></div>
+<div class="card"><span class="tag gold">NFS-e · IBS/CBS</span><h3>Produção restrita e RTC</h3><p>Versão em testes com os grupos de IBS/CBS (esquemas de 24/11/2026) e as notas técnicas da Reforma Tributária, incluindo NT 009 e o modelo do DANFSe (NT 008).</p><div style="display:grid;gap:6px;margin-top:8px"><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261124.zip" target="_blank" rel="noopener noreferrer">Esquemas XSD Produção Restrita (ZIP) ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita" target="_blank" rel="noopener noreferrer">Página de Produção Restrita ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc" target="_blank" rel="noopener noreferrer">Notas técnicas da RTC (NT 009, NT 008 e anexos) ↗</a><a class="src" href="https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20260714-v1-02.pdf" target="_blank" rel="noopener noreferrer">NT 008: DANFSe (PDF) ↗</a></div></div>
+<div class="card"><span class="tag gold">Atenção</span><h3>Como usar</h3><p>Baixe sempre o pacote mais recente e leia a nota técnica que o acompanha: os esquemas mudam a cada Pacote de Liberação. Os arquivos oficiais são de uso técnico (ERP e emissores); o QG não os hospeda, apenas aponta para a fonte.</p><p class="mini">CT-e, MDF-e e demais DF-e seguem em seus portais nacionais; este bloco será ampliado após conferência dos links.</p></div>
+  </div>
+</section>
+
 <section id="temas">
   <div class="sh"><div><div class="n">06</div><h2>Temas-chave em resumo</h2><p class="lead">O essencial de cada assunto, sem rodeios.</p></div></div>
   <div class="grid">
@@ -986,7 +1002,8 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
   function lastVisit(){try{return localStorage.getItem('qg_last_visit')||''}catch(e){return ''}}
   function saveVisit(){try{localStorage.setItem('qg_last_visit',new Date().toISOString())}catch(e){}}
   var BLOCK=/instagram|facebook|youtube|tiktok|linkedin|twitter|x\.com|kwai|pinterest/i;
-  function cleanTitle(it){var t=String(it.title||'');var s=it.source||'';if(s&&t.toLowerCase().slice(-(s.length+3))===(' - '+s).toLowerCase())t=t.slice(0,-(s.length+3));return t}
+  function dec(x){if(String(x).indexOf('&')<0)return String(x);var e=document.createElement('textarea');e.innerHTML=x;return e.value}
+  function cleanTitle(it){var t=dec(it.title||'');var s=it.source||'';if(s&&t.toLowerCase().slice(-(s.length+3))===(' - '+s).toLowerCase())t=t.slice(0,-(s.length+3));return t}
   function ago(iso){var t=Date.parse(iso||'');if(!t)return '';var m=Math.max(0,Math.round((Date.now()-t)/60000));if(m<1)return 'agora há pouco';if(m<60)return 'há '+m+' min';var h=Math.floor(m/60);return h<24?'há '+h+' h':'há '+Math.floor(h/24)+' dia(s)'}
   function isFresh(id){return QG.fresh.indexOf(id)>-1}
   function buildItem(it){
@@ -997,7 +1014,7 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
     if(fr)b.appendChild(el('span','tag new','Novo'));
     b.appendChild(el('span','tag gold',it.tag||'Atualização'));
     b.appendChild(el('h3',null,cleanTitle(it)));
-    if(it.resumo)b.appendChild(el('p',null,it.resumo));
+    if(it.resumo)b.appendChild(el('p',null,dec(it.resumo)));
     var m=el('div','meta',(it.official?'Fonte oficial':'Veículo de imprensa')+': '+(it.source||'—')+' · captado automaticamente');b.appendChild(m);
     if(okUrl(it.link)){var x=el('a','src','Ler matéria ↗');x.href=it.link;x.target='_blank';x.rel='noopener noreferrer';b.appendChild(x)}
     a.appendChild(w);a.appendChild(b);return a}
@@ -1408,7 +1425,7 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 </script>
 <script>
 (function(){
-  var G=[{l:'Novidades',s:['novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
+  var G=[{l:'Novidades',s:['novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas','modelos']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
   var nav=document.querySelector('nav.top'),menu=document.getElementById('menu');if(!nav||!menu)return;
   var ids=[],items=[],openI=-1,cur='';G.forEach(function(g){g.s.forEach(function(x){ids.push(x)})});
   function title(id){var h=document.querySelector('#'+id+' h2');return h?h.textContent.trim():id}

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-02T04:06:05Z",
- "lastCheckBr": "02/12/2026 01:06",
- "added": 14,
+ "lastCheckAt": "2026-12-02T06:36:09Z",
+ "lastCheckBr": "02/12/2026 03:36",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 11
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,32 @@
   }
  ],
  "items": [
+  {
+   "id": "32df1bda5730",
+   "date": "2026-12-02",
+   "title": "Reforma tributária pode levar CBS a 4,5% para produtor rural em 2027",
+   "resumo": "Com a redução de 60% prevista na reforma tributária para determinadas operações agropecuárias, o percentual efetivo poderá ficar próximo de 4,5%.",
+   "link": "https://feedfood.com.br/reforma-tributaria-pode-levar-cbs-a-45-para-produtor-rural-em-2027/",
+   "source": "Feed&Food",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "8d1c2a9ea843",
+   "date": "2026-12-02",
+   "title": "Reforma tributária pressiona mercado imobiliário, ameaça margens das construtoras e pode encarecer imóveis a partir de 2027",
+   "resumo": "A reforma tributária no mercado imobiliário mobiliza construtoras e incorporadoras diante da implantação da CBS em janeiro de 2027. O TCU recomenda alíquota de referência de 11,3%, ainda sujeita à definição do Senado. O setor reivindica mais tempo para…",
+   "link": "https://jornalgrandebahia.com.br/2026/12/reforma-tributaria-pressiona-mercado-imobiliario-ameaca-margens-das-construtoras-e-pode-encarecer-imoveis-a-partir-de-2027/",
+   "source": "Jornal Grande Bahia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
   {
    "id": "71a94615c5cc",
    "date": "2026-12-01",
@@ -1874,6 +1900,71 @@
    "tries": 2
   },
   {
+   "id": "d30c186d2cc0",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
+   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "2eda7ac29bdf",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: risco à não cumulatividade mobiliza setor produtivo",
+   "resumo": "Sem o ‘split payment’ no início da implementação, crédito dependerá do recolhimento do tributo pelo fornecedor",
+   "link": "https://fecomercio.com.br/tributario/reforma-tributaria-risco-a-nao-cumulatividade-mobiliza-setor-produtivo/",
+   "source": "FecomercioSP",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "0f63f80a378e",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS poderia ser de 7% sem exceções da reforma tributária, estima IFI",
+   "resumo": "",
+   "link": "https://exame.com/economia/cbs-poderia-ser-de-7-sem-excecoes-da-reforma-tributaria-estima-ifi/",
+   "source": "Exame",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "10227eedf992",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: CNA, CNC e CNT, em ação conjunta, acionam STF para adiar início da cobrança efetiva da CBS",
+   "resumo": "A iniciativa representa um novo desdobramento da mobilização de entidades representativas do setor produtivo na queda de braço com o Governo federal Por SAMANTA SALLUM A Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do…",
+   "link": "https://blogs.correiobraziliense.com.br/capital-sa/2026/11/26/reforma-tributaria-cna-cnc-e-cnt-em-acao-conjunta-acionam-stf-para-adiar-inicio-da-cobranca-efetiva-da-cbs/",
+   "source": "Correio Braziliense",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "1eb4cd7921b1",
+   "date": "2026-11-26",
+   "title": "780 mil empresas erram ao informar CBS na nota fiscal",
+   "resumo": "Falhas nas notas fiscais podem afetar créditos tributários de CBS e pagamentos entre empresas",
+   "link": "https://investnews.com.br/negocios/nota-fiscal-cbs-erros-comuns/",
+   "source": "InvestNews",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
    "id": "43489fde15c7",
    "date": "2026-11-26",
    "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
@@ -1884,98 +1975,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T04:06:05Z",
-   "tries": 1
-  },
-  {
-   "id": "6e7902b96410",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
-   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,34% para 5,67%",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T04:06:05Z",
-   "tries": 1
-  },
-  {
-   "id": "65012a26f72b",
-   "date": "2026-11-26",
-   "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária - TV Senado",
-   "resumo": "A IFI entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para o cálculo da CBS. O estudo estima que, sem isenções fiscais e mantida a arrecadação, a alíquota poderia cair de 11,3% para 7%. Veja também nesta edição: após apresentar o…",
-   "link": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T04:06:05Z",
-   "tries": 1
-  },
-  {
-   "id": "2d7352914fd6",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
-   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
-   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521",
-   "source": "Brasil 61",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T04:06:05Z",
-   "tries": 1
-  },
-  {
-   "id": "af304a23b36b",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
-   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
-   "source": "GOV.BR",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T01:35:58Z",
    "tries": 2
-  },
-  {
-   "id": "61ea1a2ee6c2",
-   "date": "2026-11-26",
-   "title": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou nesta quinta-feira (26) à assessoria do senador Eduardo Braga (MDB-AM) uma Nota Técnica sobre a alíquota da Contribuição sobre Bens e Serviços (CBS) , instituída pela Reforma Tributária. O texto tem o objetivo…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "f0f264100d43",
-   "date": "2026-11-26",
-   "title": "Sem exceções da reforma tributária, alíquota da CBS seria de 7%, calcula IFI",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1JSdzVxbExiblozbDBFTllmWUl6alk2UmkzYW50WDRLaXo4UjNiemlMWUhNMEdRU1QyYWlnTTJqRjZhcmhCQzR3TE5fcThRWDNGOTZFX1g5cEdCRXFGYXZlZl9sazVkZTNmLTFYWFBoT1o0aFlLZ1RPR1ZwNTh4dzZhVTZ2YVZZekNRYng5X3lqM2xuX1oyY1hlQXJLTlZRS0tfSDM2NUx2eGdzSUstbWRwZFE0a1lGSGI3di16eU44aklnZWlzTzdMVWdsaWN6YUtLSDdQbUx2VW1L0gHrAUFVX3lxTE5zenZIU0lldW9DU2s0YjFRYlZsdzhJQVluaHBabFJFSEY1MnplR0RVRTUxNmpBb2xZMVlLbzJnZ0JrODZ3OU5iN2N3OTl1Y1dWRGxSdkhQQ2duOVJPdE5PclJqc1Bpb1djMlhJYk5tUlQ5Z0w1YmZQMDdyQ1FhZFVTWUotZzh6RTdjVzM0WEw1ZXBuc2pWMTlQczRaYXBad1E2ZlR2NF9XdzFvWm5KU2JpUkwzdWJuekp3ZHdLdjQxS0V6NnUzUnhad0QteXdYQWlfMXlLbTFjZ2x2d29sTXZ5WHN3eG5HdElBRDQ?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 2
-  },
-  {
-   "id": "8056e7b309ab",
-   "date": "2026-11-26",
-   "title": "Relator da reforma tributária defende alíquota da CBS com ‘freio de arrumação’ a partir de 2027",
-   "resumo": "Eduardo Braga propõe cálculo de hiato da arrecadação a cada três meses para evitar cobrança excessiva de tributo",
-   "link": "https://www.estadao.com.br/economia/relator-da-reforma-tributaria-defende-aliquota-da-cbs-com-freio-de-arrumacao-a-partir-de-2027/",
-   "source": "Estadão",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
   }
  ]
 }

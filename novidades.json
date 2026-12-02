@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-02T01:35:58Z",
- "lastCheckBr": "01/12/2026 22:35",
- "added": 17,
+ "lastCheckAt": "2026-12-02T04:06:05Z",
+ "lastCheckBr": "02/12/2026 01:06",
+ "added": 14,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,14 +43,13 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 17
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 8,
+   "new": 3
   }
  ],
  "items": [
@@ -1875,17 +1874,69 @@
    "tries": 2
   },
   {
+   "id": "43489fde15c7",
+   "date": "2026-11-26",
+   "title": "Sem exceções da reforma tributária, alíquota da CBS poderia ser de 7%, calcula IFI",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjZsOXd3amVpempVMnRUanpDangwNDdRMDNFZmJqeVdkZ0d1dVdwV0RiRXd4enEzM2FZN3Y3SldqUWM4RHNRN0VKS2xDWFg4T2tCZHBEMXgyNDhOSGo3Q25DdFBWRTlyWmtiVWhOT0oyLVJrZW5zNnkzeGNydlVVeWFzNGxWOXlLSG02bGVORm5NckhMV3hsRVdJQ3VGeUtVREp0NVdzWlAxT0FfdXNwcC1yU2J1NUFYMFNqX2k3WDdIMnBaaFJ1b3A2eFZvYXpPdjNxYTNEbjlWYi1VTUptNjlVdlDSAfMBQVVfeXFMT1lPeVpPVjhTbHRMQlZoM3ZSczY0OUN5ZHBreGVjZ3FfRDdxOGthTTlHY0xKeHV1dm92bUE4YngyU01WdDVRQ1UxSlJGSXp1cll6YktwOWN6aG43THo3SXFlWWFsRS1JV04yTWs5MURtRWhHRTduYk1Zc2FKM3RnZVRmVHhENm9udHhlSTlHLWlWMXFXVmhPaGdrRGctRHhkaF9iODh5THozbkRHdVRPREZKMFp2Zm1SNWNXRk9JUl9ZVjlpSnBYZnhVRnRhYXpWWWJsTFVadjBHY0Ywa2VkSHJ1cGV4eGNDSEJjVU9YMWdMc2Rn?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T04:06:05Z",
+   "tries": 1
+  },
+  {
+   "id": "6e7902b96410",
+   "date": "2026-11-26",
+   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
+   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,34% para 5,67%",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T04:06:05Z",
+   "tries": 1
+  },
+  {
+   "id": "65012a26f72b",
+   "date": "2026-11-26",
+   "title": "Revista da Semana: IFI apresenta projeções para o cálculo da alíquota da CBS na reforma tributária - TV Senado",
+   "resumo": "A IFI entregou ao relator da reforma tributária, senador Eduardo Braga, projeções para o cálculo da CBS. O estudo estima que, sem isenções fiscais e mantida a arrecadação, a alíquota poderia cair de 11,3% para 7%. Veja também nesta edição: após apresentar o…",
+   "link": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/revista-da-semana-ifi-apresenta-projecoes-para-o-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T04:06:05Z",
+   "tries": 1
+  },
+  {
+   "id": "2d7352914fd6",
+   "date": "2026-11-26",
+   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
+   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
+   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521",
+   "source": "Brasil 61",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T04:06:05Z",
+   "tries": 1
+  },
+  {
    "id": "af304a23b36b",
    "date": "2026-11-26",
    "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbkhSdGVvbmZUczQwNkR5YjZUd09UU2I3dXh3aURranUtdVRCRDFHbDA2X2RBS1BORC01bzJOUlU3TkVub2ZqLWRyaWgzUHBYM0JaeFJHVTNJSUJodGpJbTlqLTBxWERsUlpZR0pwQlp5RUpXZjNVVFYtOHNQVzZYelVuX003d1ZLQmNiaUFQUjJWT2U0NElyRTZFYmdzT1RTNVZ1ZkRRb3dnWk5mZXEtRk8xR3NUVHNFNVlDdEZiWUFUVVJXUXhrMTB5b3M3czY2b3ppTzA2SQ?oc=5",
+   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
+   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
    "source": "GOV.BR",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "61ea1a2ee6c2",
@@ -1911,7 +1962,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8056e7b309ab",
@@ -1924,58 +1975,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "2eda7ac29bdf",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: risco à não cumulatividade mobiliza setor produtivo",
-   "resumo": "Sem o ‘split payment’ no início da implementação, crédito dependerá do recolhimento do tributo pelo fornecedor",
-   "link": "https://fecomercio.com.br/tributario/reforma-tributaria-risco-a-nao-cumulatividade-mobiliza-setor-produtivo/",
-   "source": "FecomercioSP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "0f63f80a378e",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS poderia ser de 7% sem exceções da reforma tributária, estima IFI",
-   "resumo": "",
-   "link": "https://exame.com/economia/cbs-poderia-ser-de-7-sem-excecoes-da-reforma-tributaria-estima-ifi/",
-   "source": "Exame",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "1eb4cd7921b1",
-   "date": "2026-11-26",
-   "title": "780 mil empresas erram ao informar CBS na nota fiscal",
-   "resumo": "Falhas nas notas fiscais podem afetar créditos tributários de CBS e pagamentos entre empresas",
-   "link": "https://investnews.com.br/negocios/nota-fiscal-cbs-erros-comuns/",
-   "source": "InvestNews",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "d30c186d2cc0",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-01T23:34:39Z",
    "tries": 1
   }
  ]

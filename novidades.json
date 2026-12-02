@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-02T09:24:03Z",
- "lastCheckBr": "02/12/2026 06:24",
+ "lastCheckAt": "2026-12-02T11:43:11Z",
+ "lastCheckBr": "02/12/2026 08:43",
  "added": 20,
  "feeds": [
   {
@@ -24,8 +24,8 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
@@ -43,16 +43,54 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 18
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 7,
-   "new": 2
+   "found": 9,
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "1c153980b381",
+   "date": "2026-12-02",
+   "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+   "resumo": "A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T11:43:11Z"
+  },
+  {
+   "id": "997ee248bd10",
+   "date": "2026-12-02",
+   "title": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
+   "link": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T11:43:11Z",
+   "tries": 1
+  },
+  {
+   "id": "1dde47e8db45",
+   "date": "2026-12-02",
+   "title": "Reforma tributária movimenta agências e entidades corporativas da propaganda",
+   "resumo": "Há negociações com o Comitê Gestor do IBS para o Cenp, responsável pela certificação das empresas, ser o intermediário formal da cadeia",
+   "link": "https://propmark.com.br/mercado/reforma-tributaria-movimenta-agencias-e-entidades-corporativas-da-propaganda/",
+   "source": "Propmark",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T11:43:11Z",
+   "tries": 1
+  },
   {
    "id": "cc526ee5e362",
    "date": "2026-12-02",
@@ -64,7 +102,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "32df1bda5730",
@@ -90,6 +128,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "e819d6e9733c",
+   "date": "2026-12-01",
+   "title": "Como ficam as tarifas de energia elétrica com a reforma tributária",
+   "resumo": "A diretoria da Agência Nacional de Energia Elétrica (Aneel) aprovou nesta terça-feira, 1º de dezembro, uma metodologia para reduzir em 3,65% ou 9,25% os",
+   "link": "https://megawhat.uol.com.br/regulacao/aneel-aprova-regras-para-repasse-dos-efeitos-da-reforma-tributaria-as-tarifas/",
+   "source": "MegaWhat",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T11:43:11Z",
    "tries": 1
   },
   {
@@ -1913,68 +1964,16 @@
    "tries": 2
   },
   {
-   "id": "af304a23b36b",
+   "id": "d30c186d2cc0",
    "date": "2026-11-26",
-   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027 — Secretaria de Comunicação Social",
-   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
-   "link": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
-   "source": "GOV.BR",
+   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
+   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
+   "source": "JOTA Info",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "eedb72a6f539",
-   "date": "2026-11-26",
-   "title": "OAB aprova atuação no STF pelo adiamento de etapas da reforma tributária previstas para 2027",
-   "resumo": "A Ordem dos Advogados do Brasil é a entidade de representação e regulamentação da advocacia e defensora da Constituição Federal",
-   "link": "https://www.oab.org.br/noticia/64906/oab-aprova-atuacao-no-stf-pelo-adiamento-de-etapas-da-reforma-tributaria-previstas-para-2027",
-   "source": "OAB",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "6e7902b96410",
-   "date": "2026-11-26",
-   "title": "Alíquota da CBS na reforma tributária cairia pela metade com novo cálculo e sem exceções",
-   "resumo": "Relatório da IFI mostra efeitos que, somados, reduzem contribuição de 11,34% para 5,67%",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/11/aliquota-da-cbs-na-reforma-tributaria-cairia-pela-metade-com-novo-calculo-e-sem-excecoes.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "5d8e3031747e",
-   "date": "2026-11-26",
-   "title": "NFS-e libera novas funções para testes de adequação à Reforma Tributária",
-   "resumo": "Release 2 da Nota Técnica 009 inclui campos, validações e ajustes para IBS, CBS e retenção do ISSQN.",
-   "link": "https://www.contabeis.com.br/noticias/81181/nfs-e-libera-novas-funcoes-para-testes-da-reforma-tributaria/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "2d7352914fd6",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: sistema piloto da CBS ainda tem limitações, aponta especialista",
-   "resumo": "Receita Federal amplia acesso ao ambiente de testes para todos os CNPJs, mas empresas ainda não conseguem corrigir divergências",
-   "link": "https://brasil61.com/n/reforma-tributaria-sistema-piloto-da-cbs-ainda-tem-limitacoes-aponta-especialista-bras2617521",
-   "source": "Brasil 61",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T09:24:03Z",
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-02T11:43:11Z",
    "tries": 1
   }
  ]

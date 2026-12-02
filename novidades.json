@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-02T13:48:28Z",
- "lastCheckBr": "02/12/2026 10:48",
- "added": 30,
+ "lastCheckAt": "2026-12-02T16:05:34Z",
+ "lastCheckBr": "02/12/2026 13:05",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 11,
-   "new": 6
+   "found": 10,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,119 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
+   "found": 96,
    "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 10,
-   "new": 4
+   "new": 2
   }
  ],
  "items": [
+  {
+   "id": "6f5e6d73ccc4",
+   "date": "2026-12-02",
+   "title": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
+   "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+   "link": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z"
+  },
+  {
+   "id": "4741cbb09efe",
+   "date": "2026-12-02",
+   "title": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
+   "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-02T16:05:34Z"
+  },
+  {
+   "id": "4eedb074d2fe",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Receita define regras de proteção contra multas no IBS e CBS por divergência interpretativa",
+   "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Progra",
+   "link": "https://convergenciadigital.com.br/governo/reforma-tributaria-receita-define-regras-de-protecao-contra-multas-no-ibs-e-cbs-por-divergencia-interpretativa/",
+   "source": "ConvergenciaDigital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
+   "id": "a90f2bc73c32",
+   "date": "2026-12-02",
+   "title": "Reforma Tributaria: Programa de conformidade reconhece boa-fé do contribuinte na transição.",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
+   "id": "3b73b5fa106b",
+   "date": "2026-12-02",
+   "title": "Reforma tributária e regulamentação de tributos são tema de livro",
+   "resumo": "Coordenada Janssen Murayama e Adilson Rodrigues Pires, a obra reúne análises da LC 214/25 artigo por artigo, com contribuições de membros da Comissão de Direito Tributário e Financeiro do IAB.",
+   "link": "https://www.migalhas.com.br/quentes/469699/reforma-tributaria-e-regulamentacao-de-tributos-sao-tema-de-livro",
+   "source": "Migalhas",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
+   "id": "b6daee338eee",
+   "date": "2026-12-02",
+   "title": "Comitê Gestor do IBS diz que regulamentações da reforma virão até segunda quinzena de dezembro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2dMMFVSS2dyWmFZRl9tUUJuYkFocWtWbTF4VmM5Zy1EcDJOQlZoM1JOSndaOVhzbElNZW9fWE5OaVYzaVBuWmVaMTRxZXhaUmRrSWNnOW82SkE3d0Fhc0dGUjhpVFVBVWltUnMzVUp6Q19PdEg5MXlvd1Z4NHdkU25odkNDVWVhMWR5Vl9GVV9KcWtpaGg2Sy1DazVnVUNlUVZHYUI3ZUtlTmNqSEtBenM1RGY2aUVibDVXZlM2LXdNb1h2YnFSaUVON1NYbHZYUXhvcHN0RkUtcHdvSGpJajFENNIB8gFBVV95cUxOQUg3SC1ST3lXaHRPZmNtUG1rU0JsWWxqVVRyakloLXV1TTFpSElrTlB4NjZyYlpzbzJMeUZHWUJhMWx6TThDcUhBb2dhZVhBX0pLalVPYU85VmhKOThJQ04xLUZLd1doLVgzazllTGVteHZRdGtaMVR5V1ZDaFRvM3Z5NjNVM3A0WFdENldLQy1mNy0xWlNTSjVNRERFeFVXdDYzejhlQzBTLWpaZkxHUUhZRWNMVEZSd2xYSW50aDJWcEdsbk5UQzBBNWRFRHRmNmZncUhTX2E3SF9zeXlBZzhmWjFZQWQ4S2EzWWVDaGlYQQ?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
+   "id": "8fde66d7b97e",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: organização e planejamento ajudam produtores rurais a se prepararem para as mudanças",
+   "resumo": "Entre as principais mudanças está a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS).",
+   "link": "https://jornalceleiro.com.br/2026/12/reforma-tributaria-organizacao-e-planejamento-ajudam-produtores-rurais-a-se-prepararem-para-as-mudancas/",
+   "source": "Jornal O Celeiro",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
+   "id": "b3fb9be0b450",
+   "date": "2026-12-02",
+   "title": "Adesão de empresas à nova contribuição da reforma tributária avança pouco, aponta levantamento",
+   "resumo": "Embora a presença da CBS nas notas fiscais tenha aumentado em 2026, 62,11% dos fornecedores analisados ainda não utilizavam o novo modelo em novembro; cobrança efetiva está prevista para janeiro de 2027",
+   "link": "https://portalimpactto.com.br/noticia/19716/adesao-de-empresas-a-nova-contribuicao-da-reforma-tributaria-avanca-pouco-aponta-levantamento",
+   "source": "Impactto News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
   {
    "id": "b01df4d2ec04",
    "date": "2026-12-02",
@@ -136,7 +238,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "58b2989f1ac7",
@@ -149,7 +251,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "69c10788b8f7",
@@ -162,7 +264,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f1fc3794a163",
@@ -175,7 +277,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "dd35c45fa2e6",
@@ -291,7 +393,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e819d6e9733c",
@@ -754,6 +856,19 @@
    "tries": 1
   },
   {
+   "id": "d49079781aee",
+   "date": "2026-11-30",
+   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T16:05:34Z",
+   "tries": 1
+  },
+  {
    "id": "4c81baa0e072",
    "date": "2026-11-30",
    "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
@@ -764,7 +879,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1dfa39809610",
@@ -1859,120 +1974,6 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-11-27T17:47:00Z"
-  },
-  {
-   "id": "6136e1ad3c10",
-   "date": "2026-11-27",
-   "title": "Presidente da Fenacon debate split payment e os desafios da Reforma Tributária no 8º Congresso de Direito Tributário do Codecon/SP",
-   "resumo": "Foto: Divulgação Fecomércio SP Os desafios da implementação da Reforma Tributária e os impactos dos novos mecanismos de arrecadação sobre o ambiente de negócios estiveram no centro da programação do...",
-   "link": "https://fenacon.org.br/noticias/56709/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-27T17:47:00Z",
-   "tries": 1
-  },
-  {
-   "id": "025f139b6122",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: empresas no Lucro Real poderão recuperar créditos acumulados?",
-   "resumo": "Entenda as regras para empresas no Lucro Real aproveitarem créditos acumulados de PIS e Cofins na transição para a CBS, por compensação ou ressarcimento.",
-   "link": "https://www.serasaexperian.com.br/conteudos/reforma-tributaria-creditos-pis-cofins-lucro-real/",
-   "source": "Serasa Experian",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T17:47:00Z",
-   "tries": 1
-  },
-  {
-   "id": "0f5620246ac2",
-   "date": "2026-11-27",
-   "title": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios conforme a LC nº 214/2025",
-   "resumo": "Texto legal prevê que o condomínio edilício, como regra geral, não é contribuinte do IBS e da CBS. Exigência ocorrerá apenas em situações específicas e será realizada por meio de um processo simplificado",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-27T17:47:00Z",
-   "tries": 1
-  },
-  {
-   "id": "48c6be0dbf4d",
-   "date": "2026-11-27",
-   "title": "CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma",
-   "resumo": "Evento reuniu autoridades públicas, especialistas, juristas e representantes do setor produtivo, que discutiram caminhos para a construção de um ambiente tributário mais equilibrado, transparente e seguro",
-   "link": "https://www.cgibs.gov.br/cgibs-participa-do-congresso-de-direito-tributario-do-codecon-sp",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T17:47:00Z",
-   "tries": 1
-  },
-  {
-   "id": "43296538a4fd",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/27/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-27T15:25:27Z",
-   "tries": 2
-  },
-  {
-   "id": "29490362d89b",
-   "date": "2026-11-27",
-   "title": "Áudio: IFI analisa cenários para alíquota da CBS e impacto de isenções fiscais no tributo",
-   "resumo": "A Instituição Fiscal Independente (IFI) publicou uma nota técnica com simulações sobre a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), tributo federal criado pela reforma tributária e que entra em vigor em 2027. O estudo tem o objetivo…",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/11/ifi-analisa-cenarios-para-aliquota-da-cbs-e-impacto-de-isencoes-fiscais-no-tributo",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-27T14:15:39Z"
-  },
-  {
-   "id": "51c5709a240b",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: veja o que muda a partir de 2027",
-   "resumo": "CBS , IBS e Imposto Seletivo entram em nova etapa, enquanto PIS e Cofins deixam de existir e empresas passam a ter novas regras de apuração. Leia mais em https://www.contabeis.com.br/noticias/81230/reforma-tributaria-veja-o-que-muda-a-partir-de-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81230/reforma-tributaria-veja-o-que-muda-a-partir-de-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T14:15:39Z"
-  },
-  {
-   "id": "beb0ee1852c3",
-   "date": "2026-11-27",
-   "title": "Alíquota da CBS: relator prevê recálculo e relatório até 9 de dezembro",
-   "resumo": "Eduardo Braga reavalia a alíquota de 11,3% da CBS antes da definição pelo Senado, prevista para 14 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
-   "link": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T14:15:39Z"
-  },
-  {
-   "id": "42f25fa7d9bf",
-   "date": "2026-11-27",
-   "title": "IFI apresenta projeções para cálculo da alíquota da CBS na reforma tributária — Senado Notícias",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou à equipe do senador Eduardo Braga (MDB-AM), relator da regulamentação da reforma tributária, projeções para subsidiar a definição da base de cálculo da Contribuição sobre Bens e Serviços (CBS), novo tributo que…",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/11/ifi-apresenta-projecoes-para-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T14:15:39Z",
-   "tries": 1
   }
  ]
 }

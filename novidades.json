@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-02T18:21:35Z",
- "lastCheckBr": "02/12/2026 15:21",
- "added": 33,
+ "lastCheckAt": "2026-12-02T20:31:48Z",
+ "lastCheckBr": "02/12/2026 17:31",
+ "added": 29,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 1,
-   "new": 0
+   "found": 3,
+   "new": 2
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 12,
-   "new": 2
+   "found": 11,
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,157 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 29
+   "found": 94,
+   "new": 23
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 10,
-   "new": 2
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "9b79cf276a91",
+   "date": "2026-12-02",
+   "title": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+   "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-02T20:31:48Z"
+  },
+  {
+   "id": "fe1001098ee4",
+   "date": "2026-12-02",
+   "title": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
+   "resumo": "O futuro titular do Ministério da Fazenda, Luiz Carlos Trabuco, participará de todas as decisões da equipe econômica até o fim do ano, disse nesta quarta-feira (2) o atual ocupante da pasta, Dario Durigan. As discussões incluem a elaboração de uma Proposta de…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T20:31:48Z"
+  },
+  {
+   "id": "c785006242e4",
+   "date": "2026-12-02",
+   "title": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+   "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-02T20:31:48Z"
+  },
+  {
+   "id": "baf2d8842638",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Regulamento da CBS Recebe Novas Alterações",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "a3681ac48f89",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027",
+   "resumo": "Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027, com medidas que favorecem a boa-fé.",
+   "link": "https://www.mattosfilho.com.br/unico/programa-conformidade-tributaria-ibs-cbs-2027/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "8b2e09172ab2",
+   "date": "2026-12-02",
+   "title": "Brasil Salomão participa de congresso do IBET sobre reforma tributária",
+   "resumo": "A banca será representada por Rodrigo Forcenette e Fábio Pallaretti Calcini, que abordarão os impactos da reforma tributária na precificação de serviços e na base de cálculo do IBS e da CBS no ...",
+   "link": "https://www.migalhas.com.br/quentes/469703/brasil-salomao-participa-de-congresso-do-ibet-sobre-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "2d6fb74d1bfb",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária do Consumo – Decreto nº 13.194/2026: alterações importantes na regulamentação da CBS.",
+   "resumo": "Publicado hoje, o Decreto nº 13.194, de 2 de dezembro de 2026, promove alterações […]",
+   "link": "https://www.hondatar.com.br/reforma-tributaria-do-consumo-decreto-no-13-194-2026-alteracoes-importantes-na-regulamentacao-da-cbs/",
+   "source": "HONDATAR Advogados",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "8834e6badffe",
+   "date": "2026-12-02",
+   "title": "Mais de 62% dos fornecedores ainda não destacam CBS nas notas fiscais",
+   "resumo": "Levantamento com quase 10 milhões de documentos mostra que a adaptação à reforma tributária avança lentamente, especialmente entre prestadores de serviços.02/12/2026 A menos de um mês da entrada em vigor da nova etapa da reforma tributária, a adaptação das…",
+   "link": "https://tagdlaw.com.br/mais-de-62-dos-fornecedores-ainda-nao-destacam-cbs-nas-notas-fiscais/",
+   "source": "TAGD Advogados",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "fb6b881d36c1",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: IBS e CBS dentro ou fora do Simples Nacional. Qual é a melhor escolha?",
+   "resumo": "",
+   "link": "https://ocp.news/colunistas/reforma-tributaria-ibs-e-cbs-dentro-ou-fora-do-simples-nacional-qual-e-a-melhor-escolha",
+   "source": "OCP News",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "ade9e1e04914",
+   "date": "2026-12-02",
+   "title": "Congresso instala comissão mista que vai analisar Imposto Seletivo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHJ2emV6cXN5YWRoNVQ4SlBEY3JQVUNhSEozSjIyeXRxZzFsdUhFSXg2SnZFT1VadGUxSXd4alIwTUkwTE5xWmRRLVlneHZuSnM0YVNHU1Q5ZzJsc19YeGMzckpFZll1VFlGVWlSLUNwdUQySVNOQkF5Q1JhVVE1QmlCRkFBQWl6RGpiSktIMC1namNCOTdLVFd2RzVoOFRSUm4zSDU2RDJzQVF3UDktSV9KQm0zMTNoSXYwVGpibzLSAc8BQVVfeXFMUHY4cDVrbC15cFQxU09EYXdqNEc3T3Rhcl9VTXRvTzhzTFVmZlNJX2xkX3RmdGNkYkFyc0RWVHc3ZHlSYzdzX3dCYWR6cFZvMGVkenh6cllqb1Y4NWpWRGM3SU5aOHlFWkxINEpNSFlrWWd1ZDRRUFdJYW1WR21sekZBcC1Bb2RYaFBFU2RJQ0RvVjgtOGxKZkl5ZjdadmUxNmJJaUlmVU81MjNEdWJ4UndFRm0zelpKUzhPSk9EY19YYXhqMlhBRXBEczZvTmJJ?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
+  {
+   "id": "aec8ee56a5ec",
+   "date": "2026-12-02",
+   "title": "Receita Federal afasta multas por dúvidas sobre IBS e CBS",
+   "resumo": "Programa de conformidade tributária vale até 31 de dezembro de 2027; afastamento de penalidades exige cumprimento de 5 requisitos.",
+   "link": "https://www.poder360.com.br/poder-economia/receita-federal-afasta-multas-por-duvidas-sobre-ibs-e-cbs/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T20:31:48Z",
+   "tries": 1
+  },
   {
    "id": "e1e04233b7a1",
    "date": "2026-12-02",
@@ -114,7 +254,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f0102af186f3",
@@ -133,14 +273,14 @@
    "id": "28b6bc2bb220",
    "date": "2026-12-02",
    "title": "Reforma tributária muda regras e exige atenção das empresas de engenharia",
-   "resumo": "",
+   "resumo": "Alíquota de referência de 11,3% para a CBS, divulgada após as eleições e […]",
    "link": "https://portal.crea-sc.org.br/reforma-tributaria-muda-regras-e-exige-atencao-das-empresas-de-engenharia/",
    "source": "CREA-SC",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f1888e377a00",
@@ -1831,149 +1971,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-29T09:17:52Z",
    "tries": 2
-  },
-  {
-   "id": "d1d597382560",
-   "date": "2026-11-28",
-   "title": "Confederações pedem ao STF adiamento de nova etapa da reforma tributária",
-   "resumo": "Entidades alegam falta de regras e sistemas necessários para a cobrança da CBS e do IBS em 2027 e pedem que a transição só avance após período de adaptação.",
-   "link": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria",
-   "source": "Migalhas",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-28T15:36:53Z",
-   "tries": 1
-  },
-  {
-   "id": "736d7a26afd1",
-   "date": "2026-11-28",
-   "title": "Infográfico: Calendário para definição da alíquota da CBS",
-   "resumo": "Calendário para definição da alíquota da CBS Confira o que já foi deliberado e os próximos passos ConcluídoEm cursoÀ frenteCondicional Arraste o gráfico para o lado para ver todos os meses",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/infografico-calendario-para-definicao-da-aliquota-da-cbs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-28T13:55:24Z",
-   "tries": 1
-  },
-  {
-   "id": "42f25fa7d9bf",
-   "date": "2026-11-27",
-   "title": "IFI apresenta projeções para cálculo da alíquota da CBS na reforma tributária — Senado Notícias",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou à equipe do senador Eduardo Braga (MDB-AM), relator da regulamentação da reforma tributária, projeções para subsidiar a definição da base de cálculo da Contribuição sobre Bens e Serviços (CBS), novo tributo que…",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/11/ifi-apresenta-projecoes-para-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "b9aacf5727d5",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: veja o que muda a partir de 2027",
-   "resumo": "CBS, IBS e Imposto Seletivo entram em nova etapa, enquanto PIS e Cofins deixam de existir e empresas passam a ter novas regras de apuração.",
-   "link": "https://www.contabeis.com.br/noticias/81230/reforma-tributaria-veja-o-que-muda-a-partir-de-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "6136e1ad3c10",
-   "date": "2026-11-27",
-   "title": "Presidente da Fenacon debate split payment e os desafios da Reforma Tributária no 8º Congresso de Direito Tributário do Codecon/SP",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NUnZQU1N4STFreFpSQ0hDX3Fzb2stOEJQSk10X0VNUEI0UWJjYTctUTFERVlNNHhkdDFiZXcwX25HaUJqSXBMRW9hUXN5MUU?oc=5",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "ba1252d1325b",
-   "date": "2026-11-27",
-   "title": "CBS de 11,3% não pode virar piso",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzVGYUF2Qk9zTUxuWkc2X3NoNU1HcjI3Q0R6LWxmMlpxSWdhdDVxY01hSkVrX0lzZVYxUFM4TWx5Qkh5dHRPMTB5VU9HRy1UMzBXMUJzS2NEOG45WjFSRmp4Ukh3WEhSMFhELTA3Z2pFekw2cWZLT3dkUVNzZUVaM19iMW0?oc=5",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "43296538a4fd",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: entenda as regras que passam a valer a partir de 2027",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/27/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "af8788d78ccd",
-   "date": "2026-11-27",
-   "title": "Pai da Reforma Tributária, Bernard Appy defende adiamento da entrada em vigor. Ideal são 9 meses a mais, diz economista",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNThTM1BiRW96TFRCS3NyOFhCdldQVXBYRTRnRGlxR1puelNqckluTWFPUk5xeVY2ZWRza0JydjRDM0V4U3ljQXhxSFFNcHhQRHgxbS1razFza0NNY2dXZjRJNFZmQTRMN0FDTVZqZVI3Ty1tN2RidTVGVU5rb3U0c2RtRDhxZm1WV0xPRjJvOGRTVWVwNXVHVlRMTDk0NEk0YTQ5N1d5RFo2QXp4SklobnQ2QTh4b3VScGs1cF9LemFQN2c3ZjZJYVdQQ1paSGNyOWhRUXI0STQwTGJpRjVuOTRDcjZfUzFDcTk3OFNIUC15aUZlV1R1YXNkRU84TWdXdXQ1eVFR0gGUAkFVX3lxTE5Bekp2SW5wdHdTSHlJNDNCa29hZ3ZaaXEzalJ3eVFXNm5nOXVDMElkVkk2UFYwVVNRdkFwdWxKNEU4ZTQtZXBibldGOTJaeWlNTElxRWZEVUJxRUxQemNSMUVtdV8yRFpzUm54SUUtOFVHc3RrTnZMM3VUUGdnY202cVBRRWtBQW1nUXpNM1ZCeXI3TDVjNDdMdzZZc0VNLTN6OHhkRDJWdU8xcloyTzZveFZLX0JoR2FxT0NMR0drLURoQjVVdlQ5Yjhrb0VxMEtuM2txb21nVFRkREVRQ29oVVJCMmN2Vk96UHhjSUQyU3ROYTByVWdHNU51b2JlS3lXdnlkNElfYmZtZU1IamtvRlR3WA?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "315578fc36d6",
-   "date": "2026-11-27",
-   "title": "CBS poderia ser de 7% sem benefícios fiscais, estima IFI",
-   "resumo": "Estudo da IFI aponta que benefícios fiscais aprovados na reforma tributária acrescentam 4,3 pontos percentuais à alíquota da CBS em 2027.",
-   "link": "https://www.contabeis.com.br/noticias/81227/cbs-poderia-ser-de-7-sem-beneficios-fiscais-estima-ifi/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "ab7a7e23e703",
-   "date": "2026-11-27",
-   "title": "Adiamento do split payment coloca recolhimento pelo adquirente no centro da reforma",
-   "resumo": "",
-   "link": "https://exame.com/economia/adiamento-do-split-payment-coloca-recolhimento-pelo-adquirente-no-centro-da-reforma/",
-   "source": "Exame",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "7f1de0c98a47",
-   "date": "2026-11-27",
-   "title": "Transporte rodoviário e reforma tributária: Novos riscos do compliance logístico",
-   "resumo": "Por Ronaldo Paschoaloni. A integração entre frete, CIOT, seguros, documentos fiscais e reforma tributária exige revisão contratual, rastreabilidade e governança preventiva.",
-   "link": "https://www.migalhas.com.br/depeso/468751/transporte-rodoviario-e-reforma-tributaria-novos-riscos-do-compliance",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
   }
  ]
 }

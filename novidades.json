@@ -1,13 +1,14 @@
 {
- "lastCheckAt": "2026-12-02T20:31:48Z",
- "lastCheckBr": "02/12/2026 17:31",
- "added": 29,
+ "lastCheckAt": "2026-12-02T22:38:14Z",
+ "lastCheckBr": "02/12/2026 19:38",
+ "added": 31,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
-   "found": 1,
-   "new": 1
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Câmara",
@@ -25,13 +26,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 3,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 11,
-   "new": 0
+   "found": 12,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +43,172 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 23
+   "found": 95,
+   "new": 25
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 10,
-   "new": 3
+   "found": 12,
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "f732817531c3",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: o que clínicas devem revisar",
+   "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
+   "link": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z"
+  },
+  {
+   "id": "d4ed9ce28017",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: publicado regulamento da CBS 2.0",
+   "resumo": "Norma estabelece novas diretrizes para a apuração da contribuição e detalha regras aplicáveis a diferentes setores da economia.",
+   "link": "https://www.mattosfilho.com.br/unico/regulamento-cbs-2/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "1d143457025e",
+   "date": "2026-12-02",
+   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "source": "GOV.BR",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "103b0486f9b8",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Receita publica regras cobradas pelas empresas para o início do novo regime de impostos, em 2027. Entenda",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUJrMXM4eHpZUUdyMjVmcmY4ZTNwT2F4Smx3bnBUNHZTMGhPMW83R3NhM0JadHZvTkE5WDlWNlB4dTBxZkY5NEtiUVh4WUJaYzhmVFpyVFlXLTU3MUNPRU5VUUZnVE5iOHgtUXI1VFBCNm9kZm1RLUJ0MXFEZXJkYXF6ekNHbkhKRC1YVXNFdkxTbmphaVZGTUlPbEQyRU5nTzFFVFNQT095Y2FPV3BXb09CaU5vVDVZSjRXQ3gxSWg5bzN4VmM5NEc2cS02U1UyYzUwa0ZKcExfV3oyZ0lsemI2Y2JqMmRid1lxZmpn0gH8AUFVX3lxTE9JSVdPZi1jVF85ZUR3cWVTbDAxUkVseFVoSkV5elBwaFM5ei1UYzRGdm9XUngybVBmY0NOMkY5akVOLTJzMzlKZVhMWm9wdWxOc0JBcElOZjhKZWM5TW83NE9MY0ZUbndPV0ZRcUxnUmNHdzdOWVpXaGYzV2c5ZWdvNVNxN1JsLTNMa3VtMVJwUWZfT2lPUVYxWXozN3ZmR1VsWlZXOHdUeWRCQ1ZqV2ZhUlp4R051RWJnUVRUMXJyNDVIT01vZUI0ZEIxNm9hYk1tLTVwLThwX0pfempObHRNSjk3dlROUlJqQ2NMdXV3WHhhcWY2T284UVdpYw?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "a33c7ea8e634",
+   "date": "2026-12-02",
+   "title": "Como está, reforma tributária vai causar desabastecimento, alerta entidade de comércio e serviços",
+   "resumo": "Unecs defende adiar para 1º de janeiro de 2028 o início da cobrança da CBS e do IBS",
+   "link": "https://dcomercio.com.br/publicacao/s/como-esta-reforma-tributaria-vai-causar-desabastecimento-alerta-entidade-de-comercio-e-servicos",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "e0428dae24b0",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: pleito defendido pela CNC é atendido",
+   "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas…",
+   "link": "https://portaldocomercio.org.br/acoes-institucionais/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
+   "source": "Portal do Comércio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "2b865a20e6c7",
+   "date": "2026-12-02",
+   "title": "Receita e Comitê Gestor livram empresas de multas por erros no IBS e na CBS em 2027",
+   "resumo": "Ato Conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta programa de conformidade; empresas que agirem de boa-fé diante de lacunas nas regras do IBS e da CBS ficarão livres de penalidades",
+   "link": "https://agenciadcnews.com.br/publicacao/s/receita-e-comite-gestor-livram-empresas-de-multas-por-erros-no-ibs-e-na-cbs-em-2027",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "ce71fa952e92",
+   "date": "2026-12-02",
+   "title": "Receita Federal vai isentar multas por erros de boa-fé na reforma tributária",
+   "resumo": "A medida busca evitar que contribuintes sejam penalizados por divergências razoáveis na leitura das normas",
+   "link": "https://www.cartacapital.com.br/economia/receita-federal-vai-isentar-multas-por-erros-de-boa-fe-na-reforma-tributaria/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "2725ba89a7b1",
+   "date": "2026-12-02",
+   "title": "Governo altera regras de notas fiscais da reforma tributária",
+   "resumo": "Decreto e resolução detalham correção de documentos fiscais e modificam regras para bancos, cooperativas e setor imobiliário. Leia no Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/governo-altera-regras-de-notas-fiscais-da-reforma-tributaria/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "c5fefc266f2f",
+   "date": "2026-12-02",
+   "title": "Reforma tributária põe preços, caixa e fornecedores na conta das empresas",
+   "resumo": "",
+   "link": "https://berlinda.com.br/destaques/reforma-tributaria-poe-precos-caixa-e-fornecedores-na-conta-das-empresas",
+   "source": "Berlinda News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "6ef8b6d3cf41",
+   "date": "2026-12-02",
+   "title": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
+   "resumo": "Objetivo do Decreto 13.194/26 e da Resolução CGIBS Nº 23 é dar maior clareza operacional às empresas e preparar a implementação dos sistemas que apoiarão as mudanças tributárias do país",
+   "link": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
+  {
+   "id": "cd5bfe276cf9",
+   "date": "2026-12-02",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 23, DE 02 DE DEZEMBRO DE 2026 Altera a Resoluçã",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T22:38:14Z",
+   "tries": 1
+  },
   {
    "id": "9b79cf276a91",
    "date": "2026-12-02",
@@ -165,7 +321,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ade9e1e04914",
@@ -178,7 +334,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "aec8ee56a5ec",
@@ -1816,161 +1972,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T22:58:08Z",
    "tries": 1
-  },
-  {
-   "id": "21c93bb7e8dc",
-   "date": "2026-11-29",
-   "title": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026 | Legislação",
-   "resumo": "Com a entrada em vigor integral da CBS em janeiro, empresas precisam ajustar margens, escriturar saldos de PIS/Cofins e mapear riscos antes da virada do ano",
-   "link": "https://valor.globo.com/legislacao/noticia/2026/11/29/reforma-tributaria-exige-revisao-de-contratos-precos-e-fornecedores-ainda-em-2026.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 1
-  },
-  {
-   "id": "f948c8b0fb13",
-   "date": "2026-11-29",
-   "title": "A prorrogação da Reforma Tributária e o STF",
-   "resumo": "",
-   "link": "https://fococidade.com.br/materia/72355/a-prorrogacao-da-reforma-tributaria-e-o-stf",
-   "source": "Foco Cidade",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "c17820437321",
-   "date": "2026-11-29",
-   "title": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
-   "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da...",
-   "link": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-11-29T21:38:08Z",
-   "tries": 1
-  },
-  {
-   "id": "b49f5475bb32",
-   "date": "2026-11-29",
-   "title": "Reforma tributária exige revisão de contratos, preços e fornecedores ainda em 2026",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd3JvdUNOX01YUmdkcVozUVpBYnprOGNmLTBRQXRrTmJtMWpsNXBzVHBMcWRwdGhSUmtkSmZYdm1CQUYxTmpIVXhMU2RhOG1mS20yVFVYZGFlSUVLaU9HSm45eVNid0QwcjJiU2ZkNUlvT194Zmp2SUJZZXJ4OWdlZDVaNVl4X0RlVWRMQ08yRlIwbUMtZ3JOem1zSUJjU0JXa2FMUFZzenRMc2ZnSGVic0NJVHFFdnRMRm9zc1p0NFRoZkpoQWhYR0hST0oyQkF0WlkzWGFPQUrSAecBQVVfeXFMTWtQU0NzbkdGVE02QU8xOHZaMUN3em0ta1pSTVNaQnIwNVAzZ0p2ak9uRTJnUG1Db3dacFdjX202dmxDa3VUM1RwclRLSTNCaTZxelhldG4zVEhxQWE5ZlppOVNiUkdrZUhFSTJUOGMwWVd0S3g0OGU0aTg5b1BKS3NRUzl6WHd3M0Q3T2R5a05kMENfc2YwSVRNS3VZMlpzcTNfUGFSZDdkRDd3WENfSVFINEhHU1B1VUV2TEFrYkxfc1hHM0NIc2FMVjdRTVJ4emNaQnE5N00zMEE5UXAzUzFwa19aTkdN?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T21:38:08Z",
-   "tries": 2
-  },
-  {
-   "id": "618156781f81",
-   "date": "2026-11-29",
-   "title": "Pendências na reforma tributária dificultam preparação das empresas para a CBS",
-   "resumo": "A pouco mais de um mês da implementação da CBS, empresas enfrentam dificuldades de adaptação. Segundo o RVC Advogados, 132 dos 136 itens que exigem normas complementares ainda não foram integralmente regulamentados.",
-   "link": "https://veronoticias.com/economia/pendencias-na-reforma-tributaria-dificultam-preparacao-das-empresas-para-a-cbs/",
-   "source": "Vero Notícias",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T21:38:08Z",
-   "tries": 1
-  },
-  {
-   "id": "8304281790e4",
-   "date": "2026-11-29",
-   "title": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
-   "resumo": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas. Leia mais em https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T13:32:32Z"
-  },
-  {
-   "id": "acbaef4405a7",
-   "date": "2026-11-29",
-   "title": "STJ cria observatório para monitorar impactos da reforma tributária no Judiciário",
-   "resumo": "Comissão consultiva no STJ terá a atribuição de acompanhar a produção normativa relacionada ao IBS, à CBS e ao IS na reforma tributária",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-cria-observatorio-para-monitorar-impactos-da-reforma-tributaria-no-judiciario",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T13:32:32Z",
-   "tries": 1
-  },
-  {
-   "id": "353906d21764",
-   "date": "2026-11-29",
-   "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T08:07:42Z",
-   "tries": 2
-  },
-  {
-   "id": "08713d973557",
-   "date": "2026-11-28",
-   "title": "Reforma tributária pode elevar custos de condomínios em 2027",
-   "resumo": "Reforma tributária prevê cobrança de CBS e IBS sobre receitas de terceiros que ultrapassem 20% da arrecadação dos condomínios",
-   "link": "https://www.dm.com.br/economia/reforma-tributaria-pode-elevar-custos-de-condominios-em-2027/",
-   "source": "Diário da Manhã",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "505f1e0b287d",
-   "date": "2026-11-28",
-   "title": "Setor imobiliário reivindica adiamento da reforma tributária: ‘É inaplicável neste momento’",
-   "resumo": "Abrainc, CBIC e Secovi-SP solicitam prorrogação do período de testes e afirmam que há indefinição de pontos importantes do novo modelo",
-   "link": "https://www.estadao.com.br/economia/negocios/setor-imobiliario-reivindica-adiamento-da-reforma-tributaria-e-inaplicavel-neste-momento/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T18:55:26Z",
-   "tries": 1
-  },
-  {
-   "id": "d4b369cd0e30",
-   "date": "2026-11-28",
-   "title": "Confederações pedem ao STF adiamento da reforma tributária prevista para 2027",
-   "resumo": "CNA, CNC e CNT recorrem ao STF para adiar a reforma tributária de 2027 por falta de regras. Confira os detalhes da ação e entenda os impactos no setor.",
-   "link": "https://jurinews.com.br/destaque-nacional/confederacoes-pedem-ao-stf-adiamento-da-reforma-tributaria-prevista-para-2027",
-   "source": "Jurinews",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-11-30T10:08:59Z",
-   "tries": 1
-  },
-  {
-   "id": "433e16731b4d",
-   "date": "2026-11-28",
-   "title": "Reforma tributária muda dinâmica do mercado imobiliário, pode pressionar margens e encarecer imóveis",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSFVjM3dyV0VTYTBjbzFHUjJVTktfNUwtWmRRdHNKc1BoMlNjMnRhOWlZV3RzcUJ0UE9HLTR5Uzdxb29YZWlRU20zQXJOX2NxT0VmbmlRWmtmSFA1czhsLWt2d3k0WVQ5Z0xwRWdBblB2ZDFzcWJmaVpSRF9OWVVOOXFIbGFDMjJCSm5HRkFxcW1JMFBXdnVHa2JnOHR0UVdvOWxfQmdkRHJEeUdsbTNEams1UTBvdDkwYW9jbnBfenlnSmh1WWU5cjBRcmlXQlp1b1NHV0F1UmR4NGh5TEHSAeMBQVVfeXFMUE12SzhzSzhBVG9MZFJReHVQQWRYY0pVR0RiNFBrLUw2SW44WGZjSEZIdkVybFpCZHFrSlhkdmN6NmF2MmhteFZxekJITzJhV1VVWmdVM0RvRTFyRk9RRVRtdG9EclVYZUFQR0FFdkJ0alRWbV9CZmlYdHZ1bk84QVhVZHBCTFlJcEJlRmJOMHdjaUxMSEZJOUlrX21LSzl4Z0JKOTRlTVZUMlJtYmxRa3hKekJzdG9udzdBUk5HU01ZN0w5R2RCYm5NV05kSkFVWlo5aVkzRWcyc2toaFd4OUZaN2M?oc=5",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-29T09:17:52Z",
-   "tries": 2
   }
  ]
 }

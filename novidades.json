@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-02T11:43:11Z",
- "lastCheckBr": "02/12/2026 08:43",
- "added": 20,
+ "lastCheckAt": "2026-12-02T13:48:28Z",
+ "lastCheckBr": "02/12/2026 10:48",
+ "added": 30,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,13 +25,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 9,
-   "new": 0
+   "found": 11,
+   "new": 6
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,154 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 16
+   "found": 97,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 9,
-   "new": 3
+   "found": 10,
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "b01df4d2ec04",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: empresas cobram regras para documentos fiscais e cashback",
+   "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "782a2c69df40",
+   "date": "2026-12-02",
+   "title": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
+   "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "b37c8e2c6041",
+   "date": "2026-12-02",
+   "title": "TCU pauta metodologia de cálculo da CBS para 2028",
+   "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
+   "link": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "b0987b388787",
+   "date": "2026-12-02",
+   "title": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
+   "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "724d28e8cac1",
+   "date": "2026-12-02",
+   "title": "DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
+   "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
+   "link": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "1f7145b4fbd8",
+   "date": "2026-12-02",
+   "title": "IBS e CBS: proteção contra multas terá regras em 2027",
+   "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z"
+  },
+  {
+   "id": "45f5d5e3b7a1",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: 600 milhões de documentos fiscais sem destaque da CBS acendem alerta sobre adaptação de sistemas",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/12/02/reforma-tributaria-600-milhoes-de-documentos-fiscais-sem-destaque-da-cbs-acendem-alerta-sobre-adaptacao-de-sistemas.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
+  {
+   "id": "58b2989f1ac7",
+   "date": "2026-12-02",
+   "title": "Receita divulga novas regras da reforma tributária para facilitar adaptação ao CBS e IBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeEdpSUhLSkVKY3ZoTHphUXIxXzVXWjNZdld0VW9WVzFpVTBGRUVNSUU5SDI0MWRHLWxsRUFicTNkMWNZRXlNM0g0SXlqTnJ0N09RT1RVTXFpUWlSU2xrWXlSSHJIUng1UFFzbVg1LVF4UHJkWHBzVzVUNVBJaUZOTmEwYTlzamdvS2Y5RGlKUi1OTDNzeG00RVZPT0s3NzVHNERmTG4yX1hrbWJfcHk3bnJDX3kwTDVfRXNiWGpYQllQSkdPY0FsUkpXcGhiUXlNS2dxdTJrM2t3SF9UTXBvQjROSGJ2ZzlMV0hqSTJya0bSAf8BQVVfeXFMT0poMlRfWHRUb1VBTlY4d1NlM0Y5UGc2VWNRMmoyUXlUY1ZiZjhVbE51MjJXSU50MmFzV0xJdEpqcWliZUNsaWlkWG1NWkdxcHdkcFdEX3R0Y05VekxGZjNGbUlSRjFUSmFHeEIzRkNiNlhOc29mX3M1WTV6Yzd1MFFIRVJBYW12VjlUYjZGaUp6TVduNlNvRmF2eXlDbUFsQ09tc3E1dW4yeTBLT2FlUFhSbFpYWjBQaFJ3aUhuTGJjd0txSEhFOFpsSzF0cFdhX21OaDlYZDdzVVdCd0NlRUkwSnhPbURHeXVGTVZ3ekdSRzJidWJ4QXMtYVg0RGFj?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
+  {
+   "id": "69c10788b8f7",
+   "date": "2026-12-02",
+   "title": "Setor digital pede adiamento da Reforma Tributária por 180 dias",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/02/setor-digital-pede-adiamento-da-reforma-tributaria-por-180-dias.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
+  {
+   "id": "f1fc3794a163",
+   "date": "2026-12-02",
+   "title": "Reforma tributária e venda de imóveis: por que 31 de dezembro de 2026 entrou no planejamento patrimonial",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/12/02/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026-entrou-no-planejamento-patrimonial.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
+  {
+   "id": "dd35c45fa2e6",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária e adaptação de sistemas: 600 milhões de notas fiscais sem destaque da CBS expõem gargalos operacionais",
+   "resumo": "A Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional do",
+   "link": "https://brasilinovador.com.br/reforma-tributaria-e-adaptacao-de-sistemas-600-milhoes-de-notas-fiscais-sem-destaque-da-cbs-expoem-gargalos-operacionais/",
+   "source": "Brasil Inovador",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
   {
    "id": "1c153980b381",
    "date": "2026-12-02",
@@ -128,6 +265,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T06:36:09Z",
+   "tries": 1
+  },
+  {
+   "id": "a22a9a4057ed",
+   "date": "2026-12-01",
+   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
+   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-02T13:48:28Z",
+   "tries": 1
+  },
+  {
+   "id": "935f00513b17",
+   "date": "2026-12-01",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-02T13:48:28Z",
    "tries": 1
   },
   {
@@ -588,6 +751,19 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
+   "tries": 1
+  },
+  {
+   "id": "4c81baa0e072",
+   "date": "2026-11-30",
+   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-02T13:48:28Z",
    "tries": 1
   },
   {
@@ -1796,184 +1972,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-11-27T14:15:39Z",
-   "tries": 1
-  },
-  {
-   "id": "7f1de0c98a47",
-   "date": "2026-11-27",
-   "title": "Transporte rodoviário e reforma tributária: Novos riscos do compliance logístico",
-   "resumo": "Por Ronaldo Paschoaloni. A integração entre frete, CIOT, seguros, documentos fiscais e reforma tributária exige revisão contratual, rastreabilidade e governança preventiva.",
-   "link": "https://www.migalhas.com.br/depeso/468751/transporte-rodoviario-e-reforma-tributaria-novos-riscos-do-compliance",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T14:15:39Z",
-   "tries": 1
-  },
-  {
-   "id": "bce985f3486b",
-   "date": "2026-11-27",
-   "title": "Vídeo: IFI apresenta projeções para cálculo da alíquota da CBS na reforma tributária",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou à equipe do senador Eduardo Braga (MDB-AM), relator da regulamentação da reforma tributária, projeções para subsidiar a definição da base de cálculo da Contribuição sobre Bens e Serviços (CBS), novo tributo que…",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/11/ifi-apresenta-projecoes-para-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T12:56:23Z"
-  },
-  {
-   "id": "8f508141a795",
-   "date": "2026-11-27",
-   "title": "STJ cria observatório para monitorar disputas da reforma",
-   "resumo": "Comissão acompanhará a aplicação do IBS , da CBS e do Imposto Seletivo e identificará divergências que possam gerar ações judiciais. Leia mais em https://www.contabeis.com.br/noticias/81226/stj-cria-observatorio-para-monitorar-disputas-da-reforma/",
-   "link": "https://www.contabeis.com.br/noticias/81226/stj-cria-observatorio-para-monitorar-disputas-da-reforma/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T12:56:23Z"
-  },
-  {
-   "id": "4772d8a1db75",
-   "date": "2026-11-27",
-   "title": "CBS em 2027: CNA, CNC e CNT pedem adiamento ao STF",
-   "resumo": "CNA, CNC e CNT pedem ao STF adiamento da CBS em 2027. Entidades apontam pendências nas regras e solicitam prazo para adaptação das empresas. Leia mais em https://www.contabeis.com.br/noticias/81225/cbs-em-2027-cna-cnc-e-cnt-pedem-adiamento-ao-stf/",
-   "link": "https://www.contabeis.com.br/noticias/81225/cbs-em-2027-cna-cnc-e-cnt-pedem-adiamento-ao-stf/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T12:56:23Z"
-  },
-  {
-   "id": "8a50a44047b8",
-   "date": "2026-11-27",
-   "title": "CBS poderia ser de 7% sem benefícios fiscais, estima IFI",
-   "resumo": "Estudo da IFI aponta que benefícios fiscais aprovados na reforma tributária acrescentam 4,3 pontos percentuais à alíquota da CBS em 2027. Leia mais em https://www.contabeis.com.br/noticias/81227/cbs-poderia-ser-de-7-sem-beneficios-fiscais-estima-ifi/",
-   "link": "https://www.contabeis.com.br/noticias/81227/cbs-poderia-ser-de-7-sem-beneficios-fiscais-estima-ifi/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-27T12:56:23Z"
-  },
-  {
-   "id": "4c37d502f7aa",
-   "date": "2026-11-27",
-   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "resumo": "Por Aurélio Longo Guerzoni. A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS.",
-   "link": "https://www.migalhas.com.br/depeso/468430/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T12:56:23Z",
-   "tries": 1
-  },
-  {
-   "id": "ed9321223b38",
-   "date": "2026-11-27",
-   "title": "O REIDI sobreviveu à reforma tributária, e a matriz de risco define quem captura o ganho",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/27/o-reidi-sobreviveu-a-reforma-tributaria-e-a-matriz-de-risco-define-quem-captura-o-ganho.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-27T12:56:23Z",
-   "tries": 2
-  },
-  {
-   "id": "ed7e41fe7dc0",
-   "date": "2026-11-27",
-   "title": "Receita Federal apresenta novo PGDAS em live sobre a Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/27/receita-federal-apresenta-novo-pgdas-em-live-sobre-a-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-27T12:56:23Z",
-   "tries": 2
-  },
-  {
-   "id": "344e134dd6a8",
-   "date": "2026-11-27",
-   "title": "Reforma Tributária: veja o que muda para empresas e consumidores em 2027",
-   "resumo": "Reforma Tributária começa nova etapa em 2027, com CBS, IBS, cashback e mudanças para MEIs e empresas do Simples Nacional",
-   "link": "https://www.trendsce.com.br/2026/11/27/reforma-tributaria-2027-regras-empresas-consumidores/",
-   "source": "TrendsCE",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T11:46:13Z",
-   "tries": 2
-  },
-  {
-   "id": "ba1252d1325b",
-   "date": "2026-11-27",
-   "title": "CBS de 11,3% não pode virar piso",
-   "resumo": "Cálculo do TCU herda distorções do sistema atual; Senado precisa debater antes de fixar alíquota",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/cbs-de-113-nao-pode-virar-piso",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T10:46:59Z",
-   "tries": 1
-  },
-  {
-   "id": "ab7a7e23e703",
-   "date": "2026-11-27",
-   "title": "Adiamento do split payment coloca recolhimento pelo adquirente no centro da reforma",
-   "resumo": "",
-   "link": "https://exame.com/economia/adiamento-do-split-payment-coloca-recolhimento-pelo-adquirente-no-centro-da-reforma/",
-   "source": "Exame",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-27T10:46:59Z",
-   "tries": 2
-  },
-  {
-   "id": "125dc7eab941",
-   "date": "2026-11-27",
-   "title": "Simples Nacional: escolheu o regime regular da CBS e do IBS? Veja como desistir da opção para 2027",
-   "resumo": "Micro e pequenas empresas podem solicitar o cancelamento até 20 de dezembro pelo Portal do Simples Nacional",
-   "link": "https://revistapegn.globo.com/gestao/reforma-tributaria/noticia/2026/11/simples-nacional-escolheu-o-regime-regular-da-cbs-e-do-ibs-veja-como-desistir-da-opcao-para-2027.ghtml",
-   "source": "Pequenas Empresas & Grandes Negócios",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-27T09:41:22Z",
-   "tries": 1
-  },
-  {
-   "id": "af8788d78ccd",
-   "date": "2026-11-27",
-   "title": "Pai da Reforma Tributária, Bernard Appy defende adiamento da entrada em vigor. Ideal são 9 meses a mais, diz economista",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNThTM1BiRW96TFRCS3NyOFhCdldQVXBYRTRnRGlxR1puelNqckluTWFPUk5xeVY2ZWRza0JydjRDM0V4U3ljQXhxSFFNcHhQRHgxbS1razFza0NNY2dXZjRJNFZmQTRMN0FDTVZqZVI3Ty1tN2RidTVGVU5rb3U0c2RtRDhxZm1WV0xPRjJvOGRTVWVwNXVHVlRMTDk0NEk0YTQ5N1d5RFo2QXp4SklobnQ2QTh4b3VScGs1cF9LemFQN2c3ZjZJYVdQQ1paSGNyOWhRUXI0STQwTGJpRjVuOTRDcjZfUzFDcTk3OFNIUC15aUZlV1R1YXNkRU84TWdXdXQ1eVFR0gGUAkFVX3lxTE5Bekp2SW5wdHdTSHlJNDNCa29hZ3ZaaXEzalJ3eVFXNm5nOXVDMElkVkk2UFYwVVNRdkFwdWxKNEU4ZTQtZXBibldGOTJaeWlNTElxRWZEVUJxRUxQemNSMUVtdV8yRFpzUm54SUUtOFVHc3RrTnZMM3VUUGdnY202cVBRRWtBQW1nUXpNM1ZCeXI3TDVjNDdMdzZZc0VNLTN6OHhkRDJWdU8xcloyTzZveFZLX0JoR2FxT0NMR0drLURoQjVVdlQ5Yjhrb0VxMEtuM2txb21nVFRkREVRQ29oVVJCMmN2Vk96UHhjSUQyU3ROYTByVWdHNU51b2JlS3lXdnlkNElfYmZtZU1IamtvRlR3WA?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-27T08:28:53Z",
-   "tries": 2
-  },
-  {
-   "id": "d30c186d2cc0",
-   "date": "2026-11-26",
-   "title": "Reforma Tributária: Confederações vão ao STF para adiar início da CBS e do IBS",
-   "resumo": "Entidades querem que cobrança da CBS seja adiada para até 90 dias depois de publicada a regulamentação pendente",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-confederacoes-vao-ao-stf-para-adiar-inicio-da-cbs-e-do-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-02T11:43:11Z",
    "tries": 1
   }
  ]

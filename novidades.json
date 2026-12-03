@@ -1,19 +1,19 @@
 {
- "lastCheckAt": "2026-12-03T00:46:52Z",
- "lastCheckBr": "02/12/2026 21:46",
- "added": 25,
+ "lastCheckAt": "2026-12-03T03:25:33Z",
+ "lastCheckBr": "03/12/2026 00:25",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Agência Câmara",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -24,7 +24,7 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 3,
+   "found": 2,
    "new": 0
   },
   {
@@ -43,16 +43,68 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 19
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 13,
-   "new": 4
+   "found": 14,
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "acc87bd6d710",
+   "date": "2026-12-02",
+   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
+   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "source": "GOV.BR",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T03:25:33Z",
+   "tries": 1
+  },
+  {
+   "id": "44dd24308433",
+   "date": "2026-12-02",
+   "title": "Reforma tributária se aproxima de nova etapa com indefinições e impasses para a saúde",
+   "resumo": "",
+   "link": "https://futurodasaude.com.br/reforma-tributaria-nova-etapa-indefinicoes-saude/",
+   "source": "Futuro da Saúde",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T03:25:33Z",
+   "tries": 1
+  },
+  {
+   "id": "8c7a70e40a13",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: Ministério Público junto ao TCU quer barrar cobrança da CBS em janeiro",
+   "resumo": "O subprocurador-geral do Ministério Público junto ao Tribunal de Contas da União (MPTCU), Lucas Rocha Furtado, elaborou uma representação com pedido de",
+   "link": "https://timesbrasil.com.br/brasil/reforma-tributaria-ministerio-publico-junto-ao-tcu-quer-barrar-cobranca-da-cbs-em-janeiro/",
+   "source": "Times Brasil | CNBC",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T03:25:33Z",
+   "tries": 1
+  },
+  {
+   "id": "823b511ac8fb",
+   "date": "2026-12-02",
+   "title": "A implantação da reforma tributária deve ser adiada?",
+   "resumo": "As incertezas e as improvisações estão superando as expectativas mais pessimistas",
+   "link": "https://www.estadao.com.br/economia/everardo-maciel/a-implantacao-da-reforma-tributaria-deve-ser-adiada/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T03:25:33Z",
+   "tries": 1
+  },
   {
    "id": "61603a8d423d",
    "date": "2026-12-02",
@@ -114,7 +166,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T00:46:52Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f732817531c3",
@@ -1339,7 +1391,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T00:46:52Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d49079781aee",
@@ -1917,58 +1969,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T12:56:43Z"
-  },
-  {
-   "id": "91523a5bb9b9",
-   "date": "2026-11-30",
-   "title": "Prorrogação da reforma tributária na Constituição",
-   "resumo": "Adiar a reforma inteira para 2028 é decisão política, e exige emenda. Respeitar os 90 dias não é concessão de ninguém",
-   "link": "https://valor.globo.com/legislacao/coluna/prorrogacao-da-reforma-tributaria-na-constituicao.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 1
-  },
-  {
-   "id": "a5c3b4ed578d",
-   "date": "2026-11-30",
-   "title": "Receita descarta adiamento e promete tolerância a erros para início da reforma tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/30/receita-descarta-adiamento-e-promete-tolerancia-a-erros-para-inicio-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "836ec84b17d6",
-   "date": "2026-11-30",
-   "title": "O Estado no seu caixa: a reforma tributária que o Brasil ainda pode corrigir",
-   "resumo": "O Brasil precisava de uma reforma tributária. A pergunta não é se o sistema devia mudar, mas a favor de quem. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/opiniao/artigos/o-estado-no-seu-caixa-a-reforma-tributaria-que-o-brasil-ainda-pode-corrigir/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 1
-  },
-  {
-   "id": "668e41575c87",
-   "date": "2026-11-30",
-   "title": "Reforma tributária deve mudar regras para Airbnb e elevar custos de locação",
-   "resumo": "Nova tributação vai atingir pessoas físicas com mais de três imóveis e receita anual superior a R$ 240 mil - Confira na íntegra no Portal PANROTAS!",
-   "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/11/reforma-tributaria-deve-mudar-regras-para-airbnb-e-elevar-custos-de-locacao_234072.html",
-   "source": "Panrotas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 1
   }
  ]
 }

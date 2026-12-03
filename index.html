@@ -321,17 +321,50 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 .sbh{display:block;margin:0 0 6px;font-size:12px;color:var(--mut)}
 @media(max-width:700px){.sbox{max-height:70vh;padding:8px}}
 @media print{.sbox{max-height:none!important;overflow:visible!important;border:0;padding:0;box-shadow:none}.sbh{display:none}}
+
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:2px 0 14px}
+.sc{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(201,162,75,.45);border-radius:12px;padding:10px 14px;color:#fff;text-decoration:none;transition:.15s}
+.sc:hover{background:rgba(201,162,75,.22);transform:translateY(-1px)}
+.sc b{display:block;font-size:14px;color:var(--gold)}.sc span{font-size:12px;color:#d6e0f0}
+.gsearch{position:relative;margin:0 0 18px;max-width:720px}
+.gsearch input{width:100%;padding:13px 16px;border-radius:12px;border:1px solid rgba(201,162,75,.55);background:rgba(255,255,255,.95);font:inherit;font-size:14px;color:var(--ink)}
+.gsr{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px rgba(11,37,69,.28);max-height:360px;overflow:auto;padding:6px}
+.gsr a{display:flex;gap:10px;align-items:baseline;padding:9px 10px;border-radius:8px;color:var(--navy);text-decoration:none;font-size:14px;font-weight:600;border-bottom:0}
+.gsr a:hover,.gsr a:focus{background:var(--sky,#eaf2fc)}
+.gsr a i{font-style:normal;flex:0 0 auto;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--gold2);color:#6b4a00;border-radius:6px;padding:2px 7px}
+.gsr p{margin:8px 10px;font-size:13px;color:var(--mut)}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%,40%{box-shadow:0 0 0 4px var(--gold)}100%{box-shadow:none}}
+@media(max-width:900px){.shortcuts{grid-template-columns:repeat(2,1fr)}}
+.count{display:flex;flex-direction:column;justify-content:center}
+.count .d b{font-size:36px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tabs button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:99px;padding:9px 18px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cols.tabbed{display:block}.cols.tabbed>.card{display:none}.cols.tabbed>.card.on{display:block}
+@media print{.tabs{display:none}.cols.tabbed{display:grid}.cols.tabbed>.card{display:block}.shortcuts,.gsearch{display:none}}
+main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30px 24px 22px;margin:14px -24px}
+@media(max-width:1260px){main section:nth-of-type(even){margin-left:0;margin-right:0}}
+@media(max-width:700px){main section:nth-of-type(even){padding:22px 14px 14px;margin-left:-14px;margin-right:-14px;border-radius:14px}}
+@media(max-width:700px){.updbtn,.topbtn{transition:transform .25s,opacity .25s}.updbtn.hid,.topbtn.hid{transform:translateY(90px);opacity:0;pointer-events:none}}
+@media print{main section:nth-of-type(even){background:none;margin:0;padding:30px 0 12px}}
 </style>
 </head>
 <body>
 
 <header class="hero"><div class="wrap">
-  <span class="eyebrow"><i></i>Quartel-General · Conteúdo editorial revisado em 12/11/2026</span>
+  <span class="eyebrow" id="eyebrow"><i></i><span id="eyebrowT">Quartel-General · Conteúdo editorial revisado em 03/12/2026</span></span>
   <div class="hero-live" id="heroLive" hidden></div>
   <h1>QG da <em>Reforma Tributária</em></h1>
   <p class="sub">Tudo em um só lugar: o que já saiu, o que está para sair, cronograma até 2033, notas técnicas, calculadoras, guia de dúvidas, especialistas e cursos. Apenas fontes oficiais e veículos identificados.</p>
 
   <button type="button" class="rsbtn" id="rsOpen" aria-haspopup="dialog">&#9776; Ver resumo (1 página)</button>
+  <div class="shortcuts" id="shortcuts">
+    <a href="#calc" class="sc"><b>Calcular nota</b><span>CBS, IBS e IS por fora</span></a>
+    <a href="#c8" class="sc"><b>Simular item</b><span>Calculadora oficial da Receita</span></a>
+    <a href="#modelos" class="sc"><b>Baixar modelos</b><span>XSD e leiautes de NF-e e NFS-e</span></a>
+    <a href="#novidades" class="sc"><b>Últimas notícias</b><span>Atualizadas a cada 30 min</span></a>
+  </div>
+  <div class="gsearch"><input id="gs" type="search" placeholder="Buscar em todo o site: notícias, glossário, dúvidas, notas técnicas..." aria-label="Buscar em todo o site" autocomplete="off"><div id="gsr" class="gsr" hidden></div></div>
   <div class="hero-grid">
     <div class="count">
       <small>CONTAGEM REGRESSIVA · INÍCIO DA COBRANÇA DA CBS</small>
@@ -344,19 +377,19 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
     </div>
     <div class="alert">
       <h4>Prazos que importam agora</h4>
-      <ul>
+      <ul id="heroPrazos">
+        <li data-d="2026-12-14"><b>14/12</b><span>Regras de rejeição da NT 2026.002 entram em produção</span></li>
+        <li data-d="2026-12-15"><b>15/12</b><span>Senado fixa a alíquota de referência da CBS (TCU propôs 11,3%)</span></li>
+        <li data-d="2026-12-20"><b>20/12</b><span>Fim da janela para desistir da opção pelo Simples Híbrido (abre em 03/11)</span></li>
+        <li data-d="2026-12-31"><b>31/12</b><span>Prazo para o Congresso converter a MP do Imposto Seletivo (MP 1.399/2026)</span></li>
         <li><b>Em breve</b><span>2ª versão dos regulamentos de CBS e IBS (Receita: "nos próximos dias")</span></li>
-        <li><b>20/12</b><span>Fim da janela para desistir da opção pelo Simples Híbrido (abre em 03/11)</span></li>
-        <li><b>15/12</b><span>Senado fixa a alíquota de referência da CBS (TCU propôs 11,3%)</span></li>
-        <li><b>14/12</b><span>Regras de rejeição da NT 2026.002 entram em produção</span></li>
-        <li><b>31/12</b><span>Prazo para o Congresso converter a MP do Imposto Seletivo (MP 1.399/2026)</span></li>
       </ul>
     </div>
   </div>
 
   <div class="kpis">
     <div class="kpi"><small>Fase atual</small><b>Teste 2026</b><span>CBS 0,9% + IBS 0,1% informativos</span></div>
-    <div class="kpi"><small>CBS 2027 (proposta TCU)</small><b>11,3%</b><span>Decisão final do Senado até 15/12</span></div>
+    <div class="kpi"><small>CBS 2027 (proposta TCU)</small><b>11,3% <em style="font-style:normal;font-size:13px;font-weight:700;color:var(--mut)">proposta</em></b><span>Decisão final do Senado até 15/12</span></div>
     <div class="kpi"><small>Imposto Seletivo</small><b>2/2/2027</b><span>Início previsto da cobrança (noventena)</span></div>
     <div class="kpi"><small>Vigência plena</small><b>2033</b><span>ICMS e ISS extintos</span></div>
   </div>
@@ -672,7 +705,7 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 
 <!-- CALCULADORAS -->
 <section id="calc">
-  <div class="sh"><div><div class="n">09</div><h2>Modelos de cálculo</h2><p class="lead">Simulações didáticas. Alíquotas editáveis; os padrões de 2027 usam CBS de 11,2% (referência de 11,3% menos 0,1% de IBS) e IBS de 0,1%, ainda pendentes de decisão do Senado.</p></div></div>
+  <div class="sh"><div><div class="n">09</div><h2>Calculadoras e simuladores</h2><p class="lead">Simulações didáticas. Alíquotas editáveis; os padrões de 2027 usam CBS de 11,2% (referência de 11,3% menos 0,1% de IBS) e IBS de 0,1%, ainda pendentes de decisão do Senado.</p></div></div>
   <div class="grid g2">
 
     <div class="tool"><header><h3>1 · Nota fiscal: cálculo por fora</h3><p>Do valor do item ao total da nota com CBS, IBS e IS</p></header><div class="body">
@@ -1635,6 +1668,37 @@ L.forEach(function(x){var el=document.querySelector(x[0]);if(!el||el.classList.c
  el.classList.add('sbox');el.tabIndex=0;el.setAttribute('aria-label',x[2]+' (área com rolagem)');
  var h=document.createElement('span');h.className='sbh thint';h.style.display='block';h.textContent=x[1];el.parentNode.insertBefore(h,el);
  var sec=el.closest('section');if(sec)sec.querySelectorAll('input,.az button,.pre button,.chip').forEach(function(c){c.addEventListener(c.tagName==='INPUT'?'input':'click',function(){el.scrollTop=0})})});
+})();
+</script>
+<script>
+(function(){
+// eyebrow + hero prazos
+var tdy=new Date().toISOString().slice(0,10);
+document.querySelectorAll('#heroPrazos li[data-d]').forEach(function(l){l.hidden=l.getAttribute('data-d')<tdy});
+if(window.QG&&window.QG.load)window.QG.load().then(function(r){if(r&&r.ok&&r.data.lastCheckBr){var e=document.getElementById('eyebrowT');if(e)e.textContent='Quartel-General · Última verificação automática: '+r.data.lastCheckBr}},function(){});
+// abas em Impactos
+var cols=document.querySelector('#impactos .cols');
+if(cols){var cards=[].slice.call(cols.children).filter(function(c){return c.classList.contains('card')});
+ var tb=document.createElement('div');tb.className='tabs';tb.setAttribute('role','tablist');
+ cards.forEach(function(c,i){var t=c.querySelector('.tag'),b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t?t.textContent:'Aba '+(i+1);
+  b.addEventListener('click',function(){cards.forEach(function(x,j){x.classList.toggle('on',j===i)});[].forEach.call(tb.children,function(y,j){y.setAttribute('aria-selected',j===i?'true':'false')})});tb.appendChild(b)});
+ cols.parentNode.insertBefore(tb,cols);cols.classList.add('tabbed');tb.children[0].click()}
+// busca global
+var gs=document.getElementById('gs'),gr=document.getElementById('gsr');
+function nz(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+var SRC=[['#feed .item','Notícia','h3'],['#gl article','Glossário','h3,h4,strong'],['#faq-list details','Dúvida','summary'],['#nts details','Nota técnica','summary'],['main section','Seção','h2'],['#modelos .card','Modelo','h3'],['#cursos .card','Curso','h3'],['#especialistas .card','Especialista','h3']];
+function go(el){var d=el.closest('details');if(d)d.open=true;if(el.tagName==='DETAILS')el.open=true;if(el.style.display==='none')el.style.display='';var sec=el.closest('section');if(sec&&sec.hidden)sec.hidden=false;el.scrollIntoView({block:'center',behavior:'smooth'});el.classList.add('flash');setTimeout(function(){el.classList.remove('flash')},1700)}
+function search(q){var out=[];var n=nz(q);if(n.length<2)return out;
+ SRC.forEach(function(s){document.querySelectorAll(s[0]).forEach(function(el){if(out.length>=40)return;var tx=nz(el.textContent);if(tx.indexOf(n)<0)return;var t=el.querySelector(s[2]);var title=((t&&t.firstChild&&t.firstChild.nodeType===3&&t.firstChild.textContent.trim())?t.firstChild.textContent:(t?t.textContent:el.textContent)).trim().replace(/\s+/g,' ').slice(0,90);out.push({k:s[1],t:title,el:el,ex:nz(t?t.textContent:'').indexOf(n)>=0})})});
+ out.sort(function(a,b){return (b.ex?1:0)-(a.ex?1:0)});return out.slice(0,12)}
+if(gs){gs.addEventListener('input',function(){var r=search(gs.value);gr.innerHTML='';if(gs.value.trim().length<2){gr.hidden=true;return}gr.hidden=false;
+  if(!r.length){var p=document.createElement('p');p.textContent='Nenhum resultado.';gr.appendChild(p);return}
+  r.forEach(function(x){var a=document.createElement('a');a.href='#';var i=document.createElement('i');i.textContent=x.k;a.appendChild(i);a.appendChild(document.createTextNode(x.t));a.addEventListener('click',function(e){e.preventDefault();gr.hidden=true;go(x.el)});gr.appendChild(a)})});
+ document.addEventListener('click',function(e){if(!e.target.closest('.gsearch'))gr.hidden=true});
+ gs.addEventListener('keydown',function(e){if(e.key==='Escape'){gr.hidden=true;gs.blur()}})}
+// botões flutuantes no celular: recolhem ao rolar para baixo
+var lastY=scrollY,fl=document.querySelectorAll('.updbtn,.topbtn');
+addEventListener('scroll',function(){var y=scrollY,dn=y>lastY+6;if(Math.abs(y-lastY)<6)return;fl.forEach(function(b){b.classList.toggle('hid',dn&&y>300)});lastY=y},{passive:true});
 })();
 </script>
 </body>

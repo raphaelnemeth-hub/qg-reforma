@@ -1,12 +1,12 @@
 {
- "lastCheckAt": "2026-12-03T11:00:05Z",
- "lastCheckBr": "03/12/2026 08:00",
- "added": 21,
+ "lastCheckAt": "2026-12-03T13:18:50Z",
+ "lastCheckBr": "03/12/2026 10:18",
+ "added": 29,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
@@ -30,29 +30,129 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 12,
-   "new": 0
+   "found": 15,
+   "new": 4
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 18
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 12,
-   "new": 2
+   "found": 13,
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "97725bd60085",
+   "date": "2026-12-03",
+   "title": "V360 aponta avanço desigual da CBS nas notas fiscais",
+   "resumo": "CBS ganha presença nas notas da base da V360, mas proporção de fornecedores com destaque cresce menos. Veja os dados e os limites do levantamento. Leia mais em https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
+   "link": "https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z"
+  },
+  {
+   "id": "4c3102688980",
+   "date": "2026-12-03",
+   "title": "IBS e CBS: regras para substituir documento fiscal com erro",
+   "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-03T13:18:50Z"
+  },
+  {
+   "id": "0e77234fcebf",
+   "date": "2026-12-03",
+   "title": "Simples: regulamento esclarece restrição à saída do regime regular",
+   "resumo": "Regras do IBS e da CBS esclarecem que receber ressarcimento de créditos pode impedir empresas do Simples Nacional de voltar ao recolhimento pelo DAS. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-03T13:18:50Z"
+  },
+  {
+   "id": "c8877ea47569",
+   "date": "2026-12-03",
+   "title": "Fazenda e CGIBS atualizam regulamentos da CBS e do IBS",
+   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T13:18:50Z"
+  },
+  {
+   "id": "6565ea72a1dd",
+   "date": "2026-12-03",
+   "title": "Governo publica alterações nos regulamentos do IBS e da CBS",
+   "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério...",
+   "link": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
+  {
+   "id": "211de0a2fed5",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: governo muda regras de notas fiscais e créditos para 2027",
+   "resumo": "Novas normas atingem bancos, imobiliárias, cooperativas e produtores rurais; Fazenda afirma que alterações não aumentam a carga tributária",
+   "link": "https://www.infomoney.com.br/politica/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
+  {
+   "id": "a0622f48468c",
+   "date": "2026-12-03",
+   "title": "Fazenda e CGIBS aperfeiçoam regulamento da CBS e do IBS para facilitar implementação da Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/03/fazenda-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-facilitar-implementacao-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
+  {
+   "id": "936fe574e5dc",
+   "date": "2026-12-03",
+   "title": "Reforma tributária 2027: veja mudanças em notas fiscais e créditos",
+   "resumo": "Revisão da CBS e do IBS detalha procedimentos das empresas; Fazenda afirma que ajustes não ampliam a carga tributária.",
+   "link": "https://istoedinheiro.com.br/reforma-tributaria-2027-notas-fiscais-creditos-cbs-ibs",
+   "source": "ISTOÉ DINHEIRO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
   {
    "id": "85b1a87496a7",
    "date": "2026-12-03",
@@ -76,6 +176,19 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "5f978ae4b762",
+   "date": "2026-12-02",
+   "title": "Toffoli dá 5 dias para que Congresso e Governo se manifestem sobre adiamento da reforma tributária",
+   "resumo": "Ministro Dias Toffoli dá cinco dias para órgãos federais se manifestarem sobre o adiamento da reforma tributária. Confira os detalhes e entenda o impacto.",
+   "link": "https://jurinews.com.br/destaque-nacional/toffoli-da-5-dias-para-que-congresso-e-governo-se-manifestem-sobre-adiamento-da-reforma-tributaria",
+   "source": "Jurinews",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z",
    "tries": 1
   },
   {
@@ -1419,6 +1532,32 @@
    "tries": 1
   },
   {
+   "id": "2d538703d575",
+   "date": "2026-11-30",
+   "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
+   "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções.",
+   "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
+  {
+   "id": "20e4b45382d7",
+   "date": "2026-11-30",
+   "title": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
+   "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T13:18:50Z",
+   "tries": 1
+  },
+  {
    "id": "d65fc912a31f",
    "date": "2026-11-30",
    "title": "Reforma Tributária: pendências geram pedido de adiamento",
@@ -1831,146 +1970,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T20:43:36Z"
-  },
-  {
-   "id": "8a5436365f46",
-   "date": "2026-11-30",
-   "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
-   "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T20:43:36Z"
-  },
-  {
-   "id": "3a6ef932be09",
-   "date": "2026-11-30",
-   "title": "Split payment: Serpro relata testes com 20 empresas, mas implantação depende de ato conjunto",
-   "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS.",
-   "link": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-30T20:43:36Z",
-   "tries": 1
-  },
-  {
-   "id": "6376642d14ff",
-   "date": "2026-11-30",
-   "title": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
-   "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD, conforme comunicado do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB)",
-   "link": "https://www.cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T19:58:22Z",
-   "tries": 1
-  },
-  {
-   "id": "f69700495f7b",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária: base de conhecimento evita que o escritório responda a mesma dúvida",
-   "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T18:55:26Z"
-  },
-  {
-   "id": "6e7c5df2a290",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária: 86% dos documentos fiscais já destacam a CBS. O que isso significa para a indústria?",
-   "resumo": "Receita Federal aponta CBS em 86% dos documentos fiscais de contribuintes obrigados. Veja impactos na NF-e industrial e como preparar cadastros e processos.",
-   "link": "https://portalerp.com/br/institucional/aoki-inova-desenvolvimento-implantacao-e-treinamento-de-sistemas-ltda/reforma-tributaria-86-dos-documentos-fiscais-ja-destacam-a-cbs-o-que-isso-significa-para-a-industria",
-   "source": "Portal ERP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T18:55:26Z",
-   "tries": 1
-  },
-  {
-   "id": "adadc61b2360",
-   "date": "2026-11-30",
-   "title": "Split payment: Serpro relata testes com 20 empresas",
-   "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
-   "link": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-11-30T17:55:49Z"
-  },
-  {
-   "id": "c6e723baea37",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária exige atenção ao caixa e aos créditos no varejo",
-   "resumo": "",
-   "link": "https://sindilojas.rio/2026/11/30/reforma-tributaria-exige-atencao-ao-caixa-e-aos-creditos-no-varejo/",
-   "source": "SindilojasRio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 2
-  },
-  {
-   "id": "955fe8bbad48",
-   "date": "2026-11-30",
-   "title": "Alvos do Imposto Seletivo receberam R$ 3,3 bi em renúncias fiscais, aponta estudo da ACT Promoção da Saúde",
-   "resumo": "Fabricantes de refrigerantes, bebidas alcoólicas e cigarros seguem entre os beneficiários de incentivos federais",
-   "link": "https://www.jota.info/coberturas-especiais/alvos-do-imposto-seletivo-receberam-r-33-bi-em-renuncias-fiscais-aponta-estudo-da-act-promocao-da-saude",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
-  },
-  {
-   "id": "5bca4d795308",
-   "date": "2026-11-30",
-   "title": "Especialistas defendem alíquotas mais altas para Imposto Seletivo",
-   "resumo": "Em seminário na USP, juristas afirmam que o foco na saúde não impede o imposto de aumentar a arrecadação",
-   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-aliquotas-mais-altas-para-imposto-seletivo",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
-  },
-  {
-   "id": "6b5846d3e6e1",
-   "date": "2026-11-30",
-   "title": "Reforma tributária no agro: novas regras de IBS e CBS podem afetar preços, margens e renda do produtor rural",
-   "resumo": "Aproveitamento de créditos tributários e diferenças entre regimes fiscais podem alterar o preço pago pela produção agrícola, pressionar o capital de giro e impactar a competitividade de cooperativas e agroindústrias",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/precos-agropecuarios/noticias/reforma-tributaria-no-agro-novas-regras-de-ibs-e-cbs-podem-afetar-precos-margens-e-renda-do-produtor-rural",
-   "source": "Portal do Agronegócio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
-  },
-  {
-   "id": "960113ca4a68",
-   "date": "2026-11-30",
-   "title": "OAB-RJ orienta sobre reforma tributária para bancas de advocacia",
-   "resumo": "Comissão Especial de Assuntos Tributários da OAB-RJ publicou uma cartilha com conceitos fiscais em exemplos práticos para as bancas",
-   "link": "https://conjur.com.br/2026-nov-30/oab-rj-lanca-cartilha-sobre-impactos-da-reforma-tributaria-na-advocacia/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T16:53:08Z",
-   "tries": 1
   }
  ]
 }

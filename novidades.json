@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T21:45:12Z",
- "lastCheckBr": "03/12/2026 18:45",
- "added": 23,
+ "lastCheckAt": "2026-12-03T23:33:45Z",
+ "lastCheckBr": "03/12/2026 20:33",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -14,7 +14,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -25,14 +25,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 2,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 10,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 17
+   "found": 93,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "9e44d2db5af6",
+   "date": "2026-12-03",
+   "title": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+   "resumo": "A partir das 9h, Com isso, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro. Clique e confira todos os detalhes!",
+   "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T23:33:45Z",
+   "tries": 1
+  },
   {
    "id": "3ebf9d07d83f",
    "date": "2026-12-03",
@@ -141,7 +154,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-03T21:45:12Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c4547c716637",
@@ -1880,94 +1893,81 @@
    "tries": 1
   },
   {
-   "id": "d49079781aee",
+   "id": "44e0ff52ac82",
    "date": "2026-11-30",
-   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
-   "tries": 1
-  },
-  {
-   "id": "353906d21764",
-   "date": "2026-11-30",
-   "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
+   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
-   "source": "O GLOBO",
+   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
+   "source": "Portal da Câmara dos Deputados",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   },
   {
-   "id": "2d538703d575",
+   "id": "7de761feffe9",
    "date": "2026-11-30",
-   "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
-   "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções.",
-   "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
+   "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
+   "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade.",
+   "link": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
    "source": "Portal Contabeis",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   },
   {
-   "id": "c6e723baea37",
+   "id": "5ba2ba2c1880",
    "date": "2026-11-30",
-   "title": "Reforma Tributária exige atenção ao caixa e aos créditos no varejo",
-   "resumo": "",
-   "link": "https://sindilojas.rio/2026/11/30/reforma-tributaria-exige-atencao-ao-caixa-e-aos-creditos-no-varejo/",
-   "source": "SindilojasRio",
+   "title": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+   "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS.",
+   "link": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+   "source": "Portal Contabeis",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   },
   {
-   "id": "6376642d14ff",
+   "id": "20e4b45382d7",
    "date": "2026-11-30",
-   "title": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
-   "source": "Comitê Gestor do IBS",
+   "title": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
+   "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
+   "source": "JOTA Info",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   },
   {
-   "id": "4c81baa0e072",
+   "id": "580bdebab27c",
    "date": "2026-11-30",
-   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
-   "source": "Comitê Gestor do IBS",
+   "title": "STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
+   "resumo": "Integrantes do recém-criado observatório da reforma tributária do STJ defendem que o critério de escolha para o local do litígio envolvendo CBS e IBS seja o valor da ação.",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs",
+   "source": "JOTA Info",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   },
   {
-   "id": "3d42830b9cdb",
+   "id": "208e163a4732",
    "date": "2026-11-30",
-   "title": "Receita Federal cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
+   "title": "CBS em 2027: impactos na escolha do regime tributário",
+   "resumo": "Veja como a CBS muda o caixa, a escolha entre lucro presumido e real e o aproveitamento de créditos a partir de janeiro de 2027.",
+   "link": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/",
+   "source": "Portal Contabeis",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T19:41:31Z",
+   "addedAt": "2026-12-03T23:33:45Z",
    "tries": 1
   }
  ]

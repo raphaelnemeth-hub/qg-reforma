@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T15:58:09Z",
- "lastCheckBr": "03/12/2026 12:58",
- "added": 34,
+ "lastCheckAt": "2026-12-03T17:55:58Z",
+ "lastCheckBr": "03/12/2026 14:55",
+ "added": 27,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 14,
-   "new": 0
+   "found": 11,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,107 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 28
+   "found": 94,
+   "new": 23
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 15,
-   "new": 6
+   "found": 14,
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "a94ebc2e2515",
+   "date": "2026-12-03",
+   "title": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
+   "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z"
+  },
+  {
+   "id": "f89c53730cbd",
+   "date": "2026-12-03",
+   "title": "Empresas cobram definições técnicas para cumprir novas regras da reforma tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/03/empresas-cobram-definicoes-tecnicas-para-cumprir-novas-regras-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "65aa5e43a1c0",
+   "date": "2026-12-03",
+   "title": "Governo publica a segunda versão do regulamento da CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUpkWHhtdmtlVzktSTlXQkZ0aWZxYXd5eGF0bXlIZWlYWm5PeEEzbXQwWXV1a09keDdUdFlCSXI0eC1fVU1laTBsaGJiQnk4SGdoYkFoWnlBbUtqbVhfQ1RWeHp2OHhaUXl1dlFCckM3NmRWSVJRMFNSNklUSm8zVlNPeWJ0bEU4Wk9ib0c3YzdyVjZsaFBtS3FKaXhELWdFRUNRYlg0aFgwSnFTdzlwY3lvRi3SAcMBQVVfeXFMTktPUUpzUlJlY21TQm9yeGdFRXdHdW5NSzB0c0g3SThpN01fVV9UMjIxZ0NVdnoyQ3lrbjFrMThDQmZ1cDB0ZkRkRmlQdUdVdGxnN05GV3ZrYTl1Qm93eC1OYjRfc0pTVF9VallBejVZR0JUVzBnZ01zcllvOHdVMFRqUkpyYXJYaFhFeFk2emQ0djFGRG94d0diQXdVektLdVBid3N1bWZMbWZlUGY1bmxZOFhnbmVpOWVYZzJkV2N6cDNj?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "2a1920483f82",
+   "date": "2026-12-03",
+   "title": "Reforma tributária recebe ajustes em regras da CBS e do IBS",
+   "resumo": "Governo publica novas regras para CBS e IBS visando reduzir incertezas e litígios na transição tributária. Leia mais na Tribuna do Paraná.",
+   "link": "https://www.tribunapr.com.br/noticias/economia/reforma-tributaria-recebe-ajustes-em-regras-da-cbs-e-do-ibs/",
+   "source": "Tribuna do Paraná",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "d2642d86746a",
+   "date": "2026-12-03",
+   "title": "Toffoli dá cinco dias para governo e Congresso se manifestarem sobre adiamento da reforma tributária",
+   "resumo": "Mudança entra em vigor em 1.º de janeiro com a Contribuição sobre Bens e Serviços (CBS), que vai substituir o PIS e a Cofins; ação pede adiamento para garantir ‘previsibilidade e segurança jurídica’",
+   "link": "https://www.estadao.com.br/economia/toffoli-cinco-dias-governo-congresso-adiamento-reforma-tributaria/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "f34e40fffec8",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: governo ajusta regras da CBS e do IBS para diminuir inseguraça jurídica",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSktKNldacmQxdGQ3U0VpcFpLVlIyWEl3RnMzMzV0bERvekFlS0lsc1d5LVdQaVpZRnJvcmZ0SmdoTFJVdWJuWjl1UWZ1eHc4RVZocm9DMlNEWThMdDVGajV5U3BCTG5nTjVhVGNpYUJDdWoySkJjMW5UTlBaeXd2cE5KWQ?oc=5",
+   "source": "tmc.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "2cd8d76c4d3c",
+   "date": "2026-12-03",
+   "title": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
+   "link": "https://cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
   {
    "id": "1d3c933488df",
    "date": "2026-12-03",
@@ -103,7 +193,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-03T15:58:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "36cefdbc0054",
@@ -254,6 +344,45 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "75d9023cf252",
+   "date": "2026-12-02",
+   "title": "TCU aprova metodologia de cálculo da alíquota da CBS para 2028",
+   "resumo": "Modelo busca preservar a arrecadação federal durante a transição para o novo sistema tributário. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/tcu-aprova-metodologia-de-calculo-da-aliquota-da-cbs-para-2028/",
+   "source": "Poder360",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "917e3f9b2915",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: Receita Federal e CGIBS criam programa para proteger empresas na transição em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVG5uY2pzbUdCdTlmWU5YaktsUkJINFpSN0JKMllCQWZ0bFdjN0NBQnRtRVJxanE2Q2RXcGZ0R2ZIS2t3NjJ6SEctaTV0Xzk4VU5sd1I2aDdabFdUNFVVd1VhRHMxSVVlQW56LWQtbm11REV2bVlxZU1SRlZBSFdFZEpIMXVTald1N1kyN2dYZy1uTVBHTXgwWF84eVUwcHVnQ1MtdFZBZGphWm04RWRTS0pBazFfMFZybzFtNzVRcGVvMkVhcWRUenRpNGtKYW50cmZSeXpkcmlvREk4MGxrVmtWVDFGOFB6b2l3STF5eWwweDd2TFZWVlVkcncydWo2NXNFNHJnUUxaVEXSAZoCQVVfeXFMUGxFX0N3cGNaNDVIbVE0eDFOWlktY0pGVnk5blVoazlrNGZKY3RzZnktMnMxalJPa1hYb3dtR0xNNF90VVQ4dWFockVDMGZVSHloNVNHZ1ZDUjdXVG5wRlJieWFuYjVJWHVlXzBFM3dadXZNbEVUdTNDTnIwbFpfMWxZeDlBYUN0NTA1NU9YOG42YjA2eUM1MW1PRlNDOGVYNUtMMVNSNmpyVzdyWWVFeGZvQnBBUXFVVUwtcnJOaWtNS2RMaFFBdVdjNk9aM3JGRGx4MmlKVUFHNzJqX1ZWRGFZWFJleXVIY2RrWDg4dzRDbjlVTGwwVXYxcDZMa3BHVnJBX1VWcGl6WWN1V2s4eHluU2ZLVGdzVk5B?oc=5",
+   "source": "Pequenas Empresas & Grandes Negócios",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "00cabecda77b",
+   "date": "2026-12-02",
+   "title": "A adaptação das empresas à Contribuição sobre Bens e Serviços (CBS), criada pela reforma tributária, ainda avança lentamente no Brasil. Levantamento da empresa de tecnologia fiscal V360 mostra que, em novembro de 2026, a",
+   "resumo": "0 likes, 0 comments - portal.impactto no December 2, 2026: \"A adaptação das empresas à Contribuição sobre Bens e Serviços (CBS), criada pela reforma tributária, ainda avança lentamente no Brasil. Levantamento da empresa de tecnologia fiscal V360 mostra que…",
+   "link": "https://www.instagram.com/p/Dgc-DazRn3H/",
+   "source": "Instagram",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
    "tries": 1
   },
   {
@@ -1610,6 +1739,58 @@
    "tries": 1
   },
   {
+   "id": "44e0ff52ac82",
+   "date": "2026-11-30",
+   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+   "resumo": "",
+   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
+   "source": "Portal da Câmara dos Deputados",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "5ba2ba2c1880",
+   "date": "2026-11-30",
+   "title": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+   "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS.",
+   "link": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "11536399dd46",
+   "date": "2026-11-30",
+   "title": "Diaristas podem ter que abrir CNPJ, emitir nota e pagar impostos da reforma tributária",
+   "resumo": "Reforma tributária pode exigir que diaristas tenham CNPJ, emitam notas fiscais e recolham novos impostos a partir de 2027.",
+   "link": "https://www.gazetadopovo.com.br/economia/diaristas-reforma-tributaria-cnpj-nota-fiscal/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
+   "id": "3a6ef932be09",
+   "date": "2026-11-30",
+   "title": "Split payment: Serpro relata testes com 20 empresas, mas implantação depende de ato conjunto",
+   "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS.",
+   "link": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-03T17:55:58Z",
+   "tries": 1
+  },
+  {
    "id": "7de761feffe9",
    "date": "2026-11-30",
    "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
@@ -1633,7 +1814,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T15:58:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "955fe8bbad48",
@@ -1672,7 +1853,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-03T15:58:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6376642d14ff",
@@ -1685,7 +1866,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T15:58:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2d538703d575",
@@ -1789,188 +1970,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "3830176271e4",
-   "date": "2026-11-30",
-   "title": "ADI questiona a cobrança da CBS e do IBS sem regulamentação completa e pede suspensão da nova etapa.",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdXdIQkdVemNvY1MwbmhDQk5jTVdsRXg1WlhiYWxMS0JjSkNoU3hnSlAxdnotbXo4SE5tUUcxODJZcE4wLXlGZUpzQzhGdDFrMFRnR2lJOWhzSkpjejlRcExyNE02eU9wNUtqMXYzbm1LQUpPQ2d4by1wdnkydHltZUlNMTI0QVhsQmRKMllHdmFNNmpCa2FibWcyUmw0VzAxMWN3N0duNEV0R19Id1RBR2NDTllCcDRKU1puNHdpaDk0bUQxX1ZYN0tZb1NNcGloZ3U1SXpXYmdDUTlwYUQtNNIB5gFBVV95cUxPamh4WTFmRHhUbGtES2cxSGdpME9HVXVudzNEVFR4SWFpV3FzWVd1VUlBOHk1cm5Rd0d2endJaENLWFdGdkJYeHRqdzlNYjlLYjJqdGxkZkhsNl9aX0R5a1R4cHQ1bms1M3FiODFZQl81cmJYY0Z1ZDBDSHZPZ1phSkhQbXFzVXUtWWJLdFgxVGZ1RmZjQ3BVX0lidVhjNGJYMzZuRmZGandLT0dBU3YtODJMb1N6N2ZjeVMzWkdCYl9OS2RmR0c2T3NGSHNqTnluaHBtdUhJdElNcDNaYTlyY2NWZ09FUQ?oc=5",
-   "source": "Tributário nos Bastidores",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 2
-  },
-  {
-   "id": "208e163a4732",
-   "date": "2026-11-30",
-   "title": "CBS em 2027: impactos na escolha do regime tributário",
-   "resumo": "Veja como a CBS muda o caixa, a escolha entre lucro presumido e real e o aproveitamento de créditos a partir de janeiro de 2027.",
-   "link": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 1
-  },
-  {
-   "id": "3d42830b9cdb",
-   "date": "2026-11-30",
-   "title": "Receita Federal cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "39573dd8e87c",
-   "date": "2026-11-30",
-   "title": "Agência de Comunicação - Reforma tributária: o que muda no aluguel em 2027",
-   "resumo": "Conteúdo estratégico para engajar seu público com a expertise do Estadão.",
-   "link": "https://bluestudio.estadao.com.br/agencia-de-comunicacao/knewin-dino/reforma-tributaria-o-que-muda-no-aluguel-em-2027/",
-   "source": "Estadão Blue Studio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
-  },
-  {
-   "id": "0cb54e5ea4e4",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária e Split Payment: Como a mudança vai impactar o dinheiro das empresas",
-   "resumo": "O novo sistema de impostos, com o recolhimento instantâneo do split payment, pode reduzir o capital de giro das companhias....",
-   "link": "https://www.bra1.com.br/economia/id-735872/reforma_tributaria_e_split_payment__como_a_mudanca_vai_impactar_o_dinheiro_das_empresas",
-   "source": "bra1.com.br",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "4458fc31e493",
-   "date": "2026-11-30",
-   "title": "Contrato de longo prazo e reforma tributária: o que prever para atravessar a transição até 2033",
-   "resumo": "A CBS, em 2027, é só a primeira etapa. Contrato assinado agora passa também pela troca do ICMS e do ISS pelo IBS, e a lei não criou regra de ajuste para acordos entre empresas",
-   "link": "https://panoramagocomunicacao.com.br/contrato-de-longo-prazo-e-reforma-tributaria-o-que-prever-para-atravessar-a-transicao-ate-2033/",
-   "source": "panoramagocomunicacao.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "8c40d7b285a9",
-   "date": "2026-11-30",
-   "title": "Comissão da Câmara debaterá alíquotas da reforma tributária",
-   "resumo": "Audiência discutirá a regulamentação da reforma e a alíquota de referência da CBS, que ainda depende de apreciação do Senado",
-   "link": "https://www.correiodamanha.com.br/economia/2026/11/339411-comissao-da-camara-debatera-aliquotas-da-reforma-tributaria.html",
-   "source": "www.correiodamanha.com.br",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "f667049a2042",
-   "date": "2026-11-30",
-   "title": "STF vai decidir sobre o adiamento da Reforma Tributária em 2027: o que muda para o Contador?",
-   "resumo": "Entenda o pedido ao STF para adiar a Reforma Tributária de 2027 e saiba como preparar sua Contabilidade com segurança.",
-   "link": "https://www.omie.com.br/blog/stf-adiamento-reforma-tributaria-2027-adi-8053/",
-   "source": "Omie",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "5baf6159f2d7",
-   "date": "2026-11-30",
-   "title": "Reforma tributária exige CNPJ e emissão de notas para diaristas em 2027",
-   "resumo": "Entenda por que a reforma tributária pode obrigar diaristas a abrir CNPJ e pagar novos impostos a partir de 2027. Veja as regras de faturamento e o MEI.",
-   "link": "https://www.gazetadopovo.com.br/economia/reforma-tributaria-exige-cnpj-e-emissao-de-notas-para-diaristas-em-2027/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T08:08:14Z",
-   "tries": 1
-  },
-  {
-   "id": "7f39060dc6bd",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária em 2027: como o fim da fase de testes impacta o setor de serviços e o caixa das empresas",
-   "resumo": "Entenda o impacto da Reforma Tributária em 2027 no setor de serviços e prepare o caixa dos clientes para a cobrança da CBS.",
-   "link": "https://www.omie.com.br/blog/reforma-tributaria-2027-fim-fase-testes-servicos-caixa/",
-   "source": "Omie",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T05:41:36Z",
-   "tries": 1
-  },
-  {
-   "id": "ad68addf854a",
-   "date": "2026-11-30",
-   "title": "Como precificar serviços na Reforma Tributária sem perder margem de lucro",
-   "resumo": "Aprenda a precificar serviços na Reforma Tributária calculando créditos de CBS e IBS, impacto da folha e perfil de clientes na margem.",
-   "link": "https://www.omie.com.br/blog/precificar-servicos-reforma-tributaria-margem/",
-   "source": "Omie",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T05:41:36Z",
-   "tries": 1
-  },
-  {
-   "id": "31412f76e999",
-   "date": "2026-11-30",
-   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 21, DE 30 DE NOVEMBRO DE 2026 Altera o Regimento",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T03:28:32Z",
-   "tries": 2
-  },
-  {
-   "id": "213d4718b244",
-   "date": "2026-11-30",
-   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 22, DE 30 DE NOVEMBRO DE 2026 Dispõe, em caráte",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T01:14:29Z",
-   "tries": 2
-  },
-  {
-   "id": "580bdebab27c",
-   "date": "2026-11-30",
-   "title": "STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
-   "resumo": "Integrantes do recém-criado observatório da reforma tributária do STJ defendem que o critério de escolha para o local do litígio envolvendo CBS e IBS seja o valor da ação.",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T23:56:02Z",
    "tries": 1
   }
  ]

@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-03T05:48:04Z",
- "lastCheckBr": "03/12/2026 02:48",
+ "lastCheckAt": "2026-12-03T08:08:07Z",
+ "lastCheckBr": "03/12/2026 05:08",
  "added": 20,
  "feeds": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
+   "found": 94,
    "new": 17
   },
   {
@@ -1381,6 +1381,19 @@
    "tries": 1
   },
   {
+   "id": "d65fc912a31f",
+   "date": "2026-11-30",
+   "title": "Reforma Tributária: pendências geram pedido de adiamento",
+   "resumo": "CNC, CNA e CNT acionaram o STF para adiar a cobrança da CBS e do IBS; Receita mantém previsão de início em janeiro.",
+   "link": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T08:08:07Z",
+   "tries": 1
+  },
+  {
    "id": "668e41575c87",
    "date": "2026-11-30",
    "title": "Reforma tributária deve mudar regras para Airbnb e elevar custos de locação",
@@ -1953,18 +1966,6 @@
    "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
    "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções. Leia mais em https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
    "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T14:23:59Z"
-  },
-  {
-   "id": "8c24ca7c2f33",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária 2027: sua empresa está preparada?",
-   "resumo": "Portal Contábeis e Xpertax promovem live sobre a Reforma Tributária 2027, com simulações, casos práticos e uso de inteligência artificial. Leia mais em https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/",
-   "link": "https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/",
    "source": "Portal Contábeis",
    "official": false,
    "category": "outros",

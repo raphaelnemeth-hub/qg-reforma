@@ -1,20 +1,19 @@
 {
- "lastCheckAt": "2026-12-02T22:38:14Z",
- "lastCheckBr": "02/12/2026 19:38",
- "added": 31,
+ "lastCheckAt": "2026-12-03T00:46:52Z",
+ "lastCheckBr": "02/12/2026 21:46",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "ok": true,
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 1,
-   "new": 0
+   "found": 2,
+   "new": 1
   },
   {
    "name": "Receita Federal",
@@ -32,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 12,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -44,16 +43,79 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 25
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 12,
-   "new": 5
+   "found": 13,
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "61603a8d423d",
+   "date": "2026-12-02",
+   "title": "Áudio: Instalada comissão mista que vai analisar MP do Imposto Seletivo",
+   "resumo": "A comissão mista da medida provisória que estabelece as alíquotas do Imposto Seletivo (MP 1.399/2026) foi instalada nesta quarta-feira (2), com a eleição da senadora Eliziane Gama (PSD-MA) como presidente e o deputado Reginaldo Lopes (PT-MG) como relator. A…",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/instalada-comissao-mista-que-vai-analisar-mp-do-imposto-seletivo",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T00:46:52Z"
+  },
+  {
+   "id": "7c0775e4a33f",
+   "date": "2026-12-02",
+   "title": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
+   "resumo": "Medida provisória define alíquotas para o primeiro ano de cobrança; relator é o deputado Reginaldo Lopes",
+   "link": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
+   "source": "Agência Câmara",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T00:46:52Z"
+  },
+  {
+   "id": "66b4fe8f6638",
+   "date": "2026-12-02",
+   "title": "Reforma tributária muda o jogo do reequilíbrio em concessões",
+   "resumo": "Com a matriz de riscos fora da discussão, o embate passa a ser de números; créditos de CBS podem fazer a concessão devolver dinheiro em vez de recebê-lo",
+   "link": "https://www.capitalaberto.com.br/insights/freitas-ferraz-advogados/2026/12/reforma-tributaria-muda-o-jogo-do-reequilibrio-em-concessoes",
+   "source": "Capital Aberto",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T00:46:52Z",
+   "tries": 1
+  },
+  {
+   "id": "c37c9bc5e2ab",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Receita publica novo regulamento do CBS, lista do IPI e programa de conformidade",
+   "resumo": "Documentos eram aguardados pelo setor produtivo para iniciar transição em 2027",
+   "link": "https://www.folhape.com.br/economia/reforma-tributaria-receita-publica-novo-regulamento-do-cbs-lista-do/527535/",
+   "source": "Folha PE",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T00:46:52Z",
+   "tries": 1
+  },
+  {
+   "id": "323b81cc2628",
+   "date": "2026-12-02",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 24, DE 2 DE DEZEMBRO DE 2026 Dispõe sobre o proc",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T00:46:52Z",
+   "tries": 1
+  },
   {
    "id": "f732817531c3",
    "date": "2026-12-02",
@@ -103,7 +165,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a33c7ea8e634",
@@ -174,14 +236,14 @@
    "id": "c5fefc266f2f",
    "date": "2026-12-02",
    "title": "Reforma tributária põe preços, caixa e fornecedores na conta das empresas",
-   "resumo": "",
+   "resumo": "Especialistas explicam no Berlinda em Focco como o recolhimento de IBS e CBS afeta o Simples Nacional, os créditos e o caixa das empresas.",
    "link": "https://berlinda.com.br/destaques/reforma-tributaria-poe-precos-caixa-e-fornecedores-na-conta-das-empresas",
    "source": "Berlinda News",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6ef8b6d3cf41",
@@ -207,7 +269,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9b79cf276a91",
@@ -1267,6 +1329,19 @@
    "tries": 1
   },
   {
+   "id": "353906d21764",
+   "date": "2026-11-30",
+   "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T00:46:52Z",
+   "tries": 1
+  },
+  {
    "id": "d49079781aee",
    "date": "2026-11-30",
    "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
@@ -1893,84 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T12:56:43Z",
-   "tries": 1
-  },
-  {
-   "id": "5f8846882e04",
-   "date": "2026-11-30",
-   "title": "Imposto Seletivo e CBS devem ser avaliados em conjunto",
-   "resumo": "Para avaliar eventual aumento da carga tributária de produtos sujeitos ao IS, será preciso considerar a CBS",
-   "link": "https://valor.globo.com/legislacao/fio-da-meada/post/2026/11/imposto-seletivo-e-cbs-devem-ser-avaliados-em-conjunto.ghtml",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T11:31:54Z",
-   "tries": 1
-  },
-  {
-   "id": "95a83f73e481",
-   "date": "2026-11-30",
-   "title": "Reforma tributária pode aumentar custos de condomínios em 2027",
-   "resumo": "Novas regras devem encarecer serviços terceirizados e trazer novas obrigações fiscais. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-pode-aumentar-custos-de-condominios-em-2027/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T10:08:59Z",
-   "tries": 2
-  },
-  {
-   "id": "65badec38922",
-   "date": "2026-11-30",
-   "title": "Reforma tributária exige revisão de contratos e de regime nos shoppings",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObHRRS1V2eUhiMjdueDVPWjJiQjdxWUJIQ1RXd0luT0xFLURiZEIyRlhhekVrY3dMQ3FFSC02UzNDOGpQbmtCaDZRVHQyU0U1eHZoUzNtYjRMa3IyckVCRVRPZGpuaHhMeHM4aVNtdXlHbGlRMzhKejItdzdPZ0x1bFNReDJUOVBZbUFUMGI3c2pHZ1VSMTBaUGdubm1zN1NtTjQzSDdYUFNyWFlTZEFuME1OTjkwYmoxeXBfNVdqaWh4UF85M1lVaVVhYnppMTZ4STJBLVNXZkdqcUp2NS1DeUZ5N1B1NC1waHBJdHZ6d1_SAf8BQVVfeXFMT2loZlZlWEFrOXpKOVV1MFpDS2ExcUE2S2QwMWhzUWF1bUxUTVBXaGFhSGM4cjctNElLeG4yb09icHg5Yk1KS1lQSWdVV3RyVHUyUGVFZHJJR3oyTmd6RnIydHdtNHJaOWZwNm03SDhEWmNmU0x6NnR2Zk82Y0RQRC1TU2dmdFl0S2hsTU5oQXVudUs3RzJSS3JkYVNsbWJSZXRTajhmWGczUkpnb2ZVN21XVFRMUGV0Tzhya2xLakhqUXZWX1YzcjJQakN3VHpxUE9oVXV6d2JYWTFOYWYtWC1yNTU0YXZhT1EwV0pYb0hnX2V5SnBUV3FYQUhtcnc0?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T08:32:42Z",
-   "tries": 2
-  },
-  {
-   "id": "af41102b3128",
-   "date": "2026-11-29",
-   "title": "STJ cria observatório para acompanhar Reforma Tributária",
-   "resumo": "STJ cria observatório para monitorar impactos da Reforma Tributária no Judiciário, mapear conflitos federativos e dar previsibilidade a empresas e fiscos.",
-   "link": "https://www.clickpb.com.br/blogs/click-jus/stj-observatorio-reforma-tributaria.html",
-   "source": "ClickPB",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "3717db993b71",
-   "date": "2026-11-29",
-   "title": "Reforma tributária aumenta responsabilidade de marketplaces por impostos de vendedores",
-   "resumo": "A partir de 2027, marketplaces poderão responder pelo pagamento de impostos de vendedores com irregularidades fiscais.",
-   "link": "https://timesbrasil.com.br/brasil/reforma-tributaria-aumenta-responsabilidade-de-marketplaces-por-impostos-de-vendedores/",
-   "source": "Times Brasil | CNBC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "d1da4b8669af",
-   "date": "2026-11-29",
-   "title": "Reforma tributária tem 30 dias para evitar rombo de R$ 50 bilhões",
-   "resumo": "Com 90 pendências técnicas identificadas pelo TCU, entidades pedem adiar a cobrança da CBS para 2028.",
-   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/29/reforma-tributaria-30-dias-evitar-rombo-50-bilhoes",
-   "source": "TV Sim Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
    "tries": 1
   }
  ]

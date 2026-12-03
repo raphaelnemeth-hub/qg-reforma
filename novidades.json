@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T03:25:33Z",
- "lastCheckBr": "03/12/2026 00:25",
- "added": 23,
+ "lastCheckAt": "2026-12-03T05:48:04Z",
+ "lastCheckBr": "03/12/2026 02:48",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 20
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -77,7 +77,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T03:25:33Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8c7a70e40a13",
@@ -1381,6 +1381,19 @@
    "tries": 1
   },
   {
+   "id": "668e41575c87",
+   "date": "2026-11-30",
+   "title": "Reforma tributária deve mudar regras para Airbnb e elevar custos de locação",
+   "resumo": "Nova tributação vai atingir pessoas físicas com mais de três imóveis e receita anual superior a R$ 240 mil - Confira na íntegra no Portal PANROTAS!",
+   "link": "https://www.panrotas.com.br/hotelaria/mercado/2026/11/reforma-tributaria-deve-mudar-regras-para-airbnb-e-elevar-custos-de-locacao_234072.html",
+   "source": "Panrotas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T05:48:04Z",
+   "tries": 1
+  },
+  {
    "id": "353906d21764",
    "date": "2026-11-30",
    "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
@@ -1957,18 +1970,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-11-30T14:23:59Z"
-  },
-  {
-   "id": "14c785d7bd9b",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária: pendências geram pedido de adiamento",
-   "resumo": "CNC, CNA e CNT acionaram o STF para adiar a cobrança da CBS e do IBS ; Receita mantém previsão de início em janeiro. Leia mais em https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
-   "link": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T12:56:43Z"
   }
  ]
 }

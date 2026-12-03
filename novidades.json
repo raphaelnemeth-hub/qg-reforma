@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T08:08:07Z",
- "lastCheckBr": "03/12/2026 05:08",
- "added": 20,
+ "lastCheckAt": "2026-12-03T11:00:05Z",
+ "lastCheckBr": "03/12/2026 08:00",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,23 +36,61 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 17
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
-   "new": 3
+   "found": 12,
+   "new": 2
   }
  ],
  "items": [
+  {
+   "id": "85b1a87496a7",
+   "date": "2026-12-03",
+   "title": "TCU vê risco de PLOA 2027 deixar resultado primário R$ 13,1 bi abaixo do piso da meta",
+   "resumo": "Fachada do Tribunal de Contas da União. Foto: Divulgação \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/TCU.webp?fit=800%2C450&quality=70&strip=all\" />O principal risco está na previsão de R$ 42 bilhões com a arrecadação do Imposto…",
+   "link": "https://www.infomoney.com.br/politica/tcu-ve-risco-de-ploa-2027-deixar-resultado-primario-r-131-bi-abaixo-do-piso-da-meta/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T11:00:05Z"
+  },
+  {
+   "id": "b240d219d297",
+   "date": "2026-12-03",
+   "title": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
+   "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência...",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "7ab2881625c8",
+   "date": "2026-12-02",
+   "title": "Opinião | A implantação da reforma tributária deve ser adiada?",
+   "resumo": "As incertezas e as improvisações estão superando as expectativas mais pessimistas",
+   "link": "https://www.estadao.com.br/economia/everardo-maciel/a-implantacao-da-reforma-tributaria-deve-ser-adiada/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
   {
    "id": "acc87bd6d710",
    "date": "2026-12-02",
@@ -1933,44 +1971,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T16:53:08Z",
    "tries": 1
-  },
-  {
-   "id": "20e4b45382d7",
-   "date": "2026-11-30",
-   "title": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
-   "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T15:35:33Z",
-   "tries": 1
-  },
-  {
-   "id": "6d83ebbb2703",
-   "date": "2026-11-30",
-   "title": "Reforma tributária e CBS: sete medidas que as empresas podem tomar antes da definição da alíquota",
-   "resumo": "Esperar o Senado definir a alíquota da CBS para rever preços e contratos pode deixar pouco tempo para ajustar as",
-   "link": "https://horacampinas.com.br/reforma-tributaria-e-cbs-sete-medidas-que-as-empresas-podem-tomar-antes-da-definicao-da-aliquota/",
-   "source": "Hora Campinas",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T15:35:33Z",
-   "tries": 1
-  },
-  {
-   "id": "e65493fe0f95",
-   "date": "2026-11-30",
-   "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
-   "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções. Leia mais em https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
-   "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T14:23:59Z"
   }
  ]
 }

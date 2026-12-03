@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T13:18:50Z",
- "lastCheckBr": "03/12/2026 10:18",
- "added": 29,
+ "lastCheckAt": "2026-12-03T15:58:09Z",
+ "lastCheckBr": "03/12/2026 12:58",
+ "added": 34,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -12,7 +12,7 @@
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "new": 0
   },
   {
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 15,
-   "new": 4
+   "found": 14,
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,95 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 22
+   "found": 93,
+   "new": 28
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 13,
-   "new": 3
+   "found": 15,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "1d3c933488df",
+   "date": "2026-12-03",
+   "title": "Governo publica novas regras da CBS e altera regulamentação da reforma tributária",
+   "resumo": "Segunda versão do regulamento esclarece obrigações das empresas e altera regras para bancos, imóveis, cooperativas e produtores rurais. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/governo-novas-regras-cbs-altera-regulamentacao-reforma-tributaria/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "9c0652794e75",
+   "date": "2026-12-03",
+   "title": "Que a boa-fé nos proteja na transição da reforma tributária",
+   "resumo": "Insegurança jurídica não se resolve com promessas de tolerância do Fisco",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/que-a-boa-fe-nos-proteja-na-transicao-da-reforma-tributaria",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "111a235b24ca",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: novo decreto ajusta regras sobre pagamentos antecipados e NFs",
+   "resumo": "Mudanças fazem parte da regulamentação e tratam também de programas de fidelidade e meios de pagamento - Confira na íntegra no Portal PANROTAS!",
+   "link": "https://www.panrotas.com.br/mercado/economia-e-politica/2026/12/reforma-tributaria-novo-decreto-ajusta-regras-sobre-pagamentos-antecipados-e-nfs_234204.html",
+   "source": "Panrotas",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "708f178867a1",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: novas regras definem direitos e responsabilidades dos contadores na conformidade fiscal",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcGZ6RGJycV8ycVh0eEcwN2NsOXViQ2JoSk5jcFFDckd6N1A4YURWaHBJeVJhaF93QmZoaG1IWDNleWxuQ0NzT2VQRWE1OGhxWlVvUnVNa1Bfa3ZQSDJPVU92S3hGMjFuTDlMUHA4Z2JFbTR4b0diRG9EZkZkS0hoWURKc0hRQ0tpMy1kWURfUlFzcm9Xclk5YzlPNE5JVnlmdEdRZzd2cnFNcmJlTk5Cb0RIMDZhQl9lYW1iRU5vV2I5eWNkMzlfaVlzcFI4TmtxaHBGZDhlWHBvNmxzNFlPU9IB4AFBVV95cUxQcGZ6RGJycV8ycVh0eEcwN2NsOXViQ2JoSk5jcFFDckd6N1A4YURWaHBJeVJhaF93QmZoaG1IWDNleWxuQ0NzT2VQRWE1OGhxWlVvUnVNa1Bfa3ZQSDJPVU92S3hGMjFuTDlMUHA4Z2JFbTR4b0diRG9EZkZkS0hoWURKc0hRQ0tpMy1kWURfUlFzcm9Xclk5YzlPNE5JVnlmdEdRZzd2cnFNcmJlTk5Cb0RIMDZhQl9lYW1iRU5vV2I5eWNkMzlfaVlzcFI4TmtxaHBGZDhlWHBvNmxzNFlPUw?oc=5",
+   "source": "Fenafisco",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "36cefdbc0054",
+   "date": "2026-12-03",
+   "title": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+   "resumo": "Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13",
+   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "daf5797a89e2",
+   "date": "2026-12-03",
+   "title": "Plano de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
+   "link": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
   {
    "id": "97725bd60085",
    "date": "2026-12-03",
@@ -138,7 +216,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-03T13:18:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "936fe574e5dc",
@@ -1532,6 +1610,84 @@
    "tries": 1
   },
   {
+   "id": "7de761feffe9",
+   "date": "2026-11-30",
+   "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
+   "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade.",
+   "link": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "65badec38922",
+   "date": "2026-11-30",
+   "title": "Reforma tributária exige revisão de contratos e de regime nos shoppings",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObHRRS1V2eUhiMjdueDVPWjJiQjdxWUJIQ1RXd0luT0xFLURiZEIyRlhhekVrY3dMQ3FFSC02UzNDOGpQbmtCaDZRVHQyU0U1eHZoUzNtYjRMa3IyckVCRVRPZGpuaHhMeHM4aVNtdXlHbGlRMzhKejItdzdPZ0x1bFNReDJUOVBZbUFUMGI3c2pHZ1VSMTBaUGdubm1zN1NtTjQzSDdYUFNyWFlTZEFuME1OTjkwYmoxeXBfNVdqaWh4UF85M1lVaVVhYnppMTZ4STJBLVNXZkdqcUp2NS1DeUZ5N1B1NC1waHBJdHZ6d1_SAf8BQVVfeXFMT2loZlZlWEFrOXpKOVV1MFpDS2ExcUE2S2QwMWhzUWF1bUxUTVBXaGFhSGM4cjctNElLeG4yb09icHg5Yk1KS1lQSWdVV3RyVHUyUGVFZHJJR3oyTmd6RnIydHdtNHJaOWZwNm03SDhEWmNmU0x6NnR2Zk82Y0RQRC1TU2dmdFl0S2hsTU5oQXVudUs3RzJSS3JkYVNsbWJSZXRTajhmWGczUkpnb2ZVN21XVFRMUGV0Tzhya2xLakhqUXZWX1YzcjJQakN3VHpxUE9oVXV6d2JYWTFOYWYtWC1yNTU0YXZhT1EwV0pYb0hnX2V5SnBUV3FYQUhtcnc0?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "955fe8bbad48",
+   "date": "2026-11-30",
+   "title": "Alvos do Imposto Seletivo receberam R$ 3,3 bi em renúncias fiscais, aponta estudo da ACT Promoção da Saúde",
+   "resumo": "Fabricantes de refrigerantes, bebidas alcoólicas e cigarros seguem entre os beneficiários de incentivos federais",
+   "link": "https://www.jota.info/coberturas-especiais/alvos-do-imposto-seletivo-receberam-r-33-bi-em-renuncias-fiscais-aponta-estudo-da-act-promocao-da-saude",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "5bca4d795308",
+   "date": "2026-11-30",
+   "title": "Especialistas defendem alíquotas mais altas para Imposto Seletivo",
+   "resumo": "Em seminário na USP, juristas afirmam que o foco na saúde não impede o imposto de aumentar a arrecadação",
+   "link": "https://www.jota.info/coberturas-especiais/especialistas-defendem-aliquotas-mais-altas-para-imposto-seletivo",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "5f8846882e04",
+   "date": "2026-11-30",
+   "title": "Imposto Seletivo e CBS devem ser avaliados em conjunto",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWc0X3huRTBzN2NLSEo5bDBqRndaalVURkhtazVqZGxob0szSUxjcUEzNE9oNmJNRGwyS2Z0OG5SRlZrYnMtZ0pwZkdUcXh4THNzRXFubzFrOU1QRzlVMlk4MVhjZ0lmQTVXaWhQa3daMG5IVUxDd2ZUTmtFX3VJQlhobEJqUl9Kd3pzNG5JbXBmUkZrOVNKMWUtR21seE5mX0p0OGxucXZuWDNxMGxnS09CRzZ1VHN2bjB1eEtB0gHMAUFVX3lxTE9PM05VLVRNS1lpa2NrRmRBMERBS01KTXNFMGZjdVhKMjFKai0xV293VzFXM2NmZGZBN2dtQm1OZ3hxX0VQd3JyUzlRNWg5Ty03RG9YY01BRFh4UlNLWTYzU1UzQU4wc0xocjEzVjBQSDhOVW1USE5kMEZjLUljMUQ0cjNzNmlxZG9lTERJeDFmMEtualAtMGtBMUExbzk3ZVJxTk1VU08xbUxIbjJiNXp1em9CdTgxQW1KNV9QZEdYLXhGQW1rYTZCWkJlag?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
+   "id": "6376642d14ff",
+   "date": "2026-11-30",
+   "title": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/dere-recepcao-dos-eventos-transacionais-disponivel-no-ambiente-de-producao-restrita",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-03T15:58:09Z",
+   "tries": 1
+  },
+  {
    "id": "2d538703d575",
    "date": "2026-11-30",
    "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
@@ -1816,160 +1972,6 @@
    "tag": "Atualização",
    "addedAt": "2026-11-30T23:56:02Z",
    "tries": 1
-  },
-  {
-   "id": "46cd6973542b",
-   "date": "2026-11-30",
-   "title": "Reforma tributária no agro: veja quem pagará CBS a partir de 2027",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/11/30/reforma-tributaria-no-agro-veja-quem-pagara-cbs-a-partir-de-2027.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 2
-  },
-  {
-   "id": "5b2b2b42671c",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária 2027: o que muda na prática e como evitar perdas no caixa",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSG9GY0hyWTRVN3ZNTTY0VkRzRllDWE9EUXZ4SWlVbDNsd2xBNlVoUHZrZGtlQ3pqWjNRc0pwYkh3WFFTSWYyVkh3bG5zZVZ4NWp6NWhuM1FhRnBabXYtbW1FR2lvOVJYZGZFR19GT0QtQ2w1ZWZEc2NBT3RGY1BfdFV1M2J1UWFqRF9YeUl6S0tmRy1LT2R3cHFrS2VxNVRJSTVzVVNVUnI4Zy1kNGJ2SzFxUzZycEFTNjRKZ0R2bWZFc3NYOEZQMUJ6ZnR1UTNPZ1Nsbm1uSXp3VURWMzJyc3BLVWs4RlhaNWdQeS1lSzVpREVjand2Z2NQQkk0cDNTM3BB0gGSAkFVX3lxTFBLbzJUWXc2WjVvRUotYjlRVTFPa2o4dFF1ZlVxamVtTUF1eEI5U2hnVXJGaS1uVmxGcGM5VUkxbTRYa25CTVRnODkyZ2Y2T3BCajROdElKUFdKSzVsTkhZek9oRW1ka2hHS2dxTG1Dak5BSExUallMelVmUUtnSG5rcFZLVFVKcV9FWGcwYUdRYzBKeXpyYXlGS1FuRWNBV01TLWFlTWUzaDJyVDlWWk8zZk5FNzFHak95MUVlYm5yQnh5c0V2X3pNc09NWDkyZkhfdGRkWU1EREVFSDRXNXhuWFRmWktGM0pOV1NMX1V2SktXYm1BWDZfMkFKTG9nMkJtUkVMWkNjMGVxWGd6X3pNemc?oc=5",
-   "source": "G1",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 2
-  },
-  {
-   "id": "681b68743878",
-   "date": "2026-11-30",
-   "title": "Simples Nacional na Reforma Tributária: o que muda com a Resolução CGSN nº 196/2026",
-   "resumo": "",
-   "link": "https://www.rotajuridica.com.br/artigos/simples-nacional-na-reforma-tributaria-o-que-muda-com-a-resolucao-cgsn-no-196-2026/",
-   "source": "Rota Jurídica",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 2
-  },
-  {
-   "id": "42a99a012534",
-   "date": "2026-11-30",
-   "title": "Comissão de Finanças e Tributação debate regulamentação da reforma tributária",
-   "resumo": "O secretário Robinson Barreirinhas foi convidado para esclarecer alíquotas da CBS e impactos do Imposto Seletivo no setor produtivo.",
-   "link": "https://www.conexaoes.com.br/noticia/comissao-de-financas-e-tributacao-debate-regulamentacao-da-reforma-tributaria",
-   "source": "conexaoes.com.br",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "7fcdfdf23af0",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária: Cegero orienta associados sobre mudanças na fatura de energia a partir de 2027",
-   "resumo": "A Cegero orienta associados a atualizar dados cadastrais e tributários antes das mudanças na fatura de energia previstas para 2027, quando a CBS substituirá PIS/Pasep e Cofins",
-   "link": "https://www.agrolink.com.br/noticias/reforma-tributaria--cegero-orienta-associados-sobre-mudancas-na-fatura-de-energia-a-partir-de-2027_521685.html",
-   "source": "Agrolink",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "d483402f42ef",
-   "date": "2026-11-30",
-   "title": "Reforma tributária: cashback na conta de água corre risco de atrasar, diz setor",
-   "resumo": "",
-   "link": "https://exame.com/brasil/infraestrutura/reforma-tributaria-cashback-na-conta-de-agua-corre-risco-de-atrasar-diz-setor/",
-   "source": "Exame",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 2
-  },
-  {
-   "id": "1fd43641ebe6",
-   "date": "2026-11-30",
-   "title": "Reforma Tributária: principais pendências que colocam empresas em alerta",
-   "resumo": "Entidades empresariais cobram soluções para problemas técnicos, documentos fiscais e regras de apuração antes da transição prevista para janeiro de 2027",
-   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-principais-pendencias-que-colocam-empresas-em-alerta/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "c6059a9158a0",
-   "date": "2026-11-30",
-   "title": "Reforma tributária: o que muda no aluguel em 2027",
-   "resumo": "A reforma tributária traz novas regras para o mercado de locação em 2027, mas a maioria dos proprietários pessoa física não será afetada pela CBS e pelo IBS. A nova tributação vale para quem recebe mais de R$ 240 mil por ano com aluguel de mais de três…",
-   "link": "https://portal.comunique-se.com.br/341558-reforma-tributaria-o-que-muda-no-aluguel-em-2027/",
-   "source": "Portal Comunique-se",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "8f61dbef93ca",
-   "date": "2026-11-30",
-   "title": "ABRAS defende que 2027 seja dedicado aos testes da Reforma Tributária e propõe adiar cobrança da CBS para 2028",
-   "resumo": "A Associação Brasileira de Supermercados (ABRAS) reafirma seu apoio à Reforma Tributária sobre o consumo, reconhecendo sua importância para a simplificação do sistema, segurança jurídica, competitividade e o desenvolvimento econômico do País. Diante das…",
-   "link": "https://tribunadonorte.com.br/economia/abras-defende-que-2027-seja-dedicado-aos-testes-da-reforma-tributaria-e-propoe-adiar-cobranca-da-cbs-para-2028/",
-   "source": "Tribuna do Norte",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T22:58:08Z",
-   "tries": 1
-  },
-  {
-   "id": "11536399dd46",
-   "date": "2026-11-30",
-   "title": "Diaristas podem ter que abrir CNPJ, emitir nota e pagar impostos da reforma tributária",
-   "resumo": "Reforma tributária pode exigir que diaristas tenham CNPJ, emitam notas fiscais e recolham novos impostos a partir de 2027.",
-   "link": "https://www.gazetadopovo.com.br/economia/diaristas-reforma-tributaria-cnpj-nota-fiscal/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T21:46:46Z",
-   "tries": 1
-  },
-  {
-   "id": "8a241c873a1e",
-   "date": "2026-11-30",
-   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-   "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário",
-   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "source": "Agência Câmara",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-11-30T20:43:36Z"
-  },
-  {
-   "id": "2895d07ee986",
-   "date": "2026-11-30",
-   "title": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
-   "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-11-30T20:43:36Z"
   }
  ]
 }

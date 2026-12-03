@@ -311,8 +311,16 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
  .rs-hd,.rs-k div,.rs-c th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .rs-bd{padding:12px 4px 0}.rs-hd{padding:14px 16px}.rs-hd h2{font-size:21px}
  .rs-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.rs-k{grid-template-columns:repeat(4,1fr)!important}.rs-k div{padding:6px 9px}.rs-k span{font-size:10px}.rs-c.full{grid-column:1/-1}
+ .rs-c li{padding:2px 0!important}.rs-c td,.rs-c th{padding:3px 6px!important}.rs-c h3{margin-bottom:5px;padding-bottom:3px;font-size:12px}.rs-c li,.rs-c td,.rs-c th,.rs-c p{font-size:9.6px!important;line-height:1.3}.rs-hd{padding:10px 14px!important}.rs-hd h2{font-size:18px!important}.rs-cd b{font-size:24px}.rs-bd{padding-top:8px!important}.rs-ft{font-size:9px;margin-top:6px}.rs-hd{flex-wrap:nowrap!important;align-items:center!important}.rs-k b{font-size:14px!important;margin:0}.rs-k small{font-size:9px}
  .rs-k b{font-size:16px}.rs-c{padding:8px 10px}.rs-c li,.rs-c td,.rs-c th,.rs-c p{font-size:10.5px}.rs-g{gap:9px}.rs-k{gap:7px;margin-bottom:10px}
 }
+
+.sbox{max-height:640px;overflow-y:auto;overscroll-behavior:contain;padding:10px;border:1px solid var(--line);border-radius:14px;background:#f7f9fc;box-shadow:inset 0 -14px 14px -14px rgba(11,37,69,.25);scrollbar-color:var(--gold) #eef1f6;scrollbar-width:thin}
+.sbox::-webkit-scrollbar{width:10px}.sbox::-webkit-scrollbar-thumb{background:var(--gold);border-radius:8px;border:2px solid #f7f9fc}.sbox::-webkit-scrollbar-track{background:#eef1f6;border-radius:8px}
+.sbox:focus-visible{outline:3px solid var(--gold)}
+.sbh{display:block;margin:0 0 6px;font-size:12px;color:var(--mut)}
+@media(max-width:700px){.sbox{max-height:70vh;padding:8px}}
+@media print{.sbox{max-height:none!important;overflow:visible!important;border:0;padding:0;box-shadow:none}.sbh{display:none}}
 </style>
 </head>
 <body>
@@ -835,7 +843,7 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 <div id="resumo" role="dialog" aria-modal="true" aria-label="Resumo da Reforma Tributária" hidden>
 <div class="rs-pg">
  <div class="rs-bar"><button type="button" class="p" id="rsPrint">Imprimir / Salvar em PDF</button><button type="button" id="rsClose">Fechar</button></div>
- <div class="rs-hd"><div><small>Quartel-General · Resumo executivo</small><h2>Reforma Tributária <em>em uma página</em></h2><p>Atualizado em <span id="rsDt"></span> · Fontes oficiais (Receita Federal, CGIBS, Planalto)</p></div>
+ <div class="rs-hd"><div><small>Quartel-General · Resumo executivo</small><h2>Reforma Tributária <em>em uma página</em></h2><p>Atualizado em <span id="rsDt"></span> (notícias verificadas a cada 30 minutos) · Fontes oficiais (Receita Federal, CGIBS, Planalto)</p></div>
   <div class="rs-cd"><b id="rsDias">--</b><span>dias para a CBS (01/01/2027)</span></div></div>
  <div class="rs-bd">
   <div class="rs-k">
@@ -846,16 +854,17 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
   </div>
   <div class="rs-g">
    <div class="rs-c"><h3>Prazos que importam agora</h3><ul>
-    <li><b>14/12</b><span>Regras de rejeição da NT 2026.002 entram em produção</span></li>
-    <li><b>15/12</b><span>Senado fixa a alíquota de referência da CBS (TCU propôs 11,3%)</span></li>
-    <li><b>15/12</b><span>DeRE: eventos periódicos mensais (1ª entrega: período de nov/2026)</span></li>
-    <li><b>20/12</b><span>Fim da janela para desistir do Simples Híbrido</span></li>
-    <li><b>31/12</b><span>Prazo do Congresso para converter a MP do Imposto Seletivo; retificação de inconsistências do Programa de Conformidade</span></li></ul></div>
+    <li data-d="2026-12-14"><b>14/12</b><span>Regras de rejeição da NT 2026.002 entram em produção</span></li>
+    <li data-d="2026-12-15"><b>15/12</b><span>Senado fixa a alíquota de referência da CBS (TCU propôs 11,3%)</span></li>
+    <li data-d="2026-12-15"><b>15/12</b><span>DeRE: eventos periódicos mensais (1ª entrega: período de nov/2026)</span></li>
+    <li data-d="2026-12-20"><b>20/12</b><span>Fim da janela para desistir do Simples Híbrido</span></li>
+    <li data-d="2026-12-31"><b>31/12</b><span>Prazo do Congresso para converter a MP do Imposto Seletivo; retificação de inconsistências do Programa de Conformidade</span></li></ul></div>
    <div class="rs-c"><h3>Documentos fiscais: novas datas (Ato Conjunto RFB/CGIBS nº 7/2026)</h3><ul>
-    <li><b>01/01/2027</b><span>NFS-e: bens imateriais, condomínio, locações e serviços residuais; NFGas, NFAg; DeRE transacionais; Duimp</span></li>
-    <li><b>15/02/2027</b><span>DeRE: eventos periódicos mensais (D-1121 e D-2102)</span></li>
-    <li><b>01/03/2027</b><span>NFS-e de plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01; BP-e semiurbano e aéreo; NF-e ABI</span></li>
+    <li data-d="2027-01-01"><b>01/01/2027</b><span>NFS-e: bens imateriais, condomínio, locações e serviços residuais; NFGas, NFAg; DeRE transacionais; Duimp</span></li>
+    <li data-d="2027-02-15"><b>15/02/2027</b><span>DeRE: eventos periódicos mensais (D-1121 e D-2102)</span></li>
+    <li data-d="2027-03-01"><b>01/03/2027</b><span>NFS-e de plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01; BP-e semiurbano e aéreo; NF-e ABI</span></li>
     <li><b>Mantidos</b><span>NF-e, NFC-e, CT-e e MDF-e (03/08/2026); NFCom e DIR (01/10/2026)</span></li></ul></div>
+   <div class="rs-c full" id="rsNews"><h3>Últimas notícias <small style="font-weight:600;color:var(--mut)">(atualizado automaticamente)</small></h3><ul id="rsNewsL"><li><span>Carregando...</span></li></ul></div>
    <div class="rs-c full"><h3>Cronograma de transição</h3><table>
     <tr><th>Ano</th><th>CBS</th><th>IBS</th><th>ICMS / ISS</th><th>IS</th></tr>
     <tr><td>2026</td><td>Destaque informativo 0,9%</td><td>Informativo 0,1%</td><td>Mantidos</td><td>Não aplicado</td></tr>
@@ -1603,12 +1612,29 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 </script>
 <script>
 (function(){var r=document.getElementById('resumo'),o=document.getElementById('rsOpen');if(!r||!o)return;r.hidden=false;
-function open(){var n=new Date(),t=new Date(2027,0,1),d=Math.max(0,Math.ceil((t-n)/864e5));document.getElementById('rsDias').textContent=d;document.getElementById('rsDt').textContent=n.toLocaleDateString('pt-BR');r.classList.add('on');document.body.classList.add('rs-open');document.body.style.overflow='hidden';r.scrollTop=0;document.getElementById('rsClose').focus()}
+function dec(x){var e=document.createElement('textarea');e.innerHTML=x||'';return e.value}
+function fillNews(){var ul=document.getElementById('rsNewsL');
+ function paint(d){var it=(d.items||[]).filter(function(i){return !/instagram|facebook|youtube|tiktok|linkedin|twitter|kwai|pinterest/i.test(i.source||'')}).sort(function(a,b){return (b.date||'').localeCompare(a.date||'')||(b.addedAt||'').localeCompare(a.addedAt||'')}).slice(0,5);
+  ul.innerHTML='';if(!it.length){var l=document.createElement('li');l.textContent='Sem notícias carregadas no momento.';ul.appendChild(l);return}
+  it.forEach(function(i){var l=document.createElement('li'),b=document.createElement('b'),sp=document.createElement('span'),m=(i.date||'').split('-');
+   b.textContent=m.length==3?m[2]+'/'+m[1]:'';sp.textContent=dec(i.title).replace(/ - [^-]*$/,'')+' ('+(i.source||'fonte')+')';l.appendChild(b);l.appendChild(sp);ul.appendChild(l)});
+  if(d.lastCheckBr)document.getElementById('rsDt').textContent=d.lastCheckBr}
+ var q=window.QG&&window.QG.last;if(q&&q.ok){paint(q.data)}else if(window.QG){window.QG.load().then(function(r){if(r&&r.ok)paint(r.data);else ul.innerHTML='<li><span>Notícias indisponíveis offline. Abra pelo endereço publicado.</span></li>'})}}
+function open(){var n=new Date(),t=new Date(2027,0,1),d=Math.max(0,Math.ceil((t-n)/864e5));document.getElementById('rsDias').textContent=d;document.getElementById('rsDt').textContent=n.toLocaleDateString('pt-BR');var tdy=new Date().toISOString().slice(0,10);r.querySelectorAll('li[data-d]').forEach(function(l){l.hidden=l.getAttribute('data-d')<tdy});fillNews();r.classList.add('on');document.body.classList.add('rs-open');document.body.style.overflow='hidden';r.scrollTop=0;document.getElementById('rsClose').focus()}
 function close(){r.classList.remove('on');document.body.classList.remove('rs-open');document.body.style.overflow='';o.focus()}
 o.addEventListener('click',open);document.getElementById('rsClose').addEventListener('click',close);
 document.getElementById('rsPrint').addEventListener('click',function(){window.print()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&r.classList.contains('on'))close()});
 r.addEventListener('click',function(e){if(e.target===r)close()});
+})();
+</script>
+<script>
+(function(){
+var L=[['#gl','Role dentro do quadro para ver todos os termos ↓','Glossário'],['#faq-list','Role dentro do quadro para ver todas as perguntas ↓','Perguntas frequentes'],['#nts','Role dentro do quadro para ver todas as notas técnicas ↓','Notas técnicas'],['#vem-ai .grid','Role dentro do quadro para ver tudo o que está por vir ↓','O que vem por aí'],['#cursos .grid','Role dentro do quadro para ver todos os cursos ↓','Cursos']];
+L.forEach(function(x){var el=document.querySelector(x[0]);if(!el||el.classList.contains('sbox'))return;
+ el.classList.add('sbox');el.tabIndex=0;el.setAttribute('aria-label',x[2]+' (área com rolagem)');
+ var h=document.createElement('span');h.className='sbh thint';h.style.display='block';h.textContent=x[1];el.parentNode.insertBefore(h,el);
+ var sec=el.closest('section');if(sec)sec.querySelectorAll('input,.az button,.pre button,.chip').forEach(function(c){c.addEventListener(c.tagName==='INPUT'?'input':'click',function(){el.scrollTop=0})})});
 })();
 </script>
 </body>

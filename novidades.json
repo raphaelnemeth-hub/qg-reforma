@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T12:30:23Z",
- "lastCheckBr": "04/12/2026 09:30",
- "added": 25,
+ "lastCheckAt": "2026-12-04T14:05:48Z",
+ "lastCheckBr": "04/12/2026 11:05",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,8 +31,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 10,
-   "new": 1
+   "found": 8,
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -44,16 +44,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 20
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 13,
-   "new": 4
+   "found": 14,
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "392a9cafffa5",
+   "date": "2026-12-04",
+   "title": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "resumo": "Prorrogação até 15 de dezembro de 2026 amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime aplicável em 2027. Mais de 5 mil opções já foram registradas.",
+   "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T14:05:48Z",
+   "tries": 1
+  },
   {
    "id": "ce6d3f36df02",
    "date": "2026-12-04",
@@ -71,13 +84,13 @@
    "date": "2026-12-04",
    "title": "O verdadeiro desafio da Reforma Tributária é explicar o cálculo",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXUyS2toNjFINWtXVmxCTkphTHJHdl85Nnl3ZDh2R19GV085OWZESjVvNkRXWE9XVVdLOEN0am1KY1U4SVdTYlRjSGs0WnA2YS0xWjZMbFBZcmdLTmdraWhQYzUtN3VNcVVzUnZvdjEwVTNqd3BSbDNDMTJKbW5rdW1vNkZQajA3TDR2c3NKbnZJT3I5SjhnRmN2cWVYVGRZZ1UyMXJVbjFGWldiVExzbDZwa1V0NFFPUmVPUF9Jbk05RnJSeWc?oc=5",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/04/o-verdadeiro-desafio-da-reforma-tributaria-e-explicar-o-calculo.html",
    "source": "Contadores.cnt.br",
    "official": false,
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-04T12:30:23Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ad7ccb5cf80e",
@@ -588,6 +601,19 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "e361e557aeda",
+   "date": "2026-12-02",
+   "title": "Reforma tributária pode elevar custos e dificultar operações do agronegócio",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/02/reforma-tributaria-pode-elevar-custos-e-dificultar-operacoes-do-agronegocio.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-04T14:05:48Z",
    "tries": 1
   },
   {
@@ -1943,31 +1969,6 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-01T13:09:14Z"
-  },
-  {
-   "id": "e913443ca462",
-   "date": "2026-12-01",
-   "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
-   "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-   "link": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T13:09:14Z"
-  },
-  {
-   "id": "6b3945b2ef08",
-   "date": "2026-12-01",
-   "title": "Reforma tributária pode pressionar prestadoras de serviços do Simples Nacional, avalia CRCMG",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/reforma-tributaria-pode-pressionar-prestadoras-de-servicos-do-simples-nacional-avalia-crcmg.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 2
   }
  ]
 }

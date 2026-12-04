@@ -1,18 +1,18 @@
 {
- "lastCheckAt": "2026-12-04T20:50:27Z",
- "lastCheckBr": "04/12/2026 17:50",
- "added": 23,
+ "lastCheckAt": "2026-12-04T21:44:03Z",
+ "lastCheckBr": "04/12/2026 18:44",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "new": 0
   },
   {
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 7,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,41 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 18
+   "found": 96,
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 13,
-   "new": 4
+   "found": 12,
+   "new": 3
   }
  ],
  "items": [
+  {
+   "id": "4e57989ce51e",
+   "date": "2026-12-04",
+   "title": "Reforma Tributária muda operações de tecnologia em 2027",
+   "resumo": "Reforma Tributária pode alterar custos, contratos e operações de importação e exportação de tecnologia com o avanço do IVA Dual a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T21:44:03Z"
+  },
+  {
+   "id": "ae5c20be9168",
+   "date": "2026-12-04",
+   "title": "GO: Produtor rural pessoa física já pode solicitar inscrição no CNPJ",
+   "resumo": "Cadastro será obrigatório em 2027 para produtores enquadrados como contribuintes do IBS e da CBS , conforme critérios de faturamento e opção tributária. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T21:44:03Z"
+  },
   {
    "id": "80e9a1e4744a",
    "date": "2026-12-04",
@@ -1723,7 +1747,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-04T20:50:27Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "016a9e93257e",
@@ -1939,32 +1963,6 @@
    "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
    "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
    "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "0d6780450289",
-   "date": "2026-12-01",
-   "title": "Reforma tributária: avanços e ajustes para ter no radar em outubro",
-   "resumo": "Brazil's tax reform implementation continues with key developments in October 2026, including the Federal Court of Accounts' approval of the CBS reference rate…",
-   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-avan%C3%A7os-e-ajustes-para-ter-no-radar-em-outubro",
-   "source": "Legal 500",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "3b2ed622874e",
-   "date": "2026-12-01",
-   "title": "Duimp e Reforma Tributária: importadores enfrentam dupla transição na virada de 2027",
-   "resumo": "Desligamento da DI previsto para dezembro e novos campos de CBS e IBS exigem revisão dos cadastros e sistemas de importação. Da Redação Brasília – A reta final de 2026 reúne dois movimentos que exigem atenção das empresas importadoras: o avanço da Declaração…",
-   "link": "https://comexdobrasil.com/duimp-e-reforma-tributaria-importadores-enfrentam-dupla-transicao-na-virada-de-2027/",
-   "source": "Comex do Brasil",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

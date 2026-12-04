@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-04T11:25:03Z",
- "lastCheckBr": "04/12/2026 08:25",
+ "lastCheckAt": "2026-12-04T12:30:23Z",
+ "lastCheckBr": "04/12/2026 09:30",
  "added": 25,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 10,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 21
+   "found": 95,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -54,6 +54,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ce6d3f36df02",
+   "date": "2026-12-04",
+   "title": "DeRE receberá eventos mensais em produção beta nesta sexta (4)",
+   "resumo": "Receita e CGIBS anunciam recepção de eventos mensais da DeRE às 9h desta sexta (4). Informações de novembro devem ser enviadas até dia 15. Leia mais em https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/",
+   "link": "https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T12:30:23Z"
+  },
+  {
+   "id": "505503531275",
+   "date": "2026-12-04",
+   "title": "O verdadeiro desafio da Reforma Tributária é explicar o cálculo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXUyS2toNjFINWtXVmxCTkphTHJHdl85Nnl3ZDh2R19GV085OWZESjVvNkRXWE9XVVdLOEN0am1KY1U4SVdTYlRjSGs0WnA2YS0xWjZMbFBZcmdLTmdraWhQYzUtN3VNcVVzUnZvdjEwVTNqd3BSbDNDMTJKbW5rdW1vNkZQajA3TDR2c3NKbnZJT3I5SjhnRmN2cWVYVGRZZ1UyMXJVbjFGWldiVExzbDZwa1V0NFFPUmVPUF9Jbk05RnJSeWc?oc=5",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-04T12:30:23Z",
+   "tries": 1
+  },
   {
    "id": "ad7ccb5cf80e",
    "date": "2026-12-04",
@@ -1943,32 +1968,6 @@
    "tag": "Simples",
    "addedAt": "2026-12-01T13:09:14Z",
    "tries": 2
-  },
-  {
-   "id": "3f41152b5651",
-   "date": "2026-12-01",
-   "title": "Reforma Tributária: Imposto Seletivo entra em vigor em 2027 e exige revisão de preços, contratos e sistemas fiscais",
-   "resumo": "Medida Provisória 1.399/2026 estabelece regras e alíquotas do Imposto Seletivo para 2027; empresas devem antecipar ajustes operacionais e financeiros diante das incertezas sobre a carga tributária futura",
-   "link": "https://www.portaldoagronegocio.com.br/politica-rural/governo/noticias/reforma-tributaria-imposto-seletivo-entra-em-vigor-em-2027-e-exige-revisao-de-precos-contratos-e-sistemas-fiscais",
-   "source": "Portal do Agronegócio",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T13:09:14Z",
-   "tries": 1
-  },
-  {
-   "id": "c169056ae5be",
-   "date": "2026-12-01",
-   "title": "Reforma tributária pode elevar custos e dificultar operações do agronegócio",
-   "resumo": "Indefinições sobre créditos, compras de matéria-prima e documentação fiscal preocupam indústria e produtores; setor defende diferimento para reduzir custos financeiros e evitar entraves na comercialização da safra",
-   "link": "https://dcomercio.com.br/publicacao/s/reforma-tributaria-pode-elevar-custos-e-dificultar-operacoes-do-agronegocio",
-   "source": "DComercio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
   }
  ]
 }

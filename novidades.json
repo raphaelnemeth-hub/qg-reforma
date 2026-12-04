@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-04T22:46:05Z",
- "lastCheckBr": "04/12/2026 19:46",
+ "lastCheckAt": "2026-12-04T23:47:40Z",
+ "lastCheckBr": "04/12/2026 20:47",
  "added": 18,
  "feeds": [
   {
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 7,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 15
+   "found": 97,
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,18 @@
   }
  ],
  "items": [
+  {
+   "id": "d823da557958",
+   "date": "2026-12-04",
+   "title": "Reforma tributária: 5 cuidados para empresas em 2027",
+   "resumo": "Veja cinco medidas para preparar a empresa para a reforma tributária em 2027, revisar contratos e preços, organizar créditos e ajustar o fluxo de caixa. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T23:47:40Z"
+  },
   {
    "id": "4e57989ce51e",
    "date": "2026-12-04",
@@ -1950,19 +1962,6 @@
    "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
    "link": "https://www.legisweb.com.br/noticia/?id",
    "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "b126d9fc309d",
-   "date": "2026-12-01",
-   "title": "IBS e CBS na base do ICMS",
-   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
-   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
-   "source": "Consultor Jurídico",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T07:56:51Z",
- "lastCheckBr": "04/12/2026 04:56",
- "added": 28,
+ "lastCheckAt": "2026-12-04T08:59:03Z",
+ "lastCheckBr": "04/12/2026 05:59",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,17 +43,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 23
+   "found": 95,
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 15,
+   "found": 14,
    "new": 5
   }
  ],
  "items": [
+  {
+   "id": "74f8bf125d34",
+   "date": "2026-12-04",
+   "title": "A reforma tributária na conta de luz",
+   "resumo": "Aneel abre consulta e expõe disputa sobre créditos e preços",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-na-conta-de-luz",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
   {
    "id": "98e25522dea5",
    "date": "2026-12-03",
@@ -1955,19 +1968,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-01T05:41:36Z",
-   "tries": 1
-  },
-  {
-   "id": "d49079781aee",
-   "date": "2026-11-30",
-   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T07:56:51Z",
    "tries": 1
   }
  ]

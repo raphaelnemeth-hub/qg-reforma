@@ -1,12 +1,12 @@
 {
- "lastCheckAt": "2026-12-04T19:59:45Z",
- "lastCheckBr": "04/12/2026 16:59",
- "added": 17,
+ "lastCheckAt": "2026-12-04T20:50:27Z",
+ "lastCheckBr": "04/12/2026 17:50",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 1,
+   "found": 2,
    "new": 1
   },
   {
@@ -30,7 +30,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 9,
+   "found": 6,
    "new": 0
   },
   {
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 99,
-   "new": 12
+   "found": 95,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,31 @@
   }
  ],
  "items": [
+  {
+   "id": "80e9a1e4744a",
+   "date": "2026-12-04",
+   "title": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
+   "resumo": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-04T20:50:27Z"
+  },
+  {
+   "id": "c0cb36ade753",
+   "date": "2026-12-04",
+   "title": "Reforma tributária chega aos tribunais antes de 2027",
+   "resumo": "STF e STJ discutem soluções para evitar conflitos, enquanto pendências regulatórias dificultam o planejamento financeiro das empresas",
+   "link": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027",
+   "source": "Capital Aberto",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T20:50:27Z",
+   "tries": 1
+  },
   {
    "id": "bdfd196e70fc",
    "date": "2026-12-04",
@@ -1688,6 +1713,19 @@
    "tries": 1
   },
   {
+   "id": "ffd218f78422",
+   "date": "2026-12-01",
+   "title": "Condomínio edilício na Reforma Tributária: quando paga IBS e CBS",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/condominio-edilicio-na-reforma-tributaria-quando-paga-ibs-e-cbs.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-04T20:50:27Z",
+   "tries": 1
+  },
+  {
    "id": "016a9e93257e",
    "date": "2026-12-01",
    "title": "Reforma tributária preocupa agronegócio com impactos no capital de giro, acúmulo de créditos e recebimento da produção",
@@ -1927,45 +1965,6 @@
    "resumo": "Desligamento da DI previsto para dezembro e novos campos de CBS e IBS exigem revisão dos cadastros e sistemas de importação. Da Redação Brasília – A reta final de 2026 reúne dois movimentos que exigem atenção das empresas importadoras: o avanço da Declaração…",
    "link": "https://comexdobrasil.com/duimp-e-reforma-tributaria-importadores-enfrentam-dupla-transicao-na-virada-de-2027/",
    "source": "Comex do Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "d38ea9272eca",
-   "date": "2026-12-01",
-   "title": "Reforma tributária: como a IA pode evitar gargalos operacionais nas grandes empresas",
-   "resumo": "",
-   "link": "https://exame.com/bussola/reforma-tributaria-como-a-ia-pode-evitar-gargalos-operacionais-nas-grandes-empresas/",
-   "source": "Exame",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 2
-  },
-  {
-   "id": "c008778619ec",
-   "date": "2026-12-01",
-   "title": "Reforma tributária zera impostos sobre carnes e muda regras para frigoríficos e pecuaristas",
-   "resumo": "Nova estrutura prevê crédito tributário na compra de animais e de insumos, desoneração das exportações e tratamento diferenciado para subprodutos.",
-   "link": "https://opresenterural.com.br/reforma-tributaria-zera-impostos-sobre-carnes-e-muda-regras-para-frigorificos-e-pecuaristas/",
-   "source": "O Presente Rural",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "77d99ffc9e3d",
-   "date": "2026-12-01",
-   "title": "Abras defende mudança no calendário legal para cobrança da CBS para 2028",
-   "resumo": "Associação Brasileira de Supermercados alerta para riscos operacionais, impactos sobre pequenos negócios ao pedir mais prazo",
-   "link": "https://veja.abril.com.br/economia/abras-defende-mudanca-no-calendario-legal-para-cobranca-da-cbs-para-2028/",
-   "source": "VEJA",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

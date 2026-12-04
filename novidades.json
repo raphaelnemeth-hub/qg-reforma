@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T10:05:39Z",
- "lastCheckBr": "04/12/2026 07:05",
- "added": 26,
+ "lastCheckAt": "2026-12-04T11:25:03Z",
+ "lastCheckBr": "04/12/2026 08:25",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -49,11 +49,24 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
-   "new": 5
+   "found": 13,
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "ad7ccb5cf80e",
+   "date": "2026-12-04",
+   "title": "TCU aprova por unanimidade metodologia da CBS para 2028",
+   "resumo": "TCU aprova a metodologia de cálculo da alíquota de referência e do redutor de compras governamentais da CBS para 2028.",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tcu-aprova-por-unanimidade-metodologia-da-cbs-para-2028",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-04T11:25:03Z",
+   "tries": 1
+  },
   {
    "id": "74f8bf125d34",
    "date": "2026-12-04",
@@ -1955,19 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-01T10:59:04Z",
-   "tries": 1
-  },
-  {
-   "id": "fbab72973c92",
-   "date": "2026-12-01",
-   "title": "Benefícios fiscais elevam em 4,3 pontos percentuais a alíquota de referência da CBS",
-   "resumo": "As isenções e os regimes diferenciados de tributação previstos na reforma tributária acrescentam 4,3 pontos percentuais à alíquota de referência da Contribuição sobre Bens e Serviços (CBS), segundo estudo da Instituição Fiscal Independente (IFI), vinculada ao…",
-   "link": "https://www.portalin.com.br/business/beneficios-fiscais-elevam-em-43-pontos-percentuais-a-aliquota-de-referencia-da-cbs/",
-   "source": "Portal IN - Pompeu Vasconcelos",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T05:41:36Z",
    "tries": 1
   }
  ]

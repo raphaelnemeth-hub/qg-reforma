@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T08:59:03Z",
- "lastCheckBr": "04/12/2026 05:59",
- "added": 18,
+ "lastCheckAt": "2026-12-04T10:05:39Z",
+ "lastCheckBr": "04/12/2026 07:05",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 13
+   "found": 96,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",

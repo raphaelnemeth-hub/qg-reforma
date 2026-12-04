@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-03T23:33:45Z",
- "lastCheckBr": "03/12/2026 20:33",
- "added": 25,
+ "lastCheckAt": "2026-12-04T01:56:28Z",
+ "lastCheckBr": "03/12/2026 22:56",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,17 +43,56 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
+   "found": 94,
    "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 14,
-   "new": 4
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "97ea95069483",
+   "date": "2026-12-03",
+   "title": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+   "source": "GOV.BR",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T01:56:28Z",
+   "tries": 1
+  },
+  {
+   "id": "cd6374cafa1b",
+   "date": "2026-12-03",
+   "title": "Reforma tributária pode tornar exportação mais vantajosa para empresas de tecnologia",
+   "resumo": "",
+   "link": "https://itforum.com.br/artigos/reforma-tributaria-exportacao-vantajosa/?amp",
+   "source": "IT Forum",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T01:56:28Z",
+   "tries": 1
+  },
+  {
+   "id": "6f8d74ef6ce0",
+   "date": "2026-12-03",
+   "title": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
+   "resumo": "Ministro do STF deu 5 dias para Congresso, Fazenda, Receita e Comitê Gestor se manifestarem. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T01:56:28Z",
+   "tries": 1
+  },
   {
    "id": "9e44d2db5af6",
    "date": "2026-12-03",
@@ -1893,81 +1932,42 @@
    "tries": 1
   },
   {
-   "id": "44e0ff52ac82",
+   "id": "d49079781aee",
    "date": "2026-11-30",
-   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T01:56:28Z",
+   "tries": 1
+  },
+  {
+   "id": "353906d21764",
+   "date": "2026-11-30",
+   "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
    "resumo": "",
-   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "source": "Portal da Câmara dos Deputados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
-  },
-  {
-   "id": "7de761feffe9",
-   "date": "2026-11-30",
-   "title": "CBS 2027: veja quais estoques podem gerar crédito presumido",
-   "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade.",
-   "link": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
-   "source": "Portal Contabeis",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
+   "source": "O GLOBO",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
+   "addedAt": "2026-12-04T01:56:28Z",
    "tries": 1
   },
   {
-   "id": "5ba2ba2c1880",
+   "id": "3d42830b9cdb",
    "date": "2026-11-30",
-   "title": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
-   "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS.",
-   "link": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-   "source": "Portal Contabeis",
+   "title": "Receita Federal cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
-  },
-  {
-   "id": "20e4b45382d7",
-   "date": "2026-11-30",
-   "title": "As multas do IBS e da CBS, a LC 236 e o conflito com o STF",
-   "resumo": "Há contradições entre as normas que tratam nacionalmente das penalidades isoladas, em todas as esferas",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
-  },
-  {
-   "id": "580bdebab27c",
-   "date": "2026-11-30",
-   "title": "STJ propõe valor como critério para definir competência de julgamento de CBS/IBS",
-   "resumo": "Integrantes do recém-criado observatório da reforma tributária do STJ defendem que o critério de escolha para o local do litígio envolvendo CBS e IBS seja o valor da ação.",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
-  },
-  {
-   "id": "208e163a4732",
-   "date": "2026-11-30",
-   "title": "CBS em 2027: impactos na escolha do regime tributário",
-   "resumo": "Veja como a CBS muda o caixa, a escolha entre lucro presumido e real e o aproveitamento de créditos a partir de janeiro de 2027.",
-   "link": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
+   "addedAt": "2026-12-04T01:56:28Z",
    "tries": 1
   }
  ]

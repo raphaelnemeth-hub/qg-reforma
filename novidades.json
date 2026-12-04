@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-04T18:53:19Z",
- "lastCheckBr": "04/12/2026 15:53",
- "added": 22,
+ "lastCheckAt": "2026-12-04T19:59:45Z",
+ "lastCheckBr": "04/12/2026 16:59",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 18
+   "found": 99,
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,31 @@
   }
  ],
  "items": [
+  {
+   "id": "bdfd196e70fc",
+   "date": "2026-12-04",
+   "title": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-04T19:59:45Z"
+  },
+  {
+   "id": "0dcfc5aaa6be",
+   "date": "2026-12-04",
+   "title": "Empresas podem ficar livres de multas apesar de erros com IBS e CBS em 2027. Veja como",
+   "resumo": "Programa da Receita prevê proteção contra penalidades em caso de dúvidas sobre as novas regras de IBS e CBS",
+   "link": "https://investnews.com.br/negocios/programa-conformidade-multa-ibs-e-cbs/",
+   "source": "InvestNews",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T19:59:45Z",
+   "tries": 1
+  },
   {
    "id": "62d865b42d30",
    "date": "2026-12-04",
@@ -191,6 +216,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "1d364ab87ed9",
+   "date": "2026-12-03",
+   "title": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
+   "resumo": "Emenda Constitucional nº 132/2023 submeteu os regimes diferenciados do IBS e da CBS a uma avaliação quinquenal de custo-benefício e determinou",
+   "link": "https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-afericao-da-igualdade-de-genero-e-etnico-racial/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T19:59:45Z",
    "tries": 1
   },
   {
@@ -1650,6 +1688,19 @@
    "tries": 1
   },
   {
+   "id": "016a9e93257e",
+   "date": "2026-12-01",
+   "title": "Reforma tributária preocupa agronegócio com impactos no capital de giro, acúmulo de créditos e recebimento da produção",
+   "resumo": "1º/12/2026 A proximidade do início da cobrança efetiva da Contribuição sobre Bens e Serviços (CBS), em janeiro de 2027, tem mobilizado entidades do agronegócio em torno dos impactos financeiros e operacionais da reforma tributária. As principais preocupações…",
+   "link": "https://tagdlaw.com.br/reforma-tributaria-preocupa-agronegocio-com-impactos-no-capital-de-giro-acumulo-de-creditos-e-recebimento-da-producao/",
+   "source": "TAGD Advogados",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T19:59:45Z",
+   "tries": 1
+  },
+  {
    "id": "3bfbd87b91c8",
    "date": "2026-12-01",
    "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
@@ -1919,56 +1970,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
-  },
-  {
-   "id": "d6644e990ff7",
-   "date": "2026-12-01",
-   "title": "Cancelado debate sobre regulamentação da reforma tributária",
-   "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da…",
-   "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
-   "source": "Agência Câmara",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T17:44:27Z"
-  },
-  {
-   "id": "8ad975b27dba",
-   "date": "2026-12-01",
-   "title": "NF-e ABI: nova versão chega à produção em dezembro",
-   "resumo": "Nota Técnica 2026.001 prevê implantação da NF-e ABI em produção em 14 de dezembro e atualiza eventos, QR Code, DANFE -ABI e regras de validação. Leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
-   "link": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-01T17:44:27Z"
-  },
-  {
-   "id": "69507ad4bfc4",
-   "date": "2026-12-01",
-   "title": "Reforma Tributária prevê alíquota zero de CBS e IBS para itens da cesta básica a partir de 2027; entenda o que muda",
-   "resumo": "Nova etapa da reforma começa em janeiro e prevê redução da tributação sobre alimentos essenciais; medida não zera todos os impostos nem garante queda automática nos preços",
-   "link": "https://africanizeoficial.com.br/reforma-tributaria-preve-aliquota-zero-de-cbs-e-ibs-para-itens-da-cesta-basica-a-partir-de-2027-entenda-o-que-muda",
-   "source": "africanizeoficial.com.br",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
-  },
-  {
-   "id": "fe5a55c7dbe7",
-   "date": "2026-12-01",
-   "title": "Reforma tributária: o que muda para seguros, corretores e intermediários? Veja perguntas e respostas",
-   "resumo": "A transição começa em 2027 e exige atenção às regras específicas do setor, à emissão de notas fiscais e às escolhas de empresas do Simples Nacional. A reforma tributária do consumo muda a forma de cobrar impostos sobre bens e serviços no Brasil. Para o setor…",
-   "link": "https://cqcs.com.br/noticia/reforma-tributaria-o-que-muda-para-seguros-corretores-e-intermediarios-veja-perguntas-e-respostas/",
-   "source": "CQCS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T17:44:27Z",
    "tries": 1
   }
  ]

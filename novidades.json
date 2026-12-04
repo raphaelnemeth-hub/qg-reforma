@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T16:51:10Z",
- "lastCheckBr": "04/12/2026 13:51",
- "added": 23,
+ "lastCheckAt": "2026-12-04T17:51:42Z",
+ "lastCheckBr": "04/12/2026 14:51",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 19
+   "found": 95,
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,31 @@
   }
  ],
  "items": [
+  {
+   "id": "92e8c75d5cb1",
+   "date": "2026-12-04",
+   "title": "Reforma Tributária: quem pode entrar no Programa de Conformidade Tributária",
+   "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda como o Programa Nacional de Conformidade Tributária prevê garantias para contribuintes de boa-fé durante a transição para IBS e CBS . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T17:51:42Z"
+  },
+  {
+   "id": "c62ebd2413e6",
+   "date": "2026-12-04",
+   "title": "AASP realiza seminário sobre a Reforma Tributária",
+   "resumo": "Evento terá seis horas de programação, com participação presencial e transmissão pela internet, sob coordenação de Matheus Bueno de Oliveira.",
+   "link": "https://www.migalhas.com.br/agenda/469834/aasp-realiza-seminario-sobre-a-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T17:51:42Z",
+   "tries": 1
+  },
   {
    "id": "35d40dce04ce",
    "date": "2026-12-04",
@@ -638,6 +663,19 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "2cc5dc31261d",
+   "date": "2026-12-02",
+   "title": "Reforma tributária entra em vigor em janeiro sem a peça principal",
+   "resumo": "A cobrança efetiva de CBS e IBS começa em janeiro, mas o split payment foi adiado e o setor produtivo já foi ao STF pedir mais prazo.",
+   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/reforma-tributaria-janeiro-sem-peca-principal",
+   "source": "TV Sim Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T17:51:42Z",
    "tries": 1
   },
   {
@@ -1599,6 +1637,19 @@
    "tries": 1
   },
   {
+   "id": "3bfbd87b91c8",
+   "date": "2026-12-01",
+   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
+   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T17:51:42Z",
+   "tries": 1
+  },
+  {
    "id": "4a7dd9c1fae6",
    "date": "2026-12-01",
    "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
@@ -1919,56 +1970,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-01T17:44:27Z",
    "tries": 1
-  },
-  {
-   "id": "4fd681664168",
-   "date": "2026-12-01",
-   "title": "REFORMA TRIBUTÁRIA: JERÔNIMO PROPÕE NOVAS REGRAS PARA DISTRIBUIÇÃO DE IMPOSTOS NA BAHIA",
-   "resumo": "Descubra como a Reforma Tributária vai transformar a arrecadação na Bahia e beneficiar os municípios. Acesse agora e entenda!",
-   "link": "https://bahiaeconomica.com.br/economia-e-politica/reforma-tributaria-jeronimo-propoe-novas-regras-para-distribuicao-de-impostos-na-bahia-213028",
-   "source": "Bahia Econômica",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
-  },
-  {
-   "id": "daec8c4d7936",
-   "date": "2026-12-01",
-   "title": "Reforma Tributária muda a lógica do negócio hoteleiro",
-   "resumo": "Entrevista com Phelippe Grande, Partner Brasil da EY, empresa global com forte atuação em auditoria, impostos, transações e consultoria",
-   "link": "https://revistahoteis.com.br/reforma-tributaria-muda-a-logica-do-negocio-hoteleiro/",
-   "source": "Revista Hotéis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
-  },
-  {
-   "id": "47c9e4e13063",
-   "date": "2026-12-01",
-   "title": "CGIBS cria Comissão de Ética e define prazos para novas normas",
-   "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
-   "link": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T15:39:18Z"
-  },
-  {
-   "id": "44ceff2abbb2",
-   "date": "2026-12-01",
-   "title": "CGIBS define regras para créditos suplementares no orçamento",
-   "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
-   "link": "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-01T15:39:18Z"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-04T06:27:41Z",
- "lastCheckBr": "04/12/2026 03:27",
+ "lastCheckAt": "2026-12-04T07:56:51Z",
+ "lastCheckBr": "04/12/2026 04:56",
  "added": 28,
  "feeds": [
   {
@@ -43,7 +43,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
+   "found": 96,
    "new": 23
   },
   {
@@ -1958,16 +1958,16 @@
    "tries": 1
   },
   {
-   "id": "44e0ff52ac82",
+   "id": "d49079781aee",
    "date": "2026-11-30",
-   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-   "resumo": "",
-   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "source": "Portal da Câmara dos Deputados",
+   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+   "source": "Sistema FENACON",
    "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-04T06:27:41Z",
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T07:56:51Z",
    "tries": 1
   }
  ]

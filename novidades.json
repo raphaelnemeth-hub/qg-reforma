@@ -1,14 +1,13 @@
 {
- "lastCheckAt": "2026-12-04T15:32:06Z",
- "lastCheckBr": "04/12/2026 12:32",
- "added": 27,
+ "lastCheckAt": "2026-12-04T16:51:10Z",
+ "lastCheckBr": "04/12/2026 13:51",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "ParseError"
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -32,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,17 +42,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 22
+   "found": 92,
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
+   "found": 13,
    "new": 4
   }
  ],
  "items": [
+  {
+   "id": "35d40dce04ce",
+   "date": "2026-12-04",
+   "title": "Receita Federal e Comitê Gestor do IBS regulamentam Programa Nacional de Conformidade Tributária para 2027",
+   "resumo": "A Secretaria Especial da Receita Federal do Brasil (RFB) e o Comit&ecirc; Gestor do Imposto sobre Bens e Servi&ccedil;os (CGIBS) editaram o Ato Conjunto RFB/CGIBS n&ordm; 9, de 1&ordm; de dezembro ...",
+   "link": "https://iaf.org.br/conteudo/10370/receita-federal-e-comite-gestor-do-ibs-regulamentam-programa-nacional-de-conformidade-tributaria-para-2027",
+   "source": "Instituto dos Auditores Fiscais do Estado da Bahia",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-04T16:51:10Z",
+   "tries": 1
+  },
   {
    "id": "dd736681780c",
    "date": "2026-12-04",
@@ -77,7 +89,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T15:32:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "392a9cafffa5",
@@ -1587,6 +1599,19 @@
    "tries": 1
   },
   {
+   "id": "4a7dd9c1fae6",
+   "date": "2026-12-01",
+   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
+   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS. Propostas buscam evitar processos duplicados e decisões contraditórias.",
+   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T16:51:10Z",
+   "tries": 1
+  },
+  {
    "id": "ee8ed26447bf",
    "date": "2026-12-01",
    "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
@@ -1944,32 +1969,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-01T15:39:18Z"
-  },
-  {
-   "id": "3bfbd87b91c8",
-   "date": "2026-12-01",
-   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
-   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 1
-  },
-  {
-   "id": "8204509156d0",
-   "date": "2026-12-01",
-   "title": "Câmara ouve Receita amanhã sobre alíquota da CBS, Imposto Seletivo e sistemas",
-   "resumo": "",
-   "link": "https://fenafisco.org.br/amp/01/12/2026/camara-ouve-receita-amanha-sobre-aliquota-da-cbs-imposto-seletivo-e-sistemas/",
-   "source": "Fenafisco",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-01T15:39:18Z",
-   "tries": 2
   }
  ]
 }

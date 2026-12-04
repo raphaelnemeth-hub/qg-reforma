@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T17:51:42Z",
- "lastCheckBr": "04/12/2026 14:51",
- "added": 18,
+ "lastCheckAt": "2026-12-04T18:53:19Z",
+ "lastCheckBr": "04/12/2026 15:53",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 13
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "62d865b42d30",
+   "date": "2026-12-04",
+   "title": "Reforma Tributária: definição da alíquota da CBS entra na pauta do Senado",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) do Senado Federal incluiu na pauta da próxima terça-feira (8), às 10h, a matéria que subsidiará a definição da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027. O relator, senador…",
+   "link": "https://cbic.org.br/reforma-tributaria-definicao-da-aliquota-da-cbs-entra-na-pauta-do-senado/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-04T18:53:19Z",
+   "tries": 1
+  },
   {
    "id": "92e8c75d5cb1",
    "date": "2026-12-04",
@@ -1952,19 +1965,6 @@
    "resumo": "A transição começa em 2027 e exige atenção às regras específicas do setor, à emissão de notas fiscais e às escolhas de empresas do Simples Nacional. A reforma tributária do consumo muda a forma de cobrar impostos sobre bens e serviços no Brasil. Para o setor…",
    "link": "https://cqcs.com.br/noticia/reforma-tributaria-o-que-muda-para-seguros-corretores-e-intermediarios-veja-perguntas-e-respostas/",
    "source": "CQCS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T17:44:27Z",
-   "tries": 1
-  },
-  {
-   "id": "c010f6cc8415",
-   "date": "2026-12-01",
-   "title": "Reforma tributária no agro: produtor rural pode vender com CPF até 2028, mas receita pode antecipar CNPJ",
-   "resumo": "Dispensa vale para produtores que permanecem fora do regime regular do IBS e da CBS. Para quem se enquadra pelo faturamento, a data da mudança depende de quanto a receita bruta ultrapassa o limite anual.",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-no-agro-produtor-rural-pode-vender-com-cpf-ate-2028-mas-receita-pode-antecipar-cnpj",
-   "source": "Portal do Agronegócio",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

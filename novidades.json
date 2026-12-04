@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T03:35:29Z",
- "lastCheckBr": "04/12/2026 00:35",
- "added": 17,
+ "lastCheckAt": "2026-12-04T05:00:27Z",
+ "lastCheckBr": "04/12/2026 02:00",
+ "added": 30,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,17 +43,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 12
+   "found": 97,
+   "new": 24
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
-   "new": 5
+   "found": 15,
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "98e25522dea5",
+   "date": "2026-12-03",
+   "title": "Versões dos esquemas XSD da DeRE",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/03190756-06-versoes-dos-esquemas-xsd-da-dere-04-12-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T05:00:27Z",
+   "tries": 1
+  },
   {
    "id": "97ea95069483",
    "date": "2026-12-03",
@@ -537,7 +550,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T03:35:29Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1128e0f4e41b",
@@ -1945,29 +1958,16 @@
    "tries": 1
   },
   {
-   "id": "44e0ff52ac82",
+   "id": "d49079781aee",
    "date": "2026-11-30",
-   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-   "resumo": "",
-   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "source": "Portal da Câmara dos Deputados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-04T03:35:29Z",
-   "tries": 1
-  },
-  {
-   "id": "2d538703d575",
-   "date": "2026-11-30",
-   "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
-   "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções.",
-   "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
-   "source": "Portal Contabeis",
+   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+   "source": "Sistema FENACON",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-04T03:35:29Z",
+   "addedAt": "2026-12-04T05:00:27Z",
    "tries": 1
   }
  ]

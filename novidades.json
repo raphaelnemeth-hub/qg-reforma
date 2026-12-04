@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T01:56:28Z",
- "lastCheckBr": "03/12/2026 22:56",
- "added": 26,
+ "lastCheckAt": "2026-12-04T03:35:29Z",
+ "lastCheckBr": "04/12/2026 00:35",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 21
+   "found": 95,
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -78,7 +78,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T01:56:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6f8d74ef6ce0",
@@ -524,6 +524,19 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "c90a31a83f4f",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária Avançada – Regimes Especiais do IBS e CBS",
+   "resumo": "",
+   "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva/direito/reforma-tributaria-avancada-regimes-especiais-do-ibs-e-cbs",
+   "source": "Insper",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-04T03:35:29Z",
    "tries": 1
   },
   {
@@ -1932,42 +1945,29 @@
    "tries": 1
   },
   {
-   "id": "d49079781aee",
+   "id": "44e0ff52ac82",
    "date": "2026-11-30",
-   "title": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Pixabay Atualmente, a tributação pelo ISS segue, como regra,...",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
-   "tries": 1
-  },
-  {
-   "id": "353906d21764",
-   "date": "2026-11-30",
-   "title": "Reforma tributária: a um mês da CBS, falta de regras dificulta preparo das empresas para novo imposto",
+   "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdjT3A1ODJCeDJCczE5bm1QbjBFS1N2ZnhPSmZpdkw1OUVVb1NDSDdSc2VobGh5SHc5NTdQYWdOTHk5N0RoQVlYa1J5ZmV3US03MHpFQnU3MmpZbE5ObWhGbGlCMjFVVnE1LUNGUUgtWnlmT1czMWQtaEVnTDVFTUItNUItR25UYnlWbVdibDZJRXJWZDlvLS1xcnZRTmhUNWtma1lCRC1DWjE0b2k2LVZWemxIa1BWdG1kMEhTdnM2X1ZfSDM0N1dFd05TVktCeG12Ump0YThSSVRsRTNRd09pal9ZMDdGc1lNUkNSQdIB_gFBVV95cUxQc05xYlVTY2VUVnhCOUVjeXpLSkJBbXhDd1BDa3dYM3c2cF9VcUNOaDdmY1A2WHhSc1RjYUFfTXluR05YN2dWcFpLNVo0MktsM3BhMlZLUkJiLWVEUEpfRUZJa3RtcUJ6QWhlRENlYVJEVlN3Y0t0YTFfUk9kRk9iZ2RyRE9NQzRiVUFLVnlSQThLYm96Xzl3WjJSWWV4UzFPSjd3Qm9JSWV1MUlKNTZCZ2lkM2RydERSaHJOTDFsMEJXZkYyaVlqTU1GaFd6blpNMGRSTURZN3haWExYQ0hudF9GQXFjMUxraFdqUVQxcmp0Tk5NcFdRN2xZNVN6dw?oc=5",
-   "source": "O GLOBO",
+   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
+   "source": "Portal da Câmara dos Deputados",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-04T03:35:29Z",
    "tries": 1
   },
   {
-   "id": "3d42830b9cdb",
+   "id": "2d538703d575",
    "date": "2026-11-30",
-   "title": "Receita Federal cria nova natureza jurídica no CNPJ para pessoas físicas contribuintes do IBS e da CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
+   "title": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
+   "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções.",
+   "link": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
+   "source": "Portal Contabeis",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
+   "addedAt": "2026-12-04T03:35:29Z",
    "tries": 1
   }
  ]

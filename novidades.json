@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T12:19:52Z",
- "lastCheckBr": "05/12/2026 09:19",
- "added": 19,
+ "lastCheckAt": "2026-12-05T13:38:15Z",
+ "lastCheckBr": "05/12/2026 10:38",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,29 +30,41 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 10,
-   "new": 1
+   "found": 11,
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 15
+   "found": 94,
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
-   "new": 3
+   "found": 12,
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "18981e36b3fa",
+   "date": "2026-12-05",
+   "title": "Economistas alertam que choques de preços devem levar inflação ao pico de quatro anos",
+   "resumo": "Imagem ilustrativa sobre o mercado de câmbio brasileiro, com dólar americano, moeda de real, gráfico de preços e a B3 ao fundo. A composição representa o aumento da negociação de derivativos de câmbio e a compra líquida recorde de dólares por investidores…",
+   "link": "https://www.infomoney.com.br/economia/economistas-alertam-que-choques-de-precos-devem-levar-inflacao-ao-pico-de-quatro-anos/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T13:38:15Z"
+  },
   {
    "id": "2ce2bfd21dfa",
    "date": "2026-12-05",
@@ -76,6 +88,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "6e018d7d5c57",
+   "date": "2026-12-04",
+   "title": "Reforma tributária: 72 mil empresas ainda falham no destaque da CBS/IBS",
+   "resumo": "",
+   "link": "https://monitormercantil.com.br/reforma-tributaria-72-mil-empresas-ainda-falham-no-destaque-da-cbs-ibs/",
+   "source": "Monitor Mercantil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T13:38:15Z",
    "tries": 1
   },
   {
@@ -352,6 +377,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "51dfca99ee13",
+   "date": "2026-12-03",
+   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 14, DE 03 DE DEZEMBRO DE 2026 Dispõe sobre a aprovação da Secre",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T13:38:15Z",
    "tries": 1
   },
   {
@@ -1850,6 +1888,19 @@
    "tries": 1
   },
   {
+   "id": "b2c2e4ad97be",
+   "date": "2026-12-01",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+   "source": "GOV.BR",
+   "official": true,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-05T13:38:15Z",
+   "tries": 1
+  },
+  {
    "id": "05b76dd3121d",
    "date": "2026-12-01",
    "title": "Entidades de tecnologia cobram prazo de 180 dias para adequação à Reforma Tributária",
@@ -1912,58 +1963,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T19:59:45Z",
-   "tries": 1
-  },
-  {
-   "id": "3bfbd87b91c8",
-   "date": "2026-12-01",
-   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
-   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T17:51:42Z",
-   "tries": 1
-  },
-  {
-   "id": "4a7dd9c1fae6",
-   "date": "2026-12-01",
-   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
-   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS. Propostas buscam evitar processos duplicados e decisões contraditórias.",
-   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T16:51:10Z",
-   "tries": 1
-  },
-  {
-   "id": "ee8ed26447bf",
-   "date": "2026-12-01",
-   "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
-   "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS, Imposto Seletivo, créditos tributários e adaptação dos sistemas.",
-   "link": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-04T15:32:06Z",
-   "tries": 1
-  },
-  {
-   "id": "a22a9a4057ed",
-   "date": "2026-12-01",
-   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
-   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T13:48:28Z",
    "tries": 1
   }
  ]

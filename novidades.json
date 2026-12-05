@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T00:58:54Z",
- "lastCheckBr": "04/12/2026 21:58",
- "added": 24,
+ "lastCheckAt": "2026-12-05T02:29:11Z",
+ "lastCheckBr": "04/12/2026 23:29",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 9,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 97,
-   "new": 19
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1812,6 +1812,32 @@
    "tries": 1
   },
   {
+   "id": "05b76dd3121d",
+   "date": "2026-12-01",
+   "title": "Entidades de tecnologia cobram prazo de 180 dias para adequação à Reforma Tributária",
+   "resumo": "Em carta conjunta, sete entidades alertam para o risco de descumprimento da legislação diante de pendências na regulamentação do IBS e da CBS.",
+   "link": "https://telesintese.com.br/entidades-de-tecnologia-cobram-prazo-de-180-dias-para-adequacao-a-reforma-tributaria/",
+   "source": "TeleSíntese",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T02:29:11Z",
+   "tries": 1
+  },
+  {
+   "id": "6475a98cfce9",
+   "date": "2026-12-01",
+   "title": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
+   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
+   "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T02:29:11Z",
+   "tries": 1
+  },
+  {
    "id": "b126d9fc309d",
    "date": "2026-12-01",
    "title": "IBS e CBS na base do ICMS",
@@ -1940,32 +1966,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-02T01:35:58Z",
    "tries": 1
-  },
-  {
-   "id": "e75f36c362cb",
-   "date": "2026-12-01",
-   "title": "Reforma tributária zera impostos sobre carnes e muda regras para frigoríficos e produtores",
-   "resumo": "Nova estrutura prevê crédito tributário na compra de animais e de insumos, desoneração das exportações e tratamento diferenciado para subprodutos.",
-   "link": "https://opresenterural.com.br/reforma-tributaria-zera-impostos-sobre-carnes-e-muda-regras-para-frigorificos-e-produtores/",
-   "source": "O Presente Rural",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T01:35:58Z",
-   "tries": 1
-  },
-  {
-   "id": "26fb8355d4d0",
-   "date": "2026-12-01",
-   "title": "PORTARIA CGIBS Nº 14/2026, DE 1º DE DEZEMBRO DE 2026",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174345-portaria-14-2026-sigef.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T23:34:39Z",
-   "tries": 2
   }
  ]
 }

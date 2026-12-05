@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T08:12:16Z",
- "lastCheckBr": "05/12/2026 05:12",
- "added": 23,
+ "lastCheckAt": "2026-12-05T09:21:52Z",
+ "lastCheckBr": "05/12/2026 06:21",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 20
+   "found": 97,
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "eb4c06598224",
+   "date": "2026-12-05",
+   "title": "Reforma Tributária: supermercados pedem adiamento da CBS para 2028",
+   "resumo": "ABRAS defende que 2027 seja destinado à fase de testes do novo sistema da reforma tributária e alerta para riscos operacionais, custos e impactos sobre os consumidores",
+   "link": "https://movimentoeconomico.com.br/economia/lei-de-incentivos/tributacao/reforma-tributaria/2026/12/05/reforma-tributaria-supermercados-pedem-adiamento-da-cbs-para-2028/",
+   "source": "Movimento Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
   {
    "id": "4bfe2d504651",
    "date": "2026-12-04",
@@ -1953,19 +1966,6 @@
    "tag": "Legislação",
    "addedAt": "2026-12-02T13:48:28Z",
    "tries": 2
-  },
-  {
-   "id": "e819d6e9733c",
-   "date": "2026-12-01",
-   "title": "Como ficam as tarifas de energia elétrica com a reforma tributária",
-   "resumo": "A diretoria da Agência Nacional de Energia Elétrica (Aneel) aprovou nesta terça-feira, 1º de dezembro, uma metodologia para reduzir em 3,65% ou 9,25% os",
-   "link": "https://megawhat.uol.com.br/regulacao/aneel-aprova-regras-para-repasse-dos-efeitos-da-reforma-tributaria-as-tarifas/",
-   "source": "MegaWhat",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T11:43:11Z",
-   "tries": 1
   }
  ]
 }

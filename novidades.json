@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-05T22:37:30Z",
- "lastCheckBr": "05/12/2026 19:37",
+ "lastCheckAt": "2026-12-05T23:34:38Z",
+ "lastCheckBr": "05/12/2026 20:34",
  "added": 15,
  "feeds": [
   {
@@ -48,7 +48,7 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 12,
+   "found": 11,
    "new": 3
   }
  ],

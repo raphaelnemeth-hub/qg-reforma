@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-05T20:40:22Z",
- "lastCheckBr": "05/12/2026 17:40",
+ "lastCheckAt": "2026-12-05T21:38:31Z",
+ "lastCheckBr": "05/12/2026 18:38",
  "added": 16,
  "feeds": [
   {
@@ -42,13 +42,13 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
+   "found": 95,
    "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
+   "found": 12,
    "new": 3
   }
  ],
@@ -1888,6 +1888,19 @@
    "tries": 1
   },
   {
+   "id": "0d6780450289",
+   "date": "2026-12-01",
+   "title": "Reforma tributária: avanços e ajustes para ter no radar em outubro",
+   "resumo": "Brazil's tax reform implementation continues with key developments in October 2026, including the Federal Court of Accounts' approval of the CBS reference rate…",
+   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-avan%C3%A7os-e-ajustes-para-ter-no-radar-em-outubro",
+   "source": "Legal 500",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T21:38:31Z",
+   "tries": 1
+  },
+  {
    "id": "b126d9fc309d",
    "date": "2026-12-01",
    "title": "IBS e CBS na base do ICMS",
@@ -1951,19 +1964,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-05T16:40:25Z",
    "tries": 1
-  },
-  {
-   "id": "b2c2e4ad97be",
-   "date": "2026-12-01",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-   "source": "GOV.BR",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-05T16:40:25Z",
-   "tries": 2
   }
  ]
 }

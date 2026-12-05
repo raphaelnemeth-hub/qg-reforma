@@ -1,13 +1,14 @@
 {
- "lastCheckAt": "2026-12-05T17:39:22Z",
- "lastCheckBr": "05/12/2026 14:39",
- "added": 18,
+ "lastCheckAt": "2026-12-05T18:40:24Z",
+ "lastCheckBr": "05/12/2026 15:40",
+ "added": 3,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
-   "found": 2,
-   "new": 0
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Câmara",
@@ -41,14 +42,15 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": true,
-   "found": 94,
-   "new": 15
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 10,
+   "found": 11,
    "new": 3
   }
  ],

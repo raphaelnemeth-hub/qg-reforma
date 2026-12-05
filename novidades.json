@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-04T23:47:40Z",
- "lastCheckBr": "04/12/2026 20:47",
- "added": 18,
+ "lastCheckAt": "2026-12-05T00:58:54Z",
+ "lastCheckBr": "04/12/2026 21:58",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 7,
-   "new": 1
+   "found": 9,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 97,
-   "new": 14
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,43 @@
   }
  ],
  "items": [
+  {
+   "id": "3d9e6cd30f46",
+   "date": "2026-12-04",
+   "title": "Cashback da reforma: aposentado sozinho pode ficar de fora",
+   "resumo": "Aposentado que mora sozinho e recebe um salário mínimo pode não ter direito ao cashback da reforma tributária por superar o limite de renda por pessoa. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T00:58:54Z"
+  },
+  {
+   "id": "41a87d2408b6",
+   "date": "2026-12-04",
+   "title": "CNPJ técnico: veja regras para profissionais autônomos",
+   "resumo": "CNPJ técnico será exigido de profissionais autônomos contribuintes do IBS e da CBS a partir de 2027. Veja quem deve emitir nota fiscal e como se preparar. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T00:58:54Z"
+  },
+  {
+   "id": "5ccb402eaf7b",
+   "date": "2026-12-04",
+   "title": "Decreto altera regras da CBS para compra na planta, sinal, permutas e incorporadoras",
+   "resumo": "Decreto nº 13.194 muda o cálculo da CBS sobre parcelas de imóveis na planta, o tratamento do sinal e da caução e a tributação da torna em permutas, e atinge construtoras, imobiliárias e fundos.",
+   "link": "https://portas.com.br/noticias/reforma-tributaria-mercado-imobiliario-novas-regras/",
+   "source": "portas.com.br",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-05T00:58:54Z",
+   "tries": 1
+  },
   {
    "id": "d823da557958",
    "date": "2026-12-04",
@@ -277,6 +314,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "22c238da7bf6",
+   "date": "2026-12-03",
+   "title": "Resolução CGIBS nº 23/2026: o que mudou com o regulamento do IBS 2.0",
+   "resumo": "Resolução CGIBS nº 23/2026 altera o Regulamento do IBS: pagamento antecipado, serviços financeiros na DeRE, imóveis, créditos e ZFM/ALC.",
+   "link": "https://www.mattosfilho.com.br/unico/resolucao-cgibs-23-2026/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-05T00:58:54Z",
    "tries": 1
   },
   {
@@ -775,6 +825,19 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "609abc4950ca",
+   "date": "2026-12-02",
+   "title": "ALERTA TRIBUTÁRIO · REFORMA TRIBUTÁRIA",
+   "resumo": "Alterações do Regulamento da CBS e novas regras de conformidade em 2027O Decreto nº 13.194/2026 altera o Regulamento da CBS, e o Ato Conjunto RFB/CGIBS nº 9/2026 estabelece regras de conformidade para o primeiro ano de cobrança da CBS em substituição ao…",
+   "link": "https://www.lacerdagama.com.br/post/alerta-tribut%C3%A1rio-reforma-tribut%C3%A1ria",
+   "source": "Lacerda Gama",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T00:58:54Z",
    "tries": 1
   },
   {
@@ -1749,6 +1812,19 @@
    "tries": 1
   },
   {
+   "id": "b126d9fc309d",
+   "date": "2026-12-01",
+   "title": "IBS e CBS na base do ICMS",
+   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
+   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T00:58:54Z",
+   "tries": 1
+  },
+  {
    "id": "ffd218f78422",
    "date": "2026-12-01",
    "title": "Condomínio edilício na Reforma Tributária: quando paga IBS e CBS",
@@ -1890,83 +1966,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-01T23:34:39Z",
    "tries": 2
-  },
-  {
-   "id": "2ce1ecdf9328",
-   "date": "2026-12-01",
-   "title": "Humberto Ávila debate impactos da reforma tributária em Aula Magna promovida pela PGE-RS",
-   "resumo": "Enquanto o Brasil se prepara para colocar em prática as mudanças trazidas pela reforma tributária, especialistas e gestores públicos buscam respostas para os desafios que acompanharão a transição do novo modelo de arrecadação. Com foco nesse debate, a Pr...",
-   "link": "https://www.pge.rs.gov.br/humberto-avila-debate-impactos-da-reforma-tributaria-em-aula-magna-promovida-pela-pge-rs",
-   "source": "Procuradoria-Geral do Estado do RS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 1
-  },
-  {
-   "id": "05b76dd3121d",
-   "date": "2026-12-01",
-   "title": "Entidades de tecnologia cobram prazo de 180 dias para adequação à Reforma Tributária",
-   "resumo": "Em carta conjunta, sete entidades alertam para o risco de descumprimento da legislação diante de pendências na regulamentação do IBS e da CBS.",
-   "link": "https://telesintese.com.br/entidades-de-tecnologia-cobram-prazo-de-180-dias-para-adequacao-a-reforma-tributaria/",
-   "source": "TeleSíntese",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 1
-  },
-  {
-   "id": "8de05c366d94",
-   "date": "2026-12-01",
-   "title": "Reforma tributária: setor digital teme descumprimento geral",
-   "resumo": "Em manifesto, entidades do setor de TI e ligadas às plataformas digitais pedem a divulgação de um calendário público das definições pendentes relacionadas à reforma tributária e um prazo de 180 dias para as adaptações necessárias. Risco de descumprimento…",
-   "link": "https://teletime.com.br/01/12/2026/reforma-tributaria-setor-digital/",
-   "source": "TELETIME News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 1
-  },
-  {
-   "id": "6475a98cfce9",
-   "date": "2026-12-01",
-   "title": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
-   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
-   "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T21:49:33Z",
-   "tries": 1
-  },
-  {
-   "id": "42e81784c821",
-   "date": "2026-12-01",
-   "title": "NF-e para não contribuinte do ICMS começa hoje (1º)",
-   "resumo": "Obrigatoriedade da NF-e para contribuintes do IBS e da CBS sem Inscrição Estadual começa em 1º de dezembro; veja quem precisa emitir. Leia mais em https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
-   "link": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-01T19:45:29Z"
-  },
-  {
-   "id": "f52619a08fdb",
-   "date": "2026-12-01",
-   "title": "Reforma Tributária: RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-01T19:45:29Z",
-   "tries": 1
   }
  ]
 }

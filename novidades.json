@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T06:55:09Z",
- "lastCheckBr": "05/12/2026 03:55",
- "added": 19,
+ "lastCheckAt": "2026-12-05T08:12:16Z",
+ "lastCheckBr": "05/12/2026 05:12",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 16
+   "found": 95,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "4bfe2d504651",
+   "date": "2026-12-04",
+   "title": "Aprosoja Brasil e Abiove pedem adiamento da reforma tributária e diferimento do imposto na venda da produção agropecuária",
+   "resumo": "A Aprosoja Brasil defende duas medidas urgentes: o adiamento da entrada em vigor da reforma tributária, prevista para janeiro de 2027, e a aprovação do diferimento do IBS/CBS nas operações com produtos agropecuários. O pedido foi o centro da live promovida…",
+   "link": "https://aprosojabrasil.com.br/comunicacao/blog/destaques/2026/12/04/aprosoja-brasil-e-abiove-pedem-adiamento-da-reforma-tributaria-e-diferimento-do-imposto-na-venda-da-producao-agropecuaria/",
+   "source": "Aprosoja Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T08:12:16Z",
+   "tries": 1
+  },
   {
    "id": "3d9e6cd30f46",
    "date": "2026-12-04",
@@ -1952,19 +1965,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T11:43:11Z",
-   "tries": 1
-  },
-  {
-   "id": "71a94615c5cc",
-   "date": "2026-12-01",
-   "title": "Setor digital indica risco de descumprimento generalizado da reforma tributária",
-   "resumo": "Em manifesto, entidades do setor de TI e ligadas às plataformas digitais pedem a divulgação de um calendário público das definições pendentes relacionadas à reforma tributária e um prazo de 180 dias para as adaptações necessárias. Risco de descumprimento…",
-   "link": "https://teletime.com.br/01/12/2026/reforma-tributaria-setor-digital/",
-   "source": "TELETIME News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T01:35:58Z",
    "tries": 1
   }
  ]

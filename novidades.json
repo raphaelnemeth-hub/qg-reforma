@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T16:40:25Z",
- "lastCheckBr": "05/12/2026 13:40",
- "added": 19,
+ "lastCheckAt": "2026-12-05T17:39:22Z",
+ "lastCheckBr": "05/12/2026 14:39",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,14 +42,14 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
+   "found": 94,
    "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 12,
-   "new": 4
+   "found": 10,
+   "new": 3
   }
  ],
  "items": [
@@ -1888,6 +1888,32 @@
    "tries": 1
   },
   {
+   "id": "3bfbd87b91c8",
+   "date": "2026-12-01",
+   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
+   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T17:39:22Z",
+   "tries": 1
+  },
+  {
+   "id": "4a7dd9c1fae6",
+   "date": "2026-12-01",
+   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
+   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS. Propostas buscam evitar processos duplicados e decisões contraditórias.",
+   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T17:39:22Z",
+   "tries": 1
+  },
+  {
    "id": "ee8ed26447bf",
    "date": "2026-12-01",
    "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
@@ -1911,7 +1937,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-05T16:40:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ffd218f78422",
@@ -1937,32 +1963,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T15:37:15Z",
-   "tries": 1
-  },
-  {
-   "id": "6475a98cfce9",
-   "date": "2026-12-01",
-   "title": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
-   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
-   "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T15:37:15Z",
-   "tries": 1
-  },
-  {
-   "id": "a22a9a4057ed",
-   "date": "2026-12-01",
-   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
-   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-05T14:39:53Z",
    "tries": 1
   }
  ]

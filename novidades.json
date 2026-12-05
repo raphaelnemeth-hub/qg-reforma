@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T11:21:15Z",
- "lastCheckBr": "05/12/2026 08:21",
- "added": 17,
+ "lastCheckAt": "2026-12-05T12:19:52Z",
+ "lastCheckBr": "05/12/2026 09:19",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 9,
-   "new": 0
+   "found": 10,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 14
+   "found": 96,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,18 @@
   }
  ],
  "items": [
+  {
+   "id": "2ce2bfd21dfa",
+   "date": "2026-12-05",
+   "title": "Reforma tributária exige preparo além da área fiscal",
+   "resumo": "Reforma tributária desafia empresas a revisar caixa, contratos, sistemas e processos; veja os pontos de atenção para a transição. Leia mais em https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
+   "link": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T12:19:52Z"
+  },
   {
    "id": "eb4c06598224",
    "date": "2026-12-05",
@@ -1953,19 +1965,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T13:48:28Z",
    "tries": 1
-  },
-  {
-   "id": "935f00513b17",
-   "date": "2026-12-01",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 2
   }
  ]
 }

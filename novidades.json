@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-05T14:39:53Z",
- "lastCheckBr": "05/12/2026 11:39",
- "added": 20,
+ "lastCheckAt": "2026-12-05T15:37:15Z",
+ "lastCheckBr": "05/12/2026 12:37",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 17
+   "found": 96,
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1888,6 +1888,45 @@
    "tries": 1
   },
   {
+   "id": "ffd218f78422",
+   "date": "2026-12-01",
+   "title": "Condomínio edilício na Reforma Tributária: quando paga IBS e CBS",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/condominio-edilicio-na-reforma-tributaria-quando-paga-ibs-e-cbs.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-05T15:37:15Z",
+   "tries": 1
+  },
+  {
+   "id": "b126d9fc309d",
+   "date": "2026-12-01",
+   "title": "IBS e CBS na base do ICMS",
+   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
+   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T15:37:15Z",
+   "tries": 1
+  },
+  {
+   "id": "6475a98cfce9",
+   "date": "2026-12-01",
+   "title": "Redutor de ajuste e futuro das holdings imobiliárias diante da reforma tributária",
+   "resumo": "Reforma representa profunda transformação na tributação das operações imobiliárias, exigindo uma revisão das estratégias jurídicas",
+   "link": "https://conjur.com.br/2026-dez-01/redutor-de-ajuste-e-futuro-das-holdings-imobiliarias-diante-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-05T15:37:15Z",
+   "tries": 1
+  },
+  {
    "id": "a22a9a4057ed",
    "date": "2026-12-01",
    "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
@@ -1924,45 +1963,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T14:39:53Z",
-   "tries": 1
-  },
-  {
-   "id": "ee8ed26447bf",
-   "date": "2026-12-01",
-   "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
-   "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS, Imposto Seletivo, créditos tributários e adaptação dos sistemas.",
-   "link": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-05T14:39:53Z",
-   "tries": 1
-  },
-  {
-   "id": "b2c2e4ad97be",
-   "date": "2026-12-01",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-   "source": "GOV.BR",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-05T13:38:15Z",
-   "tries": 2
-  },
-  {
-   "id": "05b76dd3121d",
-   "date": "2026-12-01",
-   "title": "Entidades de tecnologia cobram prazo de 180 dias para adequação à Reforma Tributária",
-   "resumo": "Em carta conjunta, sete entidades alertam para o risco de descumprimento da legislação diante de pendências na regulamentação do IBS e da CBS.",
-   "link": "https://telesintese.com.br/entidades-de-tecnologia-cobram-prazo-de-180-dias-para-adequacao-a-reforma-tributaria/",
-   "source": "TeleSíntese",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T02:29:11Z",
    "tries": 1
   }
  ]

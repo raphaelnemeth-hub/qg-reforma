@@ -1,14 +1,13 @@
 {
- "lastCheckAt": "2026-12-05T18:40:24Z",
- "lastCheckBr": "05/12/2026 15:40",
- "added": 3,
+ "lastCheckAt": "2026-12-05T19:46:30Z",
+ "lastCheckBr": "05/12/2026 16:46",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "ok": true,
+   "found": 2,
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -42,16 +41,15 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 95,
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
-   "new": 3
+   "found": 10,
+   "new": 2
   }
  ],
  "items": [
@@ -1890,6 +1888,19 @@
    "tries": 1
   },
   {
+   "id": "a22a9a4057ed",
+   "date": "2026-12-01",
+   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
+   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-05T19:46:30Z",
+   "tries": 1
+  },
+  {
    "id": "3bfbd87b91c8",
    "date": "2026-12-01",
    "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
@@ -1953,19 +1964,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-05T15:37:15Z",
    "tries": 2
-  },
-  {
-   "id": "b126d9fc309d",
-   "date": "2026-12-01",
-   "title": "IBS e CBS na base do ICMS",
-   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
-   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T15:37:15Z",
-   "tries": 1
   }
  ]
 }

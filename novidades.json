@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T02:04:22Z",
- "lastCheckBr": "05/12/2026 23:04",
- "added": 16,
+ "lastCheckAt": "2026-12-06T03:22:19Z",
+ "lastCheckBr": "06/12/2026 00:22",
+ "added": 15,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 13
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1898,7 +1898,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-06T02:04:22Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0d6780450289",

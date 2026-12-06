@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T16:37:40Z",
- "lastCheckBr": "06/12/2026 13:37",
- "added": 17,
+ "lastCheckAt": "2026-12-06T17:36:29Z",
+ "lastCheckBr": "06/12/2026 14:36",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,17 +42,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
+   "found": 95,
    "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 13,
-   "new": 3
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "d7383f45de63",
+   "date": "2026-12-06",
+   "title": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto",
+   "resumo": "Com a extinção do PIS e da Cofins e a cobrança da CBS, as revendas de usados deixam para trás um regime que conhecem há quase três décadas",
+   "link": "https://conjur.com.br/2026-dez-06/revenda-de-veiculos-usados-na-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T17:36:29Z",
+   "tries": 1
+  },
   {
    "id": "7b3b3ac22463",
    "date": "2026-12-06",
@@ -1939,29 +1952,16 @@
    "tries": 1
   },
   {
-   "id": "3bfbd87b91c8",
+   "id": "a22a9a4057ed",
    "date": "2026-12-01",
-   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
-   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
+   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
+   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
+   "source": "JOTA Info",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T16:37:40Z",
-   "tries": 1
-  },
-  {
-   "id": "b126d9fc309d",
-   "date": "2026-12-01",
-   "title": "IBS e CBS na base do ICMS",
-   "resumo": "Controvérsia envolvendo a inclusão do IBS e da CBS na base de cálculo do ICMS já começa a colocar à prova objetivos da reforma",
-   "link": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T16:37:40Z",
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-06T17:36:29Z",
    "tries": 1
   }
  ]

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T19:43:57Z",
- "lastCheckBr": "06/12/2026 16:43",
- "added": 18,
+ "lastCheckAt": "2026-12-06T20:39:15Z",
+ "lastCheckBr": "06/12/2026 17:39",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 14
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -441,6 +441,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "dcc3ac5b141b",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: veja o que muda nas notas fiscais, nos créditos e nas obrigações das empresas",
+   "resumo": "Novas regras da reforma tributária detalham a emissão de notas fiscais, o aproveitamento de créditos e as obrigações das empresas.",
+   "link": "https://diariodocomercio.com.br/legislacao/reforma-tributaria-novas-regras-ibs-cbs-empresas/",
+   "source": "Diário do Comércio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T20:39:15Z",
    "tries": 1
   },
   {
@@ -1949,19 +1962,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T06:36:09Z",
-   "tries": 1
-  },
-  {
-   "id": "a22a9a4057ed",
-   "date": "2026-12-01",
-   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
-   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-06T19:43:57Z",
    "tries": 1
   }
  ]

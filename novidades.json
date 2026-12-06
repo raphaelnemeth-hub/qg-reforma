@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-06T05:49:43Z",
- "lastCheckBr": "06/12/2026 02:49",
+ "lastCheckAt": "2026-12-06T06:54:15Z",
+ "lastCheckBr": "06/12/2026 03:54",
  "added": 16,
  "feeds": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
+   "found": 96,
    "new": 13
   },
   {
@@ -1901,6 +1901,19 @@
    "tries": 1
   },
   {
+   "id": "3bfbd87b91c8",
+   "date": "2026-12-01",
+   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
+   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T06:54:15Z",
+   "tries": 1
+  },
+  {
    "id": "4a7dd9c1fae6",
    "date": "2026-12-01",
    "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
@@ -1950,19 +1963,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T20:40:22Z",
-   "tries": 1
-  },
-  {
-   "id": "a22a9a4057ed",
-   "date": "2026-12-01",
-   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
-   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-05T19:46:30Z",
    "tries": 1
   }
  ]

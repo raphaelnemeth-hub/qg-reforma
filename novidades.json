@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T03:22:19Z",
- "lastCheckBr": "06/12/2026 00:22",
- "added": 15,
+ "lastCheckAt": "2026-12-06T04:30:28Z",
+ "lastCheckBr": "06/12/2026 01:30",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -11,9 +11,10 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
-   "found": 1,
-   "new": 0
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
@@ -42,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 12
+   "found": 97,
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +54,19 @@
   }
  ],
  "items": [
+  {
+   "id": "13465bc14493",
+   "date": "2026-12-05",
+   "title": "Reforma Tributária: como fica a CBS do profissional liberal",
+   "resumo": "Profissionais liberais que prestam serviços vão apurar a Contribuição sobre Bens e Serviços (CBS) abatendo créditos das despesas do negócio, pelas regras",
+   "link": "https://diariodosudoeste.com.br/reforma-tributaria-como-fica-a-cbs-do-profissional-liberal/",
+   "source": "Diário do Sudoeste",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T04:30:28Z",
+   "tries": 1
+  },
   {
    "id": "18981e36b3fa",
    "date": "2026-12-05",
@@ -1946,19 +1960,6 @@
    "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
    "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
    "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T17:39:22Z",
-   "tries": 1
-  },
-  {
-   "id": "4a7dd9c1fae6",
-   "date": "2026-12-01",
-   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
-   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS. Propostas buscam evitar processos duplicados e decisões contraditórias.",
-   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
-   "source": "Portal Contabeis",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

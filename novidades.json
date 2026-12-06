@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-06T04:30:28Z",
- "lastCheckBr": "06/12/2026 01:30",
+ "lastCheckAt": "2026-12-06T05:49:43Z",
+ "lastCheckBr": "06/12/2026 02:49",
  "added": 16,
  "feeds": [
   {
@@ -11,10 +11,9 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "ok": true,
+   "found": 1,
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -43,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 97,
+   "found": 94,
    "new": 13
   },
   {
@@ -1902,6 +1901,19 @@
    "tries": 1
   },
   {
+   "id": "4a7dd9c1fae6",
+   "date": "2026-12-01",
+   "title": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
+   "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS. Propostas buscam evitar processos duplicados e decisões contraditórias.",
+   "link": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T05:49:43Z",
+   "tries": 1
+  },
+  {
    "id": "ffd218f78422",
    "date": "2026-12-01",
    "title": "Condomínio edilício na Reforma Tributária: quando paga IBS e CBS",
@@ -1951,19 +1963,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-05T19:46:30Z",
-   "tries": 1
-  },
-  {
-   "id": "3bfbd87b91c8",
-   "date": "2026-12-01",
-   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
-   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T17:39:22Z",
    "tries": 1
   }
  ]

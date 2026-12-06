@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T17:36:29Z",
- "lastCheckBr": "06/12/2026 14:36",
- "added": 18,
+ "lastCheckAt": "2026-12-06T18:36:48Z",
+ "lastCheckBr": "06/12/2026 15:36",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 14
+   "found": 94,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -1952,16 +1952,16 @@
    "tries": 1
   },
   {
-   "id": "a22a9a4057ed",
+   "id": "3bfbd87b91c8",
    "date": "2026-12-01",
-   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
-   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
-   "source": "JOTA Info",
+   "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado apontou ausência de previsão expressa em lei complementar para incluir os novos tributos no cálculo do imposto estadual.",
+   "link": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
    "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-06T17:36:29Z",
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-06T18:36:48Z",
    "tries": 1
   }
  ]

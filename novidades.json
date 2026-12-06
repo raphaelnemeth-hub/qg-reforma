@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T00:44:21Z",
- "lastCheckBr": "05/12/2026 21:44",
- "added": 15,
+ "lastCheckAt": "2026-12-06T02:04:22Z",
+ "lastCheckBr": "05/12/2026 23:04",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,12 +43,12 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 12
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
+   "found": 12,
    "new": 3
   }
  ],
@@ -1888,6 +1888,19 @@
    "tries": 1
   },
   {
+   "id": "ffd218f78422",
+   "date": "2026-12-01",
+   "title": "Condomínio edilício na Reforma Tributária: quando paga IBS e CBS",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/01/condominio-edilicio-na-reforma-tributaria-quando-paga-ibs-e-cbs.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-06T02:04:22Z",
+   "tries": 1
+  },
+  {
    "id": "0d6780450289",
    "date": "2026-12-01",
    "title": "Reforma tributária: avanços e ajustes para ter no radar em outubro",
@@ -1950,19 +1963,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T17:39:22Z",
-   "tries": 1
-  },
-  {
-   "id": "ee8ed26447bf",
-   "date": "2026-12-01",
-   "title": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
-   "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS, Imposto Seletivo, créditos tributários e adaptação dos sistemas.",
-   "link": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-05T16:40:25Z",
    "tries": 1
   }
  ]

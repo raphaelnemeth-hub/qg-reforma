@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-06T09:18:33Z",
- "lastCheckBr": "06/12/2026 06:18",
- "added": 17,
+ "lastCheckAt": "2026-12-06T10:19:39Z",
+ "lastCheckBr": "06/12/2026 07:19",
+ "added": 0,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -41,15 +41,17 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": true,
-   "found": 94,
-   "new": 13
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": true,
-   "found": 13,
-   "new": 4
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   }
  ],
  "items": [
@@ -1924,7 +1926,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-06T09:18:33Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a22a9a4057ed",

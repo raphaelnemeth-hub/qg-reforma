@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-06T13:30:34Z",
- "lastCheckBr": "06/12/2026 10:30",
+ "lastCheckAt": "2026-12-06T14:39:38Z",
+ "lastCheckBr": "06/12/2026 11:39",
  "added": 17,
  "feeds": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
+   "found": 93,
    "new": 14
   },
   {
@@ -1926,6 +1926,19 @@
    "tries": 1
   },
   {
+   "id": "a22a9a4057ed",
+   "date": "2026-12-01",
+   "title": "Alíquota da CBS: relator no Senado prevê recálculo e aprovação até 9 de dezembro",
+   "resumo": "Matéria que trata da CBS tramita na Comissão de Assuntos Econômicos, que precisa formular projeto para votação em Plenário",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-06T14:39:38Z",
+   "tries": 1
+  },
+  {
    "id": "3bfbd87b91c8",
    "date": "2026-12-01",
    "title": "Juiz exclui IBS e CBS da base de cálculo do ICMS",
@@ -1950,19 +1963,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-06T09:18:33Z",
    "tries": 1
-  },
-  {
-   "id": "b2c2e4ad97be",
-   "date": "2026-12-01",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 9, DE 1º DE DEZEMBRO DE 2026. Regulamenta o Programa Nacional de Conformidade Tributária – PNCT,",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
-   "source": "GOV.BR",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-06T09:18:33Z",
-   "tries": 2
   }
  ]
 }

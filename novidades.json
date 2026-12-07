@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T17:55:47Z",
- "lastCheckBr": "07/12/2026 14:55",
- "added": 18,
+ "lastCheckAt": "2026-12-07T18:58:06Z",
+ "lastCheckBr": "07/12/2026 15:58",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 16,
-   "new": 2
+   "found": 14,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 12
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,31 @@
   }
  ],
  "items": [
+  {
+   "id": "13dca5527521",
+   "date": "2026-12-07",
+   "title": "Reforma tributária: prazos importantes do IBS e CBS para empresas",
+   "resumo": "Novos regulamentos do IBS e da CBS alteram prazos, emissão de notas fiscais e procedimentos para empresas durante a transição da reforma tributária . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-07T18:58:06Z"
+  },
+  {
+   "id": "02cb0c4bcb75",
+   "date": "2026-12-07",
+   "title": "Pix e Reforma Tributária: entenda como o split payment pode mudar os pagamentos no Brasil",
+   "resumo": "Novo mecanismo permitirá a separação automática dos impostos no momento do pagamento de compras e serviços. Sistema faz parte da Reforma Tributária, deve transformar a arrecadação e exige adaptação de empresas, comerciantes e prestadores de serviços. O…",
+   "link": "https://revistasoberana.com.br/2026/12/07/pix-e-reforma-tributaria-entenda-como-o-split-payment-pode-mudar-os-pagamentos-no-brasil/",
+   "source": "Revista Soberana",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
   {
    "id": "dd9d30e323be",
    "date": "2026-12-07",
@@ -107,14 +132,14 @@
    "id": "5074a3f9ccc5",
    "date": "2026-12-07",
    "title": "Receita muda regras da NF-e e cria novos eventos para IBS e CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXZXSU1WOGJoVDJ1b3c2Vk5BRmx5ck85WmpkREdlbk1JaHBSbXVubGt2bkRkZndWSk12aEViMGtBSTZ6b2UwUDRCTFQtbFk3MERPRWZuS25NNDJwX0ZOb2dRVklaSm9TRTltNkZSSVhPWVRvWXQ0MUdSWjkyaW5CRm10TWk3Q0xrb0x5eV9mMUUyM3gwWWV5WUdodXMwWTkzVUVWc9IBqgFBVV95cUxPNklPamJDZ05VQUxYWTVsakxiQnlLSFByc2FmN0VQalhrVmNoZ3JGZTNZN2ZlODhMdUprd2pFdVNVYmRKb1ZlU0hIUGZXT0F1MkQ5aUZnQm1uYWNtRngxam5qaEFmc0ZKdzlGb1czOUF0MDRwTG01Rjc5YUZ0emZ6UWZhMkNvWmgyWDBJb2VXaDYwR1NJVXE4LWJ5VmM5MjNQdXVBTWNzN3pGZw?oc=5",
+   "resumo": "Novas normas alteram NF-e, NFC-e e documentos fiscais eletrônicos, exigindo atenção de empresas, contadores e desenvolvedores de sistemas",
+   "link": "https://jornalcontabil.com.br/noticia/receita-muda-regras-da-nf-e-e-cria-novos-eventos-para-ibs-e-cbs/",
    "source": "Jornal Contábil",
    "official": false,
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "51016c6e0bce",
@@ -319,6 +344,19 @@
    "tries": 1
   },
   {
+   "id": "903728b314cb",
+   "date": "2026-12-06",
+   "title": "Senado inicia semana decisiva para definir alíquota da CBS prevista na reforma tributária",
+   "resumo": "Comissão de Assuntos Econômicos analisa na terça-feira (8) o percentual de referência do novo tributo que substituirá PIS e Cofins em 2027. Se o Senado não decidir até 15 de dezembro, entrará em vigor automaticamente a alíquota calculada pelo Tribunal de…",
+   "link": "https://www.itatiaia.com.br/politica/senado-inicia-semana-decisiva-para-definir-aliquota-da-cbs-prevista-na-reforma-tributaria/",
+   "source": "Rádio Itatiaia",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
+  {
    "id": "9972bbeced1e",
    "date": "2026-12-06",
    "title": "Reforma tributária muda disputa em venda de tecnologia",
@@ -370,6 +408,32 @@
    "tries": 1
   },
   {
+   "id": "ae47f6bc347b",
+   "date": "2026-12-05",
+   "title": "Reforma tributária: a regra que preocupa mais as empresas do que a nova CBS",
+   "resumo": "Pesquisa da Thomson Reuters mostra que atrelar o crédito de IBS e CBS ao pagamento do imposto é o impacto mais temido pelas grandes empresas",
+   "link": "https://ndmais.com.br/economia/negocios/credito-ibs-cbs-fornecedor-nota-fiscal-reforma-tributaria-2027/",
+   "source": "ND Mais",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
+  {
+   "id": "eca49e46a0d5",
+   "date": "2026-12-05",
+   "title": "As estratégias das empresas para enfrentar a reforma tributária",
+   "resumo": "Postagem de Murilo Carneiro no blog Revide. As estratégias das empresas para enfrentar a reforma tributária",
+   "link": "https://www.revide.com.br/blog/murilo/as-estrategias-das-empresas-para-enfrentar-a-reforma-tributaria/",
+   "source": "Revide",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
+  {
    "id": "13465bc14493",
    "date": "2026-12-05",
    "title": "Reforma Tributária: como fica a CBS do profissional liberal",
@@ -417,6 +481,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "339ee02a4918",
+   "date": "2026-12-04",
+   "title": "IBS e CBS: empresas ganham proteção contra penalidades",
+   "resumo": "Empresas precisam cumprir condições e responder às comunicações do Fisco",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-empresas-ganham-protecao-contra-penalidades/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-07T18:58:06Z",
    "tries": 1
   },
   {
@@ -1389,6 +1466,32 @@
    "tries": 1
   },
   {
+   "id": "a3681ac48f89",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027",
+   "resumo": "Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027, com medidas que favorecem a boa-fé.",
+   "link": "https://www.mattosfilho.com.br/unico/programa-conformidade-tributaria-ibs-cbs-2027/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
+  {
+   "id": "18dac08e59a1",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: veja o que ainda falta definir para 2027",
+   "resumo": "CBS, créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação.",
+   "link": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T18:58:06Z",
+   "tries": 1
+  },
+  {
    "id": "f3e595a0ddd8",
    "date": "2026-12-02",
    "title": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária — Receita Federal",
@@ -1864,107 +1967,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "2725ba89a7b1",
-   "date": "2026-12-02",
-   "title": "Governo altera regras de notas fiscais da reforma tributária",
-   "resumo": "Decreto e resolução detalham correção de documentos fiscais e modificam regras para bancos, cooperativas e setor imobiliário. Leia no Poder360",
-   "link": "https://www.poder360.com.br/poder-economia/governo-altera-regras-de-notas-fiscais-da-reforma-tributaria/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "c5fefc266f2f",
-   "date": "2026-12-02",
-   "title": "Reforma tributária põe preços, caixa e fornecedores na conta das empresas",
-   "resumo": "Especialistas explicam no Berlinda em Focco como o recolhimento de IBS e CBS afeta o Simples Nacional, os créditos e o caixa das empresas.",
-   "link": "https://berlinda.com.br/destaques/reforma-tributaria-poe-precos-caixa-e-fornecedores-na-conta-das-empresas",
-   "source": "Berlinda News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 2
-  },
-  {
-   "id": "6ef8b6d3cf41",
-   "date": "2026-12-02",
-   "title": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
-   "resumo": "Objetivo do Decreto 13.194/26 e da Resolução CGIBS Nº 23 é dar maior clareza operacional às empresas e preparar a implementação dos sistemas que apoiarão as mudanças tributárias do país",
-   "link": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "cd5bfe276cf9",
-   "date": "2026-12-02",
-   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 23, DE 02 DE DEZEMBRO DE 2026 Altera a Resoluçã",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 2
-  },
-  {
-   "id": "9b79cf276a91",
-   "date": "2026-12-02",
-   "title": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-   "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-02T20:31:48Z"
-  },
-  {
-   "id": "fe1001098ee4",
-   "date": "2026-12-02",
-   "title": "Durigan dividirá com Trabuco decisões sobre nova PEC fiscal",
-   "resumo": "O futuro titular do Ministério da Fazenda, Luiz Carlos Trabuco, participará de todas as decisões da equipe econômica até o fim do ano, disse nesta quarta-feira (2) o atual ocupante da pasta, Dario Durigan. As discussões incluem a elaboração de uma Proposta de…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-dividira-com-trabuco-decisoes-sobre-nova-pec-fiscal",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T20:31:48Z"
-  },
-  {
-   "id": "c785006242e4",
-   "date": "2026-12-02",
-   "title": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
-   "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T20:31:48Z"
-  },
-  {
-   "id": "baf2d8842638",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: Regulamento da CBS Recebe Novas Alterações",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T20:31:48Z",
    "tries": 1
   }
  ]

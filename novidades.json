@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T15:38:50Z",
- "lastCheckBr": "07/12/2026 12:38",
- "added": 14,
+ "lastCheckAt": "2026-12-07T16:54:31Z",
+ "lastCheckBr": "07/12/2026 13:54",
+ "added": 13,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 14,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "51016c6e0bce",
+   "date": "2026-12-07",
+   "title": "Reforma tributária exige planejamento e muda regras para produtores rurais em 2027",
+   "resumo": "Famato orienta produtores a avaliar impactos nas compras e vendas",
+   "link": "https://sistemafamato.org.br/blog/2026/12/07/reforma-tributaria-exige-planejamento-e-muda-regras-para-produtores-rurais-em-2027/",
+   "source": "Sistema Famato",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T16:54:31Z",
+   "tries": 1
+  },
   {
    "id": "2949632b45d4",
    "date": "2026-12-07",
@@ -76,7 +89,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T15:38:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "18022ba8f807",
@@ -698,6 +711,19 @@
    "tries": 1
   },
   {
+   "id": "57bedfdc1bdd",
+   "date": "2026-12-03",
+   "title": "IBS e CBS: governo muda regras e empresas precisam se adaptar",
+   "resumo": "Decreto e resolução publicados em dezembro detalham obrigações fiscais, créditos tributários e procedimentos para diversos setores",
+   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-governo-muda-regras-e-empresas-precisam-se-adaptar/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-07T16:54:31Z",
+   "tries": 1
+  },
+  {
    "id": "44c150367a7d",
    "date": "2026-12-03",
    "title": "CNI pede a Lula adiamento da reforma tributária para junho de 2027",
@@ -708,7 +734,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T15:38:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5467b775a77f",
@@ -1274,6 +1300,19 @@
    "tries": 1
   },
   {
+   "id": "28b6bc2bb220",
+   "date": "2026-12-02",
+   "title": "Reforma tributária muda regras e exige atenção das empresas de engenharia",
+   "resumo": "Alíquota de referência de 11,3% para a CBS, divulgada após as eleições e […]",
+   "link": "https://portal.crea-sc.org.br/reforma-tributaria-muda-regras-e-exige-atencao-das-empresas-de-engenharia/",
+   "source": "CREA-SC",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T16:54:31Z",
+   "tries": 1
+  },
+  {
    "id": "cf53b42f8a81",
    "date": "2026-12-02",
    "title": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
@@ -1297,7 +1336,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-07T15:38:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "95e0e98381a3",
@@ -1928,44 +1967,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-02T18:21:35Z"
-  },
-  {
-   "id": "366fcba7d8a1",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: pendências levam especialistas a defender adiamento",
-   "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T18:21:35Z"
-  },
-  {
-   "id": "28459fd247c0",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: estoque de 31 de dezembro pode virar crédito de CBS",
-   "resumo": "A partir de 2027, com a entrada em vigor da Contribui&ccedil;&atilde;o sobre Bens e Servi&ccedil;os (CBS), empresas que recolhiam PIS e Cofins pelo regime cumulativo, caso t&iacute;pico do Lucro Presumido, poder&atilde;o recuperar parte dos tributos sobre…",
-   "link": "https://firjan.com.br/noticias/reforma-tributaria-estoque-de-31-de-dezembro-pode-virar-credito-de-cbs.htm",
-   "source": "Sistema Firjan",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
-  },
-  {
-   "id": "d7f93e8d5a27",
-   "date": "2026-12-02",
-   "title": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária — Receita Federal",
-   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "source": "GOV.BR",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z",
-   "tries": 1
   }
  ]
 }

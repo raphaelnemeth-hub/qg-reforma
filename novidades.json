@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T08:31:42Z",
- "lastCheckBr": "07/12/2026 05:31",
- "added": 16,
+ "lastCheckAt": "2026-12-07T10:04:59Z",
+ "lastCheckBr": "07/12/2026 07:04",
+ "added": 14,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 13
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "b96a303bf637",
+   "date": "2026-12-07",
+   "title": "O drawback suspensão após a reforma tributária",
+   "resumo": "É preciso avaliar se o regime continuará sendo um instrumento acessível ou se será reservado a poucas empresas estruturadas",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-drawback-suspensao-apos-a-reforma-tributaria",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T10:04:59Z",
+   "tries": 1
+  },
   {
    "id": "d7383f45de63",
    "date": "2026-12-06",
@@ -1007,6 +1020,19 @@
    "tries": 1
   },
   {
+   "id": "32df1bda5730",
+   "date": "2026-12-02",
+   "title": "Reforma tributária pode levar CBS a 4,5% para produtor rural em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEQweU5uNndwam1fc2dDcE8xQXcxcnQwWW0xcWZ1UXB4NlVkUjV3ckJKdVIzOGFEeTJFeVFWeTJnRENZX0NlZURsQ1gweHZadnV0cVNjWjdJdDNONlFJaWw0TUlkeG9iYUtQNldWUEE2eHhNMnVYcWxfbUZkUW5rdy13dFlIT29vM05qdkJwd1RBWnhnTnc?oc=5",
+   "source": "Feed&Food",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T10:04:59Z",
+   "tries": 1
+  },
+  {
    "id": "609abc4950ca",
    "date": "2026-12-02",
    "title": "ALERTA TRIBUTÁRIO · REFORMA TRIBUTÁRIA",
@@ -1937,32 +1963,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-02T11:43:11Z",
    "tries": 1
-  },
-  {
-   "id": "1dde47e8db45",
-   "date": "2026-12-02",
-   "title": "Reforma tributária movimenta agências e entidades corporativas da propaganda",
-   "resumo": "Há negociações com o Comitê Gestor do IBS para o Cenp, responsável pela certificação das empresas, ser o intermediário formal da cadeia",
-   "link": "https://propmark.com.br/mercado/reforma-tributaria-movimenta-agencias-e-entidades-corporativas-da-propaganda/",
-   "source": "Propmark",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T11:43:11Z",
-   "tries": 1
-  },
-  {
-   "id": "cc526ee5e362",
-   "date": "2026-12-02",
-   "title": "Virada da reforma tributária exige 'modo sobrevivência', diz ex-diretor da Fazenda",
-   "resumo": "",
-   "link": "https://exame.com/economia/virada-da-reforma-tributaria-exige-modo-sobrevivencia-diz-ex-diretor-da-fazenda/",
-   "source": "Exame",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T09:24:03Z",
-   "tries": 2
   }
  ]
 }

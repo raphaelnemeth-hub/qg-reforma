@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T18:58:06Z",
- "lastCheckBr": "07/12/2026 15:58",
- "added": 19,
+ "lastCheckAt": "2026-12-07T20:29:03Z",
+ "lastCheckBr": "07/12/2026 17:29",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,7 +30,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 14,
+   "found": 11,
    "new": 1
   },
   {
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 14
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,70 @@
   }
  ],
  "items": [
+  {
+   "id": "deb6a68544e7",
+   "date": "2026-12-07",
+   "title": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
+   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota Técnica 2026.011 separa eventos da reforma tributária e prevê liberações em janeiro e abril de 2027. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T20:29:03Z"
+  },
+  {
+   "id": "9323d0ef564a",
+   "date": "2026-12-07",
+   "title": "Reforma Tributária no Lucro Real: créditos, incentivos e caixa",
+   "resumo": "Entenda por que créditos, saldos acumulados, incentivos fiscais, tributação no destino e split payment exigem atenção no Lucro Real.",
+   "link": "https://www.serasaexperian.com.br/conteudos/reforma-lucro-real-creditos-incentivos-caixa/",
+   "source": "Serasa Experian",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T20:29:03Z",
+   "tries": 1
+  },
+  {
+   "id": "a7df1eb16f6a",
+   "date": "2026-12-07",
+   "title": "Créditos de IBS e CBS no Lucro Presumido: o que muda?",
+   "resumo": "Veja como funcionarão os créditos de IBS e CBS no Lucro Presumido, quais despesas exigem atenção e como ficam notas fiscais e apuração.",
+   "link": "https://www.serasaexperian.com.br/conteudos/creditos-ibs-cbs-lucro-presumido/",
+   "source": "Serasa Experian",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T20:29:03Z",
+   "tries": 1
+  },
+  {
+   "id": "f4e6a43b565f",
+   "date": "2026-12-07",
+   "title": "Lucro Presumido: 8 ajustes para IBS e CBS",
+   "resumo": "Confira oito ajustes em custos, créditos, preços, contratos, notas fiscais, sistemas e caixa para preparar empresas do Lucro Presumido.",
+   "link": "https://www.serasaexperian.com.br/conteudos/lucro-presumido-ajustes-ibs-cbs/",
+   "source": "Serasa Experian",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T20:29:03Z",
+   "tries": 1
+  },
+  {
+   "id": "e4dc957ccda6",
+   "date": "2026-12-07",
+   "title": "Abramed lança cartilha sobre os impactos da Reforma Tributária na medicina diagnóstica",
+   "resumo": "",
+   "link": "https://abramed.org.br/4200234/abramed-lanca-cartilha-sobre-os-impactos-da-reforma-tributaria-na-medicina-diagnostica/",
+   "source": "Abramed – Associação Brasileira de Medicina Diagnóstica",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T20:29:03Z",
+   "tries": 1
+  },
   {
    "id": "13dca5527521",
    "date": "2026-12-07",
@@ -1466,6 +1530,19 @@
    "tries": 1
   },
   {
+   "id": "2725ba89a7b1",
+   "date": "2026-12-02",
+   "title": "Governo altera regras de notas fiscais da reforma tributária",
+   "resumo": "Decreto e resolução detalham correção de documentos fiscais e modificam regras para bancos, cooperativas e setor imobiliário. Leia no Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/governo-altera-regras-de-notas-fiscais-da-reforma-tributaria/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T20:29:03Z",
+   "tries": 1
+  },
+  {
    "id": "a3681ac48f89",
    "date": "2026-12-02",
    "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027",
@@ -1888,84 +1965,6 @@
    "official": false,
    "category": "lei",
    "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "1d143457025e",
-   "date": "2026-12-02",
-   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "source": "GOV.BR",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "103b0486f9b8",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: Receita publica regras cobradas pelas empresas para o início do novo regime de impostos, em 2027. Entenda",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZUJrMXM4eHpZUUdyMjVmcmY4ZTNwT2F4Smx3bnBUNHZTMGhPMW83R3NhM0JadHZvTkE5WDlWNlB4dTBxZkY5NEtiUVh4WUJaYzhmVFpyVFlXLTU3MUNPRU5VUUZnVE5iOHgtUXI1VFBCNm9kZm1RLUJ0MXFEZXJkYXF6ekNHbkhKRC1YVXNFdkxTbmphaVZGTUlPbEQyRU5nTzFFVFNQT095Y2FPV3BXb09CaU5vVDVZSjRXQ3gxSWg5bzN4VmM5NEc2cS02U1UyYzUwa0ZKcExfV3oyZ0lsemI2Y2JqMmRid1lxZmpn0gH8AUFVX3lxTE9JSVdPZi1jVF85ZUR3cWVTbDAxUkVseFVoSkV5elBwaFM5ei1UYzRGdm9XUngybVBmY0NOMkY5akVOLTJzMzlKZVhMWm9wdWxOc0JBcElOZjhKZWM5TW83NE9MY0ZUbndPV0ZRcUxnUmNHdzdOWVpXaGYzV2c5ZWdvNVNxN1JsLTNMa3VtMVJwUWZfT2lPUVYxWXozN3ZmR1VsWlZXOHdUeWRCQ1ZqV2ZhUlp4R051RWJnUVRUMXJyNDVIT01vZUI0ZEIxNm9hYk1tLTVwLThwX0pfempObHRNSjk3dlROUlJqQ2NMdXV3WHhhcWY2T284UVdpYw?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 2
-  },
-  {
-   "id": "a33c7ea8e634",
-   "date": "2026-12-02",
-   "title": "Como está, reforma tributária vai causar desabastecimento, alerta entidade de comércio e serviços",
-   "resumo": "Unecs defende adiar para 1º de janeiro de 2028 o início da cobrança da CBS e do IBS",
-   "link": "https://dcomercio.com.br/publicacao/s/como-esta-reforma-tributaria-vai-causar-desabastecimento-alerta-entidade-de-comercio-e-servicos",
-   "source": "DComercio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "e0428dae24b0",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: pleito defendido pela CNC é atendido",
-   "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas…",
-   "link": "https://portaldocomercio.org.br/acoes-institucionais/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-   "source": "Portal do Comércio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "2b865a20e6c7",
-   "date": "2026-12-02",
-   "title": "Receita e Comitê Gestor livram empresas de multas por erros no IBS e na CBS em 2027",
-   "resumo": "Ato Conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta programa de conformidade; empresas que agirem de boa-fé diante de lacunas nas regras do IBS e da CBS ficarão livres de penalidades",
-   "link": "https://agenciadcnews.com.br/publicacao/s/receita-e-comite-gestor-livram-empresas-de-multas-por-erros-no-ibs-e-na-cbs-em-2027",
-   "source": "DComercio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z",
-   "tries": 1
-  },
-  {
-   "id": "ce71fa952e92",
-   "date": "2026-12-02",
-   "title": "Receita Federal vai isentar multas por erros de boa-fé na reforma tributária",
-   "resumo": "A medida busca evitar que contribuintes sejam penalizados por divergências razoáveis na leitura das normas",
-   "link": "https://www.cartacapital.com.br/economia/receita-federal-vai-isentar-multas-por-erros-de-boa-fe-na-reforma-tributaria/",
-   "source": "CartaCapital",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
    "addedAt": "2026-12-02T22:38:14Z",
    "tries": 1
   }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T11:30:04Z",
- "lastCheckBr": "07/12/2026 08:30",
- "added": 11,
+ "lastCheckAt": "2026-12-07T12:32:55Z",
+ "lastCheckBr": "07/12/2026 09:32",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 11,
-   "new": 0
+   "found": 13,
+   "new": 3
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 8
+   "found": 94,
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,55 @@
   }
  ],
  "items": [
+  {
+   "id": "265e42419363",
+   "date": "2026-12-07",
+   "title": "CBS 2027: CAE analisa cálculo da alíquota de 11,3%",
+   "resumo": "CAE analisa nesta terça-feira (8) o cálculo da CBS para 2027. Pauta inclui empréstimos externos e incentivo à capacitação de jovens em tecnologia. Leia mais em https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
+   "link": "https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-07T12:32:55Z"
+  },
+  {
+   "id": "2818b3da6b06",
+   "date": "2026-12-07",
+   "title": "NFS-e ganha novos endpoints e funcionalidades",
+   "resumo": "Foto: SumUp / Unsplash · Licença Unsplash Atualizações da Nota Técnica 009 entram em produção com novos serviços de consulta, regras de ISSQN, adequações da Reforma Tributária e convivência entre versões. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T12:32:55Z"
+  },
+  {
+   "id": "459b4973d144",
+   "date": "2026-12-07",
+   "title": "NF-e: versão 1.60 divide mudanças da reforma tributária entre dezembro, março e abril",
+   "resumo": "Versão 1.60 da nota técnica altera NF-e e NFC-e para a reforma tributária , com novos campos e validações em etapas até abril de 2027. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T12:32:55Z"
+  },
+  {
+   "id": "1c5d2245a43c",
+   "date": "2026-12-07",
+   "title": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/07/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-07T12:32:55Z",
+   "tries": 1
+  },
   {
    "id": "b96a303bf637",
    "date": "2026-12-07",
@@ -152,6 +201,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "cfc2de43c6ad",
+   "date": "2026-12-04",
+   "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária — Receita Federal",
+   "resumo": "",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T12:32:55Z",
    "tries": 1
   },
   {
@@ -506,6 +568,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "5467b775a77f",
+   "date": "2026-12-03",
+   "title": "Toffoli cobra governo e Congresso sobre ação para adiar reforma tributária",
+   "resumo": "Confederações alegam falta de regulamentação na reforma tributária e apontam risco de impacto bilionário para as empresas.",
+   "link": "https://www.gazetadopovo.com.br/economia/toffoli-cobra-governo-e-congresso-sobre-acao-para-adiar-reforma-tributaria/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T12:32:55Z",
    "tries": 1
   },
   {
@@ -1056,6 +1131,32 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
+   "tries": 1
+  },
+  {
+   "id": "997ee248bd10",
+   "date": "2026-12-02",
+   "title": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
+   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
+   "link": "https://cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T12:32:55Z",
+   "tries": 1
+  },
+  {
+   "id": "a9eb679ac8e4",
+   "date": "2026-12-02",
+   "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+   "resumo": "De maio a novembro, o percentual de fornecedores com pelo menos uma nota com a contribuição criada pela reforma tributária avançou pouco, de 35,8% para 37,89%.",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
+   "source": "Agência Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T12:32:55Z",
    "tries": 1
   },
   {
@@ -1864,106 +1965,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "b37c8e2c6041",
-   "date": "2026-12-02",
-   "title": "TCU pauta metodologia de cálculo da CBS para 2028",
-   "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
-   "link": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "b0987b388787",
-   "date": "2026-12-02",
-   "title": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
-   "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "724d28e8cac1",
-   "date": "2026-12-02",
-   "title": "DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
-   "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
-   "link": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "1f7145b4fbd8",
-   "date": "2026-12-02",
-   "title": "IBS e CBS: proteção contra multas terá regras em 2027",
-   "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "45f5d5e3b7a1",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: 600 milhões de documentos fiscais sem destaque da CBS acendem alerta sobre adaptação de sistemas",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/12/02/reforma-tributaria-600-milhoes-de-documentos-fiscais-sem-destaque-da-cbs-acendem-alerta-sobre-adaptacao-de-sistemas.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 2
-  },
-  {
-   "id": "58b2989f1ac7",
-   "date": "2026-12-02",
-   "title": "Receita divulga novas regras da reforma tributária para facilitar adaptação ao CBS e IBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeEdpSUhLSkVKY3ZoTHphUXIxXzVXWjNZdld0VW9WVzFpVTBGRUVNSUU5SDI0MWRHLWxsRUFicTNkMWNZRXlNM0g0SXlqTnJ0N09RT1RVTXFpUWlSU2xrWXlSSHJIUng1UFFzbVg1LVF4UHJkWHBzVzVUNVBJaUZOTmEwYTlzamdvS2Y5RGlKUi1OTDNzeG00RVZPT0s3NzVHNERmTG4yX1hrbWJfcHk3bnJDX3kwTDVfRXNiWGpYQllQSkdPY0FsUkpXcGhiUXlNS2dxdTJrM2t3SF9UTXBvQjROSGJ2ZzlMV0hqSTJya0bSAf8BQVVfeXFMT0poMlRfWHRUb1VBTlY4d1NlM0Y5UGc2VWNRMmoyUXlUY1ZiZjhVbE51MjJXSU50MmFzV0xJdEpqcWliZUNsaWlkWG1NWkdxcHdkcFdEX3R0Y05VekxGZjNGbUlSRjFUSmFHeEIzRkNiNlhOc29mX3M1WTV6Yzd1MFFIRVJBYW12VjlUYjZGaUp6TVduNlNvRmF2eXlDbUFsQ09tc3E1dW4yeTBLT2FlUFhSbFpYWjBQaFJ3aUhuTGJjd0txSEhFOFpsSzF0cFdhX21OaDlYZDdzVVdCd0NlRUkwSnhPbURHeXVGTVZ3ekdSRzJidWJ4QXMtYVg0RGFj?oc=5",
-   "source": "G1",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 2
-  },
-  {
-   "id": "69c10788b8f7",
-   "date": "2026-12-02",
-   "title": "Setor digital pede adiamento da Reforma Tributária por 180 dias",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/02/setor-digital-pede-adiamento-da-reforma-tributaria-por-180-dias.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 2
-  },
-  {
-   "id": "f1fc3794a163",
-   "date": "2026-12-02",
-   "title": "Reforma tributária e venda de imóveis: por que 31 de dezembro de 2026 entrou no planejamento patrimonial",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/artigos/2026/12/02/reforma-tributaria-e-venda-de-imoveis-por-que-31-de-dezembro-de-2026-entrou-no-planejamento-patrimonial.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 2
   }
  ]
 }

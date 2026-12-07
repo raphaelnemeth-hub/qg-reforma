@@ -1,12 +1,12 @@
 {
- "lastCheckAt": "2026-12-07T12:32:55Z",
- "lastCheckBr": "07/12/2026 09:32",
+ "lastCheckAt": "2026-12-07T14:21:38Z",
+ "lastCheckBr": "07/12/2026 11:21",
  "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "new": 0
   },
   {
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 13,
-   "new": 3
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -48,11 +48,113 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
-   "new": 3
+   "found": 12,
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "18022ba8f807",
+   "date": "2026-12-07",
+   "title": "BP-e terá confirmação de embarque a partir de março de 2027",
+   "resumo": "Nota Técnica cria eventos de confirmação e cancelamento do embarque, com mudanças relacionadas à apuração do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T14:21:38Z"
+  },
+  {
+   "id": "3fc978f77272",
+   "date": "2026-12-07",
+   "title": "CBS pode elevar IRPJ e CSLL no Lucro Real em 2027",
+   "resumo": "Novos créditos de CBS podem reduzir despesas e aumentar o lucro tributável em 2027. Veja o efeito no IRPJ , na CSLL e no caixa das empresas. Leia mais em https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z"
+  },
+  {
+   "id": "328d1d3b2a86",
+   "date": "2026-12-07",
+   "title": "Na reforma tributária, o medo muda de endereço",
+   "resumo": "Estudo do Tax Group mostra que empresas menos preparadas temem efeitos sobre o caixa, enquanto as mais avançadas focam governança e adaptação",
+   "link": "https://neofeed.com.br/economia/na-reforma-tributaria-o-medo-muda-de-endereco/",
+   "source": "NeoFeed",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "08c1c965b74c",
+   "date": "2026-12-07",
+   "title": "Os impactos da reforma tributária nas holdings imobiliárias e no setor de locações",
+   "resumo": "Análise sobre a reforma tributária deverá considerar patrimônio, operações, créditos e necessidade de distribuição de lucros",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/os-impactos-da-reforma-tributaria-nas-holdings-imobiliarias-e-no-setor-de-locacoes",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "f8198bd53e3a",
+   "date": "2026-12-07",
+   "title": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/07/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "0399e03277e5",
+   "date": "2026-12-07",
+   "title": "Cashback da reforma tributária: na conta de luz, água e telefone a CBS volta na própria fatura, e no mercado só com CPF na nota",
+   "resumo": "O cashback da reforma tributária devolve às famílias de baixa renda do Cadastro Único 100% da CBS paga na conta",
+   "link": "https://www.jb.com.br/editorias/2026/12/07/cashback-reforma-tributaria-cpf-na-nota-conta-de-luz.html",
+   "source": "Jornal do Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "2489a36e3ebd",
+   "date": "2026-12-07",
+   "title": "CBS em 2027: novos créditos podem elevar IRPJ e CSLL no Lucro Real",
+   "resumo": "Novos créditos de CBS podem reduzir despesas e aumentar o lucro tributável em 2027. Veja o efeito no IRPJ, na CSLL e no caixa das empresas.",
+   "link": "https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "8a726c562278",
+   "date": "2026-12-07",
+   "title": "Indústria do tabaco quer levar ao Imposto Seletivo vantagem tributária obtida na Justiça e reduzir alíquota",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZnc5NWRkWXgyMDFfWDhta1ZwYlRtN01ZaGNpUmpUUk1HYktGZDRsSDN4ZlRpRF96VmpZSzVqSTdJQzY2SEhDcXZlaWkyMXJzRHlRNGRWeFpQdHRVRUhDVjlXSXotcEhSYmZoUWRaZXFTcmszTzFFNGVEYzl3NXFvd01nQzVYUm5panBfVndkQnppLXVqd1FiUi1jbERiZ29LeE42TGt3dHZ1ZVFHdUVIYWpHaFZEdk9idnZUTy1GWHB5NnRoWVJWNjVEVzBIZUJMckJFcGt3cXUta0FqT1NWTUhwR0o1NWRlMzlNQXBweDB5ZEVjQUlRZ1NQUWFSVVJh0gGPAkFVX3lxTE1QbWxLc0Z5SENuTXVSSndrQTZya0FpRFZUZHVmLWI2M1dNUHlsQ1dMWmxwWXFsR3BDV2ZxOEVDZVVIOGQ5bGk2T3U5SGNnNlZQYXlLWFlGX3B1OWhFclh4QUE2V1FOSEdqd3lORnl2YU9ZYUtvbzFUc0wwZnEtWG8wel9Fb1B3WlFjdjNDcTU0MGtiYXdtVFNHV3BwbW1SUzVrZ0gxS2pOZzNiQWpHYXhFbkdlNGk4amVHREV4WEFpbk5EMnVMRHZjdUN3VFVIY1V3UnEtUFJ2Y3pIR0xSajg2akpsTmgtWXhyem5iY1FhbzN3elRYdUZUb1hyeHdPTDUtbGJTa1BZY04wQjB1N28?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
   {
    "id": "265e42419363",
    "date": "2026-12-07",
@@ -100,7 +202,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b96a303bf637",
@@ -214,7 +316,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d2da2b274813",
@@ -1134,6 +1236,32 @@
    "tries": 1
   },
   {
+   "id": "95e0e98381a3",
+   "date": "2026-12-02",
+   "title": "IBS e CBS: proteção contra multas terá regras em 2027",
+   "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS.",
+   "link": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
+   "id": "acb6a23126d0",
+   "date": "2026-12-02",
+   "title": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
+   "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária.",
+   "link": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T14:21:38Z",
+   "tries": 1
+  },
+  {
    "id": "997ee248bd10",
    "date": "2026-12-02",
    "title": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
@@ -1839,132 +1967,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-02T18:21:35Z",
    "tries": 1
-  },
-  {
-   "id": "6f5e6d73ccc4",
-   "date": "2026-12-02",
-   "title": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
-   "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
-   "link": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T16:05:34Z"
-  },
-  {
-   "id": "4741cbb09efe",
-   "date": "2026-12-02",
-   "title": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
-   "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-02T16:05:34Z"
-  },
-  {
-   "id": "4eedb074d2fe",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: Receita define regras de proteção contra multas no IBS e CBS por divergência interpretativa",
-   "resumo": "A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Progra",
-   "link": "https://convergenciadigital.com.br/governo/reforma-tributaria-receita-define-regras-de-protecao-contra-multas-no-ibs-e-cbs-por-divergencia-interpretativa/",
-   "source": "ConvergenciaDigital",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 1
-  },
-  {
-   "id": "a90f2bc73c32",
-   "date": "2026-12-02",
-   "title": "Reforma Tributaria: Programa de conformidade reconhece boa-fé do contribuinte na transição.",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 1
-  },
-  {
-   "id": "3b73b5fa106b",
-   "date": "2026-12-02",
-   "title": "Reforma tributária e regulamentação de tributos são tema de livro",
-   "resumo": "Coordenada Janssen Murayama e Adilson Rodrigues Pires, a obra reúne análises da LC 214/25 artigo por artigo, com contribuições de membros da Comissão de Direito Tributário e Financeiro do IAB.",
-   "link": "https://www.migalhas.com.br/quentes/469699/reforma-tributaria-e-regulamentacao-de-tributos-sao-tema-de-livro",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 1
-  },
-  {
-   "id": "b6daee338eee",
-   "date": "2026-12-02",
-   "title": "Comitê Gestor do IBS diz que regulamentações da reforma virão até segunda quinzena de dezembro",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2dMMFVSS2dyWmFZRl9tUUJuYkFocWtWbTF4VmM5Zy1EcDJOQlZoM1JOSndaOVhzbElNZW9fWE5OaVYzaVBuWmVaMTRxZXhaUmRrSWNnOW82SkE3d0Fhc0dGUjhpVFVBVWltUnMzVUp6Q19PdEg5MXlvd1Z4NHdkU25odkNDVWVhMWR5Vl9GVV9KcWtpaGg2Sy1DazVnVUNlUVZHYUI3ZUtlTmNqSEtBenM1RGY2aUVibDVXZlM2LXdNb1h2YnFSaUVON1NYbHZYUXhvcHN0RkUtcHdvSGpJajFENNIB8gFBVV95cUxOQUg3SC1ST3lXaHRPZmNtUG1rU0JsWWxqVVRyakloLXV1TTFpSElrTlB4NjZyYlpzbzJMeUZHWUJhMWx6TThDcUhBb2dhZVhBX0pLalVPYU85VmhKOThJQ04xLUZLd1doLVgzazllTGVteHZRdGtaMVR5V1ZDaFRvM3Z5NjNVM3A0WFdENldLQy1mNy0xWlNTSjVNRERFeFVXdDYzejhlQzBTLWpaZkxHUUhZRWNMVEZSd2xYSW50aDJWcEdsbk5UQzBBNWRFRHRmNmZncUhTX2E3SF9zeXlBZzhmWjFZQWQ4S2EzWWVDaGlYQQ?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 2
-  },
-  {
-   "id": "8fde66d7b97e",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: organização e planejamento ajudam produtores rurais a se prepararem para as mudanças",
-   "resumo": "Entre as principais mudanças está a criação da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS).",
-   "link": "https://jornalceleiro.com.br/2026/12/reforma-tributaria-organizacao-e-planejamento-ajudam-produtores-rurais-a-se-prepararem-para-as-mudancas/",
-   "source": "Jornal O Celeiro",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 1
-  },
-  {
-   "id": "b3fb9be0b450",
-   "date": "2026-12-02",
-   "title": "Adesão de empresas à nova contribuição da reforma tributária avança pouco, aponta levantamento",
-   "resumo": "Embora a presença da CBS nas notas fiscais tenha aumentado em 2026, 62,11% dos fornecedores analisados ainda não utilizavam o novo modelo em novembro; cobrança efetiva está prevista para janeiro de 2027",
-   "link": "https://portalimpactto.com.br/noticia/19716/adesao-de-empresas-a-nova-contribuicao-da-reforma-tributaria-avanca-pouco-aponta-levantamento",
-   "source": "Impactto News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T16:05:34Z",
-   "tries": 1
-  },
-  {
-   "id": "b01df4d2ec04",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: empresas cobram regras para documentos fiscais e cashback",
-   "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z"
-  },
-  {
-   "id": "782a2c69df40",
-   "date": "2026-12-02",
-   "title": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
-   "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T13:48:28Z"
   }
  ]
 }

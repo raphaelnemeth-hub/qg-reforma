@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-07T06:46:16Z",
- "lastCheckBr": "07/12/2026 03:46",
+ "lastCheckAt": "2026-12-07T08:31:42Z",
+ "lastCheckBr": "07/12/2026 05:31",
  "added": 16,
  "feeds": [
   {
@@ -42,7 +42,7 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
+   "found": 93,
    "new": 13
   },
   {
@@ -139,6 +139,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "7f91ba965b22",
+   "date": "2026-12-04",
+   "title": "Senado entra na reta final da definição da alíquota da CBS",
+   "resumo": "CAE analisa na terça-feira (8) o percentual de 11,3% calculado pelo TCU. Relator, Eduardo Braga defende mudanças no cálculo. Prazo para definição termina no dia 15.",
+   "link": "https://www.congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-07T08:31:42Z",
+   "tries": 1
+  },
+  {
+   "id": "292391d1ce06",
+   "date": "2026-12-04",
+   "title": "Contabilidade: Reforma Tributária exige planejamento das empresas para 2027 Entrada em vigor da CBS e novas regras fiscais vão exigir revisão de sistemas, contratos e processos internos para evitar riscos e preservar a c",
+   "resumo": "04 de dezembro de 2026 – A próxima etapa da Reforma Tributária, prevista para começar em 1º de janeiro de 2027, vai exigir que empresas brasileiras se preparem para mudanças que envolvem não apenas o cumprimento […]",
+   "link": "https://portalterradaluz.com.br/economia-negocios/contabilidade-reforma-tributaria-exige-planejamento-das-empresas-para-2027/",
+   "source": "Portal Terra da Luz",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-07T08:31:42Z",
    "tries": 1
   },
   {
@@ -1937,32 +1963,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-02T09:24:03Z",
    "tries": 2
-  },
-  {
-   "id": "32df1bda5730",
-   "date": "2026-12-02",
-   "title": "Reforma tributária pode levar CBS a 4,5% para produtor rural em 2027",
-   "resumo": "Com a redução de 60% prevista na reforma tributária para determinadas operações agropecuárias, o percentual efetivo poderá ficar próximo de 4,5%.",
-   "link": "https://feedfood.com.br/reforma-tributaria-pode-levar-cbs-a-45-para-produtor-rural-em-2027/",
-   "source": "Feed&Food",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T06:36:09Z",
-   "tries": 1
-  },
-  {
-   "id": "8d1c2a9ea843",
-   "date": "2026-12-02",
-   "title": "Reforma tributária pressiona mercado imobiliário, ameaça margens das construtoras e pode encarecer imóveis a partir de 2027",
-   "resumo": "A reforma tributária no mercado imobiliário mobiliza construtoras e incorporadoras diante da implantação da CBS em janeiro de 2027. O TCU recomenda alíquota de referência de 11,3%, ainda sujeita à definição do Senado. O setor reivindica mais tempo para…",
-   "link": "https://jornalgrandebahia.com.br/2026/12/reforma-tributaria-pressiona-mercado-imobiliario-ameaca-margens-das-construtoras-e-pode-encarecer-imoveis-a-partir-de-2027/",
-   "source": "Jornal Grande Bahia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T06:36:09Z",
-   "tries": 1
   }
  ]
 }

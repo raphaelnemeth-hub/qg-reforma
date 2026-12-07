@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T16:54:31Z",
- "lastCheckBr": "07/12/2026 13:54",
- "added": 13,
+ "lastCheckAt": "2026-12-07T17:55:47Z",
+ "lastCheckBr": "07/12/2026 14:55",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 14,
-   "new": 0
+   "found": 16,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 9
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,69 @@
   }
  ],
  "items": [
+  {
+   "id": "dd9d30e323be",
+   "date": "2026-12-07",
+   "title": "PLP esclarece alíquota zero de IBS e CBS para cooperativas de crédito",
+   "resumo": "Projeto quer garantir alíquota zero de IBS e CBS em serviços financeiros prestados por cooperativas aos associados, mesmo fora do regime regular. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-07T17:55:47Z"
+  },
+  {
+   "id": "5b62b6f16047",
+   "date": "2026-12-07",
+   "title": "Regulamento da CBS: mudanças em milhas, DeRE e créditos",
+   "resumo": "Decreto 13.194/2026 detalha a tributação de pontos e milhas, os eventos da DeRE e os controles para apropriação de créditos de CBS . Veja as regras. Leia mais em https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
+   "link": "https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-07T17:55:47Z"
+  },
+  {
+   "id": "4054eef07db6",
+   "date": "2026-12-07",
+   "title": "Reforma tributária exige planejamento de produtores rurais para 2027",
+   "resumo": "Mudanças no sistema de impostos afetam enquadramento tributário, aproveitamento de créditos e comercialização da produção",
+   "link": "https://revistacultivar.com.br/noticias/reforma-tributaria-exige-planejamento-de-produtores-rurais-para-2027",
+   "source": "Revista Cultivar",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T17:55:47Z",
+   "tries": 1
+  },
+  {
+   "id": "baf75530afeb",
+   "date": "2026-12-07",
+   "title": "Tarcísio critica reforma tributária e diz que split payment pode retirar capital de giro das empresas",
+   "resumo": "Tarcísio disse que o split payment previsto na reforma tributária pode comprometer o capital de giro das empresas, especialmente dos pequenos",
+   "link": "https://timesbrasil.com.br/brasil/tarcisio-critica-split-payment-reforma-tributaria/",
+   "source": "Times Brasil | CNBC",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-07T17:55:47Z",
+   "tries": 1
+  },
+  {
+   "id": "5074a3f9ccc5",
+   "date": "2026-12-07",
+   "title": "Receita muda regras da NF-e e cria novos eventos para IBS e CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXZXSU1WOGJoVDJ1b3c2Vk5BRmx5ck85WmpkREdlbk1JaHBSbXVubGt2bkRkZndWSk12aEViMGtBSTZ6b2UwUDRCTFQtbFk3MERPRWZuS25NNDJwX0ZOb2dRVklaSm9TRTltNkZSSVhPWVRvWXQ0MUdSWjkyaW5CRm10TWk3Q0xrb0x5eV9mMUUyM3gwWWV5WUdodXMwWTkzVUVWc9IBqgFBVV95cUxPNklPamJDZ05VQUxYWTVsakxiQnlLSFByc2FmN0VQalhrVmNoZ3JGZTNZN2ZlODhMdUprd2pFdVNVYmRKb1ZlU0hIUGZXT0F1MkQ5aUZnQm1uYWNtRngxam5qaEFmc0ZKdzlGb1czOUF0MDRwTG01Rjc5YUZ0emZ6UWZhMkNvWmgyWDBJb2VXaDYwR1NJVXE4LWJ5VmM5MjNQdXVBTWNzN3pGZw?oc=5",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-07T17:55:47Z",
+   "tries": 1
+  },
   {
    "id": "51016c6e0bce",
    "date": "2026-12-07",
@@ -253,6 +316,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T10:04:59Z",
+   "tries": 1
+  },
+  {
+   "id": "9972bbeced1e",
+   "date": "2026-12-06",
+   "title": "Reforma tributária muda disputa em venda de tecnologia",
+   "resumo": "Novos tributos sobre consumo põem na conta câmbio, nota fiscal e créditos, e fazem estrutura da operação pesar na escolha de clientes brasileiros",
+   "link": "https://www.cartacapital.com.br/do-micro-ao-macro/reforma-tributaria-tecnologia-estrangeira/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T17:55:47Z",
    "tries": 1
   },
   {
@@ -708,6 +784,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "18d715465e52",
+   "date": "2026-12-03",
+   "title": "Reforma Tributária mantém restrições ao ato cooperativo com associados pessoas físicas",
+   "resumo": "Saiba como a Reforma Tributária impacta as cooperativas de crédito com novas regras e limitações ao ato cooperativo.",
+   "link": "https://cooperativismodecredito.coop.br/2026/12/reforma-tributaria-mantem-restricoes-ao-ato-cooperativo-com-associados-pessoas-fisicas/",
+   "source": "Portal do Cooperativismo Financeiro",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T17:55:47Z",
    "tries": 1
   },
   {
@@ -1300,6 +1389,19 @@
    "tries": 1
   },
   {
+   "id": "f3e595a0ddd8",
+   "date": "2026-12-02",
+   "title": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária — Receita Federal",
+   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T17:55:47Z",
+   "tries": 1
+  },
+  {
    "id": "28b6bc2bb220",
    "date": "2026-12-02",
    "title": "Reforma tributária muda regras e exige atenção das empresas de engenharia",
@@ -1864,109 +1966,6 @@
    "tag": "Legislação",
    "addedAt": "2026-12-02T20:31:48Z",
    "tries": 1
-  },
-  {
-   "id": "a3681ac48f89",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027",
-   "resumo": "Receita Federal e Comitê Gestor do IBS regulamentam o Programa Nacional de Conformidade Tributária para 2027, com medidas que favorecem a boa-fé.",
-   "link": "https://www.mattosfilho.com.br/unico/programa-conformidade-tributaria-ibs-cbs-2027/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
-  },
-  {
-   "id": "8b2e09172ab2",
-   "date": "2026-12-02",
-   "title": "Brasil Salomão participa de congresso do IBET sobre reforma tributária",
-   "resumo": "A banca será representada por Rodrigo Forcenette e Fábio Pallaretti Calcini, que abordarão os impactos da reforma tributária na precificação de serviços e na base de cálculo do IBS e da CBS no ...",
-   "link": "https://www.migalhas.com.br/quentes/469703/brasil-salomao-participa-de-congresso-do-ibet-sobre-reforma-tributaria",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
-  },
-  {
-   "id": "2d6fb74d1bfb",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária do Consumo – Decreto nº 13.194/2026: alterações importantes na regulamentação da CBS.",
-   "resumo": "Publicado hoje, o Decreto nº 13.194, de 2 de dezembro de 2026, promove alterações […]",
-   "link": "https://www.hondatar.com.br/reforma-tributaria-do-consumo-decreto-no-13-194-2026-alteracoes-importantes-na-regulamentacao-da-cbs/",
-   "source": "HONDATAR Advogados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
-  },
-  {
-   "id": "8834e6badffe",
-   "date": "2026-12-02",
-   "title": "Mais de 62% dos fornecedores ainda não destacam CBS nas notas fiscais",
-   "resumo": "Levantamento com quase 10 milhões de documentos mostra que a adaptação à reforma tributária avança lentamente, especialmente entre prestadores de serviços.02/12/2026 A menos de um mês da entrada em vigor da nova etapa da reforma tributária, a adaptação das…",
-   "link": "https://tagdlaw.com.br/mais-de-62-dos-fornecedores-ainda-nao-destacam-cbs-nas-notas-fiscais/",
-   "source": "TAGD Advogados",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
-  },
-  {
-   "id": "fb6b881d36c1",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: IBS e CBS dentro ou fora do Simples Nacional. Qual é a melhor escolha?",
-   "resumo": "",
-   "link": "https://ocp.news/colunistas/reforma-tributaria-ibs-e-cbs-dentro-ou-fora-do-simples-nacional-qual-e-a-melhor-escolha",
-   "source": "OCP News",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 2
-  },
-  {
-   "id": "ade9e1e04914",
-   "date": "2026-12-02",
-   "title": "Congresso instala comissão mista que vai analisar Imposto Seletivo",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHJ2emV6cXN5YWRoNVQ4SlBEY3JQVUNhSEozSjIyeXRxZzFsdUhFSXg2SnZFT1VadGUxSXd4alIwTUkwTE5xWmRRLVlneHZuSnM0YVNHU1Q5ZzJsc19YeGMzckpFZll1VFlGVWlSLUNwdUQySVNOQkF5Q1JhVVE1QmlCRkFBQWl6RGpiSktIMC1namNCOTdLVFd2RzVoOFRSUm4zSDU2RDJzQVF3UDktSV9KQm0zMTNoSXYwVGpibzLSAc8BQVVfeXFMUHY4cDVrbC15cFQxU09EYXdqNEc3T3Rhcl9VTXRvTzhzTFVmZlNJX2xkX3RmdGNkYkFyc0RWVHc3ZHlSYzdzX3dCYWR6cFZvMGVkenh6cllqb1Y4NWpWRGM3SU5aOHlFWkxINEpNSFlrWWd1ZDRRUFdJYW1WR21sekZBcC1Bb2RYaFBFU2RJQ0RvVjgtOGxKZkl5ZjdadmUxNmJJaUlmVU81MjNEdWJ4UndFRm0zelpKUzhPSk9EY19YYXhqMlhBRXBEczZvTmJJ?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 2
-  },
-  {
-   "id": "aec8ee56a5ec",
-   "date": "2026-12-02",
-   "title": "Receita Federal afasta multas por dúvidas sobre IBS e CBS",
-   "resumo": "Programa de conformidade tributária vale até 31 de dezembro de 2027; afastamento de penalidades exige cumprimento de 5 requisitos.",
-   "link": "https://www.poder360.com.br/poder-economia/receita-federal-afasta-multas-por-duvidas-sobre-ibs-e-cbs/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T20:31:48Z",
-   "tries": 1
-  },
-  {
-   "id": "e1e04233b7a1",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: veja o que ainda falta definir para 2027",
-   "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T18:21:35Z"
   }
  ]
 }

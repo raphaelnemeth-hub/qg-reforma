@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T10:04:59Z",
- "lastCheckBr": "07/12/2026 07:04",
- "added": 14,
+ "lastCheckAt": "2026-12-07T11:30:04Z",
+ "lastCheckBr": "07/12/2026 08:30",
+ "added": 11,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 11
+   "new": 8
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -152,6 +152,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "d2da2b274813",
+   "date": "2026-12-04",
+   "title": "Reforma tributária dá vantagem ao defensivo chinês e acirra disputa com os importados",
+   "resumo": "Ausência de ingredientes ativos na lista de tributação reduzida pode tirar R$ 7,4 bilhões do caixa de quem formula no Brasil, diz CropLife",
+   "link": "https://www.theagribiz.com/reforma-tributaria/reforma-tributaria-da-vantagem-ao-defensivo-chines-e-acirra-disputa-com-os-importados/",
+   "source": "The AgriBiz",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T11:30:04Z",
+   "tries": 1
+  },
+  {
+   "id": "8003d258c615",
+   "date": "2026-12-04",
+   "title": "CBS pode elevar em até 36% tributação do transporte rodoviário",
+   "resumo": "CNT defende alíquota entre 9,3% e 9,5% para evitar aumento da carga tributária; Senado tem até 15 de dezembro para definir percentual",
+   "link": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/",
+   "source": "Transporte Moderno",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T11:30:04Z",
    "tries": 1
   },
   {
@@ -480,6 +506,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T08:59:03Z",
+   "tries": 1
+  },
+  {
+   "id": "7389ab62b76f",
+   "date": "2026-12-03",
+   "title": "Alíquotas da CBS sobre combustíveis: nova tabela para 2027",
+   "resumo": "As alíquotas da CBS sobre combustíveis ganharam uma nova tabela, que o Ministério da Fazenda publicou na segunda-feira (30 de novembro de 2026). Os valores passam a valer em 1º de março de 2027 e superam os que o governo fixou para o início do ano. A…",
+   "link": "https://jornalcontabil.com.br/noticia/aliquotas-cbs-combustiveis-2027/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-07T11:30:04Z",
    "tries": 1
   },
   {
@@ -1023,14 +1062,14 @@
    "id": "32df1bda5730",
    "date": "2026-12-02",
    "title": "Reforma tributária pode levar CBS a 4,5% para produtor rural em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaEQweU5uNndwam1fc2dDcE8xQXcxcnQwWW0xcWZ1UXB4NlVkUjV3ckJKdVIzOGFEeTJFeVFWeTJnRENZX0NlZURsQ1gweHZadnV0cVNjWjdJdDNONlFJaWw0TUlkeG9iYUtQNldWUEE2eHhNMnVYcWxfbUZkUW5rdy13dFlIT29vM05qdkJwd1RBWnhnTnc?oc=5",
+   "resumo": "Com a redução de 60% prevista na reforma tributária para determinadas operações agropecuárias, o percentual efetivo poderá ficar próximo de 4,5%.",
+   "link": "https://feedfood.com.br/reforma-tributaria-pode-levar-cbs-a-45-para-produtor-rural-em-2027/",
    "source": "Feed&Food",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T10:04:59Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "609abc4950ca",
@@ -1925,44 +1964,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-02T13:48:28Z",
    "tries": 2
-  },
-  {
-   "id": "dd35c45fa2e6",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária e adaptação de sistemas: 600 milhões de notas fiscais sem destaque da CBS expõem gargalos operacionais",
-   "resumo": "A Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional do",
-   "link": "https://brasilinovador.com.br/reforma-tributaria-e-adaptacao-de-sistemas-600-milhoes-de-notas-fiscais-sem-destaque-da-cbs-expoem-gargalos-operacionais/",
-   "source": "Brasil Inovador",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T13:48:28Z",
-   "tries": 1
-  },
-  {
-   "id": "1c153980b381",
-   "date": "2026-12-02",
-   "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
-   "resumo": "A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-02T11:43:11Z"
-  },
-  {
-   "id": "997ee248bd10",
-   "date": "2026-12-02",
-   "title": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
-   "link": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T11:43:11Z",
-   "tries": 1
   }
  ]
 }

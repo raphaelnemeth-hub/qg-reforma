@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T20:29:03Z",
- "lastCheckBr": "07/12/2026 17:29",
- "added": 17,
+ "lastCheckAt": "2026-12-07T21:31:55Z",
+ "lastCheckBr": "07/12/2026 18:31",
+ "added": 11,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 11,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 12
+   "found": 91,
+   "new": 7
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,32 @@
   }
  ],
  "items": [
+  {
+   "id": "402db0078107",
+   "date": "2026-12-07",
+   "title": "STF pode adiar a reforma tributária? Entenda a controvérsia",
+   "resumo": "Com a proximidade de 2027, entidades empresariais e OAB defendem a prorrogação do período de transição do novo sistema tributário.",
+   "link": "https://www.migalhas.com.br/quentes/470006/stf-pode-adiar-a-reforma-tributaria-entenda-a-controversia",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T21:31:55Z",
+   "tries": 1
+  },
+  {
+   "id": "b17ccdd041cf",
+   "date": "2026-12-07",
+   "title": "Liminar afasta IBS e CBS da base do ICMS durante a transição da reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeURTcjMxWkNkV3oybUFsM1NvQnpVdWo2VkVrRmlrQjNnMmJTUTBsNnRzeWVMMDF3VFI2OURTU0VBSE44TWlqNkM4Z1Z3dWFPUDhabENGTUVweUlBLUQtYWxSdVFFZnVXRW44bXoxc0JaUGNkSjZMMDFmS3p6ZGpoY2tZUTZZZEFfSTI5Vy1EeFF6YWdYR3I2U21Sc00zazFrYllaS1BSVmpadm4zcnRnSERVYw?oc=5",
+   "source": "Debate Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T21:31:55Z",
+   "tries": 1
+  },
   {
    "id": "deb6a68544e7",
    "date": "2026-12-07",
@@ -115,7 +141,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T20:29:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "13dca5527521",
@@ -1530,6 +1556,19 @@
    "tries": 1
   },
   {
+   "id": "4cb736e90a0c",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: pendências levam especialistas a defender adiamento",
+   "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma.",
+   "link": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T21:31:55Z",
+   "tries": 1
+  },
+  {
    "id": "2725ba89a7b1",
    "date": "2026-12-02",
    "title": "Governo altera regras de notas fiscais da reforma tributária",
@@ -1928,44 +1967,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T00:46:52Z",
-   "tries": 1
-  },
-  {
-   "id": "323b81cc2628",
-   "date": "2026-12-02",
-   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 24, DE 2 DE DEZEMBRO DE 2026 Dispõe sobre o proc",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/02165955-resolucao-cgibs-n-24-2026.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T00:46:52Z",
-   "tries": 2
-  },
-  {
-   "id": "f732817531c3",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: o que clínicas devem revisar",
-   "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
-   "link": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-02T22:38:14Z"
-  },
-  {
-   "id": "d4ed9ce28017",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: publicado regulamento da CBS 2.0",
-   "resumo": "Norma estabelece novas diretrizes para a apuração da contribuição e detalha regras aplicáveis a diferentes setores da economia.",
-   "link": "https://www.mattosfilho.com.br/unico/regulamento-cbs-2/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-02T22:38:14Z",
    "tries": 1
   }
  ]

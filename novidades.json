@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-07T22:52:29Z",
- "lastCheckBr": "07/12/2026 19:52",
- "added": 14,
+ "lastCheckAt": "2026-12-07T23:48:27Z",
+ "lastCheckBr": "07/12/2026 20:48",
+ "added": 10,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -13,7 +13,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -42,17 +42,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 7
+   "found": 92,
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 13,
-   "new": 6
+   "new": 4
   }
  ],
  "items": [
+  {
+   "id": "21e7efe44a73",
+   "date": "2026-12-07",
+   "title": "Reforma tributária 2027: o que muda no seu bolso",
+   "resumo": "Veja como a criação da CBS, a isenção na cesta básica e o cashback vão afetar seu bolso",
+   "link": "https://brasilforadacaverna.com.br/reforma-tributaria-2027-o-que-muda-no-seu-bolso/",
+   "source": "Brasil Fora da Caverna",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T23:48:27Z",
+   "tries": 1
+  },
   {
    "id": "9915af79529d",
    "date": "2026-12-07",
@@ -1607,6 +1620,32 @@
    "tries": 1
   },
   {
+   "id": "d4ed9ce28017",
+   "date": "2026-12-02",
+   "title": "Reforma Tributária: publicado regulamento da CBS 2.0",
+   "resumo": "Norma estabelece novas diretrizes para a apuração da contribuição e detalha regras aplicáveis a diferentes setores da economia.",
+   "link": "https://www.mattosfilho.com.br/unico/regulamento-cbs-2/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-07T23:48:27Z",
+   "tries": 1
+  },
+  {
+   "id": "823b511ac8fb",
+   "date": "2026-12-02",
+   "title": "A implantação da reforma tributária deve ser adiada?",
+   "resumo": "As incertezas e as improvisações estão superando as expectativas mais pessimistas",
+   "link": "https://www.estadao.com.br/economia/everardo-maciel/a-implantacao-da-reforma-tributaria-deve-ser-adiada/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-07T23:48:27Z",
+   "tries": 1
+  },
+  {
    "id": "0dd8b59ce755",
    "date": "2026-12-02",
    "title": "Reforma tributária: o que clínicas devem revisar",
@@ -1623,14 +1662,14 @@
    "id": "6ef8b6d3cf41",
    "date": "2026-12-02",
    "title": "MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma",
-   "resumo": "",
+   "resumo": "Objetivo do Decreto 13.194/26 e da Resolução CGIBS Nº 23 é dar maior clareza operacional às empresas e preparar a implementação dos sistemas que apoiarão as mudanças tributárias do país",
    "link": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-07T22:52:29Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "323b81cc2628",
@@ -1643,7 +1682,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-07T22:52:29Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4cb736e90a0c",
@@ -1929,45 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
-  },
-  {
-   "id": "5f978ae4b762",
-   "date": "2026-12-02",
-   "title": "Toffoli dá 5 dias para que Congresso e Governo se manifestem sobre adiamento da reforma tributária",
-   "resumo": "Ministro Dias Toffoli dá cinco dias para órgãos federais se manifestarem sobre o adiamento da reforma tributária. Confira os detalhes e entenda o impacto.",
-   "link": "https://jurinews.com.br/destaque-nacional/toffoli-da-5-dias-para-que-congresso-e-governo-se-manifestem-sobre-adiamento-da-reforma-tributaria",
-   "source": "Jurinews",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T13:18:50Z",
-   "tries": 1
-  },
-  {
-   "id": "7ab2881625c8",
-   "date": "2026-12-02",
-   "title": "Opinião | A implantação da reforma tributária deve ser adiada?",
-   "resumo": "As incertezas e as improvisações estão superando as expectativas mais pessimistas",
-   "link": "https://www.estadao.com.br/economia/everardo-maciel/a-implantacao-da-reforma-tributaria-deve-ser-adiada/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T11:00:05Z",
-   "tries": 1
-  },
-  {
-   "id": "acc87bd6d710",
-   "date": "2026-12-02",
-   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
-   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "source": "GOV.BR",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T03:25:33Z",
    "tries": 1
   }
  ]

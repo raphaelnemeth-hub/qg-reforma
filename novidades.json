@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-08T15:54:12Z",
- "lastCheckBr": "08/12/2026 12:54",
+ "lastCheckAt": "2026-12-08T16:58:06Z",
+ "lastCheckBr": "08/12/2026 13:58",
  "added": 20,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 8,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -50,10 +50,23 @@
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 12,
-   "new": 5
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "fdddccc2c3cc",
+   "date": "2026-12-08",
+   "title": "Reforma tributária: o que muda no setor elétrico a partir de 2027?",
+   "resumo": "*Conteúdo oferecido por Demarest Advogados A entrada em vigor da Contribuição sobre Bens e Serviços (CBS), em 1º de janeiro de 2027, marca uma mudança na",
+   "link": "https://megawhat.uol.com.br/videos/reforma-tributaria-o-que-muda-no-setor-eletrico-a-partir-de-2027/",
+   "source": "MegaWhat",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T16:58:06Z",
+   "tries": 1
+  },
   {
    "id": "b8c049262f34",
    "date": "2026-12-08",
@@ -1951,19 +1964,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-03T11:00:05Z",
-   "tries": 1
-  },
-  {
-   "id": "a71c48d4c985",
-   "date": "2026-12-02",
-   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
-   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T15:54:12Z",
    "tries": 1
   }
  ]

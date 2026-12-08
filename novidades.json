@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-08T10:56:02Z",
- "lastCheckBr": "08/12/2026 07:56",
+ "lastCheckAt": "2026-12-08T11:54:13Z",
+ "lastCheckBr": "08/12/2026 08:54",
  "added": 8,
  "feeds": [
   {
@@ -54,6 +54,19 @@
  ],
  "items": [
   {
+   "id": "4bceae3ee603",
+   "date": "2026-12-08",
+   "title": "Receita Federal e Comitê Gestor do IBS regulamentam programa de conformidade para a transição da Reforma Tributária em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMmE1VW5sd3dKU0drRjRvcEJyQmEtZ1dxenBjUy0tLWZuUTA2QUY2U29rUlo5cE80bnZjbTVrOENPa0NoMk4tdklDblRwdTVGMFNvcXhSYkpnZEV0bFA0c0RGWnhNT2toakp0X21nQ1lCN3dfOUVzR0poZmREVTlGMWhjd3h1a3pOUExsR19mYzZCZTRXQ3poYTcydkd6ZkRnam9aS3FhVEtCWnhFYmEtRURIeW9qZVpvSlNnVndhNUNTS1JOZTNiM1hkOFB4RERtYkZiWVdTMi10anBGNnA3UllaZG1zQzlfRC0xX2tRNA?oc=5",
+   "source": "fetrancesc",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T11:54:13Z",
+   "tries": 1
+  },
+  {
    "id": "26cc663707c9",
    "date": "2026-12-08",
    "title": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
@@ -78,6 +91,19 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T03:29:31Z",
    "tries": 2
+  },
+  {
+   "id": "ef4db77594af",
+   "date": "2026-12-07",
+   "title": "Alíquota da CBS para 2027 está na pauta da CAE do Senado nesta terça",
+   "resumo": "TCU calculou a alíquota de referência em 11,3%; Senado tem até 15 de dezembro para fixar o percentual por resolução.",
+   "link": "https://www.migalhas.com.br/quentes/470018/aliquota-da-cbs-para-2027-esta-na-pauta-da-cae-do-senado-nesta-terca",
+   "source": "Migalhas",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T11:54:13Z",
+   "tries": 1
   },
   {
    "id": "d4cd940a2176",
@@ -1942,32 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 1
-  },
-  {
-   "id": "997ee248bd10",
-   "date": "2026-12-02",
-   "title": "Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé",
-   "link": "https://cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 1
-  },
-  {
-   "id": "a9eb679ac8e4",
-   "date": "2026-12-02",
-   "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
-   "resumo": "De maio a novembro, o percentual de fornecedores com pelo menos uma nota com a contribuição criada pela reforma tributária avançou pouco, de 35,8% para 37,89%.",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
-   "source": "Agência Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T12:32:55Z",
    "tries": 1
   }
  ]

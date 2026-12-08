@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T18:48:24Z",
- "lastCheckBr": "08/12/2026 15:48",
- "added": 24,
+ "lastCheckAt": "2026-12-08T19:57:23Z",
+ "lastCheckBr": "08/12/2026 16:57",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,28 +31,54 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 15
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 13,
-   "new": 7
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "0005c0996f94",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: prefeitura confirma inclusão de CBS e IBS no cálculo do ISS em PG",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNai1PdlVTZTFYMWV5eFM1NzhEVndXNGtfdTBsTXhacWRvVGZvVUpRRkpHNlZkbVQxQnR5XzlpWjhkR3NsWWJ0SFp1dkQzTGxnZTc5QzNBY2IyVUZvLVlLYWp0OHEyREpvY1N6MGd6VmVzS09WUFVNS3dSZ0Q4aENXSUUzV1pqT2ZPcENQOXp4ZXI4WHloRkwxNmoxVGxCVTR1d21lYTFRVURGLUozSkl5NjhpQkFKOTBLdTZGZ9IBwgFBVV95cUxNR0xBN0lpZjNhNWhRZ3BXVXJoeHBwRHZjd2JnY2IwU3hhc0V1ZXE5U1hRY1NlWkVRc1pVV2s4Wll2R2hXRlZfNGFRbnp2NUtKb0ZYVXVQd0RXMFNNVFlPeEc4ekhhUkg4RW10MWd6NFJIdjZZUTRXWDFfdktEM05kU252YWk0Ni1kZDR5REcxQzBTRVZMeUJpX1hpVV9HeDN1THJvVFBhRVlTSVFLcEZaTkwtcWtrMER4TG4wZTVLNDhFQQ?oc=5",
+   "source": "Diário dos Campos",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T19:57:23Z",
+   "tries": 1
+  },
+  {
+   "id": "a950ea6d7ea6",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: quem ganha e quem perde?",
+   "resumo": "Pelo novo modelo, as empresas poderão aproveitar créditos de IBS e CBS relativos às aquisições de bens e serviços, observadas as condições previstas na legislação",
+   "link": "https://debatejuridico.com.br/reforma-tributaria-quem-ganha-e-quem-perde/",
+   "source": "Debate Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T19:57:23Z",
+   "tries": 1
+  },
   {
    "id": "a17c6e650507",
    "date": "2026-12-08",
@@ -344,6 +370,19 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T03:29:31Z",
    "tries": 2
+  },
+  {
+   "id": "2857e76a1045",
+   "date": "2026-12-07",
+   "title": "Maneira de informar preços dos produtos muda com a Reforma Tributária",
+   "resumo": "Boletim ‘Tome Nota’ de dezembro explica as regras para divulgar os valores em vitrines, etiquetas e anúncios a partir de janeiro",
+   "link": "https://fecomercio.com.br/tributario/atencao-comerciante-a-maneira-de-informar-o-preco-dos-produtos-muda-completamente-com-a-reforma-tributaria/",
+   "source": "FecomercioSP",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T19:57:23Z",
+   "tries": 1
   },
   {
    "id": "c72fd5c579b9",
@@ -1005,7 +1044,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-08T18:48:24Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "88d45e749e50",
@@ -1926,42 +1965,6 @@
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-03T13:18:50Z"
-  },
-  {
-   "id": "4c3102688980",
-   "date": "2026-12-03",
-   "title": "IBS e CBS: regras para substituir documento fiscal com erro",
-   "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-03T13:18:50Z"
-  },
-  {
-   "id": "0e77234fcebf",
-   "date": "2026-12-03",
-   "title": "Simples: regulamento esclarece restrição à saída do regime regular",
-   "resumo": "Regras do IBS e da CBS esclarecem que receber ressarcimento de créditos pode impedir empresas do Simples Nacional de voltar ao recolhimento pelo DAS. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-03T13:18:50Z"
-  },
-  {
-   "id": "c8877ea47569",
-   "date": "2026-12-03",
-   "title": "Fazenda e CGIBS atualizam regulamentos da CBS e do IBS",
-   "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
    "addedAt": "2026-12-03T13:18:50Z"
   }
  ]

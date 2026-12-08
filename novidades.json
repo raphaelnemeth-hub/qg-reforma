@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T02:16:19Z",
- "lastCheckBr": "07/12/2026 23:16",
- "added": 9,
+ "lastCheckAt": "2026-12-08T03:29:31Z",
+ "lastCheckBr": "08/12/2026 00:29",
+ "added": 11,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 90,
-   "new": 5
+   "found": 92,
+   "new": 7
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,32 @@
   }
  ],
  "items": [
+  {
+   "id": "e1cf54b0f909",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: comissão do Senado pode votar terça-feira alíquota da CBS; relator contesta os 11,3% do TCU",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZXpjRWlWTDdzSTN2WGtPSGRVa1NaQVcya3FBMk43ak1zanA5WEFfTzN1UHpXa1RzTEJya1Ywbll1bWpyd1U5Qm5TcEZMUk9WTzh2VmtjNXlWM0RrTDd5UzNDV2dzcXhqQ21ZQzF4YXFudDR6MWhfWnBFb0VRSXdSeEFOMU12N0JsRnBjMTFCUHVkQWFCSjktWDdueGQ1cUYtSmJ2OXdmMllZdE9YenhXRUFLUk9qckRETnUyd3ItQjByMXJyNVVnWGNuTXdSU1RzUUNsU21tOENnZWp2dVZBaDZ4UGxtbVEzT3B0V3dFR3hOX2F3ZV9UaG1LS2JweUVYaWJZ0gGSAkFVX3lxTFBIYTFnR0F5QTdxY0hBQ0RER3FCNkVuRklUQWcxVzFOaS05aWVCaXd5ZWxBMGJXTUE0TnpYekVRdjZqVTJLTmhPNnF0V3lteUNtbzhXNzNSTkxGOTNpZjJUdGVZWWRWNndWaGtMMHRzRjV0VkdKZzB5anVVT0tXc0Y4Ykc5SkZGOHpUNDA3YVcydXJyNkRJRnNGLURhSWdaTHJQSnFOcU1RRV9YUUM2NzBLdjRSdlprUW5pbUUzZm5iOElxWWdTNjJ5UVhUaXdFZTBKMmJiSFpzYmU5Rkw4NXh0cHVkQXdRNkhaU3VvWFJrVXAwMnBlREpXT2tfWXhYUTRqOFNJRGJrclpQYWFYZzVLS2c?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T03:29:31Z",
+   "tries": 1
+  },
+  {
+   "id": "7c33ee0fbf78",
+   "date": "2026-12-07",
+   "title": "Reforma Tributária exige atenção à gestão de fornecedores",
+   "resumo": "Entenda como a Reforma Tributária pode afetar os créditos de IBS e CBS e por que empresas devem revisar cadastros, documentos e controles de fornecedores.",
+   "link": "https://www.contabeis.com.br/artigos/81541/reforma-tributaria-exige-atencao-a-gestao-de-fornecedores/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T03:29:31Z",
+   "tries": 1
+  },
   {
    "id": "653a4cadb033",
    "date": "2026-12-07",
@@ -1646,6 +1672,19 @@
    "tries": 1
   },
   {
+   "id": "75d9023cf252",
+   "date": "2026-12-02",
+   "title": "TCU aprova metodologia de cálculo da alíquota da CBS para 2028",
+   "resumo": "Modelo busca preservar a arrecadação federal durante a transição para o novo sistema tributário. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/tcu-aprova-metodologia-de-calculo-da-aliquota-da-cbs-para-2028/",
+   "source": "Poder360",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T03:29:31Z",
+   "tries": 1
+  },
+  {
    "id": "a71c48d4c985",
    "date": "2026-12-02",
    "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
@@ -1930,45 +1969,6 @@
    "tag": "Legislação",
    "addedAt": "2026-12-04T15:32:06Z",
    "tries": 1
-  },
-  {
-   "id": "e361e557aeda",
-   "date": "2026-12-02",
-   "title": "Reforma tributária pode elevar custos e dificultar operações do agronegócio",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/02/reforma-tributaria-pode-elevar-custos-e-dificultar-operacoes-do-agronegocio.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-04T14:05:48Z",
-   "tries": 2
-  },
-  {
-   "id": "c90a31a83f4f",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária Avançada – Regimes Especiais do IBS e CBS",
-   "resumo": "",
-   "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva/direito/reforma-tributaria-avancada-regimes-especiais-do-ibs-e-cbs",
-   "source": "Insper",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T03:35:29Z",
-   "tries": 2
-  },
-  {
-   "id": "1128e0f4e41b",
-   "date": "2026-12-02",
-   "title": "Reforma Tributária: PNCT regula procedimentos em caso de incerteza quanto às novas normas tributárias",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU2lUamRoeGRYRTdIdjkzWXc0NnY1RUxWR3FJZWlvSS1pUTdpeDliMmxjTWFtUWRldmY4Ny0wekFUSGN0UXVpREd3QlVmLUJjUTRralFLV056Z2NMSXR1dGtZQnpLZ0pvSDdVTlQzakFUMENVZFdzTERlczNFUEZZY0FMX1V6cFVXQy1neXB4ZEt2X0JaNVhXZG5GaGF3OXRxcC1pNU9jMU5XRnFHenNQeDYyNnZwcjFWU0pXVHhSaU84UDhfV1g3OXA0c252bHJRTzNmdW4waFhGTi1fMDItTVR30gHnAUFVX3lxTFAyQW5IQXF2QXMzWmJqZFFyaU1Qb1dvZy1lN3pmcUdhbG5xQnZlclhpdWM4VVQ0SHpOWmdEOUtoWmxYNGNWUENyT1BIb1ZoeWlWbUlYTFp4X2lndzZ0bTVMbmlkZ0VmMXpieFJDRHk1VWRmR0ZEUGUxN3pSMk9fUElaQ3Y2OXpXLXQyNzM3RGlfd1FMSER3ZFIzamt2Z05UMlQ3M0VmUUU2U1ZkS0llUXRvMVE2ZjNkTUgzWXJYRkd4TzREejBMaVlsR1diUWNhaXFMYnV2U0RBSDhtZWFUc1ZHSHJ3UjhVMA?oc=5",
-   "source": "Tributário nos Bastidores",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T19:41:31Z",
-   "tries": 2
   }
  ]
 }

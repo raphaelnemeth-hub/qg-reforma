@@ -1,13 +1,14 @@
 {
- "lastCheckAt": "2026-12-08T14:38:42Z",
- "lastCheckBr": "08/12/2026 11:38",
- "added": 22,
+ "lastCheckAt": "2026-12-08T15:54:12Z",
+ "lastCheckBr": "08/12/2026 12:54",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
-   "found": 1,
-   "new": 1
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "ParseError"
   },
   {
    "name": "Agência Câmara",
@@ -36,23 +37,87 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 15
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 12,
-   "new": 4
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "b8c049262f34",
+   "date": "2026-12-08",
+   "title": "NFS-e ganha novo modelo com regras da Reforma Tributária",
+   "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Novo padrão da nota de serviço inclui campos para locações e condomínios e integra cálculo de IBS e CBS . Veja o que muda. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81586/nfs-e-ganha-novo-modelo-com-regras-da-reforma-tributaria/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T15:54:12Z"
+  },
+  {
+   "id": "0a40b3ccbf98",
+   "date": "2026-12-08",
+   "title": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T15:54:12Z",
+   "tries": 1
+  },
+  {
+   "id": "95fc3ac8b8e3",
+   "date": "2026-12-08",
+   "title": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS",
+   "resumo": "Entre polêmicas não resolvidas e novidades que impactarão a resolução de litígios fiscais administrativos no Carf",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/voto-de-qualidade-em-tempos-de-reforma-tributaria-do-carf-ao-cgibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T15:54:12Z",
+   "tries": 1
+  },
+  {
+   "id": "8ad7c68fcb09",
+   "date": "2026-12-08",
+   "title": "Empresas correm contra o tempo para tentar baixar alíquota de novo imposto da reforma tributária",
+   "resumo": "Representantes de setores como indústria, agronegócio, turismo e transportes questionam alíquota 23% acima do esperado para a CBS, que substituirá PIS e Cofins; Senado tem até 15 de dezembro para aprovar o imposto",
+   "link": "https://www.estadao.com.br/economia/empresas-pressao-baixar-aliquota-cbs-prazo/",
+   "source": "Estadão",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T15:54:12Z",
+   "tries": 1
+  },
+  {
+   "id": "33b2af93cdaa",
+   "date": "2026-12-08",
+   "title": "Reforma tributária: CAE adia análise da alíquota da CBS",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). A reunião será...",
+   "link": "https://www.tribunadosertao.com.br/politica/2026/12/08/1039674-reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs",
+   "source": "Tribuna do Sertão",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-08T15:54:12Z",
+   "tries": 1
+  },
   {
    "id": "9f3d23832584",
    "date": "2026-12-08",
@@ -101,7 +166,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b8e50128c3d0",
@@ -127,7 +192,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9adb659da8ad",
@@ -140,7 +205,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "59467e2be978",
@@ -153,7 +218,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5679c05234c8",
@@ -1889,81 +1954,16 @@
    "tries": 1
   },
   {
-   "id": "a9eb679ac8e4",
+   "id": "a71c48d4c985",
    "date": "2026-12-02",
-   "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
-   "resumo": "De maio a novembro, o percentual de fornecedores com pelo menos uma nota com a contribuição criada pela reforma tributária avançou pouco, de 35,8% para 37,89%.",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
-   "source": "Agência Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "df7388c08eea",
-   "date": "2026-12-02",
-   "title": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-   "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "ee3ac68c5588",
-   "date": "2026-12-02",
-   "title": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
-   "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais.",
-   "link": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "b6daee338eee",
-   "date": "2026-12-02",
-   "title": "Comitê Gestor do IBS diz que regulamentações da reforma virão até segunda quinzena de dezembro",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2dMMFVSS2dyWmFZRl9tUUJuYkFocWtWbTF4VmM5Zy1EcDJOQlZoM1JOSndaOVhzbElNZW9fWE5OaVYzaVBuWmVaMTRxZXhaUmRrSWNnOW82SkE3d0Fhc0dGUjhpVFVBVWltUnMzVUp6Q19PdEg5MXlvd1Z4NHdkU25odkNDVWVhMWR5Vl9GVV9KcWtpaGg2Sy1DazVnVUNlUVZHYUI3ZUtlTmNqSEtBenM1RGY2aUVibDVXZlM2LXdNb1h2YnFSaUVON1NYbHZYUXhvcHN0RkUtcHdvSGpJajFENNIB8gFBVV95cUxOQUg3SC1ST3lXaHRPZmNtUG1rU0JsWWxqVVRyakloLXV1TTFpSElrTlB4NjZyYlpzbzJMeUZHWUJhMWx6TThDcUhBb2dhZVhBX0pLalVPYU85VmhKOThJQ04xLUZLd1doLVgzazllTGVteHZRdGtaMVR5V1ZDaFRvM3Z5NjNVM3A0WFdENldLQy1mNy0xWlNTSjVNRERFeFVXdDYzejhlQzBTLWpaZkxHUUhZRWNMVEZSd2xYSW50aDJWcEdsbk5UQzBBNWRFRHRmNmZncUhTX2E3SF9zeXlBZzhmWjFZQWQ4S2EzWWVDaGlYQQ?oc=5",
-   "source": "Valor Econômico",
+   "title": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária — Receita Federal",
+   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "source": "Governo Federal",
    "official": false,
    "category": "lei",
    "tag": "Legislação",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "95e0e98381a3",
-   "date": "2026-12-02",
-   "title": "IBS e CBS: proteção contra multas terá regras em 2027",
-   "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS.",
-   "link": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "cd5bfe276cf9",
-   "date": "2026-12-02",
-   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS - CGIBS RESOLUÇÃO CGIBS Nº 23, DE 02 DE DEZEMBRO DE 2026 Altera a Resoluçã",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T14:38:42Z",
+   "addedAt": "2026-12-08T15:54:12Z",
    "tries": 1
   }
  ]

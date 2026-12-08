@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T00:51:42Z",
- "lastCheckBr": "07/12/2026 21:51",
- "added": 10,
+ "lastCheckAt": "2026-12-08T02:16:19Z",
+ "lastCheckBr": "07/12/2026 23:16",
+ "added": 9,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 90,
-   "new": 6
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -64,7 +64,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-08T00:51:42Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "21e7efe44a73",
@@ -635,6 +635,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-05T09:21:52Z",
+   "tries": 1
+  },
+  {
+   "id": "da2ac1750f66",
+   "date": "2026-12-04",
+   "title": "Reforma tributária: pleito defendido pela CNC é atendido",
+   "resumo": "A busca por maior seguran&ccedil;a jur&iacute;dica para as empresas durante a implementa&ccedil;&atilde;o da reforma tribut&aacute;ria avan&ccedil;ou com a publica&ccedil;&atilde;o do Ato Conjunto ...",
+   "link": "https://www.fenacor.org.br/noticias/reforma-tributaria-pleito-defendido-pela-cnc",
+   "source": "Fenacor",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T02:16:19Z",
    "tries": 1
   },
   {
@@ -1956,19 +1969,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-03T19:41:31Z",
    "tries": 2
-  },
-  {
-   "id": "75d9023cf252",
-   "date": "2026-12-02",
-   "title": "TCU aprova metodologia de cálculo da alíquota da CBS para 2028",
-   "resumo": "Modelo busca preservar a arrecadação federal durante a transição para o novo sistema tributário. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/tcu-aprova-metodologia-de-calculo-da-aliquota-da-cbs-para-2028/",
-   "source": "Poder360",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
   }
  ]
 }

@@ -1,19 +1,20 @@
 {
- "lastCheckAt": "2026-12-08T21:45:05Z",
- "lastCheckBr": "08/12/2026 18:45",
- "added": 22,
+ "lastCheckAt": "2026-12-08T22:47:51Z",
+ "lastCheckBr": "08/12/2026 19:47",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
-   "found": 1,
-   "new": 0
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
@@ -30,7 +31,7 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "new": 0
   },
   {
@@ -42,8 +43,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 14
+   "found": 95,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +54,45 @@
   }
  ],
  "items": [
+  {
+   "id": "86c11dd76835",
+   "date": "2026-12-08",
+   "title": "Confaz, CGIBS e CARF: Entenda papéis na reforma tributária",
+   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
+   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T22:47:51Z",
+   "tries": 1
+  },
+  {
+   "id": "4b8264acb787",
+   "date": "2026-12-08",
+   "title": "Reforma tributária no campo em 2027: o que muda no IBS, na CBS e no CNPJ do produtor rural",
+   "resumo": "CBS substitui PIS e Cofins em janeiro, enquanto o IBS terá alíquota de transição. A Famato orienta produtores a avaliar o enquadramento tributário e o impacto dos créditos sobre custos e margens.",
+   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-no-campo-em-2027-o-que-muda-no-ibs-na-cbs-e-no-cnpj-do-produtor-rural",
+   "source": "Portal do Agronegócio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T22:47:51Z",
+   "tries": 1
+  },
+  {
+   "id": "f76965f924f1",
+   "date": "2026-12-08",
+   "title": "Reforma tributária: especialista aponta o que muda para as agências de viagens a partir de 2027",
+   "resumo": "",
+   "link": "https://www.mercadoeeventos.com.br/feiras-e-eventos/reforma-tributaria-especialista-aponta-o-que-muda-para-as-agencias-de-viagens-a-partir-de-2027/",
+   "source": "Mercado e Eventos",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T22:47:51Z",
+   "tries": 1
+  },
   {
    "id": "dcabf6bf59d7",
    "date": "2026-12-08",
@@ -1543,6 +1583,32 @@
    "tries": 1
   },
   {
+   "id": "1d3c933488df",
+   "date": "2026-12-03",
+   "title": "Governo publica novas regras da CBS e altera regulamentação da reforma tributária",
+   "resumo": "Segunda versão do regulamento esclarece obrigações das empresas e altera regras para bancos, imóveis, cooperativas e produtores rurais. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/economia/governo-novas-regras-cbs-altera-regulamentacao-reforma-tributaria/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T22:47:51Z",
+   "tries": 1
+  },
+  {
+   "id": "2cd8d76c4d3c",
+   "date": "2026-12-03",
+   "title": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
+   "link": "https://cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T22:47:51Z",
+   "tries": 1
+  },
+  {
    "id": "36cefdbc0054",
    "date": "2026-12-03",
    "title": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
@@ -1902,70 +1968,6 @@
    "tag": "Simples",
    "addedAt": "2026-12-03T19:41:31Z",
    "tries": 2
-  },
-  {
-   "id": "a94ebc2e2515",
-   "date": "2026-12-03",
-   "title": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
-   "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T17:55:58Z"
-  },
-  {
-   "id": "f89c53730cbd",
-   "date": "2026-12-03",
-   "title": "Empresas cobram definições técnicas para cumprir novas regras da reforma tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/03/empresas-cobram-definicoes-tecnicas-para-cumprir-novas-regras-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 2
-  },
-  {
-   "id": "65aa5e43a1c0",
-   "date": "2026-12-03",
-   "title": "Governo publica a segunda versão do regulamento da CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUpkWHhtdmtlVzktSTlXQkZ0aWZxYXd5eGF0bXlIZWlYWm5PeEEzbXQwWXV1a09keDdUdFlCSXI0eC1fVU1laTBsaGJiQnk4SGdoYkFoWnlBbUtqbVhfQ1RWeHp2OHhaUXl1dlFCckM3NmRWSVJRMFNSNklUSm8zVlNPeWJ0bEU4Wk9ib0c3YzdyVjZsaFBtS3FKaXhELWdFRUNRYlg0aFgwSnFTdzlwY3lvRi3SAcMBQVVfeXFMTktPUUpzUlJlY21TQm9yeGdFRXdHdW5NSzB0c0g3SThpN01fVV9UMjIxZ0NVdnoyQ3lrbjFrMThDQmZ1cDB0ZkRkRmlQdUdVdGxnN05GV3ZrYTl1Qm93eC1OYjRfc0pTVF9VallBejVZR0JUVzBnZ01zcllvOHdVMFRqUkpyYXJYaFhFeFk2emQ0djFGRG94d0diQXdVektLdVBid3N1bWZMbWZlUGY1bmxZOFhnbmVpOWVYZzJkV2N6cDNj?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 2
-  },
-  {
-   "id": "2a1920483f82",
-   "date": "2026-12-03",
-   "title": "Reforma tributária recebe ajustes em regras da CBS e do IBS",
-   "resumo": "Governo publica novas regras para CBS e IBS visando reduzir incertezas e litígios na transição tributária. Leia mais na Tribuna do Paraná.",
-   "link": "https://www.tribunapr.com.br/noticias/economia/reforma-tributaria-recebe-ajustes-em-regras-da-cbs-e-do-ibs/",
-   "source": "Tribuna do Paraná",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
-  },
-  {
-   "id": "d2642d86746a",
-   "date": "2026-12-03",
-   "title": "Toffoli dá cinco dias para governo e Congresso se manifestarem sobre adiamento da reforma tributária",
-   "resumo": "Mudança entra em vigor em 1.º de janeiro com a Contribuição sobre Bens e Serviços (CBS), que vai substituir o PIS e a Cofins; ação pede adiamento para garantir ‘previsibilidade e segurança jurídica’",
-   "link": "https://www.estadao.com.br/economia/toffoli-cinco-dias-governo-congresso-adiamento-reforma-tributaria/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
   }
  ]
 }

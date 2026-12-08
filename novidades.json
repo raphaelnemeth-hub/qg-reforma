@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-08T20:49:23Z",
- "lastCheckBr": "08/12/2026 17:49",
- "added": 25,
+ "lastCheckAt": "2026-12-08T21:45:05Z",
+ "lastCheckBr": "08/12/2026 18:45",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 18
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,18 @@
   }
  ],
  "items": [
+  {
+   "id": "dcabf6bf59d7",
+   "date": "2026-12-08",
+   "title": "Em sessão no Senado, prefeitos pedem reforma do pacto federativo",
+   "resumo": "Prefeitos de todo o país, convidados a uma sessão de debates temáticos no Senado nesta terça-feira (8), defenderam a revisão dos critérios de distribuição das receitas públicas e maior participação da União e dos estados no financiamento dos serviços…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/em-sessao-no-senado-prefeitos-pedem-reforma-do-pacto-federativo",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-08T21:45:05Z"
+  },
   {
    "id": "fbfff91d80d3",
    "date": "2026-12-08",
@@ -421,7 +433,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-08T20:49:23Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2857e76a1045",
@@ -943,6 +955,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T10:04:59Z",
+   "tries": 1
+  },
+  {
+   "id": "90c1012c8246",
+   "date": "2026-12-06",
+   "title": "Reforma Tributária: Escritório Auro Ruschel analisa Regulamento 2.0 da CBS e novos prazos fiscais",
+   "resumo": "Em 2 de dezembro de 2026, o governo federal instituiu o Regulamento 2.0 da Contribuição sobre Bens e Serviços (CBS), consolidando diretrizes operacionais para",
+   "link": "https://brasilinovador.com.br/auro-ruschel-analisa-regulamento-2-0-da-cbs-e-novos-prazos-fiscais/",
+   "source": "Brasil Inovador",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T21:45:05Z",
    "tries": 1
   },
   {
@@ -1518,6 +1543,19 @@
    "tries": 1
   },
   {
+   "id": "36cefdbc0054",
+   "date": "2026-12-03",
+   "title": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+   "resumo": "Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13",
+   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T21:45:05Z",
+   "tries": 1
+  },
+  {
    "id": "0a00c21560ef",
    "date": "2026-12-03",
    "title": "IBS e CBS: regras para substituir documento fiscal com erro",
@@ -1927,45 +1965,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
-  },
-  {
-   "id": "f34e40fffec8",
-   "date": "2026-12-03",
-   "title": "Reforma tributária: governo ajusta regras da CBS e do IBS para diminuir inseguraça jurídica",
-   "resumo": "Fazenda e CGIBS detalham mudanças em documentos fiscais, DeRE, permuta com torna e exigências para veículos a combustão interna.",
-   "link": "https://tmc.com.br/economia/reforma-tributaria-governo-ajusta-regras-cbs-ibs/",
-   "source": "tmc.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 2
-  },
-  {
-   "id": "2cd8d76c4d3c",
-   "date": "2026-12-03",
-   "title": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária",
-   "link": "https://cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T17:55:58Z",
-   "tries": 1
-  },
-  {
-   "id": "1d3c933488df",
-   "date": "2026-12-03",
-   "title": "Governo publica novas regras da CBS e altera regulamentação da reforma tributária",
-   "resumo": "Segunda versão do regulamento esclarece obrigações das empresas e altera regras para bancos, imóveis, cooperativas e produtores rurais. Leia na Gazeta do Povo.",
-   "link": "https://www.gazetadopovo.com.br/economia/governo-novas-regras-cbs-altera-regulamentacao-reforma-tributaria/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T15:58:09Z",
    "tries": 1
   }
  ]

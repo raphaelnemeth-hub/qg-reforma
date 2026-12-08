@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T22:47:51Z",
- "lastCheckBr": "08/12/2026 19:47",
- "added": 25,
+ "lastCheckAt": "2026-12-08T23:49:58Z",
+ "lastCheckBr": "08/12/2026 20:49",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -11,10 +11,9 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "ok": true,
+   "found": 1,
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -43,17 +42,43 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 18
+   "found": 94,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 14,
-   "new": 7
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "5c69ad100ede",
+   "date": "2026-12-08",
+   "title": "Novo regulamento da CBS e do IBS: quem governa, a lei ou o sistema?",
+   "resumo": "A tecnologia deve executar os direitos da reforma; suas limitações não podem redefini-los",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/novo-regulamento-da-cbs-e-do-ibs-quem-governa-a-lei-ou-o-sistema",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T23:49:58Z",
+   "tries": 1
+  },
+  {
+   "id": "792bdfdccbcd",
+   "date": "2026-12-08",
+   "title": "NFe: nova nota técnica cria eventos de estorno de crédito, consórcios e desembaraço fiscal na reforma tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/08/nfe-nova-nota-tecnica-cria-eventos-de-estorno-de-credito-consorcios-e-desembaraco-fiscal-na-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-08T23:49:58Z",
+   "tries": 1
+  },
   {
    "id": "86c11dd76835",
    "date": "2026-12-08",
@@ -91,7 +116,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-08T22:47:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "dcabf6bf59d7",
@@ -1583,6 +1608,45 @@
    "tries": 1
   },
   {
+   "id": "6565ea72a1dd",
+   "date": "2026-12-03",
+   "title": "Governo publica alterações nos regulamentos do IBS e da CBS",
+   "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério...",
+   "link": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T23:49:58Z",
+   "tries": 1
+  },
+  {
+   "id": "211de0a2fed5",
+   "date": "2026-12-03",
+   "title": "Reforma tributária: governo muda regras de notas fiscais e créditos para 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXhhR1pFNUpLTXFvWVBKLVNhR0FkV1VUOTlHaG5YOW9BX252bk91VmJ6NzFzQUhoR1N3OEpMd2ZfT3ZNNzFhNE90OTBRR2F4WHk2S3NnZVNQUzV6WmN6ZEpvcVBGX3hpMTNleFZ4S0hHcElnU28wVGFEOWdjWjdTcU5pb3ZCM0RqemhBdGhEN1RRN3N4OUF6ZkNWYWt5ZGtvSjA3VUFMd0FmazJBRHRfRUowZ1VnQkNEYXRnb0ZpY9IBxAFBVV95cUxPc2dSLUxxWkwtMzlYZngyWG5KMDJVTjBUcnNDNTB5VFJsRTlzN2oxclIzbVloR01hSUxxNC1Od19jak52cllWRVlWNFROa0ZFNm1hVE40M1JiRmtmSGlraXdNd3E2NlVBaFhQUlNETFRvamRJbzJnTlpGcHlUc2NjM2QwZi1vSERpMXZkeWMxLVpGa2gtaF9Kd0RQcE95bnZUc0xuMXplX0o4S1BJdzROZUVQcGpFV2t1Y2J1M0hpUTlUNlRx?oc=5",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-08T23:49:58Z",
+   "tries": 1
+  },
+  {
+   "id": "65aa5e43a1c0",
+   "date": "2026-12-03",
+   "title": "Governo publica a segunda versão do regulamento da CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUpkWHhtdmtlVzktSTlXQkZ0aWZxYXd5eGF0bXlIZWlYWm5PeEEzbXQwWXV1a09keDdUdFlCSXI0eC1fVU1laTBsaGJiQnk4SGdoYkFoWnlBbUtqbVhfQ1RWeHp2OHhaUXl1dlFCckM3NmRWSVJRMFNSNklUSm8zVlNPeWJ0bEU4Wk9ib0c3YzdyVjZsaFBtS3FKaXhELWdFRUNRYlg0aFgwSnFTdzlwY3lvRi3SAcMBQVVfeXFMTktPUUpzUlJlY21TQm9yeGdFRXdHdW5NSzB0c0g3SThpN01fVV9UMjIxZ0NVdnoyQ3lrbjFrMThDQmZ1cDB0ZkRkRmlQdUdVdGxnN05GV3ZrYTl1Qm93eC1OYjRfc0pTVF9VallBejVZR0JUVzBnZ01zcllvOHdVMFRqUkpyYXJYaFhFeFk2emQ0djFGRG94d0diQXdVektLdVBid3N1bWZMbWZlUGY1bmxZOFhnbmVpOWVYZzJkV2N6cDNj?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T23:49:58Z",
+   "tries": 1
+  },
+  {
    "id": "1d3c933488df",
    "date": "2026-12-03",
    "title": "Governo publica novas regras da CBS e altera regulamentação da reforma tributária",
@@ -1904,70 +1968,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-03T21:45:12Z",
    "tries": 1
-  },
-  {
-   "id": "15a3f482c235",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária/GO: Produtor rural pessoa física já pode emitir CNPJ",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T21:45:12Z",
-   "tries": 1
-  },
-  {
-   "id": "a2c71662bb9b",
-   "date": "2026-12-03",
-   "title": "IBS e CBS: Fisco atualiza nota técnica do valor líquido",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/03/ibs-e-cbs-fisco-atualiza-nota-tecnica-do-valor-liquido.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-03T21:45:12Z",
-   "tries": 2
-  },
-  {
-   "id": "c4547c716637",
-   "date": "2026-12-03",
-   "title": "Toffoli pede manifestação de governo e Congresso sobre adiamento da tributária",
-   "resumo": "(ASCOM/STF) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/03/51476866680_a975f06831_o_0.webp?fit=1170%2C700&quality=70&strip=all\" />Decisão do ministro atende pedido de confederações empresariais que tentam adiar implementação da…",
-   "link": "https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-03T19:41:31Z"
-  },
-  {
-   "id": "5e6177292250",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário",
-   "resumo": "O governo federal publicou, nesta quarta-feira (2), em edição extra do Diário Oficial da União (DOU), o Decreto nº 13.194/2026, que altera a regulamentação da Contribuição Social sobre Bens e Serviços (CBS). A medida estabelece mudanças no regime específico…",
-   "link": "https://cbic.org.br/reforma-tributaria-decreto-altera-regras-da-cbs-para-a-construcao-civil-e-o-mercado-imobiliario/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T19:41:31Z",
-   "tries": 1
-  },
-  {
-   "id": "c228371b2e9f",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária: empresas do Simples terão nova chance em março de 2027 para decidir como recolher IBS e CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYkt1WTgwWGZENk9ZbkRUMXFQQmhwNVNnWVpkVWxheDdpQ2p4VmFxWGRJbk9ab0hJQTRXLUdScGRKZm12N1dqTUtMekRsanFUN0ptUDNJSzVKZ0lrNnk5dktYVmJuTGZTbjBUc21UMzA0SGdQczVPMEgwc0E5UWd5b3Z6OUFnM0hGUHlidkp1eThUVFhGTFJzOFRMR2hYeFpvVE9peUpGTHl2ZkNHUTdsdlhUMzNkVW1SRnBkN2ZGRG96RWZ3RkxnbFFCSm1FX2Nkc0hxc25uUHVNTnBEUHdDbWpxNWpNdG1USjhhMGo3S25YMThDRXBTN3VZM2FSV0NLdXV5NXIxLVI2c0ZOUzBFc0NpNlBtbjQ3VUFTWjRR0gGsAkFVX3lxTE1qVHBPWkdrQVhjeHBLNUVRMjAyT3AweXpqWWpCUUFjbk9qeC1BUmFFaUpSS2JPWG1QSFJKZXREZzY4cXN6LTJUWmtzLTNYNFRsTmQtSzI5WFZNMm9ZTnBHdmtLaWtDbkJhWC15UXIxWXpGbnZTRUZoX2JBcnhZU1NoV3RidmxIcERYRGRFN2tKbEV3d25XT0s5OUFOWWRhYjB3WVJkQzZ3RmRtOS1IYUZCZ3IyajFNamZacTQ0R2VQMkRZcTZCbnRNREVJaTQ2SHppU2tJZDRwcjVwcnBLaXdLbXF3SGZKSFdCVng3U3p4MUJCVVhEQVg4NU9rc04xaktuMlhkbjBwcDVXZzc3YW5jUU5aS3ZIVEZYcWF3SDBMeE1MUng4QjV0dFEwZw?oc=5",
-   "source": "Pequenas Empresas & Grandes Negócios",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-03T19:41:31Z",
-   "tries": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T09:58:27Z",
- "lastCheckBr": "08/12/2026 06:58",
- "added": 7,
+ "lastCheckAt": "2026-12-08T10:56:02Z",
+ "lastCheckBr": "08/12/2026 07:56",
+ "added": 8,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 4
+   "found": 95,
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -78,6 +78,19 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T03:29:31Z",
    "tries": 2
+  },
+  {
+   "id": "d4cd940a2176",
+   "date": "2026-12-07",
+   "title": "Imposto Seletivo: veja o que será tributado e o impacto para contadores",
+   "resumo": "Revisão do NCM e do cadastro fiscal exige atenção das empresas e dos escritórios contábeis.",
+   "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-veja-o-que-sera-tributado-e-o-impacto-para-contadores/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-08T10:56:02Z",
+   "tries": 1
   },
   {
    "id": "c2690cbf58a3",
@@ -1956,19 +1969,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-07T12:32:55Z",
    "tries": 1
-  },
-  {
-   "id": "32df1bda5730",
-   "date": "2026-12-02",
-   "title": "Reforma tributária pode levar CBS a 4,5% para produtor rural em 2027",
-   "resumo": "Com a redução de 60% prevista na reforma tributária para determinadas operações agropecuárias, o percentual efetivo poderá ficar próximo de 4,5%.",
-   "link": "https://feedfood.com.br/reforma-tributaria-pode-levar-cbs-a-45-para-produtor-rural-em-2027/",
-   "source": "Feed&Food",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T10:04:59Z",
-   "tries": 2
   }
  ]
 }

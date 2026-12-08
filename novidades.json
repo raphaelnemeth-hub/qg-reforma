@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T05:53:04Z",
- "lastCheckBr": "08/12/2026 02:53",
- "added": 8,
+ "lastCheckAt": "2026-12-08T06:59:37Z",
+ "lastCheckBr": "08/12/2026 03:59",
+ "added": 9,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 4
+   "found": 93,
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -65,6 +65,19 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-08T03:29:31Z",
    "tries": 2
+  },
+  {
+   "id": "c2690cbf58a3",
+   "date": "2026-12-07",
+   "title": "Congresso Nacional começa a discutir alíquotas e transição do Imposto Seletivo",
+   "resumo": "A comissão mista responsável por analisar a Medida Provisória (MP) 1.399/2026, que estabelece regras para a cobrança do Imposto Seletivo (IS) em 2027, foi insta",
+   "link": "https://crcma.org.br/noticias/congresso-nacional-comeca-a-discutir-aliquotas-e-transicao-do-imposto-seletivo",
+   "source": "Conselho Regional de Contabilidade do Maranhão",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-08T06:59:37Z",
+   "tries": 1
   },
   {
    "id": "7c33ee0fbf78",
@@ -1955,19 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T17:51:42Z",
-   "tries": 1
-  },
-  {
-   "id": "fcebdc3406c3",
-   "date": "2026-12-02",
-   "title": "Reforma tributária: regulamentação da conformidade fiscal busca prevenir litígios em 2027",
-   "resumo": "Ato Conjunto institui a apresentação de manifestação técnica de conformidade, para demonstrar a existência de dúvida sobre a legislação do IBS e da CBS.",
-   "link": "https://vbso.com.br/reforma-tributaria-regulamentacao-da-conformidade-fiscal-busca-prevenir-litigios-em-2027/",
-   "source": "VBSO Advogados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-04T15:32:06Z",
    "tries": 1
   }
  ]

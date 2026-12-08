@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-08T06:59:37Z",
- "lastCheckBr": "08/12/2026 03:59",
- "added": 9,
+ "lastCheckAt": "2026-12-08T08:30:27Z",
+ "lastCheckBr": "08/12/2026 05:30",
+ "added": 10,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 5
+   "found": 94,
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,19 @@
   }
  ],
  "items": [
+  {
+   "id": "26cc663707c9",
+   "date": "2026-12-08",
+   "title": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
+   "resumo": "Decreto impede que empresas que optarem pelo modelo híbrido retornem ao recolhimento unificado (DAS) até o fim do ano seguinte, caso tenham recebido ressarcimento de créditos",
+   "link": "https://dcomercio.com.br/publicacao/s/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples",
+   "source": "DComercio",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-08T08:30:27Z",
+   "tries": 1
+  },
   {
    "id": "e1cf54b0f909",
    "date": "2026-12-08",
@@ -1685,6 +1698,19 @@
    "tries": 1
   },
   {
+   "id": "fcebdc3406c3",
+   "date": "2026-12-02",
+   "title": "Reforma tributária: regulamentação da conformidade fiscal busca prevenir litígios em 2027",
+   "resumo": "Ato Conjunto institui a apresentação de manifestação técnica de conformidade, para demonstrar a existência de dúvida sobre a legislação do IBS e da CBS.",
+   "link": "https://vbso.com.br/reforma-tributaria-regulamentacao-da-conformidade-fiscal-busca-prevenir-litigios-em-2027/",
+   "source": "VBSO Advogados",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-08T08:30:27Z",
+   "tries": 1
+  },
+  {
    "id": "75d9023cf252",
    "date": "2026-12-02",
    "title": "TCU aprova metodologia de cálculo da alíquota da CBS para 2028",
@@ -1943,32 +1969,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-07T10:04:59Z",
    "tries": 2
-  },
-  {
-   "id": "609abc4950ca",
-   "date": "2026-12-02",
-   "title": "ALERTA TRIBUTÁRIO · REFORMA TRIBUTÁRIA",
-   "resumo": "Alterações do Regulamento da CBS e novas regras de conformidade em 2027O Decreto nº 13.194/2026 altera o Regulamento da CBS, e o Ato Conjunto RFB/CGIBS nº 9/2026 estabelece regras de conformidade para o primeiro ano de cobrança da CBS em substituição ao…",
-   "link": "https://www.lacerdagama.com.br/post/alerta-tribut%C3%A1rio-reforma-tribut%C3%A1ria",
-   "source": "Lacerda Gama",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T00:58:54Z",
-   "tries": 1
-  },
-  {
-   "id": "2cc5dc31261d",
-   "date": "2026-12-02",
-   "title": "Reforma tributária entra em vigor em janeiro sem a peça principal",
-   "resumo": "A cobrança efetiva de CBS e IBS começa em janeiro, mas o split payment foi adiado e o setor produtivo já foi ao STF pedir mais prazo.",
-   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/02/reforma-tributaria-janeiro-sem-peca-principal",
-   "source": "TV Sim Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T17:51:42Z",
-   "tries": 1
   }
  ]
 }

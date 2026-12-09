@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa mental · Reforma Tributária do Consumo · QG</title>
 <style>
@@ -19,6 +19,7 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-seri
 #canvas{flex:1;overflow:auto;padding:30px 40px 60px;cursor:grab;--bw:330px;--fs:15.5px;--fs1:17px;--fs0:21px;--rw:230px}
 #canvas.drag{cursor:grabbing;user-select:none}
 .tabs{display:flex;gap:6px;padding:10px 18px 0;background:#fff;border-bottom:1px solid var(--line)}.tabs a{font-size:14px;font-weight:800;color:var(--navy);text-decoration:none;padding:9px 16px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:0}.tabs a.on{background:var(--gold2);border-color:var(--gold);color:#2b2000}.tabs a:hover{background:var(--sky)}
+.vig{padding:8px 18px;font-size:13px;font-weight:700;background:#e2f4ec;color:#1b7a50;border-bottom:1px solid var(--line)}.vig.warn{background:#fff3d1;color:#6b4a00}
 .hint{font-size:12.5px;color:var(--mut);padding:6px 18px;background:#fff;border-bottom:1px solid var(--line)}
 .tree{--bw:270px;--fs:13.5px;--fs1:15px;--fs0:17px;--rw:190px}
 .tree .tn{display:flex;align-items:center;width:max-content}
@@ -69,7 +70,7 @@ button.nb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 @page{size:A4 landscape;margin:10mm}
 @media print{
  html,body{height:auto;background:#fff;display:block}
- .bar,.hint,.tabs,#canvas,#dlg{display:none!important}
+ .bar,.hint,.tabs,.vig,#canvas,#dlg{display:none!important}
  #pr{position:static;visibility:visible;left:auto}
  .pg{page-break-after:always;break-after:page}
  .pg:last-child{page-break-after:auto;break-after:auto}
@@ -89,6 +90,7 @@ button.nb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
  <a href="./">← Voltar ao QG</a>
 </div>
 <nav class="tabs"><a href="mapa-mental.html" id="tG">Reforma em geral</a><a href="mapa-mental.html?mapa=lucro" id="tL">Empresa no Lucro Real</a></nav>
+<div class="vig" id="vig" hidden></div>
 <div class="hint">Toque nos itens com + para abrir. Arraste o fundo para mover o mapa. Use "Expandir tudo" e depois "Imprimir / PDF" para levar o mapa impresso ou em PDF, por etapas.</div>
 <div id="canvas"><div id="zoomer"><div class="tree" id="tree"></div></div></div>
 <div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"><div class="box">
@@ -167,5 +169,18 @@ window.addEventListener('beforeprint',function(){if(!pr.children.length){buildPr
 window.addEventListener('afterprint',function(){pr.innerHTML=''});
 if(/imprimir/.test(location.search))openDlg();
 window.addEventListener('resize',function(){});
+
+(function(){var v=document.getElementById('vig');
+var W=KEY==='lucro'?{lc214:'LC 214/2025',lc224:'LC 224/2025',lc239:'LC 239/2026',l9718:'Lei 9.718/1998',l9249:'Lei 9.249/1995'}:{lc214:'LC 214/2025',lc227:'LC 227/2026',lc239:'LC 239/2026'};
+fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ var ids=Object.keys(W),rec=ids.filter(function(i){return d[i]&&d[i].lastCheckBr});
+ v.hidden=false;
+ if(!rec.length){v.textContent='Vigilância automática das leis ativa. Primeira verificação em até 30 minutos.';return}
+ var ch=rec.filter(function(i){return d[i].changedBr}),bad=ids.filter(function(i){return !d[i]||d[i].ok===false});
+ var last=rec.map(function(i){return d[i].lastCheckBr}).sort().slice(-1)[0];
+ if(ch.length){v.className='vig warn';v.textContent='\u26A0 Atenção: '+ch.map(function(i){return W[i]+' (alterada em '+d[i].changedBr+')'}).join('; ')+'. Este mapa reflete a posição de 09/12/2026 e está em revisão.';return}
+ v.textContent='\u2713 Leis vigiadas sem alteração desde a posição de 09/12/2026 ('+ids.map(function(i){return W[i]}).join(', ')+'). Última verificação: '+last+'.';
+ if(bad.length){v.textContent+=' Sem leitura recente: '+bad.map(function(i){return W[i]}).join(', ')+'.'}
+}).catch(function(){})})();
 })();
 </script></body></html>

@@ -1882,10 +1882,10 @@ fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){
 <script>
 (function(){var st=document.getElementById('mtSt');if(!st)return;
 fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
- var ids=['serasa-lucro-real','voga-industria'],ok=ids.map(function(i){return d[i]}).filter(function(x){return x&&x.lastCheckBr});
+ var ids=['serasa-lucro-real','voga-industria','lc214','lc224','lc227','lc239','l9718','l9249'],ok=ids.map(function(i){return d[i]}).filter(function(x){return x&&x.lastCheckBr});
  if(!ok.length){st.textContent='Verificação automática das fontes: ainda não executada.';return}
  var last=ok.map(function(x){return x.lastCheckBr}).sort().slice(-1)[0];st.textContent='Fontes verificadas automaticamente em '+last;
- var ch=ok.filter(function(x){return x.changedBr});if(ch.length){st.classList.add('warn2');st.textContent+=' · uma fonte foi alterada em '+ch.map(function(x){return x.changedBr}).sort().slice(-1)[0]+'; material em revisão.'}
+ var ch=ok.filter(function(x){return x.changedBr});if(ch.length){st.classList.add('warn2');st.textContent+=' · uma fonte ou lei foi alterada em '+ch.map(function(x){return x.changedBr}).sort().slice(-1)[0]+'; material em revisão.'}
 }).catch(function(){st.textContent='Verificação automática das fontes indisponível neste modo (abra pelo endereço publicado).'});
 })();
 </script>

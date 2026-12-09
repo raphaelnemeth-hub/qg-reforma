@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T20:04:49Z",
- "lastCheckBr": "09/12/2026 17:04",
- "added": 31,
+ "lastCheckAt": "2026-12-09T21:34:25Z",
+ "lastCheckBr": "09/12/2026 18:34",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 3,
-   "new": 0
+   "found": 4,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,94 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 22
+   "found": 91,
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 11,
-   "new": 9
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "4b1135a59d5b",
+   "date": "2026-12-09",
+   "title": "NF-e na Reforma Tributária: mudanças em 3 etapas",
+   "resumo": "Validações da NF-e na Reforma Tributária serão atualizadas a partir de dezembro de 2026. Veja as etapas e os testes recomendados para empresas. Leia mais em https://www.contabeis.com.br/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/",
+   "link": "https://www.contabeis.com.br/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-09T21:34:25Z"
+  },
+  {
+   "id": "c2bb4faf4580",
+   "date": "2026-12-09",
+   "title": "Reforma: Comissão do Senado aprova alíquota de 10,5% à CBS",
+   "resumo": "Comissão do Senado aprova alíquota de 10,5% para a CBS no âmbito da Reforma em 2027, 0,8 ponto percentual abaixo do índice calculado pelo TCU.",
+   "link": "https://noticias.iob.com.br/aliquota-cbs-reforma-tributaria/",
+   "source": "IOB Notícias",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T21:34:25Z",
+   "tries": 1
+  },
+  {
+   "id": "c31820efd422",
+   "date": "2026-12-09",
+   "title": "Comissão de Assuntos Econômicos aprova CBS de 10,5% a partir de 2027",
+   "resumo": "",
+   "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/09/comissao-de-assuntos-economicos-aprova-cbs-de-10-5-a-partir-de-2027",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-09T21:34:25Z",
+   "tries": 1
+  },
+  {
+   "id": "d965ab39d03d",
+   "date": "2026-12-09",
+   "title": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
+   "resumo": "Parecer estabelece alíquota de referência de 10,5% para 2027 e acolhe demandas relacionadas à transparência dos cálculos e ao acompanhamento da arrecadação Foto: Geraldo Magela/Agência Senado As contribuições técnicas do Conselho Federal de Contabilidade…",
+   "link": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
+   "source": "::Conselho Federal de Contabilidade:: |",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-09T21:34:25Z",
+   "tries": 1
+  },
+  {
+   "id": "30f773f9c076",
+   "date": "2026-12-09",
+   "title": "CAE do Senado aprova alíquota proposta por Braga de 10,5% para a CBS em 2027",
+   "resumo": "Mudança de alíquota teve como base revisão do hiato de conformidade e dos anos-base",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senador-eduardo-braga-propoe-aliquota-de-105-para-a-cbs-em-relatorio",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T21:34:25Z",
+   "tries": 1
+  },
+  {
+   "id": "472c6e88d95d",
+   "date": "2026-12-09",
+   "title": "CAE do Senado aprova alíquota de referência de 10,5% para CBS em 2027",
+   "resumo": "A alíquota ficou abaixo dos 11,3% previstos anteriormente pelo Tribunal de Contas da União (TCU)",
+   "link": "https://www.infomoney.com.br/brasil/cae-do-senado-aprova-aliquota-de-referencia-de-105-para-cbs-em-2027/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T21:34:25Z",
+   "tries": 1
+  },
   {
    "id": "f3f20ab27ac9",
    "date": "2026-12-09",
@@ -116,7 +193,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T20:04:49Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c49cbd2aa41a",
@@ -1896,84 +1973,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-07T18:58:06Z",
    "tries": 1
-  },
-  {
-   "id": "cfc2de43c6ad",
-   "date": "2026-12-04",
-   "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária — Receita Federal",
-   "resumo": "",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 2
-  },
-  {
-   "id": "d2da2b274813",
-   "date": "2026-12-04",
-   "title": "Reforma tributária dá vantagem ao defensivo chinês e acirra disputa com os importados",
-   "resumo": "Ausência de ingredientes ativos na lista de tributação reduzida pode tirar R$ 7,4 bilhões do caixa de quem formula no Brasil, diz CropLife",
-   "link": "https://www.theagribiz.com/reforma-tributaria/reforma-tributaria-da-vantagem-ao-defensivo-chines-e-acirra-disputa-com-os-importados/",
-   "source": "The AgriBiz",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T11:30:04Z",
-   "tries": 1
-  },
-  {
-   "id": "8003d258c615",
-   "date": "2026-12-04",
-   "title": "CBS pode elevar em até 36% tributação do transporte rodoviário",
-   "resumo": "CNT defende alíquota entre 9,3% e 9,5% para evitar aumento da carga tributária; Senado tem até 15 de dezembro para definir percentual",
-   "link": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/",
-   "source": "Transporte Moderno",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T11:30:04Z",
-   "tries": 1
-  },
-  {
-   "id": "7f91ba965b22",
-   "date": "2026-12-04",
-   "title": "Senado entra na reta final da definição da alíquota da CBS",
-   "resumo": "CAE analisa na terça-feira (8) o percentual de 11,3% calculado pelo TCU. Relator, Eduardo Braga defende mudanças no cálculo. Prazo para definição termina no dia 15.",
-   "link": "https://www.congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs",
-   "source": "Congresso em Foco",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-07T08:31:42Z",
-   "tries": 1
-  },
-  {
-   "id": "292391d1ce06",
-   "date": "2026-12-04",
-   "title": "Contabilidade: Reforma Tributária exige planejamento das empresas para 2027 Entrada em vigor da CBS e novas regras fiscais vão exigir revisão de sistemas, contratos e processos internos para evitar riscos e preservar a c",
-   "resumo": "04 de dezembro de 2026 – A próxima etapa da Reforma Tributária, prevista para começar em 1º de janeiro de 2027, vai exigir que empresas brasileiras se preparem para mudanças que envolvem não apenas o cumprimento […]",
-   "link": "https://portalterradaluz.com.br/economia-negocios/contabilidade-reforma-tributaria-exige-planejamento-das-empresas-para-2027/",
-   "source": "Portal Terra da Luz",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-07T08:31:42Z",
-   "tries": 1
-  },
-  {
-   "id": "4eaca4ce07c2",
-   "date": "2026-12-04",
-   "title": "Imposto Seletivo: entenda o que muda em 2027",
-   "resumo": "",
-   "link": "https://www12.senado.leg.br/verifica/materias-especiais/2026/imposto-seletivo-entenda-o-que-muda-em-2027",
-   "source": "Senado Federal",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-06T15:36:35Z",
-   "tries": 2
   }
  ]
 }

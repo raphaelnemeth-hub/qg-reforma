@@ -347,6 +347,40 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 @media(max-width:700px){main section:nth-of-type(even){padding:22px 14px 14px;margin-left:-14px;margin-right:-14px;border-radius:14px}}
 @media(max-width:700px){.updbtn,.topbtn{transition:transform .25s,opacity .25s}.updbtn.hid,.topbtn.hid{transform:translateY(90px);opacity:0;pointer-events:none}}
 @media print{main section:nth-of-type(even){background:none;margin:0;padding:30px 0 12px}}
+
+.ps-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:0 0 28px}
+.ps-eq{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#0b2545,#12386b);border:2px solid var(--gold);border-radius:16px;padding:20px 24px;color:#fff;box-shadow:0 10px 28px rgba(11,37,69,.22)}
+.ps-eq small{color:var(--gold);font-weight:800;letter-spacing:.14em;font-size:11px}
+.ps-f{font-size:22px;margin-top:10px;line-height:1.3}.ps-f b{color:var(--gold)}
+.ps-k{display:grid;gap:8px}
+.ps-k div{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.ps-k b{display:block;color:var(--navy);font-size:17px}.ps-k span{font-size:13px;color:var(--mut)}
+.ps-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 22px}
+.ps-s{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;box-shadow:var(--sh)}
+.ps-s i{position:absolute;top:-12px;left:14px;font-style:normal;background:var(--gold);color:#2b2000;font-weight:800;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px}
+.ps-s h3{margin:6px 0 6px;font-size:15px;color:var(--navy)}.ps-s p{margin:0;font-size:13.5px;color:var(--mut)}
+.ps-h{margin:0 0 10px;color:var(--navy)}
+.ps-ex{display:grid;grid-template-columns:260px 1fr;gap:14px;align-items:start}
+.ps-tabs{display:grid;gap:8px}
+.ps-tabs button{text-align:left;font:inherit;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;color:var(--navy)}
+.ps-tabs button b{display:block;font-size:14px}.ps-tabs button span{font-size:12px;color:var(--mut)}
+.ps-tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}.ps-tabs button[aria-selected=true] span{color:#c5d3e8}
+.ps-panel{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+.ps-ph{background:linear-gradient(135deg,#0b2545,#12386b);color:#fff;padding:16px 20px}
+.ps-ph small{color:var(--gold);font-weight:800;letter-spacing:.1em;font-size:11px;text-transform:uppercase}.ps-ph h3{margin:3px 0 2px;font-size:19px;color:#fff}.ps-ph p{margin:0;font-size:13px;color:#c5d3e8}
+.ps-pb{padding:14px 20px 16px}
+.ps-r{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed #cfd8e5;font-size:14.5px}
+.ps-r span:last-child{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ps-r small{display:block;color:var(--mut);font-size:12px}
+.ps-r.sub span:first-child{color:var(--mut)}
+.ps-t{display:flex;justify-content:space-between;align-items:center;background:var(--gold2);border-radius:12px;padding:12px 16px;margin-top:12px}
+.ps-t span:first-child{font-weight:700;color:#4a3700}.ps-t b{font-size:24px;color:var(--navy);font-variant-numeric:tabular-nums}
+.ps-n{margin:10px 0 0;font-size:12.5px;color:var(--mut)}
+.ps-src{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin:16px 0 10px;font-size:13px;color:var(--mut);background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.ps-st{font-weight:700;color:var(--navy)}.ps-st.warn2{color:#8a4b00}
+@media(max-width:900px){.ps-hero,.ps-ex{grid-template-columns:1fr}.ps-steps{grid-template-columns:repeat(2,1fr);gap:18px 12px}.ps-tabs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.ps-steps{grid-template-columns:1fr}.ps-f{font-size:17px}.ps-tabs{grid-template-columns:1fr}.ps-r{font-size:13.5px}}
+@media print{.ps-tabs{display:none}}
 </style>
 </head>
 <body>
@@ -704,6 +738,37 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 </section>
 
 <!-- CALCULADORAS -->
+<section id="passo">
+  <div class="sh"><div><div class="n">00</div><h2>Cálculo passo a passo</h2><p class="lead">De onde vem cada imposto e como se chega ao valor: a regra em quatro passos e seis exemplos resolvidos, com os números conferidos pelo QG.</p></div></div>
+
+  <div class="ps-hero">
+    <div class="ps-eq"><small>REGRA DE OURO</small>
+      <div class="ps-f"><b>Tributo</b> = base de cálculo × alíquota efetiva</div>
+      <div class="ps-f"><b>Alíquota efetiva</b> = alíquota × (1 − redução)</div>
+    </div>
+    <div class="ps-k"><div><b>CBS</b><span>federal · substitui PIS e Cofins</span></div><div><b>IBS</b><span>estadual e municipal · substitui ICMS e ISS</span></div><div><b>IS</b><span>federal · bens prejudiciais, a partir de 2027</span></div></div>
+  </div>
+
+  <div class="ps-steps">
+    <div class="ps-s"><i>1</i><h3>Classificar o item</h3><p>Verifique se tem redução (60%, 30%), alíquota zero (como a cesta básica) ou Imposto Seletivo.</p></div>
+    <div class="ps-s"><i>2</i><h3>Alíquota do ano</h3><p>2026: CBS 0,9% e IBS 0,1%. 2027: IBS 0,05% estadual e 0,05% municipal; a CBS depende do Senado.</p></div>
+    <div class="ps-s"><i>3</i><h3>Montar a base</h3><p>Valor da operação. Se houver IS, ele entra na base de CBS e IBS; os próprios tributos ficam de fora.</p></div>
+    <div class="ps-s"><i>4</i><h3>Aplicar e arredondar</h3><p>Base × alíquota efetiva para cada tributo, com o arredondamento usado pelo fisco. Some e confira na calculadora oficial.</p></div>
+  </div>
+
+  <h3 class="ps-h">Exemplos resolvidos</h3>
+  <div class="ps-ex">
+    <div class="ps-tabs" id="psTabs" role="tablist" aria-label="Exemplos"></div>
+    <div class="ps-panel" id="psPanel" aria-live="polite"></div>
+  </div>
+
+  <div class="ps-src" id="psSrc">
+    <div><b>Fonte:</b> <a href="https://thiagocaja.dev/blog/entenda-de-onde-vem-cada-imposto-da-reforma" target="_blank" rel="noopener noreferrer">Thiago Cajá, "Entenda de onde vem cada imposto da reforma" ↗</a>, publicado em 29/11/2026. Blog independente, sem vínculo com a Receita Federal; textos resumidos e valores recalculados pelo QG.</div>
+    <div class="ps-st" id="psSt">Verificação automática da fonte: carregando...</div>
+  </div>
+  <div class="note">Os exemplos de 2027 usam a CBS de 11,2% como valor provisório (decisão do Senado até 15/12/2026) e percentuais de split payment fictícios do simulador beta da Receita. Os valores do Simples Nacional são os do autor e não foram conferidos em tabela oficial. Fins didáticos; valide com seu contador.</div>
+</section>
+
 <section id="calc">
   <div class="sh"><div><div class="n">09</div><h2>Calculadoras e simuladores</h2><p class="lead">Simulações didáticas. Alíquotas editáveis; os padrões de 2027 usam CBS de 11,2% (referência de 11,3% menos 0,1% de IBS) e IBS de 0,1%, ainda pendentes de decisão do Senado.</p></div></div>
   <div class="grid g2">
@@ -1467,7 +1532,7 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 </script>
 <script>
 (function(){
-  var G=[{l:'Novidades',s:['novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas','modelos']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
+  var G=[{l:'Novidades',s:['novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas','modelos']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','passo','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
   var nav=document.querySelector('nav.top'),menu=document.getElementById('menu');if(!nav||!menu)return;
   var ids=[],items=[],openI=-1,cur='';G.forEach(function(g){g.s.forEach(function(x){ids.push(x)})});
   function title(id){var h=document.querySelector('#'+id+' h2');return h?h.textContent.trim():id}
@@ -1699,6 +1764,33 @@ if(gs){gs.addEventListener('input',function(){var r=search(gs.value);gr.innerHTM
 // botões flutuantes no celular: recolhem ao rolar para baixo
 var lastY=scrollY,fl=document.querySelectorAll('.updbtn,.topbtn');
 addEventListener('scroll',function(){var y=scrollY,dn=y>lastY+6;if(Math.abs(y-lastY)<6)return;fl.forEach(function(b){b.classList.toggle('hid',dn&&y>300)});lastY=y},{passive:true});
+})();
+</script>
+<script>
+(function(){
+var EX=[
+{t:'Notebook',s:'R$ 1.000 · 2026',k:'Sem redução',h:'Notebook de R$ 1.000,00 em 2026',p:'Ano de teste: alíquotas da lei, sem redução.',r:[['Base de cálculo','R$ 1.000,00'],['CBS 0,90%','R$ 9,00'],['IBS estadual 0,10%','R$ 1,00']],tot:['Total de CBS + IBS','R$ 10,00'],n:'IBS municipal zero em 2026.'},
+{t:'Mensalidade de pré-escola',s:'R$ 1.000 · redução de 60%',k:'Alíquota reduzida',h:'Mensalidade de pré-escola de R$ 1.000,00',p:'Redução de 60% (art. 129 da LC 214/2025).',r:[['Alíquota efetiva da CBS','0,90% × 40% = 0,36%'],['CBS','R$ 3,60'],['Alíquota efetiva do IBS','0,10% × 40% = 0,04%'],['IBS estadual','R$ 0,40']],tot:['Total de CBS + IBS','R$ 4,00'],n:'Com 60% de redução, paga-se 40% da alíquota.'},
+{t:'Arroz',s:'R$ 100 · cesta básica',k:'Alíquota zero',h:'Arroz de R$ 100,00 (cesta básica)',p:'Redução de 100% (art. 125 da LC 214/2025).',r:[['CBS','R$ 0,00'],['IBS estadual','R$ 0,00']],tot:['Total de CBS + IBS','R$ 0,00'],n:'O item entra na nota, mas a alíquota efetiva é zero.'},
+{t:'Charutos com IS',s:'R$ 2.000 · 2027',k:'Imposto Seletivo',h:'Caixa com 200 charutos por R$ 2.000,00 (2027)',p:'O IS é calculado primeiro e entra na base de CBS e IBS.',r:[['IS ad valorem 13%','R$ 260,00'],['IS específico: 10 vintenas × R$ 21,30','R$ 213,00'],['IS total','R$ 473,00'],['Base de CBS e IBS (R$ 2.000 + IS)','R$ 2.473,00'],['CBS 11,2% (provisória)','R$ 276,98'],['IBS estadual 0,05%','R$ 1,24'],['IBS municipal 0,05%','R$ 1,24']],tot:['CBS + IBS (sem o IS)','R$ 279,46'],n:'Alíquotas do IS dependiam da conversão da MP 1.399/2026 em lei; a CBS de 11,2% é provisória.'},
+{t:'Simples Nacional',s:'R$ 1.000 · Anexo I',k:'Comércio',h:'Notebook de R$ 1.000,00 no Simples (Anexo I)',p:'Receita de 12 meses de R$ 600.000; 3ª faixa de 2027: 9,50%, parcela a deduzir R$ 13.860.',r:[['Alíquota efetiva','(600.000 × 9,50% − 13.860) ÷ 600.000 = 7,19%'],['Simples sobre a venda','R$ 71,90'],['Parte de CBS (15,33%)','R$ 11,02'],['Parte de IBS (0,17%)','R$ 0,12']],tot:['CBS + IBS dentro do Simples','R$ 11,14'],n:'No regime regular de 2027 (CBS 11,2% + IBS 0,1%), o mesmo item levaria R$ 113,00.'},
+{t:'Split payment (Pix)',s:'R$ 123,45 · 2027',k:'Corte de centavos',h:'Corte de cabelo de R$ 123,45 pago por Pix',p:'Percentuais fictícios do simulador beta da Receita. As casas após o centavo são cortadas, não arredondadas.',r:[['CBS 1,4%','R$ 1,72'],['IBS estadual 1,1%','R$ 1,35'],['IBS municipal 0,13%','R$ 0,16'],['Separado no pagamento','R$ 3,23']],tot:['Valor que o vendedor recebe','R$ 120,22'],n:'Conta: 123,45 − 3,23 = 120,22.'}
+];
+var tabs=document.getElementById('psTabs'),pn=document.getElementById('psPanel');if(!tabs||!pn)return;
+function mk(tag,cls,tx){var e=document.createElement(tag);if(cls)e.className=cls;if(tx!=null)e.textContent=tx;return e}
+function show(i){var x=EX[i];[].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});pn.innerHTML='';
+ var h=mk('div','ps-ph');h.appendChild(mk('small',null,x.k));h.appendChild(mk('h3',null,x.h));h.appendChild(mk('p',null,x.p));pn.appendChild(h);
+ var b=mk('div','ps-pb');x.r.forEach(function(r){var d=mk('div','ps-r');d.appendChild(mk('span',null,r[0]));d.appendChild(mk('span',null,r[1]));b.appendChild(d)});
+ var t=mk('div','ps-t');t.appendChild(mk('span',null,x.tot[0]));t.appendChild(mk('b',null,x.tot[1]));b.appendChild(t);if(x.n)b.appendChild(mk('p','ps-n',x.n));pn.appendChild(b)}
+EX.forEach(function(x,i){var b=mk('button');b.type='button';b.setAttribute('role','tab');b.appendChild(mk('b',null,x.t));b.appendChild(mk('span',null,x.s));b.addEventListener('click',function(){show(i)});tabs.appendChild(b)});
+show(0);
+// verificação automática da fonte
+var st=document.getElementById('psSt');
+fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var f=d['passo-a-passo'];
+ if(!f||!f.lastCheckBr){st.textContent='Verificação automática da fonte: ainda não executada.';return}
+ st.textContent='Fonte verificada automaticamente em '+f.lastCheckBr+(f.ok===false?' (falha na última leitura)':'');
+ if(f.changedBr){st.classList.add('warn2');st.textContent+=' · a página-fonte foi alterada em '+f.changedBr+'; conteúdo do QG em revisão.'}
+}).catch(function(){st.textContent='Verificação automática da fonte indisponível neste modo (abra pelo endereço publicado).'});
 })();
 </script>
 </body>

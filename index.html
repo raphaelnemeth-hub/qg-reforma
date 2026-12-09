@@ -322,7 +322,7 @@ nav.top .gm a:hover,nav.top .gm a.on{background:var(--sky)}
 @media(max-width:700px){.sbox{max-height:70vh;padding:8px}}
 @media print{.sbox{max-height:none!important;overflow:visible!important;border:0;padding:0;box-shadow:none}.sbh{display:none}}
 
-.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:2px 0 14px}
+.shortcuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:2px 0 14px}
 .sc{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(201,162,75,.45);border-radius:12px;padding:10px 14px;color:#fff;text-decoration:none;transition:.15s}
 .sc:hover{background:rgba(201,162,75,.22);transform:translateY(-1px)}
 .sc b{display:block;font-size:14px;color:var(--gold)}.sc span{font-size:12px;color:#d6e0f0}
@@ -381,6 +381,22 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 @media(max-width:900px){.ps-hero,.ps-ex{grid-template-columns:1fr}.ps-steps{grid-template-columns:repeat(2,1fr);gap:18px 12px}.ps-tabs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.ps-steps{grid-template-columns:1fr}.ps-f{font-size:17px}.ps-tabs{grid-template-columns:1fr}.ps-r{font-size:13.5px}}
 @media print{.ps-tabs{display:none}}
+
+.mt-hero{display:grid;grid-template-columns:340px 1fr;gap:20px;background:#fff;border:2px solid var(--gold);border-radius:18px;padding:20px;box-shadow:0 12px 32px rgba(11,37,69,.16);margin:0 0 22px;align-items:center}
+.mt-cover{background:linear-gradient(160deg,#0b2545,#12386b 70%,#1d5fa8);color:#fff;border-radius:14px;padding:28px 24px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.mt-cover:before{content:"";position:absolute;right:-50px;top:-50px;width:150px;height:150px;border-radius:50%;border:3px solid rgba(201,162,75,.55)}
+.mt-cover small{color:var(--gold);font-weight:800;letter-spacing:.16em;font-size:11px}
+.mt-cover b{font-size:27px;line-height:1.08;display:block;margin:18px 0}.mt-cover b em{font-style:normal;color:var(--gold)}
+.mt-cover span{font-size:13px;color:#dbe6f5}
+.mt-info h3{margin:0 0 8px;color:var(--navy);font-size:19px}.mt-info ul{margin:0 0 16px;padding-left:20px}.mt-info li{margin:0 0 6px;font-size:15px}
+.mt-btns{display:flex;gap:10px;flex-wrap:wrap}
+.mt-b{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--navy);color:var(--navy);background:#fff;border-radius:99px;padding:11px 18px;font-weight:800;font-size:14px;text-decoration:none}
+.mt-b:hover{background:var(--sky)}.mt-b.gold{background:var(--gold);border-color:var(--gold);color:#2b2000;box-shadow:0 6px 16px rgba(201,162,75,.4)}.mt-b.gold:hover{background:#d8b45e}
+.mt-h{margin:0 0 6px;color:var(--navy)}
+.mt-map{background:#f7f9fc;border:1px solid var(--line);border-radius:16px;padding:10px;overflow-x:auto;box-shadow:var(--sh)}
+@media(max-width:900px){.mt-hero{grid-template-columns:1fr}.mt-cover{min-height:200px}}
+@media(max-width:700px){.mt-map svg{min-width:900px}}
+@media print{.mt-btns{display:none}}
 </style>
 </head>
 <body>
@@ -395,6 +411,7 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
   <div class="shortcuts" id="shortcuts">
     <a href="#calc" class="sc"><b>Calcular nota</b><span>CBS, IBS e IS por fora</span></a>
     <a href="#c8" class="sc"><b>Simular item</b><span>Calculadora oficial da Receita</span></a>
+    <a href="#material" class="sc"><b>Guia para leigos</b><span>PDF e mapa mental para baixar</span></a>
     <a href="#modelos" class="sc"><b>Baixar modelos</b><span>XSD e leiautes de NF-e e NFS-e</span></a>
     <a href="#novidades" class="sc"><b>Últimas notícias</b><span>Atualizadas a cada 30 min</span></a>
   </div>
@@ -436,6 +453,166 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 <main class="wrap">
 
 <!-- NOVIDADES -->
+<section id="material">
+  <div class="sh"><div><div class="n">00</div><h2>Material para leigos</h2><p class="lead">Guia em linguagem simples e mapa mental para quem não é contador. Baixe, imprima ou compartilhe com a equipe.</p></div></div>
+  <div class="mt-hero">
+    <div class="mt-cover"><small>QG DA REFORMA TRIBUTÁRIA</small><b>Reforma Tributária <em>sem complicação</em></b><span>Guia para quem não é contador · 8 páginas A4</span></div>
+    <div class="mt-info">
+      <h3>O que você encontra no guia</h3>
+      <ul><li><b>A ideia central</b> em um minuto: paga sobre a venda e abate o que veio nas compras.</li><li><b>Lucro Real:</b> o que muda e o que não muda.</li><li><b>Crédito:</b> o que gera e o que não gera, com exemplos em reais.</li><li><b>Calendário</b> até 2033 e <b>plano de ação</b> em cinco passos.</li></ul>
+      <div class="mt-btns">
+        <a class="mt-b gold" href="guia-reforma-sem-complicacao.pdf" download>⬇ Baixar o guia (PDF)</a>
+        <a class="mt-b" href="mapa-mental-reforma.pdf" download>⬇ Mapa mental (PDF)</a>
+        <a class="mt-b" href="mapa-mental-reforma.png" download>⬇ Mapa mental (imagem)</a>
+      </div>
+    </div>
+  </div>
+  <h3 class="mt-h">Mapa mental</h3>
+  <p class="thint" style="display:block;margin:0 0 8px">Em telas pequenas, deslize o mapa para os lados ou baixe a imagem.</p>
+  <div class="mt-map" id="mtMap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1150" role="img" aria-label="Mapa mental da Reforma Tributária" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;display:block" font-family="Inter,DejaVu Sans,Arial,sans-serif">
+<rect width="1800" height="1150" fill="#f7f9fc"/>
+<text x="900" y="52" text-anchor="middle" font-size="30" font-weight="800" fill="#0b2545">Mapa mental · Reforma Tributária do Consumo</text>
+<text x="900" y="82" text-anchor="middle" font-size="16" fill="#5a6779">QG da Reforma Tributária · edição de 09/12/2026 · exemplos didáticos, alíquotas de 2027 em diante ainda não fixadas</text>
+<path d="M1020,575 C1067.5,575 1067.5,177.0 1115,177.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M1365,177.0 C1385.0,177.0 1385.0,117.0 1405,117.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,177.0 C1385.0,177.0 1385.0,177.0 1405,177.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,177.0 C1385.0,177.0 1385.0,237.0 1405,237.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1020,575 C1067.5,575 1067.5,427.0 1115,427.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M1365,427.0 C1385.0,427.0 1385.0,337.0 1405,337.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,427.0 C1385.0,427.0 1385.0,388.0 1405,388.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,427.0 C1385.0,427.0 1385.0,448.0 1405,448.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,427.0 C1385.0,427.0 1385.0,508.0 1405,508.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1020,575 C1067.5,575 1067.5,677.0 1115,677.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M1365,677.0 C1385.0,677.0 1385.0,614.0 1405,614.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,677.0 C1385.0,677.0 1385.0,656.0 1405,656.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,677.0 C1385.0,677.0 1385.0,698.0 1405,698.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,677.0 C1385.0,677.0 1385.0,740.0 1405,740.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1020,575 C1067.5,575 1067.5,927.0 1115,927.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M1365,927.0 C1385.0,927.0 1385.0,846.0 1405,846.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,927.0 C1385.0,927.0 1385.0,906.0 1405,906.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,927.0 C1385.0,927.0 1385.0,966.0 1405,966.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M1365,927.0 C1385.0,927.0 1385.0,1017.0 1405,1017.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M780,575 C732.5,575 732.5,177.0 685,177.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M435,177.0 C415.0,177.0 415.0,105.0 395,105.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,177.0 C415.0,177.0 415.0,147.0 395,147.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,177.0 C415.0,177.0 415.0,189.0 395,189.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,177.0 C415.0,177.0 415.0,240.0 395,240.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M780,575 C732.5,575 732.5,427.0 685,427.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M435,427.0 C415.0,427.0 415.0,346.0 395,346.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,427.0 C415.0,427.0 415.0,397.0 395,397.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,427.0 C415.0,427.0 415.0,448.0 395,448.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,427.0 C415.0,427.0 415.0,499.0 395,499.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M780,575 C732.5,575 732.5,677.0 685,677.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M435,677.0 C415.0,677.0 415.0,596.0 395,596.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,677.0 C415.0,677.0 415.0,638.0 395,638.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,677.0 C415.0,677.0 415.0,689.0 395,689.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,677.0 C415.0,677.0 415.0,749.0 395,749.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M780,575 C732.5,575 732.5,927.0 685,927.0" fill="none" stroke="#c9a24b" stroke-width="5" stroke-linecap="round"/>
+<path d="M435,927.0 C415.0,927.0 415.0,807.0 395,807.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,927.0 C415.0,927.0 415.0,858.0 395,858.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,927.0 C415.0,927.0 415.0,918.0 395,918.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,927.0 C415.0,927.0 415.0,978.0 395,978.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<path d="M435,927.0 C415.0,927.0 415.0,1038.0 395,1038.0" fill="none" stroke="#9fb4d1" stroke-width="2.4"/>
+<ellipse cx="900" cy="575" rx="150" ry="95" fill="#0b2545" stroke="#c9a24b" stroke-width="6"/>
+<text x="900" y="561" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">Reforma</text><text x="900" y="591" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">Tributária</text><text x="900" y="619" text-anchor="middle" font-size="15" fill="#c9a24b" font-weight="700">CBS · IBS · IS</text>
+<rect x="1115" y="150" width="250" height="54" rx="14" fill="#c9a24b"/><text x="1240.0" y="183.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">1 · O que muda</text>
+<rect x="1405" y="91.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="115.0" font-size="15" fill="#0b2545" font-weight="600">5 tributos viram 2: ICMS, ISS,</text>
+<text x="1419" y="133.0" font-size="15" fill="#0b2545" font-weight="600">IPI, PIS e Cofins → IBS + CBS</text>
+<rect x="1405" y="151.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="175.0" font-size="15" fill="#0b2545" font-weight="600">Imposto Seletivo (IS) para</text>
+<text x="1419" y="193.0" font-size="15" fill="#0b2545" font-weight="600">itens nocivos</text>
+<rect x="1405" y="211.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="235.0" font-size="15" fill="#0b2545" font-weight="600">Regras gerais iguais para CBS</text>
+<text x="1419" y="253.0" font-size="15" fill="#0b2545" font-weight="600">e IBS</text>
+<rect x="1115" y="400" width="250" height="54" rx="14" fill="#c9a24b"/><text x="1240.0" y="433.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">2 · Como funciona</text>
+<rect x="1405" y="320.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="344.0" font-size="15" fill="#0b2545" font-weight="600">Paga sobre a venda (débito)</text>
+<rect x="1405" y="362.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="386.0" font-size="15" fill="#0b2545" font-weight="600">Abate o que veio nas compras</text>
+<text x="1419" y="404.0" font-size="15" fill="#0b2545" font-weight="600">(crédito)</text>
+<rect x="1405" y="422.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="446.0" font-size="15" fill="#0b2545" font-weight="600">Sem imposto sobre imposto (não</text>
+<text x="1419" y="464.0" font-size="15" fill="#0b2545" font-weight="600">cumulatividade)</text>
+<rect x="1405" y="482.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="506.0" font-size="15" fill="#0b2545" font-weight="600">Split payment: imposto</text>
+<text x="1419" y="524.0" font-size="15" fill="#0b2545" font-weight="600">separado no pagamento</text>
+<rect x="1115" y="650" width="250" height="54" rx="14" fill="#c9a24b"/><text x="1240.0" y="683.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">3 · Lucro Real</text>
+<rect x="1405" y="597.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="621.0" font-size="15" fill="#0b2545" font-weight="600">O regime continua existindo</text>
+<rect x="1405" y="639.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="663.0" font-size="15" fill="#0b2545" font-weight="600">IRPJ e CSLL não mudam</text>
+<rect x="1405" y="681.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="705.0" font-size="15" fill="#0b2545" font-weight="600">PIS/Cofins → CBS em 2027</text>
+<rect x="1405" y="723.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="747.0" font-size="15" fill="#0b2545" font-weight="600">ICMS/ISS → IBS de 2029 a 2033</text>
+<rect x="1115" y="900" width="250" height="54" rx="14" fill="#c9a24b"/><text x="1240.0" y="933.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">4 · Calendário</text>
+<rect x="1405" y="820.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="844.0" font-size="15" fill="#0b2545" font-weight="600">2026: teste (CBS 0,9% + IBS</text>
+<text x="1419" y="862.0" font-size="15" fill="#0b2545" font-weight="600">0,1%)</text>
+<rect x="1405" y="880.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="904.0" font-size="15" fill="#0b2545" font-weight="600">2027: CBS vale; PIS/Cofins</text>
+<text x="1419" y="922.0" font-size="15" fill="#0b2545" font-weight="600">acabam</text>
+<rect x="1405" y="940.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="964.0" font-size="15" fill="#0b2545" font-weight="600">2029–2032: IBS em degraus</text>
+<text x="1419" y="982.0" font-size="15" fill="#0b2545" font-weight="600">(10/20/30/40%)</text>
+<rect x="1405" y="1000.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="1419" y="1024.0" font-size="15" fill="#0b2545" font-weight="600">2033: sistema completo</text>
+<rect x="435" y="150" width="250" height="54" rx="14" fill="#c9a24b"/><text x="560.0" y="183.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">5 · Crédito: gera</text>
+<rect x="105" y="88.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="112.0" font-size="15" fill="#0b2545" font-weight="600">Energia e água</text>
+<rect x="105" y="130.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="154.0" font-size="15" fill="#0b2545" font-weight="600">Manutenção e serviços de PJ</text>
+<rect x="105" y="172.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="196.0" font-size="15" fill="#0b2545" font-weight="600">Máquinas e equipamentos</text>
+<rect x="105" y="214.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="238.0" font-size="15" fill="#0b2545" font-weight="600">Frete, embalagem e</text>
+<text x="119" y="256.0" font-size="15" fill="#0b2545" font-weight="600">matéria-prima</text>
+<rect x="435" y="400" width="250" height="54" rx="14" fill="#c9a24b"/><text x="560.0" y="433.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">6 · Crédito: não gera</text>
+<rect x="105" y="329.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="353.0" font-size="15" fill="#0b2545" font-weight="600">Folha, encargos e pró-labore</text>
+<rect x="105" y="371.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="395.0" font-size="15" fill="#0b2545" font-weight="600">MEI, pessoa física e compra</text>
+<text x="119" y="413.0" font-size="15" fill="#0b2545" font-weight="600">sem nota</text>
+<rect x="105" y="431.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="455.0" font-size="15" fill="#0b2545" font-weight="600">Uso e consumo pessoal</text>
+<rect x="105" y="473.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="497.0" font-size="15" fill="#0b2545" font-weight="600">Simples na guia única: só</text>
+<text x="119" y="515.0" font-size="15" fill="#0b2545" font-weight="600">parte</text>
+<rect x="435" y="650" width="250" height="54" rx="14" fill="#c9a24b"/><text x="560.0" y="683.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">7 · Em aberto</text>
+<rect x="105" y="579.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="603.0" font-size="15" fill="#0b2545" font-weight="600">CBS 2027: TCU propõe 11,3%</text>
+<rect x="105" y="621.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="645.0" font-size="15" fill="#0b2545" font-weight="600">Senado decide até 15/12/2026</text>
+<rect x="105" y="663.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="687.0" font-size="15" fill="#0b2545" font-weight="600">IBS: alíquota ainda não</text>
+<text x="119" y="705.0" font-size="15" fill="#0b2545" font-weight="600">definida</text>
+<rect x="105" y="723.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="747.0" font-size="15" fill="#0b2545" font-weight="600">Regulamentos e prazos de notas</text>
+<text x="119" y="765.0" font-size="15" fill="#0b2545" font-weight="600">mudando</text>
+<rect x="435" y="900" width="250" height="54" rx="14" fill="#c9a24b"/><text x="560.0" y="933.0" text-anchor="middle" font-size="19" font-weight="800" fill="#2b2000">8 · O que fazer</text>
+<rect x="105" y="790.0" width="290" height="34" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="814.0" font-size="15" fill="#0b2545" font-weight="600">Medir compras ÷ receita</text>
+<rect x="105" y="832.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="856.0" font-size="15" fill="#0b2545" font-weight="600">Classificar fornecedores por</text>
+<text x="119" y="874.0" font-size="15" fill="#0b2545" font-weight="600">regime</text>
+<rect x="105" y="892.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="916.0" font-size="15" fill="#0b2545" font-weight="600">Recalcular máquinas sem</text>
+<text x="119" y="934.0" font-size="15" fill="#0b2545" font-weight="600">imposto</text>
+<rect x="105" y="952.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="976.0" font-size="15" fill="#0b2545" font-weight="600">Rever preços e contratos</text>
+<text x="119" y="994.0" font-size="15" fill="#0b2545" font-weight="600">longos</text>
+<rect x="105" y="1012.0" width="290" height="52" rx="10" fill="#eaf2fc" stroke="#b9cbe6" stroke-width="1.5"/>
+<text x="119" y="1036.0" font-size="15" fill="#0b2545" font-weight="600">Preparar sistemas (ERP e</text>
+<text x="119" y="1054.0" font-size="15" fill="#0b2545" font-weight="600">notas)</text>
+<text x="900" y="1126" text-anchor="middle" font-size="14" fill="#5a6779">Fontes: LC 214/2025, EC 132/2023, Serasa Experian e Voga Serviços Contábeis (resumos próprios). Informativo; não substitui parecer profissional.</text>
+</svg></div>
+  <div class="ps-src" id="mtSrc">
+    <div><b>Fontes:</b> <a href="https://www.serasaexperian.com.br/conteudos/lucro-real-reforma-tributaria/" target="_blank" rel="noopener noreferrer">Serasa Experian ↗</a> e <a href="https://www.vogasc.com.br/reformatributaria/guia-reforma-tributaria-industria-voga.pdf" target="_blank" rel="noopener noreferrer">Voga Serviços Contábeis ↗</a> (resumos próprios), com calendário e dados conferidos nos atos oficiais. Edição de 09/12/2026.</div>
+    <div class="ps-st" id="mtSt">Verificação automática das fontes: carregando...</div>
+  </div>
+</section>
+
 <section id="novidades">
   <div class="sh"><div><div class="n">01</div><h2>Central de novidades</h2><p class="lead">Do mais recente para o mais antigo. Itens sem data exata na fonte aparecem como "2026".</p></div>
     <div class="chips" id="fchips">
@@ -1532,7 +1709,7 @@ main section:nth-of-type(even){background:#e9eff8;border-radius:20px;padding:30p
 </script>
 <script>
 (function(){
-  var G=[{l:'Novidades',s:['novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas','modelos']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','passo','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
+  var G=[{l:'Novidades',s:['material','novidades']},{l:'Prazos',s:['cronograma','vem-ai']},{l:'Normas',s:['legislacao','notas','modelos']},{l:'Conteúdo',s:['temas','impactos','lucro-real']},{l:'Ferramentas',s:['glossario','passo','calc','faq']},{l:'Fontes e estudo',s:['especialistas','cursos','fontes']}];
   var nav=document.querySelector('nav.top'),menu=document.getElementById('menu');if(!nav||!menu)return;
   var ids=[],items=[],openI=-1,cur='';G.forEach(function(g){g.s.forEach(function(x){ids.push(x)})});
   function title(id){var h=document.querySelector('#'+id+' h2');return h?h.textContent.trim():id}
@@ -1791,6 +1968,16 @@ fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){
  st.textContent='Fonte verificada automaticamente em '+f.lastCheckBr+(f.ok===false?' (falha na última leitura)':'');
  if(f.changedBr){st.classList.add('warn2');st.textContent+=' · a página-fonte foi alterada em '+f.changedBr+'; conteúdo do QG em revisão.'}
 }).catch(function(){st.textContent='Verificação automática da fonte indisponível neste modo (abra pelo endereço publicado).'});
+})();
+</script>
+<script>
+(function(){var st=document.getElementById('mtSt');if(!st)return;
+fetch('fontes-externas.json?_='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ var ids=['serasa-lucro-real','voga-industria'],ok=ids.map(function(i){return d[i]}).filter(function(x){return x&&x.lastCheckBr});
+ if(!ok.length){st.textContent='Verificação automática das fontes: ainda não executada.';return}
+ var last=ok.map(function(x){return x.lastCheckBr}).sort().slice(-1)[0];st.textContent='Fontes verificadas automaticamente em '+last;
+ var ch=ok.filter(function(x){return x.changedBr});if(ch.length){st.classList.add('warn2');st.textContent+=' · uma fonte foi alterada em '+ch.map(function(x){return x.changedBr}).sort().slice(-1)[0]+'; material em revisão.'}
+}).catch(function(){st.textContent='Verificação automática das fontes indisponível neste modo (abra pelo endereço publicado).'});
 })();
 </script>
 </body>

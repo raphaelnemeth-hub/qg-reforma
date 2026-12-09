@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-09T22:58:31Z",
- "lastCheckBr": "09/12/2026 19:58",
- "added": 31,
+ "lastCheckAt": "2026-12-09T23:57:22Z",
+ "lastCheckBr": "09/12/2026 20:57",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
@@ -24,35 +24,125 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 20
+   "found": 91,
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": true,
-   "found": 13,
-   "new": 9
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   }
  ],
  "items": [
+  {
+   "id": "e429119a4405",
+   "date": "2026-12-09",
+   "title": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
+   "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-09T23:57:22Z"
+  },
+  {
+   "id": "03f96e938945",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-09T23:57:22Z"
+  },
+  {
+   "id": "4740f4780037",
+   "date": "2026-12-09",
+   "title": "Na reforma tributária, a CBS fica menor, mas a dor de cabeça permanece",
+   "resumo": "A aprovação de uma alíquota menor para a CBS reduz parte da pressão sobre as empresas, mas não elimina os desafios operacionais, as dúvidas regulatórias e os riscos da transição que começa em 2027",
+   "link": "https://neofeed.com.br/economia/na-reforma-tributaria-a-cbs-fica-menor-mas-a-dor-de-cabeca-permanece/",
+   "source": "NeoFeed",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T23:57:22Z",
+   "tries": 1
+  },
+  {
+   "id": "5bdc5f71a19d",
+   "date": "2026-12-09",
+   "title": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
+   "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T23:57:22Z",
+   "tries": 1
+  },
+  {
+   "id": "65b7261d71f9",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: Senado aprova alíquota de referência de 10,5% para CBS em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHlvdk9LSmNScGs4YmNTQ2dGMHVWeGdJRlBmQXNCRmp3STNWYjU2RTV2aXp1YUFDS19DaXJXZDEzazR1RmptbjhERXFlUTBOZVJQV1RyaHRWSlRueEhFd0ZWWUxDek8zXzN4UGhRLUpQbUZOcU5oUmQyMmtDMmtERmI2dEhQVlJJMC1LUFNHMlVVbmRDM01oZDVPd2pBYWxyRmVzNmhDczUzaV84M19jU24ybUpqWlnSAbwBQVVfeXFMTXBjNDRNcldkZWN5Q2hPTHVKMHlYdzRiNXhEWkRyU1VqYVhQRnExSXUtbk1ZejM0ZHV5dTFZVkZybVlWLUtDQmhhdFRZWjhDODJrb1FSejVGOGpTSDRhNXVaU29ELVo3TzBldFhkVjMtV3QwOHpDODhxLTRwVk5yNlhQcFZabnRpcHlqU1JHMFpNcDAwZnUwQUtYVkNyZ3JHQmJzMGpyUTIyVWZKUmJITVloRnNZS3JNMFI2dVo?oc=5",
+   "source": "Estadão",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T23:57:22Z",
+   "tries": 1
+  },
+  {
+   "id": "20dca325e4f5",
+   "date": "2026-12-09",
+   "title": "Alíquota da CBS é razoável diante das incertezas, diz ex-diretor da Secretaria da Reforma Tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG4tdW1jTWtqc0xpX3pwZU0yM19URjIxV1p5ZDBOUmRyNE1nSmJkZlFkcVltajFSbElPSXZFS3FPcHJwVE5IVHJBdndldldWTjR2NV9CaWZtLUM2ek1hQkhPWERKN1NMa1JDamQwOUtXSXplLWdXb0xaN1c0bXVNc0dZOUtpUUxnOUt3M1hGZThIM0xibFVlZGxwNVNqbDM3c09hb1YxTkhjZ19nXzFiUnZRUEJ1TjZ4SVE5Tkszb0UtTDE0QkhiMlo3UHlwa2hoTy1NeDB0TDl5NFVfbllKcHV0WmZuai1JMGd3eXhlLUY2NEVNNVHSAYQCQVVfeXFMTVAzSTA4Wk9xOHVfOGVXcWYxRjJEczhONjlESHRZOE0zaUhtM1FXZkRRRGIyLUVOUVhPTUg0NFdGWDNsRElVc1BTRENMSHN4d3pkSjZwMTBOWWNsTnptaF9yUnU3V0w1MVRFSlJxRDByeEc5ZFpteExDVnkxTFM4dXI5S2I3czFlaEJkM29YeWlsekQ5T1hTV2FZVGI2Mk4xejVKSlhzUzJXZmFsdktDaHNLWXAyNXI3NUtZTTZVdDNSU1ZRakJOcWIya21PZzBEWk10cG5mWGhFWXE2RnpBbTI3aUt0SG13YmxBX3lfV1VnQ21zMDNnR2xOTVZpc21MQ0lENUg?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T23:57:22Z",
+   "tries": 1
+  },
+  {
+   "id": "1152c639f044",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Plenário do Senado aprova alíquota de 10,5% para a CBS",
+   "resumo": "ATUALIZADA - O plenário do Senado aprovou nesta quarta-feira, 9/12, o relatório do senador Eduardo B",
+   "link": "https://convergenciadigital.com.br/governo/reforma-tributaria-plenario-do-senado-aprova-aliquota-de-105-para-a-cbs/",
+   "source": "ConvergenciaDigital",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T23:57:22Z",
+   "tries": 1
+  },
   {
    "id": "f7a69a876635",
    "date": "2026-12-09",
@@ -88,7 +178,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T22:58:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3e5c7e0feffe",
@@ -101,7 +191,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T22:58:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8eef74ea590f",
@@ -127,7 +217,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T22:58:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a20b8217964c",
@@ -140,7 +230,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T22:58:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "15d04b1d66ee",
@@ -153,7 +243,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T22:58:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f9a6971cc9e6",
@@ -1881,95 +1971,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-06T11:16:34Z",
-   "tries": 1
-  },
-  {
-   "id": "ae47f6bc347b",
-   "date": "2026-12-05",
-   "title": "Reforma tributária: a regra que preocupa mais as empresas do que a nova CBS",
-   "resumo": "Pesquisa da Thomson Reuters mostra que atrelar o crédito de IBS e CBS ao pagamento do imposto é o impacto mais temido pelas grandes empresas",
-   "link": "https://ndmais.com.br/economia/negocios/credito-ibs-cbs-fornecedor-nota-fiscal-reforma-tributaria-2027/",
-   "source": "ND Mais",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T18:58:06Z",
-   "tries": 1
-  },
-  {
-   "id": "eca49e46a0d5",
-   "date": "2026-12-05",
-   "title": "As estratégias das empresas para enfrentar a reforma tributária",
-   "resumo": "Postagem de Murilo Carneiro no blog Revide. As estratégias das empresas para enfrentar a reforma tributária",
-   "link": "https://www.revide.com.br/blog/murilo/as-estrategias-das-empresas-para-enfrentar-a-reforma-tributaria/",
-   "source": "Revide",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T18:58:06Z",
-   "tries": 1
-  },
-  {
-   "id": "13465bc14493",
-   "date": "2026-12-05",
-   "title": "Reforma Tributária: como fica a CBS do profissional liberal",
-   "resumo": "Profissionais liberais que prestam serviços vão apurar a Contribuição sobre Bens e Serviços (CBS) abatendo créditos das despesas do negócio, pelas regras",
-   "link": "https://diariodosudoeste.com.br/reforma-tributaria-como-fica-a-cbs-do-profissional-liberal/",
-   "source": "Diário do Sudoeste",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T04:30:28Z",
-   "tries": 1
-  },
-  {
-   "id": "18981e36b3fa",
-   "date": "2026-12-05",
-   "title": "Economistas alertam que choques de preços devem levar inflação ao pico de quatro anos",
-   "resumo": "Imagem ilustrativa sobre o mercado de câmbio brasileiro, com dólar americano, moeda de real, gráfico de preços e a B3 ao fundo. A composição representa o aumento da negociação de derivativos de câmbio e a compra líquida recorde de dólares por investidores…",
-   "link": "https://www.infomoney.com.br/economia/economistas-alertam-que-choques-de-precos-devem-levar-inflacao-ao-pico-de-quatro-anos/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T13:38:15Z"
-  },
-  {
-   "id": "2ce2bfd21dfa",
-   "date": "2026-12-05",
-   "title": "Reforma tributária exige preparo além da área fiscal",
-   "resumo": "Reforma tributária desafia empresas a revisar caixa, contratos, sistemas e processos; veja os pontos de atenção para a transição. Leia mais em https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
-   "link": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T12:19:52Z"
-  },
-  {
-   "id": "eb4c06598224",
-   "date": "2026-12-05",
-   "title": "Reforma Tributária: supermercados pedem adiamento da CBS para 2028",
-   "resumo": "ABRAS defende que 2027 seja destinado à fase de testes do novo sistema da reforma tributária e alerta para riscos operacionais, custos e impactos sobre os consumidores",
-   "link": "https://movimentoeconomico.com.br/economia/lei-de-incentivos/tributacao/reforma-tributaria/2026/12/05/reforma-tributaria-supermercados-pedem-adiamento-da-cbs-para-2028/",
-   "source": "Movimento Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T09:21:52Z",
-   "tries": 1
-  },
-  {
-   "id": "cfc2de43c6ad",
-   "date": "2026-12-04",
-   "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária — Receita Federal",
-   "resumo": "",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-09T22:58:31Z",
    "tries": 1
   }
  ]

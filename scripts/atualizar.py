@@ -226,6 +226,8 @@ def write_alert(new_items):
 
 FONTES_EXT = [
     {"id": "passo-a-passo", "url": "https://thiagocaja.dev/blog/entenda-de-onde-vem-cada-imposto-da-reforma"},
+    {"id": "serasa-lucro-real", "url": "https://www.serasaexperian.com.br/conteudos/lucro-real-reforma-tributaria/"},
+    {"id": "voga-industria", "url": "https://www.vogasc.com.br/reformatributaria/guia-reforma-tributaria-industria-voga.pdf"},
 ]
 FONTES_OUT = os.path.join(ROOT, "fontes-externas.json")
 

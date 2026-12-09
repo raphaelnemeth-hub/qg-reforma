@@ -224,6 +224,44 @@ def write_alert(new_items):
         f.write("\n".join(lines))
 
 
+FONTES_EXT = [
+    {"id": "passo-a-passo", "url": "https://thiagocaja.dev/blog/entenda-de-onde-vem-cada-imposto-da-reforma"},
+]
+FONTES_OUT = os.path.join(ROOT, "fontes-externas.json")
+
+
+def check_fontes(now_iso, br):
+    """Vigia paginas-fonte citadas no QG: guarda hash do texto e a data da ultima mudanca."""
+    try:
+        old = json.load(open(FONTES_OUT, encoding="utf-8"))
+    except Exception:
+        old = {}
+    res = {}
+    for f in FONTES_EXT:
+        prev = old.get(f["id"], {})
+        rec = dict(prev)
+        rec["url"] = f["url"]
+        try:
+            raw, enc, _ = http(f["url"], limit=900000)
+            page = raw.decode(enc, "replace")
+            page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
+            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", page))).strip()
+            h = hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+            rec["ok"] = True
+            rec["lastCheckAt"] = now_iso
+            rec["lastCheckBr"] = br.strftime("%d/%m/%Y %H:%M")
+            if prev.get("hash") and prev["hash"] != h:
+                rec["changedAt"] = now_iso
+                rec["changedBr"] = br.strftime("%d/%m/%Y %H:%M")
+            rec["hash"] = h
+        except Exception as e:
+            rec["ok"] = False
+            rec["error"] = str(e)[:120]
+        res[f["id"]] = rec
+    with open(FONTES_OUT, "w", encoding="utf-8") as fh:
+        json.dump(res, fh, ensure_ascii=False, indent=1)
+
+
 def main():
     try:
         old = json.load(open(OUT, encoding="utf-8"))
@@ -304,6 +342,10 @@ def main():
         json.dump(out, f, ensure_ascii=False, indent=1)
     write_feed(items, now_iso)
     write_alert([] if first_run else new_items)
+    try:
+        check_fontes(now_iso, br)
+    except Exception as e:
+        print("aviso: fontes externas nao verificadas:", e)
     print(f"ok: {added} novo(s); resumos preenchidos {filled}/{len(todo)}; total {len(items)}; feeds: " + ", ".join(
         f"{x['name']}={'ok' if x['ok'] else 'ERRO'}({x['found']})" for x in feeds))
     if not any(x["ok"] for x in feeds):

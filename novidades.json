@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T03:52:02Z",
- "lastCheckBr": "09/12/2026 00:52",
- "added": 23,
+ "lastCheckAt": "2026-12-09T05:19:43Z",
+ "lastCheckBr": "09/12/2026 02:19",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,13 +43,13 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 17
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 15,
-   "new": 6
+   "new": 7
   }
  ],
  "items": [
@@ -64,7 +64,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T03:52:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "90d8f2c5f39a",
@@ -1660,6 +1660,32 @@
    "tries": 1
   },
   {
+   "id": "6f8d74ef6ce0",
+   "date": "2026-12-03",
+   "title": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
+   "resumo": "Ministro do STF deu 5 dias para Congresso, Fazenda, Receita e Comitê Gestor se manifestarem. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T05:19:43Z",
+   "tries": 1
+  },
+  {
+   "id": "9e44d2db5af6",
+   "date": "2026-12-03",
+   "title": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+   "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro. Clique e confira todos os detalhes!",
+   "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T05:19:43Z",
+   "tries": 1
+  },
+  {
    "id": "0bdab9fc3428",
    "date": "2026-12-03",
    "title": "Crescem as chances de adiamento da reforma tributária",
@@ -1943,32 +1969,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-04T05:00:27Z",
-   "tries": 2
-  },
-  {
-   "id": "97ea95069483",
-   "date": "2026-12-03",
-   "title": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
-   "source": "GOV.BR",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
-   "tries": 1
-  },
-  {
-   "id": "cd6374cafa1b",
-   "date": "2026-12-03",
-   "title": "Reforma tributária pode tornar exportação mais vantajosa para empresas de tecnologia",
-   "resumo": "",
-   "link": "https://itforum.com.br/artigos/reforma-tributaria-exportacao-vantajosa/?amp",
-   "source": "IT Forum",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
    "tries": 2
   }
  ]

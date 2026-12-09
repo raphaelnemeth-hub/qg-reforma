@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T00:58:58Z",
- "lastCheckBr": "08/12/2026 21:58",
- "added": 21,
+ "lastCheckAt": "2026-12-09T02:20:45Z",
+ "lastCheckBr": "08/12/2026 23:20",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,16 +43,42 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 15
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
-   "new": 6
+   "found": 15,
+   "new": 7
   }
  ],
  "items": [
+  {
+   "id": "90d8f2c5f39a",
+   "date": "2026-12-08",
+   "title": "Confaz, CGIBS e CARF: Entenda o papel dos envolvidos na reforma tributária",
+   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
+   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T02:20:45Z",
+   "tries": 1
+  },
+  {
+   "id": "2460aa6f1644",
+   "date": "2026-12-08",
+   "title": "CGIBS debate contencioso do IBS e CBS no contexto da reforma durante 7ª edição da ACONCARF Itinerante",
+   "resumo": "Os desafios de governança, buscando garantir o equilíbrio federativo de 27 Estados e 5.569 municípios brasileiros, foram citados pelo 1º vice-presidente do Comitê Gestor durante apresentação",
+   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T02:20:45Z",
+   "tries": 1
+  },
   {
    "id": "5c69ad100ede",
    "date": "2026-12-08",
@@ -1608,6 +1634,19 @@
    "tries": 1
   },
   {
+   "id": "0bdab9fc3428",
+   "date": "2026-12-03",
+   "title": "Crescem as chances de adiamento da reforma tributária",
+   "resumo": "Mudanças de última hora nas regras dos novos impostos reforçam os argumentos do empresariado na ofensiva pelo adiamento da cobrança no Supremo",
+   "link": "https://veja.abril.com.br/economia/crescem-as-chances-de-adiamento-da-reforma-tributaria/",
+   "source": "VEJA",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T02:20:45Z",
+   "tries": 1
+  },
+  {
    "id": "5e6177292250",
    "date": "2026-12-03",
    "title": "Reforma Tributária: decreto altera regras da CBS para a construção civil e o mercado imobiliário",
@@ -1930,43 +1969,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
-  },
-  {
-   "id": "3ebf9d07d83f",
-   "date": "2026-12-03",
-   "title": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos",
-   "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
-   "source": "Agência Câmara",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T21:45:12Z"
-  },
-  {
-   "id": "697d10b1de97",
-   "date": "2026-12-03",
-   "title": "IS: comissão inicia análise das regras para 2027",
-   "resumo": "MP 1.399/2026 define critérios de cobrança do novo tributo sobre veículos, bebidas, cigarros e outros produtos a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81444/is-comissao-inicia-analise-das-regras-para-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81444/is-comissao-inicia-analise-das-regras-para-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T21:45:12Z"
-  },
-  {
-   "id": "897a9d5bd3d1",
-   "date": "2026-12-03",
-   "title": "Reforma: regulamentos do IBS e da CBS ganham nova versão",
-   "resumo": "Resolução CGIBS nº 23/2026 e Decreto nº 13.194/2026 mudam os regulamentos do IBS e da CBS. Veja o que já vale.",
-   "link": "https://noticias.iob.com.br/reforma-regulamentos-ibs-cbs/",
-   "source": "IOB Notícias",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-03T21:45:12Z",
    "tries": 1
   }
  ]

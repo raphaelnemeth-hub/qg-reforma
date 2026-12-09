@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-09T02:20:45Z",
- "lastCheckBr": "08/12/2026 23:20",
+ "lastCheckAt": "2026-12-09T03:52:02Z",
+ "lastCheckBr": "09/12/2026 00:52",
  "added": 23,
  "feeds": [
   {
@@ -43,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 16
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 15,
-   "new": 7
+   "new": 6
   }
  ],
  "items": [
+  {
+   "id": "f03479a46e52",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: comissão do Senado deve analisar hoje alíquota da CBS, após conversas entre governo e relator",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemV1SkdXT1M1YmpJOTZPcWY4NVJyNVp0cHNVSUhFRHZxczRrWGgxZUJnYVVuOUtYQm1SREE4bGNZTUxKbTlzZ1J1UzdvLTlsNTVpVm5qcF9kdFJJc3UxYWlVMnQ3WjFYUm5UODVKYlhhZldqdmVEd2FLNE5MQXpXQ1VFSUxWV0RVSjI1SkYwZTE2Y0VfdUhjb3pmT1VUdzl3OGVDVGNRd05NT04yRy1XZUVQQjNkQXEtV0QxQ3ZoRXVYSXBmd2FfMjNySlo4SEtIUG94ZktNZklDaC04VjR5SmhCZi0tazM3Z1Y0Zk1LdEN0Y2xCdklYcGVZYW5rTDDSAY4CQVVfeXFMUFlwX1RmVVBFUEkzc1YtRVNweUhudVgyU1FKN3lPMzk0STJpYTZFVk1JNTE4UHVjUmFiWUxubXYtcFp3eDFrTGlvRTRia1NNRWlBYTJwcFJId2VhYzlqZEZGakx4YVpsb3RiZHlYcnFvcUtIa0ZIaktBaGJ5WHp1NmRwRzhhckhiRFBlaE9mdldubHNUMFhmbTB4dVRoOGJlOWNVRVVMVVhDaURhQ1NvOXdJSU1SalV5QjVEdTkwbTlkVXA0RmRaS0k3YWc1ZkJUSUphX1lLb1FESEhzU3BGWE1hNTJfdkdsQUlvZXhWbUpVS2hwcVlQSW5XOVBRZVVScjlMbDlKNXBwV1dvVDl3?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T03:52:02Z",
+   "tries": 1
+  },
   {
    "id": "90d8f2c5f39a",
    "date": "2026-12-08",
@@ -1202,6 +1215,19 @@
    "tries": 1
   },
   {
+   "id": "e2ac34882f57",
+   "date": "2026-12-04",
+   "title": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos Aureo Ribeiro, relator da proposta - Foto: Bruno Spada / Câmara dos Deputados A Comissão...",
+   "link": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T03:52:02Z",
+   "tries": 1
+  },
+  {
    "id": "88e49477efd2",
    "date": "2026-12-04",
    "title": "ATO CONJUNTO RFB/CGIBS Nº 10, DE 4 DE DEZEMBRO DE 2026. Dispõe sobre a postergação do pagamento da Contribuição Social sob",
@@ -1944,32 +1970,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-04T01:56:28Z",
    "tries": 2
-  },
-  {
-   "id": "6f8d74ef6ce0",
-   "date": "2026-12-03",
-   "title": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
-   "resumo": "Ministro do STF deu 5 dias para Congresso, Fazenda, Receita e Comitê Gestor se manifestarem. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T01:56:28Z",
-   "tries": 1
-  },
-  {
-   "id": "9e44d2db5af6",
-   "date": "2026-12-03",
-   "title": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
-   "resumo": "A partir das 9h, Com isso, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro. Clique e confira todos os detalhes!",
-   "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-03T23:33:45Z",
-   "tries": 1
   }
  ]
 }

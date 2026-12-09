@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T07:07:16Z",
- "lastCheckBr": "09/12/2026 04:07",
- "added": 20,
+ "lastCheckAt": "2026-12-09T09:32:06Z",
+ "lastCheckBr": "09/12/2026 06:32",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,23 +36,48 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 14
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 15,
-   "new": 6
+   "found": 14,
+   "new": 7
   }
  ],
  "items": [
+  {
+   "id": "177abf14f8d3",
+   "date": "2026-12-09",
+   "title": "Reforma tributária muda pouco o Ibovespa, mas redesenha vencedores e perdedores na B3",
+   "resumo": "Painel eletrônico com cotações da B3 no prédio da Bolsa de São Paulo 6 de julho de 2023 REUTERS/Amanda Perobelli \"…",
+   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-muda-pouco-o-ibovespa-mas-redesenha-vencedores-e-perdedores-na-b3/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T09:32:06Z"
+  },
+  {
+   "id": "15652221ebfe",
+   "date": "2026-12-09",
+   "title": "Reforma tributária merece apoio, e a conta do governo merece cobrança",
+   "resumo": "Mudança na tributação do consumo tem mérito, mas é preciso explicar por que a carga tributária continua subindo",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-merece-apoio-e-a-conta-do-governo-merece-cobranca",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T09:32:06Z",
+   "tries": 1
+  },
   {
    "id": "f03479a46e52",
    "date": "2026-12-09",
@@ -65,6 +90,32 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T03:52:02Z",
    "tries": 2
+  },
+  {
+   "id": "db01b3f809a9",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: IBS/CBS - Postergação do Pagamento na Importação - “RTS”",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T09:32:06Z",
+   "tries": 1
+  },
+  {
+   "id": "6a00600a40a8",
+   "date": "2026-12-08",
+   "title": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+   "resumo": "Os desafios de governança, buscando garantir o equilíbrio federativo de 27 Estados e 5.569 municípios brasileiros, foram citados pelo 1º vice-presidente do Comitê Gestor durante apresentação",
+   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T09:32:06Z",
+   "tries": 1
   },
   {
    "id": "90d8f2c5f39a",
@@ -1918,58 +1969,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-06T20:39:15Z",
    "tries": 1
-  },
-  {
-   "id": "51dfca99ee13",
-   "date": "2026-12-03",
-   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 14, DE 03 DE DEZEMBRO DE 2026 Dispõe sobre a aprovação da Secre",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T13:38:15Z",
-   "tries": 2
-  },
-  {
-   "id": "22c238da7bf6",
-   "date": "2026-12-03",
-   "title": "Resolução CGIBS nº 23/2026: o que mudou com o regulamento do IBS 2.0",
-   "resumo": "Resolução CGIBS nº 23/2026 altera o Regulamento do IBS: pagamento antecipado, serviços financeiros na DeRE, imóveis, créditos e ZFM/ALC.",
-   "link": "https://www.mattosfilho.com.br/unico/resolucao-cgibs-23-2026/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-05T00:58:54Z",
-   "tries": 1
-  },
-  {
-   "id": "1d364ab87ed9",
-   "date": "2026-12-03",
-   "title": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
-   "resumo": "Emenda Constitucional nº 132/2023 submeteu os regimes diferenciados do IBS e da CBS a uma avaliação quinquenal de custo-benefício e determinou",
-   "link": "https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-afericao-da-igualdade-de-genero-e-etnico-racial/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T19:59:45Z",
-   "tries": 1
-  },
-  {
-   "id": "98e25522dea5",
-   "date": "2026-12-03",
-   "title": "Versões dos esquemas XSD da DeRE",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/03190756-06-versoes-dos-esquemas-xsd-da-dere-04-12-2026.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T05:00:27Z",
-   "tries": 2
   }
  ]
 }

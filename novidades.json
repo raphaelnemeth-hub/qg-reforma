@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T15:14:05Z",
- "lastCheckBr": "09/12/2026 12:14",
- "added": 28,
+ "lastCheckAt": "2026-12-09T17:04:33Z",
+ "lastCheckBr": "09/12/2026 14:04",
+ "added": 27,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,82 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 21
+   "found": 94,
+   "new": 19
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 12,
-   "new": 5
+   "found": 11,
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "e64320d759e9",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: comissão do Senado aprova alíquota da CBS de 10,5%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmU2UHRPQzg3VVNxdDh1WElIZ2ZkNnFhSzRGc3FfQjNEMmFLWlg5WWEwWmJNejFESTZfZVBVQnhQcVhQYVpKYTN5TG5PWGtyOTBPcExXUVBZYm9mQjU0ZWhJa2o5MzZaNDlrWTRpZHB5c2hBLWdlVEZwWGJ4QlQ5VUtDOThIX0FxQkJjZlJlUU5SV1VlMzF0eHBhWG5wUkVRZF83dFB6V3o5WUhIXzRUaUY4YUhnM01GX3VWb2E0azg2c3prNDQ5ZEJ2RzM2QdIB3AFBVV95cUxOamx2M2UxY1AxNkV4b2tld0UwSXMyRFotblMxWEhBTENoZDdEZnRvcjFKYlRITFdhWDAweXpNYTgyYVotQ1BoYjZhR1FTX19EOFFiaWlzdjU5cF83eGZHd3UtNXM0MDU1R2xEWXRxVUduYWhRTkNVVWtWQ2J3UWM1Q0FTTmlCOUtHWFo2RHpWNk5pTEJRRnIxaVFrQ3lQRW0xWXo2SWlPdlJZWWhwLUpUcHdianVJclZkeXhwNHlxNDlOSktWYWZXb1F1Rmtsa0ZxaXNjbXhEZDV5bUtn?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T17:04:33Z",
+   "tries": 1
+  },
+  {
+   "id": "4ba9170de972",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: CAE do Senado aprova alíquota de 10,5% para CBS",
+   "resumo": "",
+   "link": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/",
+   "source": "Exame",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T17:04:33Z",
+   "tries": 1
+  },
+  {
+   "id": "a5692ed389dc",
+   "date": "2026-12-09",
+   "title": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
+   "resumo": "Percentual da Contribuição sobre Bens e Serviços (que substitui PIS e Cofins) a partir de 1º de janeiro foi acertado entre governo e Congresso. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/aliquota-da-cbs-vai-ser-105-e-nao-mais-de-113/",
+   "source": "Poder360",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T17:04:33Z",
+   "tries": 1
+  },
+  {
+   "id": "cf9741f2d41c",
+   "date": "2026-12-09",
+   "title": "Relator da CBS propõe alíquota em 10,5%, abaixo do previsto pelo TCU",
+   "resumo": "Previsão consta no relatório do senador Eduardo Braga; documento será apresentado nesta quarta-feira (9) na Comissão de Assuntos Econômicos do Senado",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T17:04:33Z",
+   "tries": 1
+  },
+  {
+   "id": "a8aa70f02395",
+   "date": "2026-12-09",
+   "title": "Governo e Senado fecham acordo para fixar CBS em 10,5%, menor que o indicado pelo TCU",
+   "resumo": "Alíquota é menor do que o indicado pelo TCU, de 11,3%, e precisa ser votada até o dia 15 de dezembro para valer em 2027. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/governo-senado-fecham-acordo-fixar-cbs-10-5/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T17:04:33Z",
+   "tries": 1
+  },
   {
    "id": "65c33a2d22ea",
    "date": "2026-12-09",
@@ -88,7 +153,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a094735385e4",
@@ -101,7 +166,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f4b34351f05d",
@@ -114,7 +179,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "999415dacc64",
@@ -281,7 +346,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bf6b762dd10d",
@@ -1901,71 +1966,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-04T12:30:23Z",
    "tries": 2
-  },
-  {
-   "id": "ad7ccb5cf80e",
-   "date": "2026-12-04",
-   "title": "TCU aprova por unanimidade metodologia da CBS para 2028",
-   "resumo": "TCU aprova a metodologia de cálculo da alíquota de referência e do redutor de compras governamentais da CBS para 2028.",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tcu-aprova-por-unanimidade-metodologia-da-cbs-para-2028",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-04T11:25:03Z",
-   "tries": 1
-  },
-  {
-   "id": "74f8bf125d34",
-   "date": "2026-12-04",
-   "title": "A reforma tributária na conta de luz",
-   "resumo": "Aneel abre consulta e expõe disputa sobre créditos e preços",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-na-conta-de-luz",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T08:59:03Z",
-   "tries": 1
-  },
-  {
-   "id": "b240d219d297",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-   "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência...",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
-  },
-  {
-   "id": "9c0652794e75",
-   "date": "2026-12-03",
-   "title": "Que a boa-fé nos proteja na transição da reforma tributária",
-   "resumo": "Insegurança jurídica não se resolve com promessas de tolerância do Fisco",
-   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/que-a-boa-fe-nos-proteja-na-transicao-da-reforma-tributaria",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
-  },
-  {
-   "id": "0a00c21560ef",
-   "date": "2026-12-03",
-   "title": "IBS e CBS: regras para substituir documento fiscal com erro",
-   "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS.",
-   "link": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 1
   }
  ]
 }

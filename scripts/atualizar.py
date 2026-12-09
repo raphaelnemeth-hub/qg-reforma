@@ -228,6 +228,12 @@ FONTES_EXT = [
     {"id": "passo-a-passo", "url": "https://thiagocaja.dev/blog/entenda-de-onde-vem-cada-imposto-da-reforma"},
     {"id": "serasa-lucro-real", "url": "https://www.serasaexperian.com.br/conteudos/lucro-real-reforma-tributaria/"},
     {"id": "voga-industria", "url": "https://www.vogasc.com.br/reformatributaria/guia-reforma-tributaria-industria-voga.pdf"},
+    {"id": "lc214", "nome": "LC 214/2025", "url": "https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp214compilado.htm", "limit": 8000000},
+    {"id": "lc224", "nome": "LC 224/2025", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm", "limit": 3000000},
+    {"id": "lc227", "nome": "LC 227/2026", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm", "limit": 3000000},
+    {"id": "lc239", "nome": "LC 239/2026", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm", "limit": 3000000},
+    {"id": "l9718", "nome": "Lei 9.718/1998", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm", "limit": 3000000},
+    {"id": "l9249", "nome": "Lei 9.249/1995", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm", "limit": 3000000},
 ]
 FONTES_OUT = os.path.join(ROOT, "fontes-externas.json")
 
@@ -244,7 +250,7 @@ def check_fontes(now_iso, br):
         rec = dict(prev)
         rec["url"] = f["url"]
         try:
-            raw, enc, _ = http(f["url"], limit=900000)
+            raw, enc, _ = http(f["url"], timeout=60, limit=f.get("limit", 900000))
             page = raw.decode(enc, "replace")
             page = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", page)
             text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", page))).strip()

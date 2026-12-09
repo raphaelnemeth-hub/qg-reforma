@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T21:34:25Z",
- "lastCheckBr": "09/12/2026 18:34",
- "added": 26,
+ "lastCheckAt": "2026-12-09T22:58:31Z",
+ "lastCheckBr": "09/12/2026 19:58",
+ "added": 31,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,29 +30,144 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 4,
+   "found": 5,
    "new": 1
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 17
+   "found": 92,
+   "new": 20
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 11,
-   "new": 8
+   "found": 13,
+   "new": 9
   }
  ],
  "items": [
+  {
+   "id": "f7a69a876635",
+   "date": "2026-12-09",
+   "title": "Reforma tributária pode reduzir crimes ligados ao ICMS",
+   "resumo": "Foto: Bermix Studio / Unsplash · Licença Unsplash Casos de suspeita de crimes tributários em Mato Grosso levantam dúvidas sobre o não recolhimento do ICMS e os efeitos da reforma tributária . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81639/reforma-tributaria-pode-reduzir-crimes-ligados-ao-icms/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T22:58:31Z"
+  },
+  {
+   "id": "3060b504b32b",
+   "date": "2026-12-09",
+   "title": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027",
+   "resumo": "Sessão no Senado Federal. Foto: Edilson Rodrigues/Agência Senado \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/10/senado-federal.jpg?fit=1280%2C853&quality=70&strip=all\" />Percentual fica abaixo dos 11,3% calculados pelo TCU para o…",
+   "link": "https://www.infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z"
+  },
+  {
+   "id": "965eb656a535",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Senado aprova alíquota da CBS em 10,5%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVFZcU05eUxxc2tXTTBUU29panEyQXNyV1p4ZnM4d09GaWJSWjRKdnVsaTFVSlp0eFRKYktNaENHZzIzRDlYX2FPOVV1TURYSVRNLXcwQkN4dnprc1RhZFMyZEhPMzZFVUFUMm9OWnRmWWFJX2RfZUFLck5VVzN1VVQ3blRQanlMbC1ZZjRsYmVtaURMZDNpa01pOXY1M1J3eXljeFMyTmphZmppOEtvTXlOM2otMU5LMWZiSVVn0gHMAUFVX3lxTE4tamNnSDVLNUY5QUd1eE1JOFZ4UHFlbDBVUUR4azUyVVZyN0E4ZGdXR195T3pmaHg4dkNIa0UyYkJPcVVsNGdWMGEtQ1ZuR1JfVWNoSDVKRG1oM204eW1MSDF5b0MyOWdjOFNWQWZxZldMZHFmSEI5YXZWQVBMcnRIZTJNNEY2OTF6YzMzUURRemx1N3NsUFVvd1ZXTXZiem9EVHU1NFBzb1hDMGJ0TDZaZXFPWkp0OWhqY2I4aTRWd0tQRS0tcUhuMDBZUA?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "3e5c7e0feffe",
+   "date": "2026-12-09",
+   "title": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUXNxWnVYNlVJR0lkUjZhNnFwMUhDZFprUDJWX0kwVm85NUpITW9DSlNlR2lzLUUwMXA3VnBEN3NfVV9vQ3pDcFNJWTBkUl9uUTBvZVU2U1N6bVphNXcwY2psbk96WUdpN044MmpqNVZoN01mZFZmajdhUG9Kb2ZnLVloUHZPNmVVMGZUS25sN2lyNlVOc3hLYVZocnVla1JXY29nUFVYX0MweElQVWdxMm9mY1gzU2U1YzhRVXBpZ0JzbG5oSkt4cm9FV1k4b2YxTnZGS1o1bFZ4bjJQTkRsellBd0k1M2dySFZSMnRmc1ZHMk9zMXhDaTBmTjjSAYsCQVVfeXFMT1BqeWRMeFZ2QU1pZmhfZTV1R2s4ODJyZkpqVGdlYkxSUHlIUVQtYlhsRUY2MUdfaGE1OTNNeExsUjJKVEZaT1hlbXhVSndERGxoSHpiMU1hcmpsLUdDa2hxWjd2SGpNa0dGcUFPVFlSTzhmeXlwYkFtZVhoZUg1YnpTU2NXSnBsdmVOWW1wNGZ5Nkx5anpaWmZYRTVUd1dUUHhmdy1tNUhtR3B0T29uNDlscU5MNWh1RXVMVlcwa25EdWdpbjRxUlNCb1RSSjlEM2RIOFgtY0FCSHNTMWRBazhReEw1aWlkT3JMQjcwWW4tUlY2cTJVYXlGTU9ld0tUTnhkbGdTbVBvVElZ?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "8eef74ea590f",
+   "date": "2026-12-09",
+   "title": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
+   "resumo": "Texto aprovado no Senado prevê taxa menor do que a definida pelo TCU, de 11,3%",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-aliquota-de-105-para-a-cbs-da-reforma-tributaria-em-2027.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "cc5b81c5dfcc",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Comissão do Senado aprova redução da alíquota da CBS de 11,3% para 10,5%",
+   "resumo": "",
+   "link": "https://www.opiniaoce.com.br/economia/2026/12/09/reforma-tributaria-comissao-do-senado-aprova-reducao-da-aliquota-da-cbs-de-113-para-105/",
+   "source": "OpiniãoCE",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "a20b8217964c",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: Senado aprova alíquota de 10,5% da CBS",
+   "resumo": "",
+   "link": "https://exame.com/economia/reforma-tributaria-senado-aprova-aliquota-de-105-da-cbs/",
+   "source": "Exame",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "15d04b1d66ee",
+   "date": "2026-12-09",
+   "title": "Adiar Reforma Tributária por um ano custaria R$ 65,5 bi à União, diz Receita",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSHV4YWluS2dkZzY4UmkzczBNSDJlWmcyRWQ5SGNDdl96Z0dvY2o5NFZVcDQ3aE9nX0lCRGFPanhhLWFZM3loNjJMaHRYQ09va1RXTm11S3I2eDkyb3ZhMUp3ZlB6YlY3bmVlT2d3TmZmZWk0cU41RWFLLXpURmJLV3ZJY0MwazdYR0RiQjRCbkgwbXlMTmJiSW50S3RZTW5Remx5QlRLRWRJTFloX041ZWxfTklNS1RaZk5ZOU9EdDQ2bnR6dngwaG1pa1liWjlLaGxIRWJLQUxPWWvSAdsBQVVfeXFMTUh1eGFpbktnZGc2OFJpM3MwTUgyZVpnMkVkOUhjQ3ZfemdHb2NqOTRWVXA0N2hPZ19JQkRhT2p4YS1hWTN5aDYyTGh0WENPb2tUV05tdUtyNng5Mm92YTFKd2ZQemJWN25lZU9nd05mZmVpNHFONUVhSy16VEZiS1d2SWNDMGs3WEdEYkI0Qm5IMG15TE5iYkludEt0WU1uUXpseUJUS0VkSUxZaF9ONWVsX05JTUtUWmZOWTlPRHQ0Nm50enZ4MGhtaWtZYlo5S2hsSEViS0FMT1lr?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
+  {
+   "id": "f9a6971cc9e6",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Senado aprova alíquota de 10,5% para o CBS",
+   "resumo": "Alíquota de referência do novo imposto ficou 0,8 pontos percentuais abaixo do calculado pelo TCU, após acordo com a Fazenda",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs",
+   "source": "SBT News",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T22:58:31Z",
+   "tries": 1
+  },
   {
    "id": "4b1135a59d5b",
    "date": "2026-12-09",
@@ -89,7 +204,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-09T21:34:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d965ab39d03d",
@@ -1845,133 +1960,16 @@
    "tries": 1
   },
   {
-   "id": "c0cb36ade753",
+   "id": "cfc2de43c6ad",
    "date": "2026-12-04",
-   "title": "Reforma tributária chega aos tribunais antes de 2027",
-   "resumo": "STF e STJ discutem soluções para evitar conflitos, enquanto pendências regulatórias dificultam o planejamento financeiro das empresas",
-   "link": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027",
-   "source": "Capital Aberto",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T20:04:49Z",
-   "tries": 1
-  },
-  {
-   "id": "392a9cafffa5",
-   "date": "2026-12-04",
-   "title": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "resumo": "Prorrogação até 15 de dezembro de 2026 amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime aplicável em 2027. Mais de 5 mil opções já foram registradas.",
-   "link": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T20:04:49Z",
-   "tries": 1
-  },
-  {
-   "id": "ad7ccb5cf80e",
-   "date": "2026-12-04",
-   "title": "TCU aprova por unanimidade metodologia da CBS para 2028",
-   "resumo": "TCU aprova a metodologia de cálculo da alíquota de referência e do redutor de compras governamentais da CBS para 2028.",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tcu-aprova-por-unanimidade-metodologia-da-cbs-para-2028",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
-  },
-  {
-   "id": "74f8bf125d34",
-   "date": "2026-12-04",
-   "title": "A reforma tributária na conta de luz",
-   "resumo": "Aneel abre consulta e expõe disputa sobre créditos e preços",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-na-conta-de-luz",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
-  },
-  {
-   "id": "e2ac34882f57",
-   "date": "2026-12-04",
-   "title": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos Aureo Ribeiro, relator da proposta - Foto: Bruno Spada / Câmara dos Deputados A Comissão...",
-   "link": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T03:52:02Z",
-   "tries": 1
-  },
-  {
-   "id": "88e49477efd2",
-   "date": "2026-12-04",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 10, DE 4 DE DEZEMBRO DE 2026. Dispõe sobre a postergação do pagamento da Contribuição Social sob",
+   "title": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária — Receita Federal",
    "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
-   "source": "Comitê Gestor do IBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "source": "Governo Federal",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T18:48:24Z",
-   "tries": 2
-  },
-  {
-   "id": "88d45e749e50",
-   "date": "2026-12-04",
-   "title": "Reforma Tributária: RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T14:38:42Z",
-   "tries": 1
-  },
-  {
-   "id": "da2ac1750f66",
-   "date": "2026-12-04",
-   "title": "Reforma tributária: pleito defendido pela CNC é atendido",
-   "resumo": "A busca por maior seguran&ccedil;a jur&iacute;dica para as empresas durante a implementa&ccedil;&atilde;o da reforma tribut&aacute;ria avan&ccedil;ou com a publica&ccedil;&atilde;o do Ato Conjunto ...",
-   "link": "https://www.fenacor.org.br/noticias/reforma-tributaria-pleito-defendido-pela-cnc",
-   "source": "Fenacor",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T02:16:19Z",
-   "tries": 1
-  },
-  {
-   "id": "10d0857e9e78",
-   "date": "2026-12-04",
-   "title": "Regulamento 2.0 da CBS: 5 mudanças na rotina fiscal de 2027",
-   "resumo": "Conheça cinco mudanças do Regulamento 2.0 da CBS que impactam a rotina fiscal e exigem revisão de processos a partir de 2027.",
-   "link": "https://www.contabeis.com.br/artigos/81463/regulamento-2-0-da-cbs-5-mudancas-na-rotina-fiscal-de-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-07T22:52:29Z",
-   "tries": 1
-  },
-  {
-   "id": "339ee02a4918",
-   "date": "2026-12-04",
-   "title": "IBS e CBS: empresas ganham proteção contra penalidades",
-   "resumo": "Empresas precisam cumprir condições e responder às comunicações do Fisco",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-empresas-ganham-protecao-contra-penalidades/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-07T18:58:06Z",
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-09T22:58:31Z",
    "tries": 1
   }
  ]

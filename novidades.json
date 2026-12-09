@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-09T18:37:01Z",
- "lastCheckBr": "09/12/2026 15:37",
- "added": 38,
+ "lastCheckAt": "2026-12-09T20:04:49Z",
+ "lastCheckBr": "09/12/2026 17:04",
+ "added": 31,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 2,
-   "new": 2
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -42,17 +42,82 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 28
+   "found": 92,
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 11,
-   "new": 8
+   "new": 9
   }
  ],
  "items": [
+  {
+   "id": "f3f20ab27ac9",
+   "date": "2026-12-09",
+   "title": "Comissão do Senado aprova CBS de 10,5% para 2027",
+   "resumo": "Alíquota será menor que a estimada pelo TCU, de 11,3%. Proposta ainda depende da aprovação do plenário do Senado para entrar em vigor em 2027.",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
+   "source": "Agência Brasil",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
+   "id": "e82b3ea9a135",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) aprovou alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), tributo federal criado pela reforma tributária. O percentual proposto pelo relator, senador Eduardo Braga (MDB-AM), é inferior aos…",
+   "link": "https://teletime.com.br/09/12/2026/cbs-reforma-tributaria-senado/",
+   "source": "TELETIME News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
+   "id": "8b55383e4dec",
+   "date": "2026-12-09",
+   "title": "Na TV Justiça, conselheiro Domingos Taufner fala sobre Reforma Tributária e Colegiado Nacional que lidera",
+   "resumo": "Em sua participação, Taufner destacou que em janeiro já entra em vigor a cobrança da Contribuição de Bens e Serviços (CBS)",
+   "link": "https://www.tcees.tc.br/noticias/na-tv-justica-conselheiro-domingos-taufner-fala-sobre-mudancas-da-reforma-tributaria-e-colegiado-nacional-que-lidera/",
+   "source": "TCEES",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
+   "id": "c826c60cd77c",
+   "date": "2026-12-09",
+   "title": "Comissão do Senado define alíquota da CBS em 10,5%; plenário precisa votar",
+   "resumo": "Segundo o relator da matéria, o senador Eduardo Braga, considerando as exceções do novo sistema tributário, que zeram ou reduzem a CBS para alguns produtos e setores, a alíquota média da contribuição será de 7,1%",
+   "link": "https://dcomercio.com.br/publicacao/s/comissao-do-senado-define-aliquota-da-cbs-em-10-5-plenario-precisa-votar",
+   "source": "DComercio",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
+   "id": "cfd3950b2430",
+   "date": "2026-12-09",
+   "title": "Alíquota da CBS de 10,5% aprovada pela CAE é considerada “razoável” por tributaristas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMVVkeXNuZWlHU25sTlFGeDNiZDBKenFEeW1iYW9ldFN5R19NVlVTSnhWU3AtTTFveXMxVmU2V0tqSzFTTUhxZHMtZXdqMU9wRXh6SFhrY0FHQzA5VTJidlo0a3RPQ0l4bDN0ejEzTlh3NzBqeDJDbU1KR09jWGZBUi1HUTlDazl4Ni04U2lUaW5JTzVBYlo5LWxxRllMblZ3dVdDMzBrSHppZDJCUU80YmlXakpBZ1BXLUU5aktTb0FhTlMwMDM1NXpKeE1yeEl2SlREOFFOREppSVRGMGJ0S3J1aVg2SC15LXFKY9IB-wFBVV95cUxOLTdxeHladlk2cFVzNHJRcGl5R21LYTltR2sxcUJIVmFmZEh0V2I4WjJEVDJLUHhWSS1feG91RmN4WGJyVzVheVQyU25UYm5SV3VUS1k3Q3ZuTDY4MzRCWUwzM2ppZHpXa0hEenM5djFrRGZfRS1vMGJkZGVvWWJKakVSNjlVMG9HU0V6SGFzVmJjdzBQSXFxckZJMVpNMUJWM29VT0VFR0k5RHVtMEM4Tm9CdVFQaW0yQzhBU3pEMmFuc2FwNWU5N2FvX3FvdWdob2FfZllXZHFyUkRILTg2Snp3YXpqSVlaOW5ONWhRUmZiRTdrV21vcG1YQQ?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
   {
    "id": "c49cbd2aa41a",
    "date": "2026-12-09",
@@ -81,14 +146,14 @@
    "id": "715dd807003d",
    "date": "2026-12-09",
    "title": "CAE do Senado aprova alíquota de 10,5% para CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlZLaHF4OEF4VmNGb0JoTnp1OE9Ma2ZoVXdwczV3MUNLOXZDNzNkYUxlOXdaSlJfN3pWbzdQeFNOVGw2Qm5tcTdhV3U0OVltMkxTQjBORkx2TkZZVGxtM3JMbjEtUlAtWlRyZktuSS10TUV3R0laMmFUU0prdURobzJ3WHpMeU5CcUhTb3ByY1dfdUk?oc=5",
+   "resumo": "Senadores da comissão pedem urgência para que a matéria seja analisada ainda hoje pelo plenário.",
+   "link": "https://www.migalhas.com.br/quentes/470148/cae-do-senado-aprova-aliquota-de-10-5-para-cbs",
    "source": "Migalhas",
    "official": false,
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "747ce2cfe82c",
@@ -114,7 +179,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3f13fecd98df",
@@ -166,7 +231,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "80eaf0f7c7d9",
@@ -179,7 +244,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a3398d2a48da",
@@ -192,7 +257,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e64320d759e9",
@@ -1703,6 +1768,32 @@
    "tries": 1
   },
   {
+   "id": "c0cb36ade753",
+   "date": "2026-12-04",
+   "title": "Reforma tributária chega aos tribunais antes de 2027",
+   "resumo": "STF e STJ discutem soluções para evitar conflitos, enquanto pendências regulatórias dificultam o planejamento financeiro das empresas",
+   "link": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027",
+   "source": "Capital Aberto",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
+   "id": "392a9cafffa5",
+   "date": "2026-12-04",
+   "title": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+   "resumo": "Prorrogação até 15 de dezembro de 2026 amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime aplicável em 2027. Mais de 5 mil opções já foram registradas.",
+   "link": "https://cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T20:04:49Z",
+   "tries": 1
+  },
+  {
    "id": "ad7ccb5cf80e",
    "date": "2026-12-04",
    "title": "TCU aprova por unanimidade metodologia da CBS para 2028",
@@ -1883,93 +1974,6 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-06T15:36:35Z",
    "tries": 2
-  },
-  {
-   "id": "6e018d7d5c57",
-   "date": "2026-12-04",
-   "title": "Reforma tributária: 72 mil empresas ainda falham no destaque da CBS/IBS",
-   "resumo": "",
-   "link": "https://monitormercantil.com.br/reforma-tributaria-72-mil-empresas-ainda-falham-no-destaque-da-cbs-ibs/",
-   "source": "Monitor Mercantil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T13:38:15Z",
-   "tries": 2
-  },
-  {
-   "id": "4bfe2d504651",
-   "date": "2026-12-04",
-   "title": "Aprosoja Brasil e Abiove pedem adiamento da reforma tributária e diferimento do imposto na venda da produção agropecuária",
-   "resumo": "A Aprosoja Brasil defende duas medidas urgentes: o adiamento da entrada em vigor da reforma tributária, prevista para janeiro de 2027, e a aprovação do diferimento do IBS/CBS nas operações com produtos agropecuários. O pedido foi o centro da live promovida…",
-   "link": "https://aprosojabrasil.com.br/comunicacao/blog/destaques/2026/12/04/aprosoja-brasil-e-abiove-pedem-adiamento-da-reforma-tributaria-e-diferimento-do-imposto-na-venda-da-producao-agropecuaria/",
-   "source": "Aprosoja Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T08:12:16Z",
-   "tries": 1
-  },
-  {
-   "id": "3d9e6cd30f46",
-   "date": "2026-12-04",
-   "title": "Cashback da reforma: aposentado sozinho pode ficar de fora",
-   "resumo": "Aposentado que mora sozinho e recebe um salário mínimo pode não ter direito ao cashback da reforma tributária por superar o limite de renda por pessoa. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T00:58:54Z"
-  },
-  {
-   "id": "41a87d2408b6",
-   "date": "2026-12-04",
-   "title": "CNPJ técnico: veja regras para profissionais autônomos",
-   "resumo": "CNPJ técnico será exigido de profissionais autônomos contribuintes do IBS e da CBS a partir de 2027. Veja quem deve emitir nota fiscal e como se preparar. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-05T00:58:54Z"
-  },
-  {
-   "id": "5ccb402eaf7b",
-   "date": "2026-12-04",
-   "title": "Decreto altera regras da CBS para compra na planta, sinal, permutas e incorporadoras",
-   "resumo": "Decreto nº 13.194 muda o cálculo da CBS sobre parcelas de imóveis na planta, o tratamento do sinal e da caução e a tributação da torna em permutas, e atinge construtoras, imobiliárias e fundos.",
-   "link": "https://portas.com.br/noticias/reforma-tributaria-mercado-imobiliario-novas-regras/",
-   "source": "portas.com.br",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-05T00:58:54Z",
-   "tries": 1
-  },
-  {
-   "id": "d823da557958",
-   "date": "2026-12-04",
-   "title": "Reforma tributária: 5 cuidados para empresas em 2027",
-   "resumo": "Veja cinco medidas para preparar a empresa para a reforma tributária em 2027, revisar contratos e preços, organizar créditos e ajustar o fluxo de caixa. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T23:47:40Z"
-  },
-  {
-   "id": "4e57989ce51e",
-   "date": "2026-12-04",
-   "title": "Reforma Tributária muda operações de tecnologia em 2027",
-   "resumo": "Reforma Tributária pode alterar custos, contratos e operações de importação e exportação de tecnologia com o avanço do IVA Dual a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-04T21:44:03Z"
   }
  ]
 }

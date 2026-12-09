@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T09:32:06Z",
- "lastCheckBr": "09/12/2026 06:32",
- "added": 23,
+ "lastCheckAt": "2026-12-09T11:34:03Z",
+ "lastCheckBr": "09/12/2026 08:34",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,23 +36,36 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 15
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 14,
-   "new": 7
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "cca0f3e75ec4",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: comissão do Senado deve analisar hoje alíquota da CBS",
+   "resumo": "Se aprovada na CAE, a proposta, um projeto de resolução, segue para o plenário do Senado",
+   "link": "https://www.infomoney.com.br/politica/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T11:34:03Z",
+   "tries": 1
+  },
   {
    "id": "177abf14f8d3",
    "date": "2026-12-09",
@@ -90,6 +103,19 @@
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T03:52:02Z",
    "tries": 2
+  },
+  {
+   "id": "bf6b762dd10d",
+   "date": "2026-12-08",
+   "title": "Decreto altera regras da CBS a menos de um mês do início da cobrança; entenda",
+   "resumo": "Norma modifica procedimentos de apuração, aproveitamento de créditos e emissão de documentos fiscais, exigindo novos ajustes das empresas.",
+   "link": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca",
+   "source": "Migalhas",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-09T11:34:03Z",
+   "tries": 1
   },
   {
    "id": "db01b3f809a9",
@@ -1711,6 +1737,45 @@
    "tries": 1
   },
   {
+   "id": "22c238da7bf6",
+   "date": "2026-12-03",
+   "title": "Resolução CGIBS nº 23/2026: o que mudou com o regulamento do IBS 2.0",
+   "resumo": "Resolução CGIBS nº 23/2026 altera o Regulamento do IBS: pagamento antecipado, serviços financeiros na DeRE, imóveis, créditos e ZFM/ALC.",
+   "link": "https://www.mattosfilho.com.br/unico/resolucao-cgibs-23-2026/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-09T11:34:03Z",
+   "tries": 1
+  },
+  {
+   "id": "51dfca99ee13",
+   "date": "2026-12-03",
+   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 14, DE 03 DE DEZEMBRO DE 2026 Dispõe sobre a aprovação da Secre",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T11:34:03Z",
+   "tries": 1
+  },
+  {
+   "id": "98e25522dea5",
+   "date": "2026-12-03",
+   "title": "Versões dos esquemas XSD da DeRE",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/03190756-06-versoes-dos-esquemas-xsd-da-dere-04-12-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T11:34:03Z",
+   "tries": 1
+  },
+  {
    "id": "6f8d74ef6ce0",
    "date": "2026-12-03",
    "title": "Toffoli manda governo se pronunciar sobre adiamento da reforma tributária",
@@ -1903,71 +1968,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 1
-  },
-  {
-   "id": "57bedfdc1bdd",
-   "date": "2026-12-03",
-   "title": "IBS e CBS: governo muda regras e empresas precisam se adaptar",
-   "resumo": "Decreto e resolução publicados em dezembro detalham obrigações fiscais, créditos tributários e procedimentos para diversos setores",
-   "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-governo-muda-regras-e-empresas-precisam-se-adaptar/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-07T16:54:31Z",
-   "tries": 1
-  },
-  {
-   "id": "44c150367a7d",
-   "date": "2026-12-03",
-   "title": "CNI pede a Lula adiamento da reforma tributária para junho de 2027",
-   "resumo": "",
-   "link": "https://exame.com/economia/cni-pede-a-lula-adiamento-da-reforma-tributaria-para-junho-de-2027/",
-   "source": "Exame",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T15:38:50Z",
-   "tries": 2
-  },
-  {
-   "id": "5467b775a77f",
-   "date": "2026-12-03",
-   "title": "Toffoli cobra governo e Congresso sobre ação para adiar reforma tributária",
-   "resumo": "Confederações alegam falta de regulamentação na reforma tributária e apontam risco de impacto bilionário para as empresas.",
-   "link": "https://www.gazetadopovo.com.br/economia/toffoli-cobra-governo-e-congresso-sobre-acao-para-adiar-reforma-tributaria/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 1
-  },
-  {
-   "id": "7389ab62b76f",
-   "date": "2026-12-03",
-   "title": "Alíquotas da CBS sobre combustíveis: nova tabela para 2027",
-   "resumo": "As alíquotas da CBS sobre combustíveis ganharam uma nova tabela, que o Ministério da Fazenda publicou na segunda-feira (30 de novembro de 2026). Os valores passam a valer em 1º de março de 2027 e superam os que o governo fixou para o início do ano. A…",
-   "link": "https://jornalcontabil.com.br/noticia/aliquotas-cbs-combustiveis-2027/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-07T11:30:04Z",
-   "tries": 1
-  },
-  {
-   "id": "dcc3ac5b141b",
-   "date": "2026-12-03",
-   "title": "Reforma tributária: veja o que muda nas notas fiscais, nos créditos e nas obrigações das empresas",
-   "resumo": "Novas regras da reforma tributária detalham a emissão de notas fiscais, o aproveitamento de créditos e as obrigações das empresas.",
-   "link": "https://diariodocomercio.com.br/legislacao/reforma-tributaria-novas-regras-ibs-cbs-empresas/",
-   "source": "Diário do Comércio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T20:39:15Z",
    "tries": 1
   }
  ]

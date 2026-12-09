@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-09T11:34:03Z",
- "lastCheckBr": "09/12/2026 08:34",
- "added": 22,
+ "lastCheckAt": "2026-12-09T13:16:24Z",
+ "lastCheckBr": "09/12/2026 10:16",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 0
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -43,16 +43,67 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 14
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
-   "new": 8
+   "found": 12,
+   "new": 5
   }
  ],
  "items": [
+  {
+   "id": "b850202fa8a0",
+   "date": "2026-12-09",
+   "title": "CBS: Receita prepara ato sobre uso de créditos de PIS/Cofins na transição",
+   "resumo": "Receita prepara ato sobre o uso de créditos de PIS / Cofins na transição para a CBS ; veja regras, prazos e cuidados para projetar o caixa de 2027. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81625/cbs-receita-prepara-ato-sobre-uso-de-creditos-de-pis-cofins-na-transicao/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T13:16:24Z"
+  },
+  {
+   "id": "2e2d30b35caf",
+   "date": "2026-12-09",
+   "title": "Reforma tributária na nota fiscal: CBS e IBS aparecem em teste desde agosto, e PIS e Cofins deixam de existir em janeiro de 2027",
+   "resumo": "Desde agosto, a nota fiscal traz CBS e IBS em teste, sem cobrança. Em janeiro de 2027, a CBS entra em vigor e PIS e Cofins acabam. Veja o que muda.",
+   "link": "https://www.jb.com.br/editorias/2026/12/09/reforma-tributaria-nota-fiscal-cbs-ibs-janeiro-2027.html",
+   "source": "Jornal do Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T13:16:24Z",
+   "tries": 1
+  },
+  {
+   "id": "f68546bdba48",
+   "date": "2026-12-09",
+   "title": "Proposta do Executivo prevê como Goiás vai repartir com os municípios a receita do IBS, novo imposto da reforma",
+   "resumo": "",
+   "link": "https://portal.al.go.leg.br/noticias/169077/proposta-do-executivo-preve-como-goias-vai-repartir-com-os-municipios-a-receita-do-ibs-novo-imposto-da-reforma",
+   "source": "Portal da Alego",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-09T13:16:24Z",
+   "tries": 1
+  },
+  {
+   "id": "3bf511dce6d7",
+   "date": "2026-12-09",
+   "title": "Reforma tributária: comissão do Senado analisa alíquota da CBS após negociações",
+   "resumo": "Caso aprovada na CAE, proposta segue para o plenário do Senado",
+   "link": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040281-reforma-tributaria-comissao-do-senado-analisa-aliquota-da-cbs-apos-negociacoes",
+   "source": "Tribuna do Sertão",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-09T13:16:24Z",
+   "tries": 1
+  },
   {
    "id": "cca0f3e75ec4",
    "date": "2026-12-09",
@@ -1760,7 +1811,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T11:34:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "98e25522dea5",
@@ -1773,7 +1824,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T11:34:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6f8d74ef6ce0",
@@ -1916,58 +1967,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-08T21:45:05Z",
-   "tries": 1
-  },
-  {
-   "id": "0a00c21560ef",
-   "date": "2026-12-03",
-   "title": "IBS e CBS: regras para substituir documento fiscal com erro",
-   "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS.",
-   "link": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-08T20:49:23Z",
-   "tries": 1
-  },
-  {
-   "id": "048165e9da52",
-   "date": "2026-12-03",
-   "title": "Fazenda e CGIBS atualizam regulamentos da CBS e do IBS",
-   "resumo": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos.",
-   "link": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T20:49:23Z",
-   "tries": 1
-  },
-  {
-   "id": "b240d219d297",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-   "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência...",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T18:48:24Z",
-   "tries": 1
-  },
-  {
-   "id": "18d715465e52",
-   "date": "2026-12-03",
-   "title": "Reforma Tributária mantém restrições ao ato cooperativo com associados pessoas físicas",
-   "resumo": "Saiba como a Reforma Tributária impacta as cooperativas de crédito com novas regras e limitações ao ato cooperativo.",
-   "link": "https://cooperativismodecredito.coop.br/2026/12/reforma-tributaria-mantem-restricoes-ao-ato-cooperativo-com-associados-pessoas-fisicas/",
-   "source": "Portal do Cooperativismo Financeiro",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T17:55:47Z",
    "tries": 1
   }
  ]

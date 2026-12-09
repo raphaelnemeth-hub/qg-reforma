@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa mental · Reforma Tributária do Consumo · QG</title>
+<style>
+:root{--navy:#0b2545;--navy2:#0f3160;--gold:#c9a24b;--gold2:#f5e9c8;--sky:#e8f0fb;--line:#c9d6ea;--ink:#0a1b33;--mut:#5a6779;--blue:#1d5fa8}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#f3f5f9;display:flex;flex-direction:column}
+.bar{background:linear-gradient(90deg,var(--navy),var(--navy2));color:#fff;padding:10px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:3px solid var(--gold)}
+.bar h1{font-size:17px;margin:0 auto 0 0;font-weight:800}
+.bar h1 small{display:block;font-size:11.5px;font-weight:600;color:var(--gold2);margin-top:2px}
+.bar a,.bar button{font:inherit;font-size:13px;font-weight:800;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:99px;padding:8px 14px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.bar a:hover,.bar button:hover{background:rgba(255,255,255,.14)}
+.bar .gold{background:var(--gold);border-color:var(--gold);color:#2b2000}
+.bar .gold:hover{background:#d8b45e}
+.sep{width:1px;height:24px;background:rgba(255,255,255,.3)}
+#canvas{flex:1;overflow:auto;padding:30px 40px 60px;cursor:grab;--bw:330px;--fs:15.5px;--fs1:17px;--fs0:21px;--rw:230px}
+#canvas.drag{cursor:grabbing;user-select:none}
+.hint{font-size:12.5px;color:var(--mut);padding:6px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.tree{--bw:270px;--fs:13.5px;--fs1:15px;--fs0:17px;--rw:190px}
+.tree .tn{display:flex;align-items:center;width:max-content}
+.tree .kids{display:flex;flex-direction:column;margin-left:34px;position:relative}
+.tree .kids:before{content:"";position:absolute;left:-34px;top:50%;width:34px;border-top:2px solid #9fb4d1}
+.tree .kid{position:relative;padding:5px 0 5px 34px}
+.tree .kid:before{content:"";position:absolute;left:0;top:50%;width:34px;border-top:2px solid #9fb4d1}
+.tree .kid:after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid #9fb4d1}
+.tree .kid:first-child:after{top:50%}.tree .kid:last-child:after{bottom:50%}
+.tree .kid:only-child:after{display:none}
+.tree .nb{font:inherit;text-align:left;border:1.5px solid #b9cbe6;background:#fff;color:var(--navy);border-radius:11px;padding:9px 13px;font-size:var(--fs);font-weight:600;line-height:1.35;width:var(--bw);display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.tree .nb>span:first-child{flex:1}
+.tree .nb.d0{background:var(--navy);color:#fff;border:3px solid var(--gold);border-radius:48px;width:var(--rw);font-size:var(--fs0);font-weight:800;text-align:center;justify-content:center;padding:20px 16px}
+.tree .nb.d1{background:var(--gold);border-color:var(--gold);color:#2b2000;font-weight:800;font-size:var(--fs1);width:calc(var(--bw)*.86)}
+.tree .nb.d2{background:var(--sky);font-weight:700}
+.tree .nb.open{border:2px dashed var(--gold);background:#fffaf0}
+.tree .nb.open:after{content:"em aberto";flex:none;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#8a6a12;background:var(--gold2);border-radius:99px;padding:2px 7px;order:2}
+button.nb{cursor:pointer}
+.tree .nb .pm{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(11,37,69,.12);display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;line-height:1}
+.tree .nb.d0 .pm{background:rgba(255,255,255,.22)}
+button.nb:hover{box-shadow:0 4px 14px rgba(11,37,69,.2)}
+button.nb:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tree .tn.col>.kids{display:none}
+#zoomer{width:max-content}
+/* painel de impressão */
+#dlg{position:fixed;inset:0;background:rgba(11,37,69,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+#dlg.on{display:flex}
+#dlg .box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:22px 24px;border-top:5px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+#dlg h2{margin:0 0 4px;color:var(--navy);font-size:19px}
+#dlg p{margin:0 0 12px;color:var(--mut);font-size:13.5px;line-height:1.45}
+#dlg label{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:9px;font-size:14px;cursor:pointer}
+#dlg label:hover{background:var(--sky)}
+#dlg .all{font-weight:800;border-bottom:1px solid var(--line);border-radius:0;margin-bottom:4px}
+#dlg input{width:17px;height:17px;accent-color:var(--navy)}
+#dlg .act{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+#dlg .act button{font:inherit;font-weight:800;font-size:14px;border-radius:99px;padding:11px 20px;cursor:pointer;border:1px solid var(--navy);background:#fff;color:var(--navy)}
+#dlg .act .go{background:var(--gold);border-color:var(--gold);color:#2b2000}
+#dlg .tip{font-size:12.5px;background:#fff3d1;border-radius:10px;padding:9px 12px;color:#6b4a00;margin-top:12px}
+/* impressao */
+#pr{position:absolute;left:-20000px;top:0;visibility:hidden}
+.pg{width:277mm;height:189mm;display:flex;flex-direction:column;background:#fff;position:relative;overflow:hidden}
+.pg .ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--gold);padding-bottom:6px;margin-bottom:8px}
+.pg .ph b{font-size:17px;color:var(--navy)}
+.pg .ph span{font-size:11px;color:var(--mut)}
+.pg .pb{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pg .pf{font-size:9.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:4px;margin-top:6px;display:flex;justify-content:space-between}
+.pg .fit{flex:none}
+@page{size:A4 landscape;margin:10mm}
+@media print{
+ html,body{height:auto;background:#fff;display:block}
+ .bar,.hint,#canvas,#dlg{display:none!important}
+ #pr{position:static;visibility:visible;left:auto}
+ .pg{page-break-after:always;break-after:page}
+ .pg:last-child{page-break-after:auto;break-after:auto}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(max-width:700px){.bar h1{flex-basis:100%}#canvas{padding:18px 14px 50px;--bw:290px}}
+</style></head>
+<body>
+<div class="bar">
+ <h1>Mapa mental · Reforma Tributária do Consumo<small>Posição de 09/12/2026 · informativo, não substitui parecer profissional</small></h1>
+ <button id="bOpen" type="button">Expandir tudo</button>
+ <button id="bL1" type="button">Só os ramos</button>
+ <span class="sep"></span>
+ <button id="bMin" type="button" aria-label="Diminuir">A−</button><button id="bFit" type="button">Ajustar</button><button id="bPlus" type="button" aria-label="Aumentar">A+</button>
+ <span class="sep"></span>
+ <button id="bPrint" type="button" class="gold">🖨 Imprimir / PDF</button>
+ <a href="./">← Voltar ao QG</a>
+</div>
+<div class="hint">Toque nos itens com + para abrir. Arraste o fundo para mover o mapa. Use "Expandir tudo" e depois "Imprimir / PDF" para levar o mapa impresso ou em PDF, por etapas.</div>
+<div id="canvas"><div id="zoomer"><div class="tree" id="tree"></div></div></div>
+<div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dT"><div class="box">
+ <h2 id="dT">Imprimir ou salvar em PDF</h2>
+ <p>Cada etapa sai em uma folha A4 paisagem, já aberta por completo. Escolha as etapas.</p>
+ <label class="all"><input type="checkbox" id="kAll" checked> Todas as etapas</label>
+ <div id="kList"></div>
+ <div class="tip">Na janela de impressão, escolha "Salvar como PDF" como destino para guardar o arquivo. Se aparecer opção de margens ou gráficos de fundo, mantenha margens padrão e ative "Gráficos de plano de fundo".</div>
+ <div class="act"><button type="button" class="go" id="kGo">Imprimir / salvar PDF</button><button type="button" id="kCancel">Cancelar</button></div>
+</div></div>
+<div id="pr" aria-hidden="true"></div>
+<script>
+(function(){
+var D={"t":"Reforma Tributária do Consumo","c":[{"t":"1 · O que muda","c":[{"t":"Tributos que saem e entram","c":[{"t":"Saem: PIS, Cofins, IPI, ICMS e ISS","c":[{"t":"IPI só continua para itens também fabricados na Zona Franca de Manaus"}]},{"t":"Entram: CBS (federal) e IBS (estados e municípios)"},{"t":"IBS é gerido pelo Comitê Gestor (CGIBS)"}]},{"t":"Imposto Seletivo (IS)","c":[{"t":"Incide sobre itens nocivos ou poluentes","c":[{"t":"veículos, embarcações, aeronaves, fumígenos, bebidas alcoólicas e açucaradas, bens minerais e concursos de prognósticos"}]},{"t":"Alíquotas de 2027 (MP 1.399/2026)","c":[{"t":"Bebidas açucaradas: 2,6%"},{"t":"Cerveja de malte: 4,2%"},{"t":"Demais bebidas alcoólicas: 8% a 24%"},{"t":"Cigarros: 66,7% + R$ 3,50 por vintena"},{"t":"Demais fumígenos: 37,5%"},{"t":"Concursos de prognósticos: 0,5%"}]},{"t":"MP publicada em 04/11/2026; vale a partir de 02/02/2027 se virar lei até 31/12/2026","s":"open"},{"t":"PEC 22/2026 adia a zeragem do IPI dos itens sujeitos ao IS","s":"open"}]},{"t":"Cobrança no destino","c":[{"t":"Quem arrecada é o local de consumo, não o de origem"}]},{"t":"Regras gerais iguais para CBS e IBS"}]},{"t":"2 · Como funciona","c":[{"t":"Débito e crédito","c":[{"t":"Débito: imposto da sua venda"},{"t":"Crédito: imposto das suas compras"},{"t":"Paga a diferença; sem imposto sobre imposto"}]},{"t":"Split payment","c":[{"t":"O imposto é separado no momento do pagamento"},{"t":"Receita já publicou a API de Recolhimento pelo Adquirente (RAD), 17/11/2026"},{"t":"Datas de teste e de produção ainda não divulgadas","s":"open"}]},{"t":"Alíquotas reduzidas","c":[{"t":"Alíquota zero na cesta básica nacional; redução de 60% em setores como saúde e educação (LC 214/2025)"}]},{"t":"Alíquota de referência","c":[{"t":"Fixada por resolução do Senado a cada ano, com base no cálculo do TCU"}]}]},{"t":"3 · Lucro Real","c":[{"t":"O que não muda","c":[{"t":"IRPJ e CSLL continuam, calculados sobre o lucro"}]},{"t":"O que muda","c":[{"t":"PIS/Cofins não cumulativos viram CBS em 2027"},{"t":"Crédito mais amplo","c":[{"t":"Sai a lista restrita de insumos; vale o que se liga à atividade da empresa"}]},{"t":"ICMS e ISS viram IBS de 2029 a 2033"},{"t":"Saldo credor de CBS/IBS pode ser compensado ou ressarcido"}]},{"t":"Efeito prático","c":[{"t":"Quem compra de fornecedor com imposto destacado e pago tende a ter mais crédito; compras sem nota perdem valor"}]}]},{"t":"4 · Calendário","c":[{"t":"2026 · teste","c":[{"t":"CBS 0,9% + IBS 0,1% destacados nas notas; sem recolhimento para quem cumpre as obrigações acessórias"}]},{"t":"2027","c":[{"t":"CBS plena; PIS e Cofins extintos"},{"t":"IBS em teste: 0,1% (0,05% estadual + 0,05% municipal)"},{"t":"IS começa (MP 1.399/2026)","s":"open"},{"t":"IPI zerado, exceto itens também fabricados na ZFM e itens com IS (PEC 22/2026)","s":"open"}]},{"t":"2028","c":[{"t":"CBS integral; IBS ainda em teste de 0,1%; ICMS e ISS em 100%"}]},{"t":"2029 a 2032","c":[{"t":"2029: ICMS/ISS a 90% · IBS 10%"},{"t":"2030: ICMS/ISS a 80% · IBS 20%"},{"t":"2031: ICMS/ISS a 70% · IBS 30%"},{"t":"2032: ICMS/ISS a 60% · IBS 40%"}]},{"t":"2033","c":[{"t":"ICMS e ISS extintos; IBS a 100%. Referência combinada estimada em 26,5% a 28%, com revisão legislativa se passar da trava (LC 214/2025, art. 475)"}]}]},{"t":"5 · Crédito","c":[{"t":"Gera crédito","c":[{"t":"Energia e água"},{"t":"Manutenção e serviços de pessoa jurídica"},{"t":"Máquinas e equipamentos"},{"t":"Frete, embalagem e matéria-prima"}]},{"t":"Não gera crédito","c":[{"t":"Folha, encargos e pró-labore"},{"t":"Compra de pessoa física ou sem nota"},{"t":"Uso e consumo pessoal"},{"t":"MEI: em regra não gera crédito (exceções legais)"},{"t":"Simples Nacional: crédito limitado ao valor efetivamente devido pelo fornecedor","c":[{"t":"Resolução do Comitê Gestor do Simples, 24/11/2026"}]}]},{"t":"Regra de ouro","c":[{"t":"Só vira crédito o que tiver nota fiscal correta, com o imposto destacado"}]}]},{"t":"6 · Notas fiscais","c":[{"t":"Documentos com campos de IBS e CBS","c":[{"t":"NF-e, NFS-e e demais documentos eletrônicos"}]},{"t":"Prazos do ato RFB/CGIBS de 13/11/2026","c":[{"t":"01/10/2026: serviços gerais sujeitos ao ISS"},{"t":"01/01/2027: locações, condomínios, gás, água e serviços sem prazo específico"},{"t":"01/03/2027: plataformas digitais, transporte de passageiros e NF-e ABI"},{"t":"Confira o texto do ato antes de implantar","c":[{"t":"o resumo foi conferido em fonte secundária"}],"s":"open"}]},{"t":"NFS-e nacional","c":[{"t":"Adequações do Simples Nacional previstas para 24/12/2026"}]},{"t":"Dispensa temporária de CNPJ","c":[{"t":"Produtor rural pessoa física com receita abaixo de R$ 3,6 milhões e transportador autônomo de cargas, de 01/01/2027 a 31/12/2028"}]},{"t":"Condomínios","c":[{"t":"Em regra não são contribuintes; exceções por opção ou quando as taxas ficam abaixo de 80% da receita"}]}]},{"t":"7 · Simples Nacional","c":[{"t":"Quem compra do Simples aproveita crédito só até o que o fornecedor realmente deve"},{"t":"Tabelas e repartição atualizadas para 2027 a 2033"},{"t":"Documentos fiscais devem informar o regime e os créditos aproveitáveis"},{"t":"DEFIS de 2026: entrega até 31/03/2027"}]},{"t":"8 · Em aberto (posição de 09/12/2026)","c":[{"t":"CBS de 2027","c":[{"t":"TCU calculou 11,3468% (≈ 11,3%)","s":"open"},{"t":"Cobrada de fato: 11,2%, após redução de 0,1 ponto percentual","s":"open"},{"t":"Senado decide por resolução até 15/12/2026","s":"open"},{"t":"Relator Eduardo Braga defende cerca de 10%; governo defende 11,3%","s":"open"},{"t":"Sem votação no prazo, vale o cálculo do TCU","s":"open"},{"t":"Ponto de disputa: hiato de conformidade (TCU usou 15,9%; relator cita 12,5%)","s":"open"}]},{"t":"IBS","c":[{"t":"Alíquota de referência ainda não definida; em 2027 e 2028 só 0,1%"}],"s":"open"},{"t":"Combinada","c":[{"t":"Antes do TCU a premissa era 27,91%; com CBS de 11,3% a conta ilustrativa chega perto de 30% (sem valor oficial)"}],"s":"open"},{"t":"Discussões jurídicas","c":[{"t":"ADI 8053 (relator Dias Toffoli) pede adiamento da etapa de 2027","s":"open"},{"t":"IBS e CBS na base do ICMS em 2027: estados divergem; TJSP suspendeu decisões em 09/11","s":"open"}]}]},{"t":"9 · Exemplo em números","c":[{"t":"Valores didáticos: alíquota de 30% só para facilitar a conta, não é a alíquota real"},{"t":"Venda de R$ 1.000 → débito de R$ 300"},{"t":"Compras de R$ 600 com crédito → R$ 180"},{"t":"Imposto a pagar: R$ 120 (300 − 180)"},{"t":"Compra sem nota: perde os R$ 180 de crédito → paga R$ 300"}]},{"t":"10 · O que fazer","c":[{"t":"Medir compras ÷ receita (quanto do custo gera crédito)"},{"t":"Classificar fornecedores por regime (Lucro, Simples, MEI, pessoa física)"},{"t":"Recalcular preço de máquinas e serviços sem o imposto embutido"},{"t":"Rever preços e contratos longos que passam de 2027"},{"t":"Preparar ERP e emissão de notas conforme os prazos do item 6"},{"t":"Acompanhar a resolução do Senado (item 8)"}]}]};
+var DATE='Posição de 09/12/2026 · QG da Reforma Tributária · informativo, não substitui parecer profissional';
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function build(n,d,pr){var tn=el('div','tn');var has=n.c&&n.c.length;
+ var b=el(has&&!pr?'button':'span','nb d'+Math.min(d,3)+(n.s?' '+n.s:''));
+ if(has&&!pr)b.type='button';
+ b.appendChild(el('span','',n.t));
+ if(has&&!pr)b.appendChild(el('span','pm','+'));
+ tn.appendChild(b);
+ if(has){var k=el('div','kids');n.c.forEach(function(c){var w=el('div','kid');w.appendChild(build(c,d+1,pr));k.appendChild(w)});tn.appendChild(k);
+  if(!pr){tn.classList.add('col');tn._d=d;b.setAttribute('aria-expanded','false');b.addEventListener('click',function(){set(tn,tn.classList.contains('col'))})}}
+ return tn}
+function set(tn,open){var b=tn.firstChild;tn.classList.toggle('col',!open);var pm=b.querySelector('.pm');if(pm)pm.textContent=open?'\u2212':'+';b.setAttribute('aria-expanded',open?'true':'false')}
+var tree=document.getElementById('tree'),cv=document.getElementById('canvas'),zm=document.getElementById('zoomer');
+tree.appendChild(build(D,0,false));
+function all(f){tree.querySelectorAll('.tn').forEach(function(t){if(t.querySelector(':scope>.kids'))f(t)})}
+function lvl(m){all(function(t){set(t,t._d<m)})}
+var Z=1;function zoom(z){Z=Math.max(.25,Math.min(1.6,z));zm.style.zoom=Z}
+function fit(){zoom(1);var w=cv.clientWidth-80;var tw=tree.scrollWidth;zoom(Math.min(1,w/tw));cv.scrollTo(0,0)}
+document.getElementById('bOpen').onclick=function(){all(function(t){set(t,true)});fit()};
+document.getElementById('bL1').onclick=function(){lvl(1);zoom(1);cv.scrollTo(0,0)};
+document.getElementById('bPlus').onclick=function(){zoom(Z+.15)};
+document.getElementById('bMin').onclick=function(){zoom(Z-.15)};
+document.getElementById('bFit').onclick=fit;
+lvl(1);
+// arrastar para mover
+var dn=false,sx,sy,sl,st,moved=false;
+cv.addEventListener('pointerdown',function(e){if(e.target.closest('button'))return;dn=true;moved=false;sx=e.clientX;sy=e.clientY;sl=cv.scrollLeft;st=cv.scrollTop;cv.classList.add('drag')});
+window.addEventListener('pointermove',function(e){if(!dn)return;cv.scrollLeft=sl-(e.clientX-sx);cv.scrollTop=st-(e.clientY-sy)});
+window.addEventListener('pointerup',function(){dn=false;cv.classList.remove('drag')});
+// ===== impressao por etapas =====
+var pr=document.getElementById('pr'),dlg=document.getElementById('dlg'),kList=document.getElementById('kList'),kAll=document.getElementById('kAll');
+var items=[{k:'ov',t:'Visão geral (ramos principais)'}];D.c.forEach(function(b,i){items.push({k:'b'+i,t:b.t})});
+items.forEach(function(it){var l=el('label');var c=document.createElement('input');c.type='checkbox';c.checked=true;c.value=it.k;c.className='kc';l.appendChild(c);l.appendChild(el('span','',it.t));kList.appendChild(l);c.onchange=function(){kAll.checked=[].every.call(kList.querySelectorAll('.kc'),function(x){return x.checked})}});
+kAll.onchange=function(){[].forEach.call(kList.querySelectorAll('.kc'),function(x){x.checked=kAll.checked})};
+function openDlg(){dlg.classList.add('on')}function closeDlg(){dlg.classList.remove('on')}
+document.getElementById('bPrint').onclick=openDlg;
+document.getElementById('kCancel').onclick=closeDlg;
+dlg.addEventListener('click',function(e){if(e.target===dlg)closeDlg()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDlg()});
+function page(title,sub,node,maxUp){var pg=el('div','pg');var h=el('div','ph');h.appendChild(el('b','',title));h.appendChild(el('span','',sub));pg.appendChild(h);
+ var pb=el('div','pb');var fitEl=el('div','fit tree');fitEl.appendChild(node);pb.appendChild(fitEl);pg.appendChild(pb);
+ var f=el('div','pf');f.appendChild(el('span','',DATE));pg.appendChild(f);pr.appendChild(pg);pg._fit=fitEl;pg._pb=pb;pg._up=maxUp||1.25;return pg}
+function scaleAll(){[].forEach.call(pr.querySelectorAll('.pg'),function(pg){var f=pg._fit,pb=pg._pb;f.style.zoom=1;var w=f.offsetWidth,h=f.offsetHeight,W=pb.clientWidth,H=pb.clientHeight;var s=Math.min(pg._up,W/w,H/h);f.style.zoom=s;pg._s=s})}
+function buildPrint(sel){pr.innerHTML='';var total=sel.length;var n=0;
+ sel.forEach(function(k){
+  if(k==='ov'){var ov={t:D.t,c:D.c.map(function(b){return {t:b.t}})};page('Visão geral','Mapa mental · '+D.t,build(ov,0,true),1.6);return}
+  var i=+k.slice(1),b=D.c[i];
+  // testa se cabe numa folha com escala boa; senao divide por tema
+  var pg=page(b.t,'Etapa '+(i+1)+' de '+D.c.length,build(b,1,true),1.25);scaleAll();
+  var s=pg._s;
+  if(s<.7&&b.c&&b.c.length>1){pr.removeChild(pg);
+   var groups=[[]],cur=0;
+   // agrupa filhos em paginas de altura equilibrada
+   var tmp=b.c.map(function(c){var t=build({t:b.t,c:[c]},1,true);var w=el('div','tree');w.style.cssText='position:absolute;visibility:hidden';w.appendChild(t);pr.appendChild(w);var hh=w.scrollHeight;pr.removeChild(w);return {c:c,h:hh}});
+   var sum=0,lim=900;groups=[[]];tmp.forEach(function(x){if(sum+x.h>lim&&groups[groups.length-1].length){groups.push([]);sum=0}groups[groups.length-1].push(x.c);sum+=x.h});
+   groups.forEach(function(g,gi){page(b.t,'Etapa '+(i+1)+' de '+D.c.length+' · parte '+(gi+1)+' de '+groups.length,build({t:b.t,c:g},1,true),1.25)})}
+ });
+ scaleAll()}
+document.getElementById('kGo').onclick=function(){var sel=[].filter.call(kList.querySelectorAll('.kc'),function(x){return x.checked}).map(function(x){return x.value});if(!sel.length)return;closeDlg();buildPrint(sel);setTimeout(function(){window.print()},120)};
+window.addEventListener('beforeprint',function(){if(!pr.children.length){buildPrint(items.map(function(x){return x.k}))}});
+window.addEventListener('afterprint',function(){pr.innerHTML=''});
+if(/imprimir/.test(location.search))openDlg();
+window.addEventListener('resize',function(){});
+})();
+</script></body></html>

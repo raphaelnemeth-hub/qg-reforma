@@ -462,6 +462,12 @@ span.nb{cursor:default}
 .dc-auto{margin-top:16px;background:rgba(255,255,255,.08);border:1px dashed rgba(201,162,75,.7);border-radius:14px;padding:12px 16px;color:#e8f0fb;font-size:13.5px}
 .dc-auto b{color:var(--gold)}.dc-auto ul{margin:6px 0 0;padding-left:18px}.dc-auto li{margin:3px 0}.dc-auto a{color:#fff}
 .dc-note{margin:12px 0 0;font-size:12px;color:#b9c9e0}
+
+.rs-dec{border:2px solid var(--gold);background:#fffaf0}
+.rs-bg{display:inline-block;background:var(--gold);color:#2b2000;font-weight:900;letter-spacing:.12em;font-size:10px;border-radius:99px;padding:2px 9px;margin-right:6px;vertical-align:middle}
+.rs-c h3 small{font-weight:600;color:var(--mut);font-size:11px}
+.rs-dec li b{flex:0 0 74px}.rs-dec .stt{display:inline-block;font-size:10.5px;font-weight:800;background:var(--gold2);color:#6b4a00;border-radius:99px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.rs-dec .stt.ok{background:#e2f4ec;color:#1b7a50}
 </style>
 </head>
 <body>
@@ -521,7 +527,7 @@ span.nb{cursor:default}
 
 <!-- NOVIDADES -->
 <section id="decisivo">
-  <div class="sh"><div><span class="dc-badge">DECISIVO</span><div class="n">00</div><h2>Decisivo: o que muda a lei e as alíquotas</h2><p class="lead">Só decisões que alteram alíquotas ou a lei, com o antes e o depois. Do mais recente para o mais antigo. Última revisão: 10/12/2026.</p></div></div>
+  <div class="sh"><div><span class="dc-badge">DECISIVO</span><div class="n">00</div><h2>Decisivo: o que muda a lei e as alíquotas</h2><p class="lead">Só decisões que alteram alíquotas ou a lei, com o antes e o depois. Do mais recente para o mais antigo. Última revisão: <span class="revdt">10/12/2026</span>.</p></div></div>
   <div class="dc-grid">
 <article class="dc top"><div class="hd"><span class="dt">09/12/2026</span><span class="tg">Alíquota</span><span class="st">Aprovada no Plenário · falta promulgar</span></div><h3>CBS 2027: Plenário do Senado aprova a alíquota de referência de 10,5%</h3><div class="vs"><div><small>Proposta do TCU</small><b>11,3%</b></div><i>→</i><div class="nv"><small>Aprovada pelo Senado</small><b>10,5%</b></div></div><p>Votação simbólica do PRS 76/2026, parecer de Eduardo Braga: hiato de conformidade de 12,5% (TCU: 15,9%) e redutor de compras públicas de 39,7% (TCU: 44,2%). Por ser projeto de resolução, não passa pela Câmara nem por sanção; segue para promulgação. Com a redução de 0,1 ponto do IBS de teste em 2027 e 2028, a alíquota-padrão da CBS em 2027 fica em 10,4%.</p><a class="src" href="https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027" target="_blank" rel="noopener noreferrer">Fonte: Agência Senado ↗</a></article>
 <article class="dc"><div class="hd"><span class="dt">24/11/2026</span><span class="tg">Lei</span><span class="st ok">Em vigor</span></div><h3>LC 239/2026 dobra o acréscimo na presunção do Lucro Presumido</h3><div class="vs"><div><small>LC 224/2025</small><b>+10%</b></div><i>→</i><div class="nv"><small>LC 239/2026</small><b>+20%</b></div></div><p>Altera o art. 4º da LC 224/2025: o acréscimo nos percentuais de presunção sobre a receita acima de R$ 5 milhões por ano passa de 10% para 20%. Efeitos a partir de 01/01/2027 ou do 1º dia do 4º mês após a publicação (01/03/2027), conforme o tributo (art. 15).</p><a class="src" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm" target="_blank" rel="noopener noreferrer">Fonte: Planalto ↗</a></article>
@@ -1068,51 +1074,38 @@ span.nb{cursor:default}
 <div id="resumo" role="dialog" aria-modal="true" aria-label="Resumo da Reforma Tributária" hidden>
 <div class="rs-pg">
  <div class="rs-bar"><button type="button" class="p" id="rsPrint">Imprimir / Salvar em PDF</button><button type="button" id="rsClose">Fechar</button></div>
- <div class="rs-hd"><div><small>Quartel-General · Resumo executivo</small><h2>Reforma Tributária <em>em uma página</em></h2><p>Atualizado em <span id="rsDt"></span> (notícias verificadas a cada 30 minutos) · Fontes oficiais (Receita Federal, CGIBS, Planalto)</p></div>
+ <div class="rs-hd"><div><small>Quartel-General · Resumo executivo</small><h2>Reforma Tributária <em>em uma página</em></h2><p>Notícias verificadas em <b id="rsDt">--</b> (automático, a cada 30 minutos) · Conteúdo revisado em <b class="revdt">--</b> · Fontes oficiais</p></div>
   <div class="rs-cd"><b id="rsDias">--</b><span>dias para a CBS (01/01/2027)</span></div></div>
  <div class="rs-bd">
-  <div class="rs-k">
-   <div><small>Fase atual</small><b>Teste 2026</b><span>CBS 0,9% + IBS 0,1% informativos</span></div>
-   <div><small>01/01/2027</small><b>CBS efetiva</b><span>IBS simbólico de 0,1%; fim de PIS/Cofins</span></div>
-   <div><small>Imposto Seletivo</small><b>2/2/2027</b><span>Início previsto da cobrança</span></div>
-   <div><small>Vigência plena</small><b>2033</b><span>ICMS e ISS extintos</span></div>
-  </div>
+  <div class="rs-k" id="rsK"></div>
   <div class="rs-g">
-   <div class="rs-c"><h3>Prazos que importam agora</h3><ul>
-    <li data-d="2026-12-09"><b>09/12</b><span>Plenário do Senado aprova a alíquota de referência da CBS de 2027: 10,5% (TCU propôs 11,3%); falta promulgar</span></li>
-        <li data-d="2026-12-14"><b>14/12</b><span>Regras de rejeição da NT 2026.002 entram em produção</span></li>
-    
-    <li data-d="2026-12-15"><b>15/12</b><span>DeRE: eventos periódicos mensais (1ª entrega: período de nov/2026)</span></li>
-    <li data-d="2026-12-20"><b>20/12</b><span>Fim da janela para desistir do Simples Híbrido</span></li>
-    <li data-d="2026-12-31"><b>31/12</b><span>Prazo do Congresso para converter a MP do Imposto Seletivo; retificação de inconsistências do Programa de Conformidade</span></li></ul></div>
+   <div class="rs-c full rs-dec"><h3><span class="rs-bg">DECISIVO</span> O que mudou a lei e as alíquotas <small>(sincronizado com a seção Decisivo)</small></h3><ul id="rsDecL"></ul></div>
+   <div class="rs-c"><h3>Próximos prazos</h3><ul id="rsPrazL"></ul></div>
    <div class="rs-c"><h3>Documentos fiscais: novas datas (Ato Conjunto RFB/CGIBS nº 7/2026)</h3><ul>
     <li data-d="2027-01-01"><b>01/01/2027</b><span>NFS-e: bens imateriais, condomínio, locações e serviços residuais; NFGas, NFAg; DeRE transacionais; Duimp</span></li>
     <li data-d="2027-02-15"><b>15/02/2027</b><span>DeRE: eventos periódicos mensais (D-1121 e D-2102)</span></li>
     <li data-d="2027-03-01"><b>01/03/2027</b><span>NFS-e de plataformas digitais e subitens 1.03, 1.05, 1.09 e 16.01; BP-e semiurbano e aéreo; NF-e ABI</span></li>
     <li><b>Mantidos</b><span>NF-e, NFC-e, CT-e e MDF-e (03/08/2026); NFCom e DIR (01/10/2026)</span></li></ul></div>
-   <div class="rs-c full" id="rsNews"><h3>Últimas notícias <small style="font-weight:600;color:var(--mut)">(atualizado automaticamente)</small></h3><ul id="rsNewsL"><li><span>Carregando...</span></li></ul></div>
-   <div class="rs-c full"><h3>Cronograma de transição</h3><table>
-    <tr><th>Ano</th><th>CBS</th><th>IBS</th><th>ICMS / ISS</th><th>IS</th></tr>
-    <tr><td>2026</td><td>Destaque informativo 0,9%</td><td>Informativo 0,1%</td><td>Mantidos</td><td>Não aplicado</td></tr>
-    <tr><td>2027-2028</td><td>Cobrança efetiva</td><td>0,1%</td><td>Mantidos; PIS/Cofins extintos</td><td>Em vigor</td></tr>
-    <tr><td>2029-2032</td><td>100%</td><td>10% / 20% / 30% / 40%</td><td>90% / 80% / 70% / 60%</td><td>Em vigor</td></tr>
-    <tr><td>2033</td><td>Vigência plena</td><td>Vigência plena</td><td>Extintos</td><td>Em vigor</td></tr></table></div>
-   <div class="rs-c"><h3>Programa de Conformidade e CNPJ</h3>
-    <p><b>Programa Nacional de Conformidade Tributária (PNCT) 2026:</b> regulamentado pelo Ato Conjunto RFB/CGIBS nº 5/2026 (arts. 471-A a 471-C da LC 214/2025). Inconsistências podem ser retificadas até 31/12/2026.</p>
-    <p><b>CNPJ e documentos de pessoas físicas contribuintes da CBS:</b> a exigência começa em 01/01/2027. O Ato Conjunto nº 8/2026 dispensa temporariamente produtor rural PF e transportador autônomo de carga que não sejam contribuintes de IBS/CBS.</p></div>
+   <div class="rs-c full" id="rsNews"><h3>Últimas notícias <small>(atualizado automaticamente)</small></h3><ul id="rsNewsL"><li><span>Carregando...</span></li></ul></div>
+   <div class="rs-c"><h3>Cronograma de transição</h3><table>
+    <tr><th>Ano</th><th>CBS</th><th>IBS</th><th>ICMS / ISS</th></tr>
+    <tr><td>2026</td><td>Teste 0,9%</td><td>Teste 0,1%</td><td>Mantidos</td></tr>
+    <tr><td>2027-28</td><td id="rsCbs">Referência 10,5%</td><td>0,1%</td><td>Mantidos; PIS/Cofins extintos</td></tr>
+    <tr><td>2029-32</td><td>100%</td><td>10% a 40%</td><td>90% a 60%</td></tr>
+    <tr><td>2033</td><td>Plena</td><td>Plena</td><td>Extintos</td></tr></table></div>
    <div class="rs-c"><h3>O que fazer agora</h3><ul>
-    <li><b>Fiscal</b><span>Validar cadastros, classificação tributária (CST/cClassTrib) e regras de rejeição da NT 2026.002</span></li>
-    <li><b>TI</b><span>Atualizar o ERP e testar no Piloto da CBS, hoje com acesso ampliado pela Receita</span></li>
-    <li><b>Financeiro</b><span>Revisar fluxo de caixa e o efeito do split payment facultativo</span></li>
-    <li><b>Comercial</b><span>Reavaliar preços e margens com o simulador de CBS/IBS por item</span></li></ul></div>
+    <li><b>Fiscal</b><span>Validar cadastros, CST/cClassTrib e regras de rejeição da NT 2026.002</span></li>
+    <li><b>TI</b><span>Atualizar o ERP e testar no Piloto da CBS</span></li>
+    <li><b>Financeiro</b><span>Revisar fluxo de caixa e o split payment facultativo</span></li>
+    <li><b>Comercial</b><span>Reavaliar preços e margens com o simulador de CBS/IBS</span></li></ul></div>
   </div>
-  <div class="rs-ft"><b>Fontes:</b> Ato Conjunto RFB/CGIBS nº 7/2026 (DOU 13/11/2026), nº 5/2026 e nº 8/2026 (cgibs.gov.br); gov.br/nfse; Ministério da Fazenda (Piloto da CBS, 23/11/2026); LC 214/2025 e EC 132/2023 (Planalto). Resumo informativo: não substitui a legislação nem parecer tributário. Datas e alíquotas podem mudar; confira nos atos oficiais. Detalhes completos em <b>QG da Reforma Tributária</b> (raphaelnemeth-hub.github.io/qg-reforma).</div>
+  <div class="rs-ft"><b>Fontes:</b> Agência Senado (PRS 76/2026); TCU; Planalto (LC 214/2025, LC 224/2025, LC 239/2026, EC 132/2023); Ato Conjunto RFB/CGIBS nº 5, 7 e 8/2026 (cgibs.gov.br); Ministério da Fazenda. Resumo informativo: não substitui a legislação nem parecer tributário; confira nos atos oficiais. Detalhes completos: <b>QG da Reforma Tributária</b> (raphaelnemeth-hub.github.io/qg-reforma).</div>
  </div></div></div>
 
 
 <footer><div class="wrap">
-  <p><b>Aviso:</b> material informativo consolidado de fontes públicas em 12/11/2026. Não substitui a legislação nem constitui consultoria tributária. Valores de alíquotas de 2027 dependem de decisão do Senado e de conversão da MP 1.399/2026. Itens atribuídos a veículos privados (Tax Group, Tax Radar, Exame, InfoMoney, Portal da Reforma Tributária e outros) devem ser conferidos nas fontes oficiais. Datas divergentes entre fontes estão sinalizadas.</p>
-  <p>Última atualização: <b>12/11/2026</b>. Arquivo local, sem coleta de dados nem conexões externas.</p>
+  <p><b>Aviso:</b> material informativo consolidado de fontes públicas, com revisão em <span class="revdt">--</span>. Não substitui a legislação nem constitui consultoria tributária. A alíquota de 2027 da CBS depende da promulgação da resolução do Senado, e o Imposto Seletivo, da conversão da MP 1.399/2026. Itens atribuídos a veículos privados (Tax Group, Tax Radar, Exame, InfoMoney, Portal da Reforma Tributária e outros) devem ser conferidos nas fontes oficiais. Datas divergentes entre fontes estão sinalizadas.</p>
+  <p>Última revisão do conteúdo: <b class="revdt">--</b>. Sem coleta de dados pessoais; as novidades vêm do arquivo novidades.json do próprio site.</p>
 </div></footer>
 
 <button class="topbtn" id="topBtn" type="button" aria-label="Voltar ao início">↑ Início</button>
@@ -1840,13 +1833,31 @@ span.nb{cursor:default}
 (function(){var r=document.getElementById('resumo'),o=document.getElementById('rsOpen');if(!r||!o)return;r.hidden=false;
 function dec(x){var e=document.createElement('textarea');e.innerHTML=x||'';return e.value}
 function fillNews(){var ul=document.getElementById('rsNewsL');
- function paint(d){var it=(d.items||[]).filter(function(i){return !/instagram|facebook|youtube|tiktok|linkedin|twitter|kwai|pinterest/i.test(i.source||'')}).sort(function(a,b){return (b.date||'').localeCompare(a.date||'')||(b.addedAt||'').localeCompare(a.addedAt||'')}).slice(0,5);
+ function paint(d){var it=(d.items||[]).filter(function(i){return !/instagram|facebook|youtube|tiktok|linkedin|twitter|kwai|pinterest/i.test(i.source||'')}).sort(function(a,b){return (b.date||'').localeCompare(a.date||'')||(b.addedAt||'').localeCompare(a.addedAt||'')}).slice(0,4);
   ul.innerHTML='';if(!it.length){var l=document.createElement('li');l.textContent='Sem notícias carregadas no momento.';ul.appendChild(l);return}
   it.forEach(function(i){var l=document.createElement('li'),b=document.createElement('b'),sp=document.createElement('span'),m=(i.date||'').split('-');
    b.textContent=m.length==3?m[2]+'/'+m[1]:'';sp.textContent=dec(i.title).replace(/ - [^-]*$/,'')+' ('+(i.source||'fonte')+')';l.appendChild(b);l.appendChild(sp);ul.appendChild(l)});
   if(d.lastCheckBr)document.getElementById('rsDt').textContent=d.lastCheckBr}
  var q=window.QG&&window.QG.last;if(q&&q.ok){paint(q.data)}else if(window.QG){window.QG.load().then(function(r){if(r&&r.ok)paint(r.data);else ul.innerHTML='<li><span>Notícias indisponíveis offline. Abra pelo endereço publicado.</span></li>'})}}
-function open(){var n=new Date(),t=new Date(2027,0,1),d=Math.max(0,Math.ceil((t-n)/864e5));document.getElementById('rsDias').textContent=d;document.getElementById('rsDt').textContent=n.toLocaleDateString('pt-BR');var tdy=new Date().toISOString().slice(0,10);r.querySelectorAll('li[data-d]').forEach(function(l){l.hidden=l.getAttribute('data-d')<tdy});fillNews();r.classList.add('on');document.body.classList.add('rs-open');document.body.style.overflow='hidden';r.scrollTop=0;document.getElementById('rsClose').focus()}
+function fillRev(){var rv=document.querySelector('#decisivo .lead .revdt');var rt=rv?rv.textContent:'';document.querySelectorAll('.revdt').forEach(function(e){if(e!==rv)e.textContent=rt})}
+fillRev();
+function build(){fillRev();
+ var dc=[].slice.call(document.querySelectorAll('#decisivo .dc'));
+ var L=document.getElementById('rsDecL');L.innerHTML='';
+ dc.slice(0,4).forEach(function(c){var li=document.createElement('li'),b=document.createElement('b'),sp=document.createElement('span'),t=c.querySelector('h3'),st=c.querySelector('.st'),vs=c.querySelectorAll('.vs b'),dt=c.querySelector('.dt').textContent.trim();
+  b.textContent=dt.slice(0,5);var tx=t.textContent;if(vs.length==2)tx+=' ('+vs[0].textContent+' → '+vs[1].textContent+')';sp.appendChild(document.createTextNode(tx));
+  if(st){var e=document.createElement('em');e.className='stt'+(st.classList.contains('ok')?' ok':'');e.style.fontStyle='normal';e.textContent=st.textContent;sp.appendChild(e)}
+  li.appendChild(b);li.appendChild(sp);L.appendChild(li)});
+ var au=document.querySelectorAll('#dcAutoL li');[].slice.call(au).slice(0,2).forEach(function(a){var li=document.createElement('li'),b=document.createElement('b'),sp=document.createElement('span');b.textContent='Novo';sp.textContent=a.textContent+' (detectado automaticamente, a confirmar)';li.appendChild(b);li.appendChild(sp);L.appendChild(li)});
+ var hp=document.getElementById('heroPrazos'),P=document.getElementById('rsPrazL');P.innerHTML='';var tdy=new Date().toISOString().slice(0,10),n=0;
+ if(hp)[].slice.call(hp.children).forEach(function(x){var d=x.getAttribute('data-d');if(d&&d<tdy)return;if(n>=6)return;P.appendChild(x.cloneNode(true));n++});
+ var top=document.querySelector('#decisivo .dc.top .vs'),K=document.getElementById('rsK'),y=new Date().getFullYear();
+ var fase=y<2027?['Fase atual','Teste 2026','CBS 0,9% + IBS 0,1% informativos']:['Fase atual','CBS efetiva','IBS de 0,1% até 2028'];
+ var cbs=top?top.querySelectorAll('b'):[],cb=cbs.length==2?[cbs[0].textContent,cbs[1].textContent]:null;
+ var ks=[fase,['CBS 2027',cb?cb[1]:'--',cb?'Senado aprovou; TCU propôs '+cb[0]+'; padrão 10,4%':'Referência'],['Imposto Seletivo','2/2/2027','Início previsto da cobrança'],['Vigência plena','2033','ICMS e ISS extintos']];
+ K.innerHTML='';ks.forEach(function(k){var d=document.createElement('div'),a=document.createElement('small'),b=document.createElement('b'),c=document.createElement('span');a.textContent=k[0];b.textContent=k[1];c.textContent=k[2];d.appendChild(a);d.appendChild(b);d.appendChild(c);K.appendChild(d)});
+ if(cb)document.getElementById('rsCbs').textContent='Referência '+cb[1]+' (padrão 10,4%)'}
+function open(){var n=new Date(),t=new Date(2027,0,1),d=Math.max(0,Math.ceil((t-n)/864e5));document.getElementById('rsDias').textContent=d;document.getElementById('rsDt').textContent=n.toLocaleDateString('pt-BR');build();var tdy=new Date().toISOString().slice(0,10);r.querySelectorAll('li[data-d]').forEach(function(l){l.hidden=l.getAttribute('data-d')<tdy});fillNews();r.classList.add('on');document.body.classList.add('rs-open');document.body.style.overflow='hidden';r.scrollTop=0;document.getElementById('rsClose').focus()}
 function close(){r.classList.remove('on');document.body.classList.remove('rs-open');document.body.style.overflow='';o.focus()}
 o.addEventListener('click',open);document.getElementById('rsClose').addEventListener('click',close);
 document.getElementById('rsPrint').addEventListener('click',function(){window.print()});

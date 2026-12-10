@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-09T23:57:22Z",
- "lastCheckBr": "09/12/2026 20:57",
- "added": 21,
+ "lastCheckAt": "2026-12-10T01:22:54Z",
+ "lastCheckBr": "09/12/2026 22:22",
+ "added": 29,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -25,7 +25,7 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
@@ -36,24 +36,75 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 19
+   "found": 90,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 13,
+   "new": 11
   }
  ],
  "items": [
+  {
+   "id": "1a15c388a1cc",
+   "date": "2026-12-09",
+   "title": "A implantação da reforma tributária deve ser adiada?",
+   "resumo": "Incertezas quanto à alíquota da CBS, ao Imposto Seletivo, má vontade com o Lucro Presumido e o Simples... A simplificação, bandeira utilizada para aprovação do regime, tem sido desmentida na prática. Nas circunstâncias, o adiamento, demandado por muitos…",
+   "link": "https://dcomercio.com.br/publicacao/s/a-implantacao-da-reforma-tributaria-deve-ser-adiada",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T01:22:54Z",
+   "tries": 1
+  },
+  {
+   "id": "eac0ce14f149",
+   "date": "2026-12-09",
+   "title": "Como a reforma tributária atinge a lógica do agronegócio",
+   "resumo": "Reforma atinge lógica dependente de insumos e exposto a riscos climáticos e cambiais, cuja competitividade se apoia em diferimentos",
+   "link": "https://conjur.com.br/2026-dez-09/adubado-ou-ressecado-o-ibs-e-a-cbs-no-agronegocio/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T01:22:54Z",
+   "tries": 1
+  },
+  {
+   "id": "85bff8700df0",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Senado aprova alíquota de 10,5% para a CBS em 2027",
+   "resumo": "O fato como ele é. Notícias 24h, Ao Vivo, do Brasil e do Mundo sobre política, economia, internacional, saúde, tecnologia, educação e meio ambiente.",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-a-cbs-em-2027",
+   "source": "SBT News",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T01:22:54Z",
+   "tries": 1
+  },
+  {
+   "id": "00f9c985acfa",
+   "date": "2026-12-09",
+   "title": "Senado aprova alíquota de 10,5% para CBS em 2027; texto vai à promulgação",
+   "resumo": "Alíquota aprovada pelos senadores é 0,8 ponto percentual inferior a proposta pelo TCU, que indiciou uma alíquota de 11,3% para 2027",
+   "link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T01:22:54Z",
+   "tries": 1
+  },
   {
    "id": "e429119a4405",
    "date": "2026-12-09",
@@ -115,7 +166,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T23:57:22Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "20dca325e4f5",
@@ -128,7 +179,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T23:57:22Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1152c639f044",
@@ -1920,57 +1971,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-07T18:58:06Z",
-   "tries": 1
-  },
-  {
-   "id": "9972bbeced1e",
-   "date": "2026-12-06",
-   "title": "Reforma tributária muda disputa em venda de tecnologia",
-   "resumo": "Novos tributos sobre consumo põem na conta câmbio, nota fiscal e créditos, e fazem estrutura da operação pesar na escolha de clientes brasileiros",
-   "link": "https://www.cartacapital.com.br/do-micro-ao-macro/reforma-tributaria-tecnologia-estrangeira/",
-   "source": "CartaCapital",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 1
-  },
-  {
-   "id": "d7383f45de63",
-   "date": "2026-12-06",
-   "title": "Revenda de veículos usados na reforma: crédito presumido do art. 171 da LC 214 e questões em aberto",
-   "resumo": "Com a extinção do PIS e da Cofins e a cobrança da CBS, as revendas de usados deixam para trás um regime que conhecem há quase três décadas",
-   "link": "https://conjur.com.br/2026-dez-06/revenda-de-veiculos-usados-na-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T17:36:29Z",
-   "tries": 1
-  },
-  {
-   "id": "7b3b3ac22463",
-   "date": "2026-12-06",
-   "title": "Contabilidades enfrentam dificuldades na contratação para Reforma Tributária",
-   "resumo": "Pesquisa aponta dificuldade de contratação em 87% dos escritórios de São Paulo e mostra como a Reforma Tributária afeta equipes e salários. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-06T12:13:40Z"
-  },
-  {
-   "id": "0ce7f3b84bbd",
-   "date": "2026-12-06",
-   "title": "Reforma tributária ameaça capital de giro de empresas em 2027",
-   "resumo": "Estudo da CNC estima retenção de R$ 42,7 bilhões mensais; ajustes feitos pelo governo não eliminam riscos. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/reforma-tributaria-ameaca-capital-de-giro-de-empresas-em-2027/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-06T11:16:34Z",
    "tries": 1
   }
  ]

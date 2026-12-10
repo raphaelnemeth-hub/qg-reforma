@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-10T01:22:54Z",
- "lastCheckBr": "09/12/2026 22:22",
- "added": 29,
+ "lastCheckAt": "2026-12-10T03:14:47Z",
+ "lastCheckBr": "10/12/2026 00:14",
+ "added": 32,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 90,
-   "new": 18
+   "found": 92,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,84 @@
   }
  ],
  "items": [
+  {
+   "id": "4e1f9d91d42c",
+   "date": "2026-12-10",
+   "title": "Reforma tributária compromete fluxo de caixa das importadoras",
+   "resumo": "Pelo novo modelo, o tributo será recolhido no despacho aduaneiro, antes mesmo de a mercadoria ser entregue, o que pode levar até 60 dias Pixabay Adaptar os sistemas das empresas...",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
+  {
+   "id": "b2e533263ded",
+   "date": "2026-12-10",
+   "title": "Reforma tributária: Senado aprova CBS de 10,5%",
+   "resumo": "Senado aprova alíquota de referência de 10,5% da CBS para 2027, na reforma tributária; texto segue para promulgação pelo Congresso Nacional.",
+   "link": "https://esbrasil.com.br/reforma-tributaria-senado-aprova-cbs-10-5/",
+   "source": "ES Brasil",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
+  {
+   "id": "1cd461a12944",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: Senado aprova alíquota de 10,5% para novo imposto",
+   "resumo": "Alíquota de referência do novo imposto ficou 0,8 pontos percentuais abaixo do calculado pelo TCU, após acordo com a Fazenda",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs",
+   "source": "SBT News",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
+  {
+   "id": "63f2a17057ab",
+   "date": "2026-12-09",
+   "title": "Senado fixa em 10,5% alíquota de referência da CBS e avança na implementação da reforma tributária",
+   "resumo": "",
+   "link": "https://ptnosenado.org.br/senado-fixa-em-105-aliquota-de-referencia-da-cbs-e-avanca-na-implementacao-da-reforma-tributaria/",
+   "source": "PT no Senado",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
+  {
+   "id": "d20be1e11387",
+   "date": "2026-12-09",
+   "title": "Comissão do Senado aprova reduzir alíquota da CBS para 10,5%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeG5aTFppTTlpS0JPV2V2eFNrcHl6eFRnNUhfeDlDQVoxTlRvd085bEhTekRnM0YwTXZuZUl5Z2owQW1EQW1fYlprb3NMYTV4cldDZjJpNkZoNFVrZTFwcGlPMGtRUDZ5UHRXdm5mSk9YenVnMENPbGM3cGpERHlFUTBka0FTM2FTdzVOcDdHajB4QWY1UWZlQnIxNlFIQkJqWUEtaExKNVJCQ2ZlUXZHSGtISHlxMm9MdUNwVGVQb0pSdUJoTDhuR0tWbVV2SlNaa1Fub2c1SjhUbzRLUUHSAewBQVVfeXFMTklTaHc0R2d5dks5ZGF3OXc4Y2gtUjBQNHpUMi16eU94ZWFGclRGWkFTTVJKMVJwUnptUUp2aC1sR1pIZmlianZjY1llaU9rc1RRTXp1cFUzc3VjQUs2Wi15cnctaDBBY0NSUjRIWVV2ejFQYUF6R0FsRkRraEJobDFfTGlDZHVPckNhYjF2ZzVBd1hWUkRPVVdhdjN3WFFhbEFWRFVfU0hfaHRRVkZjc2ZWSUlEamdYbVJ3UUFRVFdqbFQ5N2ZXSGxGblhKRmJ0eGFPdUpWXzROYTFWWi1yc2dvN0Q1NXVpNjdjYjk?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
+  {
+   "id": "474e5165c4a2",
+   "date": "2026-12-09",
+   "title": "Senado aprova alíquota de 10,5% para a CBS em 2027",
+   "resumo": "Por tramitar como projeto de resolução no Senado, o texto não precisa passar pela Câmara nem por sanção presidencial",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T03:14:47Z",
+   "tries": 1
+  },
   {
    "id": "1a15c388a1cc",
    "date": "2026-12-09",
@@ -1896,82 +1974,6 @@
    "category": "cap",
    "tag": "Capacitação",
    "addedAt": "2026-12-07T12:32:55Z"
-  },
-  {
-   "id": "2818b3da6b06",
-   "date": "2026-12-07",
-   "title": "NFS-e ganha novos endpoints e funcionalidades",
-   "resumo": "Foto: SumUp / Unsplash · Licença Unsplash Atualizações da Nota Técnica 009 entram em produção com novos serviços de consulta, regras de ISSQN, adequações da Reforma Tributária e convivência entre versões. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T12:32:55Z"
-  },
-  {
-   "id": "459b4973d144",
-   "date": "2026-12-07",
-   "title": "NF-e: versão 1.60 divide mudanças da reforma tributária entre dezembro, março e abril",
-   "resumo": "Versão 1.60 da nota técnica altera NF-e e NFC-e para a reforma tributária , com novos campos e validações em etapas até abril de 2027. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T12:32:55Z"
-  },
-  {
-   "id": "1c5d2245a43c",
-   "date": "2026-12-07",
-   "title": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/07/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-07T12:32:55Z",
-   "tries": 2
-  },
-  {
-   "id": "b96a303bf637",
-   "date": "2026-12-07",
-   "title": "O drawback suspensão após a reforma tributária",
-   "resumo": "É preciso avaliar se o regime continuará sendo um instrumento acessível ou se será reservado a poucas empresas estruturadas",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-drawback-suspensao-apos-a-reforma-tributaria",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T10:04:59Z",
-   "tries": 1
-  },
-  {
-   "id": "90c1012c8246",
-   "date": "2026-12-06",
-   "title": "Reforma Tributária: Escritório Auro Ruschel analisa Regulamento 2.0 da CBS e novos prazos fiscais",
-   "resumo": "Em 2 de dezembro de 2026, o governo federal instituiu o Regulamento 2.0 da Contribuição sobre Bens e Serviços (CBS), consolidando diretrizes operacionais para",
-   "link": "https://brasilinovador.com.br/auro-ruschel-analisa-regulamento-2-0-da-cbs-e-novos-prazos-fiscais/",
-   "source": "Brasil Inovador",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T21:45:05Z",
-   "tries": 1
-  },
-  {
-   "id": "903728b314cb",
-   "date": "2026-12-06",
-   "title": "Senado inicia semana decisiva para definir alíquota da CBS prevista na reforma tributária",
-   "resumo": "Comissão de Assuntos Econômicos analisa na terça-feira (8) o percentual de referência do novo tributo que substituirá PIS e Cofins em 2027. Se o Senado não decidir até 15 de dezembro, entrará em vigor automaticamente a alíquota calculada pelo Tribunal de…",
-   "link": "https://www.itatiaia.com.br/politica/senado-inicia-semana-decisiva-para-definir-aliquota-da-cbs-prevista-na-reforma-tributaria/",
-   "source": "Rádio Itatiaia",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-07T18:58:06Z",
-   "tries": 1
   }
  ]
 }

@@ -1,19 +1,19 @@
 {
- "lastCheckAt": "2026-12-10T03:14:47Z",
- "lastCheckBr": "10/12/2026 00:14",
- "added": 32,
+ "lastCheckAt": "2026-12-10T18:42:26Z",
+ "lastCheckBr": "10/12/2026 15:42",
+ "added": 43,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Receita Federal",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 1,
-   "new": 0
+   "found": 2,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
-   "new": 0
+   "found": 7,
+   "new": 5
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 92,
-   "new": 21
+   "new": 25
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,259 @@
   }
  ],
  "items": [
+  {
+   "id": "184ec18716df",
+   "date": "2026-12-10",
+   "title": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+   "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
+   "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+   "source": "Agência Câmara",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "7b7668ba7fc8",
+   "date": "2026-12-10",
+   "title": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+   "resumo": "O ministro do Desenvolvimento e Assistência Social, Família e Combate à Fome, Wellington Dias, afirmou nesta quinta-feira (10) que o aumento temporário da renda de beneficiários do Bolsa Família, em razão de trabalhos sazonais, não implica necessariamente a…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "6ab8b955b4d7",
+   "date": "2026-12-10",
+   "title": "Calculadora da NFS-e calcula IBS e CBS automaticamente",
+   "resumo": "No novo modelo da NFS-e nacional, a Calculadora de Tributos apura IBS e CBS . O recurso incluirá optantes pelo Simples Nacional em janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/",
+   "link": "https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "b39a9d1e1e03",
+   "date": "2026-12-10",
+   "title": "CBS: nove decisões do STF ajudam a entender debate sobre meta de arrecadação",
+   "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Entenda como decisões do STF sobre PIS / Cofins entram no debate sobre a meta de arrecadação da CBS e o que mudou na votação do Senado. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "22d49adce70e",
+   "date": "2026-12-10",
+   "title": "Imposto Seletivo: Câmara incorpora regras para 2027",
+   "resumo": "Projeto inclui alíquotas e regras do Imposto Seletivo previstas na MP 1.399/2026. Leia mais em https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "eb6ebabc1287",
+   "date": "2026-12-10",
+   "title": "NF-e: versão 1.61 altera 11 regras de validação",
+   "resumo": "A versão 1.61 da Nota Técnica 2025.002 altera 11 regras de validação da NF-e, com mudanças em ICMS , CBS , crédito presumido e combustíveis. Leia mais em https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/",
+   "link": "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "a780600c9f6c",
+   "date": "2026-12-10",
+   "title": "CBS terá referência de 10,5% e alíquota-padrão de 10,4% em 2027",
+   "resumo": "Senado aprovou resolução que fixa a alíquota de referência da CBS . Percentual efetivo será reduzido em 0,1 ponto para compensar o início do IBS . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z"
+  },
+  {
+   "id": "90647b502e90",
+   "date": "2026-12-10",
+   "title": "Reforma Tributária: Senado define a alíquota da CBS a menos de um mês da cobrança. Veja o impacto nas empresas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYWNwME1HM1NiWXA1S2s5TUtLbGhzUUFfZ1hoSW1kV2psNTlHV2Q5d015ajNQQVJUeVl3c0ZXNVM1VHBkLW95YWhmQXF4Y21uQkI5bTRyY3BQTGhodl9wSkxKamFxZnBRa1lJXzVCMUVLZlNlVjEtUmxBcXNCUXA4T045cERjZ2stWDEwZzMzd0U1dkxJTTkyX2dlR01jT0RjNDAtOXYyZnRxUUN5TDhWY3Z2cUVfb1BCZ21JLWFTc3FYSHh2d053RnY5WHdpcmMtNlV2Zi1UYVJUdVhoSl81V1RxVnNvQmdYaTFqU1ZLLWtadGd0UWFoZDU0NNIBigJBVV95cUxNNDhZS3l3aE9Kd0ZDWkVZS01CcGh2NXZ1dzBKYmlIaDJRSlBPa29XZ2dJeVNnMGRNZGtHQ3gxazd2MnplcHg2eDBmV1dNWFg0ZzJHX2ptYzVtaFN5R09KTEZqNGRjR3N2TmlrQTRfLWwxQ0lLNTdEaTBrQ0s0NDJDZy1nQ3VqSGZUQjBwS3RWSnpMdFdGZ09qUFdFcVQtbmpWVVVUbTRTdnlJY2dQOTRaLWtyU0V5QV9xcWliTktoTHFiY19saUVtaGxNZ3Y4SHppbDZDT09DY3FsVmxCYWo4MkRLam1TMEdVaWwzcVJaYnpaS3dOTUthVGlObjdzU2dmeDdiNnRnWWhhdw?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "22d0f9ab9e36",
+   "date": "2026-12-10",
+   "title": "Reforma Tributária: Senado aprova alíquota de referência de 10,5% para a CBS em 2027",
+   "resumo": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027 e reduz percentual calculado pelo TCU. Entenda os impactos.",
+   "link": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "3dd4f5a6e8bb",
+   "date": "2026-12-10",
+   "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
+   "resumo": "Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano. Entenda o que já está definido e o que ...",
+   "link": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "b80983624fd4",
+   "date": "2026-12-10",
+   "title": "Reforma Tributária: Senado aprova alíquota de referência da CBS para 2027",
+   "resumo": "A implementação da reforma tributária sobre o consumo avança com a definição de parâmetros para a cobrança dos novos tributos. Nesta quarta-feira (9), o Plenário do Senado Federal aprovou o Projeto de Resolução (PRS) 76/2026, que fixa em 10,5% a alíquota de…",
+   "link": "https://cbic.org.br/reforma-tributaria-senado-aprova-aliquota-de-referencia-da-cbs-para-2027/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "93a509275206",
+   "date": "2026-12-10",
+   "title": "Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXNhRThRcUtWdUJSamNaS21tbWpfSjNBQjBpMmpRLU96V0h2WE9DUFc1OWVTeEllZFNKQ2xGc0poRzJHQm1yaHZyQ1lFV2E0SGJobE16eWp2UDA2UjllcTc1V0FINm5SSTdMTnE0NGI1dWZPQ3M2eDU4X0RES2Fyb1Q4TXZSVS1PWFpCQkVLMlVSTWJBSmRLOS1QWHp6Tmg3clhXYUF4THV0QnAzQ2ZwMzhEY1FtSFBTVzJJ0gHAAUFVX3lxTFBoaVJEZ2xrMDRmSElublFrNHQ5aTJwSVBTSXVDVmc1V1NvMDZ5NDBzaFI0cU1LbDlyMXByU3Jnd0RDcmZWWmtpSG53cUt4MjNxcmM4V1FDSXhSQjV5NXVvQnZfRXE3dFRjN1QxdjZjcThmWDhzMW5jdzk0cThvOGswR3NjSHJmdDRXUXdzYkw2eEdxRU9OX0VzLUxyWlNLMndoMzBHUEw0eW5pX1k0UWZ3cDFoSHdHQ3llaDU1QVBKMA?oc=5",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "72abf8905716",
+   "date": "2026-12-10",
+   "title": "Reforma tributária: notas PJ e créditos de CBS e IBS",
+   "resumo": "",
+   "link": "https://correiodopovo-al.com.br/noticia/2026/12/10/reforma-tributaria-notas-pj-e-creditos-de-cbs-e-ibs",
+   "source": "Correio do Povo Penedo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "bee61e8892d1",
+   "date": "2026-12-10",
+   "title": "Senado define alíquota da CBS em 10,5% a menos de um mês do início da vigência da Reforma Tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLW1FZHFwQ0ZMU19YT2t5bTZ0cnlDME1ySk9NWjhkaEp5TC1adGZ3VlR0M29nbWxfWDFsRXR5ZGM1aTFFNTNScy11UGd2RnlLcDF5cFZLa3U1dE9BTENFSHdtTFdrNDItUFY2cHQ0aU1ZSUN3REtkckhidW9fQldfYVhOazdSUVk1emJuTnh0V2lldkRDR2k2TTJwWURyMlJkQi1jcHNfNHlWYUdVa3hCNVhBWXF0VlNfdXBhWW9OZUFKXzdBMjU3V3F0T2lEakpMSHNUNzF1S1JZNlYtZVlUQUhLRjBUU3FReW1wR0hUMEo2Z9IBgAJBVV95cUxOWnY1M2VrVmo3aWkycGpxSzRRRHNqZy1JQXRPNmhTWlNhdmd6QTQxN2h5LWdZUzVHcWYzcmgydkJETTdDZjBRSHN0dUZsejlnY1R6aGcwNWpTNXZ3TmxRcVNOUkdqZndKTmh0cDkxeUJCM0ZwSWhMSGkwZHlOQ1E0VzR2Q3FBNl9Ja0VDVVkwMGMtaGdLVFFTeUJmWG1aNGRrUEZJdkx1T1ZDVmdITDNqS2hkdW9RUE94UFVtMFhMdFNOa0lLb05oTTNxRHFYMUR6VnJud3hnblo3cnl3N0FCMEg5TGtxSTd0VFpkUTJMZXI2eE5lSGlid3A1S2xtQ2Vo?oc=5",
+   "source": "Extra online",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "e12773ac7fb8",
+   "date": "2026-12-10",
+   "title": "Quem pagará menos na Reforma Tributária? Veja setores com desconto na CBS",
+   "resumo": "Com alíquota de referência fixada em 10,5% pelo Senado para 2027, lei prevê cortes de 30% a 70% e imposto zerado",
+   "link": "https://www.band.com.br/economia/quem-pagara-menos-na-reforma-tributaria-veja-setores-com-desconto-na-cbs",
+   "source": "Band",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "37641557c2d5",
+   "date": "2026-12-10",
+   "title": "Reforma tributária: o que muda para os supermercados com os novos ajustes da CBS e do IBS",
+   "resumo": "Estoque de abertura, pagamentos antecipados, promoções e doações estão entre os pontos que exigem atenção das redes antes da virada do ano",
+   "link": "https://asserj.com.br/web/asserj/w/reforma-tributaria-o-que-muda-para-os-supermercados-com-os-novos-ajustes-da-cbs-e-do-ibs",
+   "source": "ASSERJ",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "42229ed63cb9",
+   "date": "2026-12-10",
+   "title": "Reforma Tributária: cartilha grátis para o setor",
+   "resumo": "SindRio lança cartilha gratuita sobre a Reforma Tributária para bares e restaurantes: novos tributos, prazos até 2033 e checklist de ação",
+   "link": "https://www.sindrio.com.br/2026/12/reforma-tributaria-cartilha-gratis-para-o-setor/",
+   "source": "SindRio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "fdf31f099412",
+   "date": "2026-12-10",
+   "title": "Senado fixa em 10,5% a alíquota da CBS, novo tributo sobre o consumo, para 2027",
+   "resumo": "O Senado aprovou na quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), tributo criado pela reforma tributária que substitui o PIS e a Cofins a partir de 2027 (PRS 76/2026). O percentual, aprovado antes pela…",
+   "link": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/senado-fixa-em-10-5-a-aliquota-da-cbs-novo-tributo-sobre-o-consumo-para-2027",
+   "source": "Senado Federal",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "2f0200705a95",
+   "date": "2026-12-10",
+   "title": "Após susto, alíquota da CBS ficou no meio termo para a largada da reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYWdwLUJ5TEd3OXl3dUxSS0w0NTQtT3MxN3lUeWVuekpHRWR5V3U2cUcxTHd3LV9KSnpmUkx2VVRIYmVXNk42dndscE5BWWFOeTBLclozcU1yd2tMSmtlaFFEb0NLQWdlWHI5NUNHQmNhS0VhSkowZVNrTzdqdFpWclF5WnBRQWxsUDdsT0FNdzZQNHlJeDBOdXI0dnFtWjZtbHpPYVVQTjFkVjY2UGR3cTFBcUU0cmtFTDRVaHdFZTZDUE9lWnNNTlNaNDdfaG0ySkdLd1M4bmFlN1JnVjRNemlSWHRvZTcxREJESlNfdWdWck9jZGZ0c1JtbnJETUZYckplVF9RdktfSlhKWGhPSnc5SVg?oc=5",
+   "source": "GZH",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "8928919963fa",
+   "date": "2026-12-10",
+   "title": "edital de chamamento público nº 04/2026",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/09204708-edital-chamamento-n04-2026-folha-cgibs-assinado-assinado.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
   {
    "id": "4e1f9d91d42c",
    "date": "2026-12-10",
@@ -80,6 +333,32 @@
    "tries": 1
   },
   {
+   "id": "dc985e28fc90",
+   "date": "2026-12-09",
+   "title": "TCU fixa balizas provisórias para o reequilíbrio de contratos administrativos em função da Reforma Tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTktGNzdXQUZEakhnbFNwenJveFNucVFvVGRqcjVzSjdjXzMzZjFiMEp0eGtYYlZPeWtVZ29McGZvcko5OS1wUE84dTdhWVhXbHFMVXBEdk5BR0twVzYydlktM0dSMElEZ1JOWkxTbkRRd1d4bHp2UGlnaTVCcXFYb3BYTnR1cG14YXlSYnU5Ql9UWTRKLXpGa3Q3SDhwSmpUT0h2SDFkazZLWWhVcmcyek1xVEdWQW45UEE5RXBjdTduY2EyWnFfZGMxU3ZXVDRVaTBYR0cwS2Q0cWJSV1c0cA?oc=5",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
+   "id": "800d6af7afd9",
+   "date": "2026-12-09",
+   "title": "Alíquota da CBS vai ser 10,5%, e não mais 11,3%",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlo5YjZSWjF2MG41eXc3M1BYQUZKTG1MX2Z2R2F1bTY2bC1mTlJHWkNpeHoyRGU1MGZLVkU0cHF0YjRuc3JMaU94Q2FPd1Z3WnpVNG5yanBuelhBOWhtYk5WcVBPcDZvZXRmeVRoZEdiYjYwVnNid25ZZlJNTUMtTC04MkZId0dyM1hMTnh4ZW1NVGc?oc=5",
+   "source": "Poder360",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-10T18:42:26Z",
+   "tries": 1
+  },
+  {
    "id": "1cd461a12944",
    "date": "2026-12-09",
    "title": "Reforma Tributária: Senado aprova alíquota de 10,5% para novo imposto",
@@ -103,7 +382,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-10T03:14:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d20be1e11387",
@@ -116,7 +395,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-10T03:14:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "474e5165c4a2",
@@ -1695,285 +1974,7 @@
    "tag": "Atualização",
    "addedAt": "2026-12-07T20:29:03Z",
    "tries": 1
-  },
-  {
-   "id": "a7df1eb16f6a",
-   "date": "2026-12-07",
-   "title": "Créditos de IBS e CBS no Lucro Presumido: o que muda?",
-   "resumo": "Veja como funcionarão os créditos de IBS e CBS no Lucro Presumido, quais despesas exigem atenção e como ficam notas fiscais e apuração.",
-   "link": "https://www.serasaexperian.com.br/conteudos/creditos-ibs-cbs-lucro-presumido/",
-   "source": "Serasa Experian",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T20:29:03Z",
-   "tries": 1
-  },
-  {
-   "id": "f4e6a43b565f",
-   "date": "2026-12-07",
-   "title": "Lucro Presumido: 8 ajustes para IBS e CBS",
-   "resumo": "Confira oito ajustes em custos, créditos, preços, contratos, notas fiscais, sistemas e caixa para preparar empresas do Lucro Presumido.",
-   "link": "https://www.serasaexperian.com.br/conteudos/lucro-presumido-ajustes-ibs-cbs/",
-   "source": "Serasa Experian",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T20:29:03Z",
-   "tries": 1
-  },
-  {
-   "id": "e4dc957ccda6",
-   "date": "2026-12-07",
-   "title": "Abramed lança cartilha sobre os impactos da Reforma Tributária na medicina diagnóstica",
-   "resumo": "",
-   "link": "https://abramed.org.br/4200234/abramed-lanca-cartilha-sobre-os-impactos-da-reforma-tributaria-na-medicina-diagnostica/",
-   "source": "Abramed – Associação Brasileira de Medicina Diagnóstica",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T20:29:03Z",
-   "tries": 2
-  },
-  {
-   "id": "13dca5527521",
-   "date": "2026-12-07",
-   "title": "Reforma tributária: prazos importantes do IBS e CBS para empresas",
-   "resumo": "Novos regulamentos do IBS e da CBS alteram prazos, emissão de notas fiscais e procedimentos para empresas durante a transição da reforma tributária . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-07T18:58:06Z"
-  },
-  {
-   "id": "02cb0c4bcb75",
-   "date": "2026-12-07",
-   "title": "Pix e Reforma Tributária: entenda como o split payment pode mudar os pagamentos no Brasil",
-   "resumo": "Novo mecanismo permitirá a separação automática dos impostos no momento do pagamento de compras e serviços. Sistema faz parte da Reforma Tributária, deve transformar a arrecadação e exige adaptação de empresas, comerciantes e prestadores de serviços. O…",
-   "link": "https://revistasoberana.com.br/2026/12/07/pix-e-reforma-tributaria-entenda-como-o-split-payment-pode-mudar-os-pagamentos-no-brasil/",
-   "source": "Revista Soberana",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-07T18:58:06Z",
-   "tries": 1
-  },
-  {
-   "id": "dd9d30e323be",
-   "date": "2026-12-07",
-   "title": "PLP esclarece alíquota zero de IBS e CBS para cooperativas de crédito",
-   "resumo": "Projeto quer garantir alíquota zero de IBS e CBS em serviços financeiros prestados por cooperativas aos associados, mesmo fora do regime regular. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-07T17:55:47Z"
-  },
-  {
-   "id": "5b62b6f16047",
-   "date": "2026-12-07",
-   "title": "Regulamento da CBS: mudanças em milhas, DeRE e créditos",
-   "resumo": "Decreto 13.194/2026 detalha a tributação de pontos e milhas, os eventos da DeRE e os controles para apropriação de créditos de CBS . Veja as regras. Leia mais em https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
-   "link": "https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-07T17:55:47Z"
-  },
-  {
-   "id": "4054eef07db6",
-   "date": "2026-12-07",
-   "title": "Reforma tributária exige planejamento de produtores rurais para 2027",
-   "resumo": "Mudanças no sistema de impostos afetam enquadramento tributário, aproveitamento de créditos e comercialização da produção",
-   "link": "https://revistacultivar.com.br/noticias/reforma-tributaria-exige-planejamento-de-produtores-rurais-para-2027",
-   "source": "Revista Cultivar",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 1
-  },
-  {
-   "id": "baf75530afeb",
-   "date": "2026-12-07",
-   "title": "Tarcísio critica reforma tributária e diz que split payment pode retirar capital de giro das empresas",
-   "resumo": "Tarcísio disse que o split payment previsto na reforma tributária pode comprometer o capital de giro das empresas, especialmente dos pequenos",
-   "link": "https://timesbrasil.com.br/brasil/tarcisio-critica-split-payment-reforma-tributaria/",
-   "source": "Times Brasil | CNBC",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 1
-  },
-  {
-   "id": "5074a3f9ccc5",
-   "date": "2026-12-07",
-   "title": "Receita muda regras da NF-e e cria novos eventos para IBS e CBS",
-   "resumo": "Novas normas alteram NF-e, NFC-e e documentos fiscais eletrônicos, exigindo atenção de empresas, contadores e desenvolvedores de sistemas",
-   "link": "https://jornalcontabil.com.br/noticia/receita-muda-regras-da-nf-e-e-cria-novos-eventos-para-ibs-e-cbs/",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T17:55:47Z",
-   "tries": 2
-  },
-  {
-   "id": "51016c6e0bce",
-   "date": "2026-12-07",
-   "title": "Reforma tributária exige planejamento e muda regras para produtores rurais em 2027",
-   "resumo": "Famato orienta produtores a avaliar impactos nas compras e vendas",
-   "link": "https://sistemafamato.org.br/blog/2026/12/07/reforma-tributaria-exige-planejamento-e-muda-regras-para-produtores-rurais-em-2027/",
-   "source": "Sistema Famato",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T16:54:31Z",
-   "tries": 1
-  },
-  {
-   "id": "2949632b45d4",
-   "date": "2026-12-07",
-   "title": "DANFE: preço com IBS e CBS poderá diferir do XML",
-   "resumo": "Nova versão da NT 2026.010 define preço comercial no DANFE , limita diferenças com o XML e prevê implantação em produção até janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/",
-   "link": "https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T15:38:50Z"
-  },
-  {
-   "id": "24e9cbb28846",
-   "date": "2026-12-07",
-   "title": "Reforma tributária: importadoras precisam rever custos e estratégias para 2027",
-   "resumo": "",
-   "link": "https://monitormercantil.com.br/reforma-tributaria-importadoras-precisam-rever-custos-e-estrategias-para-2027/",
-   "source": "Monitor Mercantil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T15:38:50Z",
-   "tries": 2
-  },
-  {
-   "id": "18022ba8f807",
-   "date": "2026-12-07",
-   "title": "BP-e terá confirmação de embarque a partir de março de 2027",
-   "resumo": "Nota Técnica cria eventos de confirmação e cancelamento do embarque, com mudanças relacionadas à apuração do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T14:21:38Z"
-  },
-  {
-   "id": "3fc978f77272",
-   "date": "2026-12-07",
-   "title": "CBS pode elevar IRPJ e CSLL no Lucro Real em 2027",
-   "resumo": "Novos créditos de CBS podem reduzir despesas e aumentar o lucro tributável em 2027. Veja o efeito no IRPJ , na CSLL e no caixa das empresas. Leia mais em https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T14:21:38Z"
-  },
-  {
-   "id": "328d1d3b2a86",
-   "date": "2026-12-07",
-   "title": "Na reforma tributária, o medo muda de endereço",
-   "resumo": "Estudo do Tax Group mostra que empresas menos preparadas temem efeitos sobre o caixa, enquanto as mais avançadas focam governança e adaptação",
-   "link": "https://neofeed.com.br/economia/na-reforma-tributaria-o-medo-muda-de-endereco/",
-   "source": "NeoFeed",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 1
-  },
-  {
-   "id": "08c1c965b74c",
-   "date": "2026-12-07",
-   "title": "Os impactos da reforma tributária nas holdings imobiliárias e no setor de locações",
-   "resumo": "Análise sobre a reforma tributária deverá considerar patrimônio, operações, créditos e necessidade de distribuição de lucros",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/os-impactos-da-reforma-tributaria-nas-holdings-imobiliarias-e-no-setor-de-locacoes",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 1
-  },
-  {
-   "id": "f8198bd53e3a",
-   "date": "2026-12-07",
-   "title": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/07/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 2
-  },
-  {
-   "id": "0399e03277e5",
-   "date": "2026-12-07",
-   "title": "Cashback da reforma tributária: na conta de luz, água e telefone a CBS volta na própria fatura, e no mercado só com CPF na nota",
-   "resumo": "O cashback da reforma tributária devolve às famílias de baixa renda do Cadastro Único 100% da CBS paga na conta",
-   "link": "https://www.jb.com.br/editorias/2026/12/07/cashback-reforma-tributaria-cpf-na-nota-conta-de-luz.html",
-   "source": "Jornal do Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 1
-  },
-  {
-   "id": "2489a36e3ebd",
-   "date": "2026-12-07",
-   "title": "CBS em 2027: novos créditos podem elevar IRPJ e CSLL no Lucro Real",
-   "resumo": "Novos créditos de CBS podem reduzir despesas e aumentar o lucro tributável em 2027. Veja o efeito no IRPJ, na CSLL e no caixa das empresas.",
-   "link": "https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 1
-  },
-  {
-   "id": "8a726c562278",
-   "date": "2026-12-07",
-   "title": "Indústria do tabaco quer levar ao Imposto Seletivo vantagem tributária obtida na Justiça e reduzir alíquota",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZnc5NWRkWXgyMDFfWDhta1ZwYlRtN01ZaGNpUmpUUk1HYktGZDRsSDN4ZlRpRF96VmpZSzVqSTdJQzY2SEhDcXZlaWkyMXJzRHlRNGRWeFpQdHRVRUhDVjlXSXotcEhSYmZoUWRaZXFTcmszTzFFNGVEYzl3NXFvd01nQzVYUm5panBfVndkQnppLXVqd1FiUi1jbERiZ29LeE42TGt3dHZ1ZVFHdUVIYWpHaFZEdk9idnZUTy1GWHB5NnRoWVJWNjVEVzBIZUJMckJFcGt3cXUta0FqT1NWTUhwR0o1NWRlMzlNQXBweDB5ZEVjQUlRZ1NQUWFSVVJh0gGPAkFVX3lxTE1QbWxLc0Z5SENuTXVSSndrQTZya0FpRFZUZHVmLWI2M1dNUHlsQ1dMWmxwWXFsR3BDV2ZxOEVDZVVIOGQ5bGk2T3U5SGNnNlZQYXlLWFlGX3B1OWhFclh4QUE2V1FOSEdqd3lORnl2YU9ZYUtvbzFUc0wwZnEtWG8wel9Fb1B3WlFjdjNDcTU0MGtiYXdtVFNHV3BwbW1SUzVrZ0gxS2pOZzNiQWpHYXhFbkdlNGk4amVHREV4WEFpbk5EMnVMRHZjdUN3VFVIY1V3UnEtUFJ2Y3pIR0xSajg2akpsTmgtWXhyem5iY1FhbzN3elRYdUZUb1hyeHdPTDUtbGJTa1BZY04wQjB1N28?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-07T14:21:38Z",
-   "tries": 2
-  },
-  {
-   "id": "265e42419363",
-   "date": "2026-12-07",
-   "title": "CBS 2027: CAE analisa cálculo da alíquota de 11,3%",
-   "resumo": "CAE analisa nesta terça-feira (8) o cálculo da CBS para 2027. Pauta inclui empréstimos externos e incentivo à capacitação de jovens em tecnologia. Leia mais em https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
-   "link": "https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "cap",
-   "tag": "Capacitação",
-   "addedAt": "2026-12-07T12:32:55Z"
   }
- ]
+ ],
+ "decisivo": []
 }

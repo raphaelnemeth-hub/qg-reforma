@@ -37,6 +37,14 @@ KEY = re.compile(
     r"LC 214|LC 227|PLP 108|simples h[ií]brido|nota t[eé]cnica.*(NF-?e|IBS|CBS)|"
     r"comit[eê] gestor do IBS|cashback|MP 1\.?399", re.I)
 
+DECISIVO = re.compile(
+    r"(aprova|fixa|define|sanciona|promulga|publica|derruba|suspende|eleva|reduz).{0,70}"
+    r"(al[ií]quota|lei complementar|resolu[cç][aã]o|medida provis[oó]ria|\bPEC\b|decreto)|"
+    r"al[ií]quota.{0,50}(aprovad|fixad|definid|sancionad)|"
+    r"(senado|cae|plen[aá]rio|stf|tcu).{0,40}(al[ií]quota|cbs|ibs).{0,40}(aprov|fix|defin|decid|suspend)|"
+    r"sanciona|lei complementar n|\bLC \d{3}/20", re.I)
+CONHECIDOS = re.compile(r"10,5%|LC 239|LC 224|MP 1\.?399|11,3468|11,3%|PRS 76", re.I)
+
 CATS = [
     ("nt", "Nota técnica", r"nota t[eé]cnica|\bNT 20|NF-?e|NFC-?e|DANFE|documento fiscal"),
     ("pag", "Split payment", r"split payment|pagamento dividido"),
@@ -345,6 +353,12 @@ def main():
         "added": 0 if first_run else added,
         "feeds": feeds,
         "items": items,
+        "decisivo": [
+            {k: i[k] for k in ("id", "date", "title", "link", "source")}
+            for i in items
+            if i.get("official") and DECISIVO.search(i["title"]) and not CONHECIDOS.search(i["title"])
+            and i["date"] >= (now - timedelta(days=21)).astimezone(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d")
+        ][:6],
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

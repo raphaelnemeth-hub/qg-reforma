@@ -2,24 +2,24 @@
  "passo-a-passo": {
   "url": "https://thiagocaja.dev/blog/entenda-de-onde-vem-cada-imposto-da-reforma",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "d032db110474b80c"
  },
  "serasa-lucro-real": {
   "url": "https://www.serasaexperian.com.br/conteudos/lucro-real-reforma-tributaria/",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
-  "hash": "e7a7a2af440b3fda",
-  "changedAt": "2026-12-11T09:33:21Z",
-  "changedBr": "11/12/2026 06:33"
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
+  "hash": "616d052eb370c254",
+  "changedAt": "2026-12-12T02:59:38Z",
+  "changedBr": "11/12/2026 23:59"
  },
  "voga-industria": {
   "url": "https://www.vogasc.com.br/reformatributaria/guia-reforma-tributaria-industria-voga.pdf",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "74b1dec36e0acbbc",
   "changedAt": "2026-12-10T18:42:26Z",
   "changedBr": "10/12/2026 15:42"
@@ -27,43 +27,43 @@
  "lc214": {
   "url": "https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp214compilado.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "38d40ec29cda6fea"
  },
  "lc224": {
   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "5dc17485ae026bd8"
  },
  "lc227": {
   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "79724be6c2b5888e"
  },
  "lc239": {
   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "475f8919bed5304a"
  },
  "l9718": {
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "6347e25518b2d0f7"
  },
  "l9249": {
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm",
   "ok": true,
-  "lastCheckAt": "2026-12-11T09:33:21Z",
-  "lastCheckBr": "11/12/2026 06:33",
+  "lastCheckAt": "2026-12-12T02:59:38Z",
+  "lastCheckBr": "11/12/2026 23:59",
   "hash": "073bc4ec31bfde10"
  }
 }

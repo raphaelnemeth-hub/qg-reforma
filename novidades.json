@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-12T02:59:38Z",
- "lastCheckBr": "11/12/2026 23:59",
- "added": 43,
+ "lastCheckAt": "2026-12-12T17:56:49Z",
+ "lastCheckBr": "12/12/2026 14:56",
+ "added": 33,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 2,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Agência Câmara",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 4
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,92 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 25
+   "found": 95,
+   "new": 22
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 15,
-   "new": 12
+   "found": 14,
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "a0b271fa57ff",
+   "date": "2026-12-12",
+   "title": "Entenda o que muda com o pacote de ajuste fiscal",
+   "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026 , que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A medida integra a segunda etapa do pacote…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-12T17:56:49Z"
+  },
+  {
+   "id": "9752191de7dd",
+   "date": "2026-12-12",
+   "title": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+   "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z"
+  },
+  {
+   "id": "220fd28c3da4",
+   "date": "2026-12-12",
+   "title": "Competência judicial da reforma tributária segue indefinida",
+   "resumo": "A um mês da cobrança da CBS, ainda não há uma definição sobre como será estruturado o contencioso judicial da reforma tributária do consumo",
+   "link": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "e6c68e9b2bb9",
+   "date": "2026-12-12",
+   "title": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "link": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "59a13152fc3e",
+   "date": "2026-12-12",
+   "title": "Reforma tributária: quem não está desesperado, está mal informado, diz advogado",
+   "resumo": "A poucos meses do início da transição, os grandes princípios da reforma tributária do consumo já estão definidos. O que falta — e preocupa — são os detalhes operacionais. “O diabo mora nos detalhes”, resumem os advogados Paulo Andrade e Roberto Sales, sócios…",
+   "link": "https://www.infomoney.com.br/business/reforma-tributaria-quem-nao-esta-desesperado-esta-mal-informado-diz-advogado/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "ae4b5249dbba",
+   "date": "2026-12-11",
+   "title": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
+   "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Durante a sessão solene de promulgação, o…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-12T17:56:49Z"
+  },
   {
    "id": "d63e28b1d557",
    "date": "2026-12-11",
@@ -189,7 +264,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "cc2564b60453",
@@ -267,7 +342,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e6f1760bc2a3",
@@ -286,14 +361,14 @@
    "id": "6f30961ddc61",
    "date": "2026-12-11",
    "title": "Plano de Contratações Anual",
-   "resumo": "",
+   "resumo": "PLANO DE CONTRATAÇÕES ANUAL - 2026 PCA 2026 09 12 2026 (.pdf 133,37 KBytes) Publicado e disponibilizado no site do CGIBS em 11/12/2026 PLANO DE CONTRATAÇÕES ANUAL - 2027 Plano de Contratações Anual 2027 20261211 (.pdf 371,12 KBytes) P...",
    "link": "https://www.cgibs.gov.br/plano-de-contratacoes-anual",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1b4bc8fe89cc",
@@ -306,7 +381,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9bb3999654b6",
@@ -332,7 +407,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a3cc8e1ca286",
@@ -792,6 +867,45 @@
    "tries": 1
   },
   {
+   "id": "11f27e55d262",
+   "date": "2026-12-09",
+   "title": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
+   "resumo": "Decreto impede que empresas que optarem pelo modelo híbrido retornem ao recolhimento unificado (DAS) até o fim do ano seguinte, caso tenham recebido ressarcimento de créditos IMAGEM: DC Por Silvia...",
+   "link": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "1b0f27ab4b5f",
+   "date": "2026-12-09",
+   "title": "Receita Federal e Comitê Gestor do IBS regulamentam programa de conformidade para a transição da Reforma Tributária em 2027",
+   "resumo": "Programa Nacional de Conformidade Tributária será aplicado automaticamente aos contribuintes sujeitos ao IBS e à CBS, e prevê autorregularização, prevenção de litígios e tratamento de divergências interpretativas.",
+   "link": "https://setcesp.org.br/noticias/receita-federal-e-comite-gestor-do-ibs-regulamentam-programa-de-conformidade-para-a-transicao-da-reforma-tributaria-em-2027/",
+   "source": "Setcesp",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "729c9b09e2d6",
+   "date": "2026-12-09",
+   "title": "Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
    "id": "a25f4a498abe",
    "date": "2026-12-09",
    "title": "Senado fixa alíquota da CBS em 10,5% para 2027",
@@ -815,7 +929,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bc59e953e5ca",
@@ -828,7 +942,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9299dacae9c8",
@@ -1769,210 +1883,94 @@
    "tries": 2
   },
   {
-   "id": "0ae6610a87c2",
+   "id": "0a40b3ccbf98",
    "date": "2026-12-08",
-   "title": "Quem está pronto para a reforma tributária?",
-   "resumo": "O ano está chegando ao fim, mas ainda resta um oceano de indefinições para que a reforma tributária comece para valer em 2027.",
-   "link": "https://braziljournal.com/quem-esta-pronto-para-a-reforma-tributaria",
-   "source": "Brazil Journal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-11T09:33:21Z",
-   "tries": 1
-  },
-  {
-   "id": "8af4da192b22",
-   "date": "2026-12-08",
-   "title": "Meta de arrecadação da reforma tributária inclui nove cobranças vetadas pelo STF",
-   "resumo": "Estudo aponta que Senado poderia excluir essas receitas inconstitucionais do cálculo de alíquota da CBS",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/meta-de-arrecadacao-da-reforma-tributaria-inclui-nove-cobrancas-vetadas-pelo-stf.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T18:37:01Z",
-   "tries": 1
-  },
-  {
-   "id": "4da64230f138",
-   "date": "2026-12-08",
-   "title": "Devido à insegurança jurídica, Fiesp pede adiamento do início da reforma tributária",
-   "resumo": "",
-   "link": "https://exame.com/esferabrasil/devido-a-inseguranca-juridica-fiesp-pede-adiamento-do-inicio-da-reforma-tributaria/",
-   "source": "Exame",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T15:14:05Z",
-   "tries": 2
-  },
-  {
-   "id": "bf6b762dd10d",
-   "date": "2026-12-08",
-   "title": "Decreto altera regras da CBS a menos de um mês do início da cobrança; entenda",
-   "resumo": "Norma modifica procedimentos de apuração, aproveitamento de créditos e emissão de documentos fiscais, exigindo novos ajustes das empresas.",
-   "link": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-09T11:34:03Z",
-   "tries": 1
-  },
-  {
-   "id": "db01b3f809a9",
-   "date": "2026-12-08",
-   "title": "Reforma Tributária: IBS/CBS - Postergação do Pagamento na Importação - “RTS”",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T09:32:06Z",
-   "tries": 1
-  },
-  {
-   "id": "6a00600a40a8",
-   "date": "2026-12-08",
-   "title": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-   "resumo": "Os desafios de governança, buscando garantir o equilíbrio federativo de 27 Estados e 5.569 municípios brasileiros, foram citados pelo 1º vice-presidente do Comitê Gestor durante apresentação",
-   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T09:32:06Z",
-   "tries": 1
-  },
-  {
-   "id": "90d8f2c5f39a",
-   "date": "2026-12-08",
-   "title": "Confaz, CGIBS e CARF: Entenda o papel dos envolvidos na reforma tributária",
-   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
-   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T02:20:45Z",
-   "tries": 1
-  },
-  {
-   "id": "2460aa6f1644",
-   "date": "2026-12-08",
-   "title": "CGIBS debate contencioso do IBS e CBS no contexto da reforma durante 7ª edição da ACONCARF Itinerante",
-   "resumo": "Os desafios de governança, buscando garantir o equilíbrio federativo de 27 Estados e 5.569 municípios brasileiros, foram citados pelo 1º vice-presidente do Comitê Gestor durante apresentação",
-   "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T02:20:45Z",
-   "tries": 1
-  },
-  {
-   "id": "5c69ad100ede",
-   "date": "2026-12-08",
-   "title": "Novo regulamento da CBS e do IBS: quem governa, a lei ou o sistema?",
-   "resumo": "A tecnologia deve executar os direitos da reforma; suas limitações não podem redefini-los",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/novo-regulamento-da-cbs-e-do-ibs-quem-governa-a-lei-ou-o-sistema",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-08T23:49:58Z",
-   "tries": 1
-  },
-  {
-   "id": "792bdfdccbcd",
-   "date": "2026-12-08",
-   "title": "NFe: nova nota técnica cria eventos de estorno de crédito, consórcios e desembaraço fiscal na reforma tributária",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/08/nfe-nova-nota-tecnica-cria-eventos-de-estorno-de-credito-consorcios-e-desembaraco-fiscal-na-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-08T23:49:58Z",
-   "tries": 2
-  },
-  {
-   "id": "86c11dd76835",
-   "date": "2026-12-08",
-   "title": "Confaz, CGIBS e CARF: Entenda papéis na reforma tributária",
-   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
-   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T22:47:51Z",
-   "tries": 1
-  },
-  {
-   "id": "4b8264acb787",
-   "date": "2026-12-08",
-   "title": "Reforma tributária no campo em 2027: o que muda no IBS, na CBS e no CNPJ do produtor rural",
-   "resumo": "CBS substitui PIS e Cofins em janeiro, enquanto o IBS terá alíquota de transição. A Famato orienta produtores a avaliar o enquadramento tributário e o impacto dos créditos sobre custos e margens.",
-   "link": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-no-campo-em-2027-o-que-muda-no-ibs-na-cbs-e-no-cnpj-do-produtor-rural",
-   "source": "Portal do Agronegócio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T22:47:51Z",
-   "tries": 1
-  },
-  {
-   "id": "f76965f924f1",
-   "date": "2026-12-08",
-   "title": "Reforma tributária: especialista aponta o que muda para as agências de viagens a partir de 2027",
-   "resumo": "",
-   "link": "https://www.mercadoeeventos.com.br/feiras-e-eventos/reforma-tributaria-especialista-aponta-o-que-muda-para-as-agencias-de-viagens-a-partir-de-2027/",
-   "source": "Mercado e Eventos",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-08T22:47:51Z",
-   "tries": 2
-  },
-  {
-   "id": "dcabf6bf59d7",
-   "date": "2026-12-08",
-   "title": "Em sessão no Senado, prefeitos pedem reforma do pacto federativo",
-   "resumo": "Prefeitos de todo o país, convidados a uma sessão de debates temáticos no Senado nesta terça-feira (8), defenderam a revisão dos critérios de distribuição das receitas públicas e maior participação da União e dos estados no financiamento dos serviços…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/em-sessao-no-senado-prefeitos-pedem-reforma-do-pacto-federativo",
+   "title": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
    "source": "Senado Federal",
-   "official": true,
-   "category": "cap",
-   "tag": "Capacitação",
-   "addedAt": "2026-12-08T21:45:05Z"
-  },
-  {
-   "id": "fbfff91d80d3",
-   "date": "2026-12-08",
-   "title": "Que imposto é esse: Senado pode fazer duas mudanças que reduzem alíquota da CBS, diz assessor da Fazenda",
-   "resumo": "Eduardo Braga, relator do projeto, vê espaço para baixar percentual de referência calculado em 11,3% pelo TCU",
-   "link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/senado-pode-fazer-duas-mudancas-que-reduzem-aliquota-da-cbs-diz-assessor-da-fazenda.shtml",
-   "source": "Folha de S.Paulo",
    "official": false,
    "category": "aliq",
    "tag": "Alíquotas",
-   "addedAt": "2026-12-08T20:49:23Z",
+   "addedAt": "2026-12-12T17:56:49Z",
    "tries": 1
   },
   {
-   "id": "acc98af4a08d",
+   "id": "2a74ece40120",
    "date": "2026-12-08",
-   "title": "Reforma tributária: Lições de 2026 e desafios para 2027",
-   "resumo": "Por Irene Alves dos Santos. A transição deixa o campo da calibração operacional e entra na fase de impacto financeiro real.",
-   "link": "https://www.migalhas.com.br/depeso/469651/reforma-tributaria-licoes-de-2026-e-desafios-para-2027",
-   "source": "Migalhas",
+   "title": "Fazenda alivia condições para manter agenda da reforma tributária",
+   "resumo": "Para equipe econômica, dificuldades das empresas na adaptação ao novo sistema tributário podem ser contornadas pela via administrativa",
+   "link": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-08T20:49:23Z",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "61fd6f5a386c",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: comissão do Senado adia para quarta-feira votação de alíquota da CBS; relator contesta os 11,3% do TCU",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQb0ZkaldacTA1M18tM0s1aUZqU0pKZTdNRXdmLXBJRGMwLTdma0lqNHNSUnZBZW5FNXpVZ2xKckdvYTZ0ZHlkeG15TV9BZlFqeTk5MVAwMlBBWTlyUnowU09zVTVTRUZqUnhGcnlFby1oOG56OFdNTWRBS3NaNW1iOEJaaVVwcEMxVFdjX0FlQTNEbkJ6VUZvdXBWUDJOMkRYWnVrT0Zsc0NiU1VNMHJLMmliZDVuQWZ1bkREWF81RTFzbDgxVWlaUXFCOU1pYkxXQVI1T3pBM3MwNUxjd0M5RDhQZW5vX0Y4NDd6cUxBdlhmOFVMbGZJall0TVUxWEt2TVh4RXlWaXFiS0VMRmNHWS1R0gGgAkFVX3lxTFB2UTk1d2RWZE9ud28zZ2Z5eHFGSUdRWk1EY3NGeXhNS2RJR2RCMktKSE92NWUtY2VHM1Vad0tYWTJYeU1EVklQRUUwTHBYb3hoVFozOF9HMkF3NGY1TWhsZjNTMlNqa1laSDFlV1I5azgzbVlLZFplNG5WS2tsblk4bFZLLTItMkpvUlpOMGw1dkJSaWpGeFZVNGdEaFVkWEZQX0NwVk94em1GRkNmbUdkckF0ZHZMVXhScVBYVXNpbjhRaDJnOGpPdFd0V0I4NGZpeXhyME5Sa09GMmlfVVlZaFlXSGd5LUZseE1JeUJOZ0NxY3F5SnlKOGVwM25ycGtadlBnLXRwMFRYQmJFRjZaWUo0cXhMejg5Y0V1ZDRBMQ?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "9adb659da8ad",
+   "date": "2026-12-08",
+   "title": "Reforma Tributária: relator adia apresentação do relatório sobre alíquota da CBS para quarta-feira",
+   "resumo": "",
+   "link": "https://exame.com/economia/relator-adia-apresentacao-do-relatorio-sobre-aliquota-da-cbs-para-quarta-feira/",
+   "source": "Exame",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "06b358b84680",
+   "date": "2026-12-08",
+   "title": "NFS-e ganha novo modelo com regras da Reforma Tributária",
+   "resumo": "Novo padrão da nota de serviço inclui campos para locações e condomínios e integra cálculo de IBS e CBS. Veja o que muda.",
+   "link": "https://www.contabeis.com.br/noticias/81586/nfs-e-ganha-novo-modelo-com-regras-da-reforma-tributaria/",
+   "source": "Portal Contabeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "b8e50128c3d0",
+   "date": "2026-12-08",
+   "title": "Reforma tributária coloca assessores de investimento diante de novo teste fiscal",
+   "resumo": "Decisão do STJ e reforma reacendem debate sobre o direito dos assessores ao Simples Nacional",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-coloca-assessores-de-investimento-diante-de-novo-teste-fiscal",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "95fc3ac8b8e3",
+   "date": "2026-12-08",
+   "title": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS",
+   "resumo": "Entre polêmicas não resolvidas e novidades que impactarão a resolução de litígios fiscais administrativos no Carf",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/voto-de-qualidade-em-tempos-de-reforma-tributaria-do-carf-ao-cgibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-12T17:56:49Z",
    "tries": 1
   }
  ],

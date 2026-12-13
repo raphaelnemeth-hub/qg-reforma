@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-12T17:56:49Z",
- "lastCheckBr": "12/12/2026 14:56",
- "added": 33,
+ "lastCheckAt": "2026-12-13T07:20:31Z",
+ "lastCheckBr": "13/12/2026 04:20",
+ "added": 27,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 1,
+   "found": 2,
    "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 22
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,18 @@
   }
  ],
  "items": [
+  {
+   "id": "0ccef88d9b81",
+   "date": "2026-12-12",
+   "title": "Compras de Natal de última hora exigem atenção contra golpes online",
+   "resumo": "Faltam poucos dias para o Natal mas não são poucos os que deixam para comprar os presentes de última hora. A urgência, a quantidade e a busca por preços imperdíveis são alguns dos ingredientes para tornar o consumidor uma potencial vítima de fraudes pela…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-13T07:20:31Z"
+  },
   {
    "id": "a0b271fa57ff",
    "date": "2026-12-12",
@@ -114,6 +126,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "1b8f81358fa6",
+   "date": "2026-12-11",
+   "title": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção — Receita Federal",
+   "resumo": "Ambiente de Produção Restrita - Piloto permanece disponível para testes de contribuintes em todo o País.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-13T07:20:31Z",
    "tries": 1
   },
   {
@@ -867,6 +892,32 @@
    "tries": 1
   },
   {
+   "id": "1840ee205c1c",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: resolução fixa alíquota da CBS em 10,5%",
+   "resumo": "Resolução do Senado fixa alíquota da CBS em 10,5% para 2027, no âmbito da Reforma Tributária, abaixo dos 11,3% calculados pelo TCU.",
+   "link": "https://noticias.iob.com.br/aliquota-cbs-reforma-tributaria/",
+   "source": "IOB Notícias",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-13T07:20:31Z",
+   "tries": 1
+  },
+  {
+   "id": "d0f6b413ca4d",
+   "date": "2026-12-09",
+   "title": "Reforma Tributária: a um mês da cobrança efetiva da CBS, empresas ainda enfrentam incertezas",
+   "resumo": "",
+   "link": "https://gazetadepinheiros.com.br/noticia/20354/reforma-tributaria-a-um-mes-da-cobranca-efetiva-da-cbs-empresas-ainda-enfrentam-incertezas",
+   "source": "Gazeta de Pinheiros",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-13T07:20:31Z",
+   "tries": 1
+  },
+  {
    "id": "11f27e55d262",
    "date": "2026-12-09",
    "title": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
@@ -903,7 +954,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a25f4a498abe",
@@ -1883,94 +1934,42 @@
    "tries": 2
   },
   {
-   "id": "0a40b3ccbf98",
+   "id": "bf6b762dd10d",
    "date": "2026-12-08",
-   "title": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
-   "resumo": "A Comissão de Assuntos Econômicos (CAE) adiou para quarta-feira (9) a apresentação do relatório do senador Eduardo Braga (MDB-AM) sobre a alíquota da Contribuição sobre Bens e Serviços (CBS). O novo tributo foi criado para substituir o PIS/Pasep, o IPI e a…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
-   "source": "Senado Federal",
+   "title": "Decreto altera regras da CBS a menos de um mês do início da cobrança; entenda",
+   "resumo": "Norma modifica procedimentos de apuração, aproveitamento de créditos e emissão de documentos fiscais, exigindo novos ajustes das empresas.",
+   "link": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca",
+   "source": "Migalhas",
    "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-12T17:56:49Z",
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-13T07:20:31Z",
    "tries": 1
   },
   {
-   "id": "2a74ece40120",
+   "id": "b799d0166f63",
    "date": "2026-12-08",
-   "title": "Fazenda alivia condições para manter agenda da reforma tributária",
+   "title": "Fazenda alivia exigências para manter calendário da reforma tributária",
    "resumo": "Para equipe econômica, dificuldades das empresas na adaptação ao novo sistema tributário podem ser contornadas pela via administrativa",
    "link": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/",
    "source": "Consultor Jurídico",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
+   "addedAt": "2026-12-13T07:20:31Z",
    "tries": 1
   },
   {
-   "id": "61fd6f5a386c",
+   "id": "90d8f2c5f39a",
    "date": "2026-12-08",
-   "title": "Reforma Tributária: comissão do Senado adia para quarta-feira votação de alíquota da CBS; relator contesta os 11,3% do TCU",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQb0ZkaldacTA1M18tM0s1aUZqU0pKZTdNRXdmLXBJRGMwLTdma0lqNHNSUnZBZW5FNXpVZ2xKckdvYTZ0ZHlkeG15TV9BZlFqeTk5MVAwMlBBWTlyUnowU09zVTVTRUZqUnhGcnlFby1oOG56OFdNTWRBS3NaNW1iOEJaaVVwcEMxVFdjX0FlQTNEbkJ6VUZvdXBWUDJOMkRYWnVrT0Zsc0NiU1VNMHJLMmliZDVuQWZ1bkREWF81RTFzbDgxVWlaUXFCOU1pYkxXQVI1T3pBM3MwNUxjd0M5RDhQZW5vX0Y4NDd6cUxBdlhmOFVMbGZJall0TVUxWEt2TVh4RXlWaXFiS0VMRmNHWS1R0gGgAkFVX3lxTFB2UTk1d2RWZE9ud28zZ2Z5eHFGSUdRWk1EY3NGeXhNS2RJR2RCMktKSE92NWUtY2VHM1Vad0tYWTJYeU1EVklQRUUwTHBYb3hoVFozOF9HMkF3NGY1TWhsZjNTMlNqa1laSDFlV1I5azgzbVlLZFplNG5WS2tsblk4bFZLLTItMkpvUlpOMGw1dkJSaWpGeFZVNGdEaFVkWEZQX0NwVk94em1GRkNmbUdkckF0ZHZMVXhScVBYVXNpbjhRaDJnOGpPdFd0V0I4NGZpeXhyME5Sa09GMmlfVVlZaFlXSGd5LUZseE1JeUJOZ0NxY3F5SnlKOGVwM25ycGtadlBnLXRwMFRYQmJFRjZaWUo0cXhMejg5Y0V1ZDRBMQ?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "9adb659da8ad",
-   "date": "2026-12-08",
-   "title": "Reforma Tributária: relator adia apresentação do relatório sobre alíquota da CBS para quarta-feira",
-   "resumo": "",
-   "link": "https://exame.com/economia/relator-adia-apresentacao-do-relatorio-sobre-aliquota-da-cbs-para-quarta-feira/",
-   "source": "Exame",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "06b358b84680",
-   "date": "2026-12-08",
-   "title": "NFS-e ganha novo modelo com regras da Reforma Tributária",
-   "resumo": "Novo padrão da nota de serviço inclui campos para locações e condomínios e integra cálculo de IBS e CBS. Veja o que muda.",
-   "link": "https://www.contabeis.com.br/noticias/81586/nfs-e-ganha-novo-modelo-com-regras-da-reforma-tributaria/",
-   "source": "Portal Contabeis",
+   "title": "Confaz, CGIBS e Carf: Entenda o papel dos envolvidos na reforma tributária",
+   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
+   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
+   "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "b8e50128c3d0",
-   "date": "2026-12-08",
-   "title": "Reforma tributária coloca assessores de investimento diante de novo teste fiscal",
-   "resumo": "Decisão do STJ e reforma reacendem debate sobre o direito dos assessores ao Simples Nacional",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-coloca-assessores-de-investimento-diante-de-novo-teste-fiscal",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "95fc3ac8b8e3",
-   "date": "2026-12-08",
-   "title": "Voto de qualidade em tempos de reforma tributária: do Carf ao CGIBS",
-   "resumo": "Entre polêmicas não resolvidas e novidades que impactarão a resolução de litígios fiscais administrativos no Carf",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/macrolitigancia-fiscal/voto-de-qualidade-em-tempos-de-reforma-tributaria-do-carf-ao-cgibs",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
+   "addedAt": "2026-12-13T07:20:31Z",
    "tries": 1
   }
  ],

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-13T07:20:31Z",
- "lastCheckBr": "13/12/2026 04:20",
- "added": 27,
+ "lastCheckAt": "2026-12-13T22:59:55Z",
+ "lastCheckBr": "13/12/2026 19:59",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,7 +25,7 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
@@ -43,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 95,
-   "new": 18
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 14,
+   "found": 13,
    "new": 8
   }
  ],
  "items": [
+  {
+   "id": "fc20266305eb",
+   "date": "2026-12-13",
+   "title": "Reforma tributária expõe falta de contadores no mercado",
+   "resumo": "87% dos escritórios de contabilidade em São Paulo têm dificuldade para contratar após mudanças",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-amplia-falta-de-contadores-no-mercado",
+   "source": "SBT News",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-13T22:59:55Z",
+   "tries": 1
+  },
   {
    "id": "0ccef88d9b81",
    "date": "2026-12-12",
@@ -126,6 +139,58 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-12T17:56:49Z",
+   "tries": 1
+  },
+  {
+   "id": "c5c1484c6e54",
+   "date": "2026-12-11",
+   "title": "Reforma tributária na logística: do texto constitucional ao XML da nota fiscal",
+   "resumo": "Por Ronaldo Paschoaloni. Do estoque à NF-e.",
+   "link": "https://www.migalhas.com.br/depeso/469252/reforma-tributaria-na-logistica-texto-constitucional-ao-xml-da-nota",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-13T22:59:55Z",
+   "tries": 1
+  },
+  {
+   "id": "76fa4e4c7bf9",
+   "date": "2026-12-11",
+   "title": "Decreto da Reforma Tributária pode excluir a agricultura familiar e povos tradicionais a partir de 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGN0cmlHN0MwajFlUVduT3piN0hhRUF0YUhxaUhHNnB5a0tCaWdnUjA4ZlZsa2QxMXdqOUV0U2xlTTcwakd4X054TFNQakRkREJ3NmdiU0EtVUxNY0VYbzFFSUkxSnpHQU0zNnlReWlfaHA5YlBtbGxGQURmc2dSZE53Qm9sS05UMF9ZMTdnZmxpVFFfaEJfTzBmaDBHYk5MY2RkMXRRYVpFZ0d2VnZmTFhTdTN6b2hWYzhDSTZEalRRSUpOWFE?oc=5",
+   "source": "| Instituto Socioambiental",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-13T22:59:55Z",
+   "tries": 1
+  },
+  {
+   "id": "91e5022f902b",
+   "date": "2026-12-11",
+   "title": "Pesquisa reforça apelo da indústria para adiar implementação da reforma tributária",
+   "resumo": "Empresas apontam gargalos e consideram necessário postergar entrada em vigor da CBS por pelo menos seis meses",
+   "link": "https://veja.abril.com.br/economia/pesquisa-reforca-apelo-da-industria-para-adiar-implementacao-da-reforma-tributaria/",
+   "source": "VEJA",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-13T22:59:55Z",
+   "tries": 1
+  },
+  {
+   "id": "98c7159f6c71",
+   "date": "2026-12-11",
+   "title": "Publicada a alíquota de referência da CBS em 10,5%",
+   "resumo": "Reforma tributária prevê alíquota-padrão de 10,4% em 2027; contratações da administração pública terão redutor de 39,7%.",
+   "link": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/",
+   "source": "TeleSíntese",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-13T22:59:55Z",
    "tries": 1
   },
   {
@@ -892,6 +957,19 @@
    "tries": 1
   },
   {
+   "id": "c4a38a1b3c5b",
+   "date": "2026-12-09",
+   "title": "ato técnico conjunto rfb/sufis/cgibs/diretoria-executiva nº 15, de 9 de dezembro de 2026",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-13T22:59:55Z",
+   "tries": 1
+  },
+  {
    "id": "1840ee205c1c",
    "date": "2026-12-09",
    "title": "Reforma Tributária: resolução fixa alíquota da CBS em 10,5%",
@@ -915,7 +993,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-13T07:20:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "11f27e55d262",
@@ -1893,83 +1971,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-09T11:34:03Z",
-   "tries": 1
-  },
-  {
-   "id": "177abf14f8d3",
-   "date": "2026-12-09",
-   "title": "Reforma tributária muda pouco o Ibovespa, mas redesenha vencedores e perdedores na B3",
-   "resumo": "Painel eletrônico com cotações da B3 no prédio da Bolsa de São Paulo 6 de julho de 2023 REUTERS/Amanda Perobelli \"…",
-   "link": "https://www.infomoney.com.br/mercados/reforma-tributaria-muda-pouco-o-ibovespa-mas-redesenha-vencedores-e-perdedores-na-b3/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T09:32:06Z"
-  },
-  {
-   "id": "15652221ebfe",
-   "date": "2026-12-09",
-   "title": "Reforma tributária merece apoio, e a conta do governo merece cobrança",
-   "resumo": "Mudança na tributação do consumo tem mérito, mas é preciso explicar por que a carga tributária continua subindo",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-merece-apoio-e-a-conta-do-governo-merece-cobranca",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T09:32:06Z",
-   "tries": 1
-  },
-  {
-   "id": "f03479a46e52",
-   "date": "2026-12-09",
-   "title": "Reforma Tributária: comissão do Senado deve analisar hoje alíquota da CBS, após conversas entre governo e relator",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemV1SkdXT1M1YmpJOTZPcWY4NVJyNVp0cHNVSUhFRHZxczRrWGgxZUJnYVVuOUtYQm1SREE4bGNZTUxKbTlzZ1J1UzdvLTlsNTVpVm5qcF9kdFJJc3UxYWlVMnQ3WjFYUm5UODVKYlhhZldqdmVEd2FLNE5MQXpXQ1VFSUxWV0RVSjI1SkYwZTE2Y0VfdUhjb3pmT1VUdzl3OGVDVGNRd05NT04yRy1XZUVQQjNkQXEtV0QxQ3ZoRXVYSXBmd2FfMjNySlo4SEtIUG94ZktNZklDaC04VjR5SmhCZi0tazM3Z1Y0Zk1LdEN0Y2xCdklYcGVZYW5rTDDSAY4CQVVfeXFMUFlwX1RmVVBFUEkzc1YtRVNweUhudVgyU1FKN3lPMzk0STJpYTZFVk1JNTE4UHVjUmFiWUxubXYtcFp3eDFrTGlvRTRia1NNRWlBYTJwcFJId2VhYzlqZEZGakx4YVpsb3RiZHlYcnFvcUtIa0ZIaktBaGJ5WHp1NmRwRzhhckhiRFBlaE9mdldubHNUMFhmbTB4dVRoOGJlOWNVRVVMVVhDaURhQ1NvOXdJSU1SalV5QjVEdTkwbTlkVXA0RmRaS0k3YWc1ZkJUSUphX1lLb1FESEhzU3BGWE1hNTJfdkdsQUlvZXhWbUpVS2hwcVlQSW5XOVBRZVVScjlMbDlKNXBwV1dvVDl3?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-09T03:52:02Z",
-   "tries": 2
-  },
-  {
-   "id": "bf6b762dd10d",
-   "date": "2026-12-08",
-   "title": "Decreto altera regras da CBS a menos de um mês do início da cobrança; entenda",
-   "resumo": "Norma modifica procedimentos de apuração, aproveitamento de créditos e emissão de documentos fiscais, exigindo novos ajustes das empresas.",
-   "link": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-13T07:20:31Z",
-   "tries": 1
-  },
-  {
-   "id": "b799d0166f63",
-   "date": "2026-12-08",
-   "title": "Fazenda alivia exigências para manter calendário da reforma tributária",
-   "resumo": "Para equipe econômica, dificuldades das empresas na adaptação ao novo sistema tributário podem ser contornadas pela via administrativa",
-   "link": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-13T07:20:31Z",
-   "tries": 1
-  },
-  {
-   "id": "90d8f2c5f39a",
-   "date": "2026-12-08",
-   "title": "Confaz, CGIBS e Carf: Entenda o papel dos envolvidos na reforma tributária",
-   "resumo": "Órgãos assumem papel estratégico na preservação de benefícios fiscais, na regulamentação dos novos tributos e na resolução de controvérsias tributárias.",
-   "link": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-papeis-na-reforma-tributaria",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-13T07:20:31Z",
    "tries": 1
   }
  ],

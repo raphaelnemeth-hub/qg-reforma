@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-13T22:59:55Z",
- "lastCheckBr": "13/12/2026 19:59",
- "added": 23,
+ "lastCheckAt": "2026-12-14T10:37:48Z",
+ "lastCheckBr": "14/12/2026 07:37",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,17 +42,56 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 15
+   "found": 96,
+   "new": 17
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 13,
-   "new": 8
+   "new": 7
   }
  ],
  "items": [
+  {
+   "id": "b9ceec923e8f",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: menos pressa, mais sensatez",
+   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-14T10:37:48Z",
+   "tries": 1
+  },
+  {
+   "id": "728c9e487560",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-14T10:37:48Z",
+   "tries": 1
+  },
+  {
+   "id": "0a4420ef6293",
+   "date": "2026-12-14",
+   "title": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Magnific Por Comunicação Fenacon...",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-14T10:37:48Z",
+   "tries": 1
+  },
   {
    "id": "fc20266305eb",
    "date": "2026-12-13",
@@ -158,14 +197,14 @@
    "id": "76fa4e4c7bf9",
    "date": "2026-12-11",
    "title": "Decreto da Reforma Tributária pode excluir a agricultura familiar e povos tradicionais a partir de 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGN0cmlHN0MwajFlUVduT3piN0hhRUF0YUhxaUhHNnB5a0tCaWdnUjA4ZlZsa2QxMXdqOUV0U2xlTTcwakd4X054TFNQakRkREJ3NmdiU0EtVUxNY0VYbzFFSUkxSnpHQU0zNnlReWlfaHA5YlBtbGxGQURmc2dSZE53Qm9sS05UMF9ZMTdnZmxpVFFfaEJfTzBmaDBHYk5MY2RkMXRRYVpFZ0d2VnZmTFhTdTN6b2hWYzhDSTZEalRRSUpOWFE?oc=5",
+   "resumo": "Nota Técnica do Observatório das Economias da Sociobiodiversidade (ÓSocioBio), apoiada por 10 entidades, alerta que decreto presidencial anula conquistas da Reforma Tributária. Empresas do setor se unem a movimento social em Carta Aberta pedindo urgência na…",
+   "link": "https://www.socioambiental.org/noticias-socioambientais/decreto-da-reforma-tributaria-pode-excluir-agricultura-familiar-e-povos",
    "source": "| Instituto Socioambiental",
    "official": false,
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-13T22:59:55Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "91e5022f902b",
@@ -967,7 +1006,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-13T22:59:55Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1840ee205c1c",
@@ -1932,45 +1971,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-09T13:16:24Z",
-   "tries": 1
-  },
-  {
-   "id": "f68546bdba48",
-   "date": "2026-12-09",
-   "title": "Proposta do Executivo prevê como Goiás vai repartir com os municípios a receita do IBS, novo imposto da reforma",
-   "resumo": "",
-   "link": "https://portal.al.go.leg.br/noticias/169077/proposta-do-executivo-preve-como-goias-vai-repartir-com-os-municipios-a-receita-do-ibs-novo-imposto-da-reforma",
-   "source": "Portal da Alego",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-09T13:16:24Z",
-   "tries": 2
-  },
-  {
-   "id": "3bf511dce6d7",
-   "date": "2026-12-09",
-   "title": "Reforma tributária: comissão do Senado analisa alíquota da CBS após negociações",
-   "resumo": "Caso aprovada na CAE, proposta segue para o plenário do Senado",
-   "link": "https://www.tribunadosertao.com.br/financas/2026/12/09/1040281-reforma-tributaria-comissao-do-senado-analisa-aliquota-da-cbs-apos-negociacoes",
-   "source": "Tribuna do Sertão",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-09T13:16:24Z",
-   "tries": 1
-  },
-  {
-   "id": "cca0f3e75ec4",
-   "date": "2026-12-09",
-   "title": "Reforma Tributária: comissão do Senado deve analisar hoje alíquota da CBS",
-   "resumo": "Se aprovada na CAE, a proposta, um projeto de resolução, segue para o plenário do Senado",
-   "link": "https://www.infomoney.com.br/politica/reforma-tributaria-comissao-do-senado-deve-analisar-hoje-aliquota-da-cbs/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-09T11:34:03Z",
    "tries": 1
   }
  ],

@@ -1,18 +1,18 @@
 {
- "lastCheckAt": "2026-12-16T22:42:56Z",
- "lastCheckBr": "16/12/2026 19:42",
- "added": 38,
+ "lastCheckAt": "2026-12-17T02:57:21Z",
+ "lastCheckBr": "16/12/2026 23:57",
+ "added": 26,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,16 +43,106 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 91,
-   "new": 25
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 21,
-   "new": 12
+   "new": 13
   }
  ],
  "items": [
+  {
+   "id": "2c438f6b25e4",
+   "date": "2026-12-16",
+   "title": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
+   "resumo": "O Senado aprovou nesta quarta-feira (16) um projeto de lei complementar que impede, durante a implementação da reforma tributária, o aumento da carga tributária sobre instituições filantrópicas de saúde, educação e assistência social. Estão incluídas nesse…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-17T02:57:21Z"
+  },
+  {
+   "id": "c42e3f53e92a",
+   "date": "2026-12-16",
+   "title": "Reforma tributária: o que muda para empresas e pessoas físicas em 2027",
+   "resumo": "Confira o que a reforma tributária muda em para empresas e pessoas físicas: prazos de pagamento, cashback e IR sobre LCI e LCA.",
+   "link": "https://oespecialista.safra.com.br/reforma-tributaria-empresas-pessoas-fisicas/",
+   "source": "Safra",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
+   "id": "eea66077dde8",
+   "date": "2026-12-16",
+   "title": "Toffoli rejeita pedido de adiamento e mantém reforma tributária para janeiro",
+   "resumo": "Ministro do STF preservou o calendário de implementação da CBS e do IBS, apesar das críticas de entidades empresariais sobre o prazo de adaptação",
+   "link": "https://www.cartacapital.com.br/justica/toffoli-nega-apelo-de-setor-empresarial-e-mantem-cronograma-da-reforma-tributaria/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
+   "id": "45142e67fe65",
+   "date": "2026-12-16",
+   "title": "CBS: o que é e como funciona o novo tributo federal",
+   "resumo": "Entenda o CBS, novo tributo federal, suas regras de créditos, a transição e os impactos para empresas e consumidores.",
+   "link": "https://oespecialista.safra.com.br/cbs-o-que-e-como-funciona/",
+   "source": "Safra",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
+   "id": "9d1b83922293",
+   "date": "2026-12-16",
+   "title": "Reforma tributária muda regras de IBS e CBS para pequeno e médio produtor rural a partir de 2027",
+   "resumo": "",
+   "link": "https://www.webtvparacatu.com.br/noticias/reforma-tributaria-muda-regras-de-ibs-e-cbs-para-pequeno-e-medio-produtor-rural-a-partir-de-2027",
+   "source": "WebTV Paracatu",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
+   "id": "8c1cfc8e19fb",
+   "date": "2026-12-16",
+   "title": "Toffoli nega adiamento da reforma tributária e mantém início para 2027",
+   "resumo": "Ministro do STF rejeitou pedido de entidades empresariais para adiar novos tributos; CBS substituirá PIS e Cofins a partir de janeiro. Leia na Gazeta do Povo.",
+   "link": "https://www.gazetadopovo.com.br/republica/toffoli-nega-adiamento-reforma-tributaria-mantem-inicio-2027/",
+   "source": "Gazeta do Povo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
+   "id": "d8b85584acf4",
+   "date": "2026-12-16",
+   "title": "Advogado autônomo precisa ter CNPJ e pagar CBS sobre honorários a partir de 2027",
+   "resumo": "OAB orienta advogados autônomos: CNPJ passa a ser obrigatório em janeiro de 2027, com CBS e IBS de 7,35% sobre honorários. Veja o que muda.",
+   "link": "https://oespecialista.safra.com.br/advogado-autonomo-cnpj-cbs-2027-oab-sp/",
+   "source": "Safra",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
   {
    "id": "15c88a12ae04",
    "date": "2026-12-16",
@@ -435,7 +525,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "de45bdfad12c",
@@ -703,6 +793,19 @@
    "tries": 1
   },
   {
+   "id": "5b11edab8a90",
+   "date": "2026-12-14",
+   "title": "ato conjunto rfb/cgibs nº 14, de 14 de dezembro de 2026",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
    "id": "f9d2b282c536",
    "date": "2026-12-14",
    "title": "Reforma Tributária: resolução fixa alíquota da CBS em 10,5%",
@@ -713,7 +816,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bd832f4401c3",
@@ -726,7 +829,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "88d3dedf7112",
@@ -1494,6 +1597,19 @@
    "tries": 1
   },
   {
+   "id": "e12773ac7fb8",
+   "date": "2026-12-11",
+   "title": "Quem pagará menos na Reforma Tributária? Veja setores com desconto na CBS",
+   "resumo": "Com alíquota de referência fixada em 10,5% pelo Senado para 2027, lei prevê cortes de 30% a 70% e imposto zerado",
+   "link": "https://www.band.com.br/economia/quem-pagara-menos-na-reforma-tributaria-veja-setores-com-desconto-na-cbs",
+   "source": "Band",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T02:57:21Z",
+   "tries": 1
+  },
+  {
    "id": "c61cdd32f7f0",
    "date": "2026-12-11",
    "title": "Liberadas novas APIs para Apuração de CBS — Receita Federal",
@@ -1850,123 +1966,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-12T02:59:38Z",
    "tries": 2
-  },
-  {
-   "id": "e6f1760bc2a3",
-   "date": "2026-12-11",
-   "title": "Split payment na reforma tributária: como fica o caixa em 2027?",
-   "resumo": "O split payment na reforma tributária entra em operação de forma gradual e opcional nas transações entre empresas (B2B) ao longo de 2027, alterando a forma",
-   "link": "https://www.band.com.br/economia/split-payment-na-reforma-tributaria-como-fica-o-caixa-em-2027",
-   "source": "Band",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "6f30961ddc61",
-   "date": "2026-12-11",
-   "title": "Plano de Contratações Anual",
-   "resumo": "PLANO DE CONTRATAÇÕES ANUAL - 2026 PCA 2026 09 12 2026 (.pdf 133,37 KBytes) Publicado e disponibilizado no site do CGIBS em 11/12/2026 PLANO DE CONTRATAÇÕES ANUAL - 2027 Plano de Contratações Anual 2027 20261211 (.pdf 371,12 KBytes) P...",
-   "link": "https://www.cgibs.gov.br/plano-de-contratacoes-anual",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 2
-  },
-  {
-   "id": "1b4bc8fe89cc",
-   "date": "2026-12-11",
-   "title": "Editais de Credenciamento",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/editais-de",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 2
-  },
-  {
-   "id": "9bb3999654b6",
-   "date": "2026-12-11",
-   "title": "A reforma tributária e a responsabilidade das instituições",
-   "resumo": "Sucesso depende de clareza sobre o que se paga e o que o Estado entrega, e de uma jurisprudência construída com respeito às escolhas do Congresso",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/a-reforma-tributaria-e-a-responsabilidade-das-instituicoes",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-11T09:33:21Z",
-   "tries": 1
-  },
-  {
-   "id": "22d0f9ab9e36",
-   "date": "2026-12-10",
-   "title": "Reforma Tributária: Senado aprova alíquota de referência de 10,5% para a CBS em 2027",
-   "resumo": "Senado aprova alíquota de referência de 10,5% para a CBS em 2027 e reduz percentual calculado pelo TCU. Entenda os impactos.",
-   "link": "https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
-  },
-  {
-   "id": "3dd4f5a6e8bb",
-   "date": "2026-12-10",
-   "title": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
-   "resumo": "Fim do PIS e da Cofins, redução de benefícios fiscais e propostas de tributação de bancos e plataformas digitais compõem o cenário tributário do próximo ano. Entenda o que já está definido e o que ...",
-   "link": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
-  },
-  {
-   "id": "b80983624fd4",
-   "date": "2026-12-10",
-   "title": "Reforma Tributária: Senado aprova alíquota de referência da CBS para 2027",
-   "resumo": "A implementação da reforma tributária sobre o consumo avança com a definição de parâmetros para a cobrança dos novos tributos. Nesta quarta-feira (9), o Plenário do Senado Federal aprovou o Projeto de Resolução (PRS) 76/2026, que fixa em 10,5% a alíquota de…",
-   "link": "https://cbic.org.br/reforma-tributaria-senado-aprova-aliquota-de-referencia-da-cbs-para-2027/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
-  },
-  {
-   "id": "90647b502e90",
-   "date": "2026-12-10",
-   "title": "Reforma Tributária: Senado define a alíquota da CBS a menos de um mês da cobrança. Veja o impacto nas empresas",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYWNwME1HM1NiWXA1S2s5TUtLbGhzUUFfZ1hoSW1kV2psNTlHV2Q5d015ajNQQVJUeVl3c0ZXNVM1VHBkLW95YWhmQXF4Y21uQkI5bTRyY3BQTGhodl9wSkxKamFxZnBRa1lJXzVCMUVLZlNlVjEtUmxBcXNCUXA4T045cERjZ2stWDEwZzMzd0U1dkxJTTkyX2dlR01jT0RjNDAtOXYyZnRxUUN5TDhWY3Z2cUVfb1BCZ21JLWFTc3FYSHh2d053RnY5WHdpcmMtNlV2Zi1UYVJUdVhoSl81V1RxVnNvQmdYaTFqU1ZLLWtadGd0UWFoZDU0NNIBigJBVV95cUxNNDhZS3l3aE9Kd0ZDWkVZS01CcGh2NXZ1dzBKYmlIaDJRSlBPa29XZ2dJeVNnMGRNZGtHQ3gxazd2MnplcHg2eDBmV1dNWFg0ZzJHX2ptYzVtaFN5R09KTEZqNGRjR3N2TmlrQTRfLWwxQ0lLNTdEaTBrQ0s0NDJDZy1nQ3VqSGZUQjBwS3RWSnpMdFdGZ09qUFdFcVQtbmpWVVVUbTRTdnlJY2dQOTRaLWtyU0V5QV9xcWliTktoTHFiY19saUVtaGxNZ3Y4SHppbDZDT09DY3FsVmxCYWo4MkRLam1TMEdVaWwzcVJaYnpaS3dOTUthVGlObjdzU2dmeDdiNnRnWWhhdw?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
-  },
-  {
-   "id": "4e1f9d91d42c",
-   "date": "2026-12-10",
-   "title": "Reforma tributária compromete fluxo de caixa das importadoras",
-   "resumo": "Pelo novo modelo, o tributo será recolhido no despacho aduaneiro, antes mesmo de a mercadoria ser entregue, o que pode levar até 60 dias Pixabay Adaptar os sistemas das empresas...",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 1
   }
  ],
  "decisivo": [

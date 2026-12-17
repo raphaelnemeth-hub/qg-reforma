@@ -1,28 +1,25 @@
 {
- "lastCheckAt": "2026-12-17T15:56:43Z",
- "lastCheckBr": "17/12/2026 12:56",
- "added": 28,
+ "lastCheckAt": "2026-12-17T20:17:24Z",
+ "lastCheckBr": "17/12/2026 17:17",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Câmara",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -34,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 6,
-   "new": 4
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -45,17 +42,171 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 88,
+   "found": 91,
    "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 20,
-   "new": 12
+   "new": 11
   }
  ],
  "items": [
+  {
+   "id": "1ea62de5ed35",
+   "date": "2026-12-17",
+   "title": "Reforma Tributária exige análise de contratos públicos",
+   "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+   "link": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-17T20:17:24Z"
+  },
+  {
+   "id": "8e3a9ce94a96",
+   "date": "2026-12-17",
+   "title": "Contratação de MEI pode gerar nova contribuição previdenciária",
+   "resumo": "Relatório do PLP 108/2021 prevê ampliar a cobrança da contribuição patronal sobre serviços prestados por microempreendedores individuais. Leia mais em https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
+   "link": "https://www.contabeis.com.br/noticias/81898/contratacao-de-mei-pode-gerar-nova-contribuicao-previdenciaria/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T20:17:24Z"
+  },
+  {
+   "id": "6fe851bc7c4f",
+   "date": "2026-12-17",
+   "title": "Jurídico Informa - Reforma Tributária: ministro do STF nega pedido de adiamento da cobrança do IBS e da CBS",
+   "resumo": "Decisão mantém, por ora, o cronograma de implementação da Reforma Tributária para janeiro de 2027 e será submetida à análise dos demais ministros do Supremo Tribunal Federal. Nesta quarta-feira (16/12), o ministro Dias Toffoli, do Supremo Tribunal Federal…",
+   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-ministro-do-stf-nega-pedido-de-adiamento-da-cobranca-do-ibs-e-da-cbs/",
+   "source": "Fecomércio MG",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "6a0644dce865",
+   "date": "2026-12-17",
+   "title": "Reforma Tributária: Acesso alternativo ao sistema de Opção pelo Regime Regular do IBS e da CBS",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "6621144508e1",
+   "date": "2026-12-17",
+   "title": "Reforma tributária: o que muda para empresas e consumidores",
+   "resumo": "Entenda o que muda com a reforma tributária, os novos impostos IBS e CBS, o cronograma até 2033 e os efeitos para empresas e consumidores.",
+   "link": "https://oespecialista.safra.com.br/reforma-tributaria-o-que-muda/",
+   "source": "Safra",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "018cc1860799",
+   "date": "2026-12-17",
+   "title": "Reforma tributária: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
+   "resumo": "",
+   "link": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/",
+   "source": "Exame",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "4635e1371b6d",
+   "date": "2026-12-17",
+   "title": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTEotZ25WYjhSd20wcjBkSDc1YXBoODhMZnZvSDVpMnNZRzJDbjhfSkZVbE1raHZuMnBJWjRjSWVwbWxuUDViQTd5TWxuYlZ0M3d6c2N4YTNzN21PNlBSUDdnaDhydGtTTDJYRmdIQURWaTF1TjFFdkdxZE52QWI2akFrY0FBencwVWVLSVM4RWJ3V1NIS3kyU3FNRzBWdkpTcXFXVjExTWs4QVNORDJ6bDZQR3VpSWZNYUM5TNIBwgFBVV95cUxPNGctem5JaVlKZHJUVWt3VUY1Q3oyMW9aWGk5Q0xSNnVUR1U0WjZNaFQ3VEVtWXFxYXpwQ2tuVjFhTW1fdWNNOVIxdHJhekRsLXYtYmhrVTBBUE96TDFuUW50ZDJQUXdQaElhYnl6enFTWXdYYWpOcWlfZ1NteGJ6SWphaE9kWWwzVXJYY3Bpc0RVRkJTbm95SnBpWHJXV0xlN3I1WU1SVHZQckVoaDZoWnVxN0NrOHRZQV9Ud3JqbU5WUQ?oc=5",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "955ea19b7278",
+   "date": "2026-12-17",
+   "title": "Reforma tributária: quando entra em vigor e qual é o cronograma até 2033",
+   "resumo": "Reforma tributária começa com a CBS e avança até 2033. Veja as datas, os tributos substituídos e o que muda para empresas e consumidores.",
+   "link": "https://oespecialista.safra.com.br/reforma-tributaria-cronograma-ate-2033/",
+   "source": "Safra",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "406d2f91be98",
+   "date": "2026-12-17",
+   "title": "Por ausência de previsão legal, Justiça exclui IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Juíza entendeu não haver previsão legal para a inclusão dos novos tributos na base do imposto estadual durante a transição da reforma tributária.",
+   "link": "https://www.migalhas.com.br/quentes/470802/justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "163513d5c2c3",
+   "date": "2026-12-17",
+   "title": "STF: Cinco ministros votam para manter cobrança de IBS e CBS em 2027",
+   "resumo": "Corte analisa referendo da decisão monocrática do ministro Dias Toffoli que manteve o cronograma de implementação da reforma tributária.",
+   "link": "https://www.migalhas.com.br/quentes/470822/stf-cinco-ministros-votam-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "9339463cd03b",
+   "date": "2026-12-17",
+   "title": "Reforma Tributária: Atos conjuntos estabelecem novas disposições relacionadas à regulamentação da Reforma Tributária do Consumo",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
+  {
+   "id": "f93a0c0727b6",
+   "date": "2026-12-17",
+   "title": "Juiz nega excluir IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Magistrado entendeu que exclusão dos novos tributos depende de previsão legal expressa.",
+   "link": "https://www.migalhas.com.br/quentes/470791/juiz-nega-excluir-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
+  },
   {
    "id": "b2dff9078eb0",
    "date": "2026-12-17",
@@ -108,79 +259,79 @@
    "id": "06cdca3b1209",
    "date": "2026-12-17",
    "title": "STF julga decisão que negou adiamento da reforma tributária",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ2RpQTFiZFlRSGYxbkM0RWZmcUlEM3FTQWMyTlRyLXBydC10bFpjU1psSkc3S3pwZElBa25lRGNqUW1OWGFCejMwdnh0ek85ZzBMQWUtaEt0cTV2dE1nVXlrdWxLd0Z6WWlVUDI5Uk5aTFVELTRsT1NwUFdlRG1yNGJqT2Zxal9DMUczTGNJUnVDUkREc0hLQUFnV01yVk8zRUJQY1QzSWhaSWJlVFkzd2p5NW9ZektBSHh6eHVEVUFkQQ?oc=5",
+   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
+   "link": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
    "source": "Consultor Jurídico",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e6afe7351c98",
    "date": "2026-12-17",
    "title": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWh1bnlPcWlLZ3NCLVJJTWNGZ3RId1NzYmRmZDQ0RkhoOGRxZFlUMDhzd25HdHhmbFRRZFBTNkN6M0JEeG5YMlNjN2pnVXhQTGo2UEdIZWNKYXgtcktDY2NOZ3dXZDhEWnF2ak9pSW5KcThzNnoyVFI2ZlRuWWRTM1F6WmJock9iNEdKeDZqREVDb3o0VDRBZ3JoLTRwbFN4ODg2NXNfeHNsM3NwUXlBd0FLNXdabHF3eUN0ZzZFRUYzaVpmYW1kcHVTWUxjT1Bk?oc=5",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/reforma-tributaria-o-que-muda-para-o-profissional-liberal-a-partir-de-2027.ghtm",
    "source": "UOL Economia",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "adbc465b4c6b",
    "date": "2026-12-17",
    "title": "IVA dual da reforma tributária: o que muda em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Semd5akkwSUptX0ZneHFZQ2NNTzFEdHBTaTJoVmJoTGFCUTZ5Q2xkYTZkbnpfdnFxUng3OGxwWkRLMWNGbG5kMExQR0JmX2NuVkVtcVhoRXUzc0dzVDlYdkk1NjNTRktreUl2S0ZQWXFWU2ozaFkyMUZjUEtjZ3M?oc=5",
+   "resumo": "IVA dual da reforma tributária avança em 2027 com CBS, IBS e Imposto Seletivo. Entenda o cronograma, os impactos e as novas regras.",
+   "link": "https://oespecialista.safra.com.br/iva-dual-reforma-tributaria-o-que-muda/",
    "source": "Safra",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f419dd9f76aa",
    "date": "2026-12-17",
    "title": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGZROE1mTVlQSzFmV1BIRHFZWU03clRYRmZhOGFDckIzRm5PU3F4Y2JlX05CdUZkcFhQUU5yR1ZSWmFHNGxDNWRMd0RCM0ZCdzhhd0pZNlhYbWVxX0ZwUGQzdl9sdUVkT2txTFQ4dVBiU3JMN3dGZmxGNlJmdzhldHFBdnNYVDAteEJmTkQzbWNmbm1uUGMtQjdmTkZ6NzJhb0lPMQ?oc=5",
+   "resumo": "Regime transitório prevê calendário escalonado de vencimentos, recolhimento por saldo estimado e compensação de créditos entre períodos de apuração.",
+   "link": "https://www.migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
    "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "aa9ee3eaa17a",
    "date": "2026-12-17",
    "title": "FALA, DUQUESA | O início da reforma tributária, com a cobrança da CBS em 1.º de janeiro de 2027, tem provocado uma série de boatos no mercado e criado pânico entre os brasileiros. Na coluna desta quinta, Maria Carolina G",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZ3dtWVV0YTQ5VjZmclhPcmRFX2RaOS10dnM1V0t3eU93YTlvYW1BUUEwbTJ5alc5QWVaWWV2QmZVMG5FT3RlSEd0aElKYmVXYm5iREdn?oc=5",
+   "resumo": "2,839 likes, 115 comments - estadao no December 17, 2026: \"FALA, DUQUESA | O início da reforma tributária, com a cobrança da CBS em 1.º de janeiro de 2027, tem provocado uma série de boatos no mercado e criado pânico entre os brasileiros. Na coluna desta…",
+   "link": "https://www.instagram.com/reel/DhDPFbZBK9D/",
    "source": "Instagram",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c495aa996dd8",
    "date": "2026-12-17",
    "title": "Jurídico Informa - Reforma Tributária: novas regras estabelecem prazos diferenciados para recolhimento do IBS e da CBS em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRVQ0b2haNEY2NkRnNGFyYTNMbGtXSFRueG1XTnVjd3RMcXd3NThhQmRJRldSNXRZV0l0aVNST0x0Z1pCb0Y4aHQxa0ljM2hjUHlrVFZlM0wyMk02WVFRV0VaZkY5ZDVET2Jud2tSQzVWMTA3WWRlZEFvNXppMXpKeUhfNzZvT2Y4NUtsSURMa3dNN1BmTXZIOW9fanJvTy0tY1ZkRVdkSFZVUVdLRlBEQVlIdnpPSE83UXR3U2tBQ2tRN3E5S195Um1RRjBCV0cxYWJTRDhhNG54eG5MenVhSWNQczNhOVIxODRyTnJaajVWdzg?oc=5",
+   "resumo": "Medida amplia o prazo para pagamento do saldo a recolher dos novos tributos, mantendo, em regra, a obrigatoriedade de recolhimento mensal do saldo estimado. Foi publicado, no Diário Oficial da União (DOU) de 15 de dezembro de 2026, o Ato Conjunto RFB/CGIBS nº…",
+   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-novas-regras-estabelecem-prazos-diferenciados-para-recolhimento-do-ibs-e-da-cbs-em-2027/",
    "source": "Fecomércio MG",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "cd9af2b02f49",
@@ -245,6 +396,19 @@
    "tag": "Legislação",
    "addedAt": "2026-12-17T09:20:33Z",
    "tries": 2
+  },
+  {
+   "id": "d2a11b95e93a",
+   "date": "2026-12-16",
+   "title": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 - CGIBS",
+   "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração. Confira o Ato Conjunto nº 15",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T20:17:24Z",
+   "tries": 1
   },
   {
    "id": "2c438f6b25e4",
@@ -711,27 +875,27 @@
    "id": "0bfde6bf24b6",
    "date": "2026-12-15",
    "title": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd3ppV250Qll2OGNvUk9PdW9pTzZqUXVMdjkyT0ctaXhrT0hVX2U4NjY3UFc2eDNpVU9DSXZPdGJlUTMyUER2TWhBWTRQVFhhcWNLUVVMSXE1akdIT1FIcERNempZT0ZfSHE3S1N5OVdlU3pHZTBsZXJaNzQ1dm81QmdNcHp3cTdzZlhRU25WYWM0a0JzTWNQNktRdXVrQlF2UFpHakE4cVpqMkRQR2VEUjkxaUpfYUtRTktHUXpDcmMzZWJUR1gw?oc=5",
+   "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon...",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-publicacao-detalha-emissao-e-procedimentos-de-documentos-fiscais-eletronicos/",
    "source": "Sistema FENACON",
    "official": false,
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "388a15d23700",
    "date": "2026-12-15",
    "title": "Adiantamento de clientes no IBS e na CBS (parte 1 de 3)",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa29wbXg3U3FnZ1A3RUN2ZnRfaEt0ZmhTUDhGdHZNS0lhQWJlTHhZSHQzX1JaY29aUkxGRkxuT2diNE9RNnBuU1FWOHpsbjVVNHNyWkVpdVdWZ0xFOEtMWVc1eHcwelR1bGdPLU02eDBJVVhFLWV2akg3eXpSZ2pZdWUyMTQtdGhjMWFyV254TWdIQkVlZ1J5ZWx6VQ?oc=5",
+   "resumo": "Por Adauto Lúcio S. Dutra. A antecipação na LC 214/25 e as mudanças do decreto 13.194/26.",
+   "link": "https://www.migalhas.com.br/depeso/470528/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-1-de-3",
    "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "53341eb241f9",
@@ -1015,27 +1179,27 @@
    "id": "dd5e84ad4b5d",
    "date": "2026-12-14",
    "title": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único - CGIBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFQzTldjSlBDam9VaExPQWgyY0pnVVMtTld2d2xUcjZuN1V6d3kyUVlMWF9IcjNwb01BWlZCb3lmYkU3akRSZTNjb3hiWFRIU1dFNHJGU1hMVEt1bzlld1ZUNDRDODdZQlNBb0FfQVVkNVdSemxIM3ZGWm9SRmNPbjBrdm1ZTG5WOV81akRYSlJJdXJWYVJqUmdHdDFqeW5vTmRUVV90Tk9xS2ZOdnpkTm5DUmc?oc=5",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 12 reúne as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica da Reforma",
+   "link": "https://cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4c81baa0e072",
    "date": "2026-12-14",
    "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWplOHA5SnlUR2paOEtRZnVJRW9rdVJvTWlhMDljajRzb29KQ2JzaGJYOEFjX2UzeW8zWjVPNGU0TWtBSnAwLTl4bWNlR3FHRl9SakppSWNUVXFsNGRNQ1dPNWpSa2ZXSTFUbDBuNzZkMDNtdDhBR2ZVdjFaUTJuRVI2RlZMSUZmUTVySDBCdjhyVWREck00dGxnWFBHUDJkc1E?oc=5",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2c9233b26d2e",
@@ -1802,174 +1966,6 @@
    "category": "cap",
    "tag": "Capacitação",
    "addedAt": "2026-12-12T17:56:49Z"
-  },
-  {
-   "id": "9752191de7dd",
-   "date": "2026-12-12",
-   "title": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
-   "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z"
-  },
-  {
-   "id": "220fd28c3da4",
-   "date": "2026-12-12",
-   "title": "Competência judicial da reforma tributária segue indefinida",
-   "resumo": "A um mês da cobrança da CBS, ainda não há uma definição sobre como será estruturado o contencioso judicial da reforma tributária do consumo",
-   "link": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "e6c68e9b2bb9",
-   "date": "2026-12-12",
-   "title": "CNS pede ao STF adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
-   "link": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "59a13152fc3e",
-   "date": "2026-12-12",
-   "title": "Reforma tributária: quem não está desesperado, está mal informado, diz advogado",
-   "resumo": "A poucos meses do início da transição, os grandes princípios da reforma tributária do consumo já estão definidos. O que falta — e preocupa — são os detalhes operacionais. “O diabo mora nos detalhes”, resumem os advogados Paulo Andrade e Roberto Sales, sócios…",
-   "link": "https://www.infomoney.com.br/business/reforma-tributaria-quem-nao-esta-desesperado-esta-mal-informado-diz-advogado/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T17:56:49Z",
-   "tries": 1
-  },
-  {
-   "id": "33d45bacf0d2",
-   "date": "2026-12-11",
-   "title": "Fisco e Comitê do IBS atualizam regras da nota fiscal de serviços",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUVOc01SUHFPN3UzT2s3ZnJxd3NXeG80RDR4RWF3U0s2eDY0YjhkVFByN0k5U2lJcVBmOFFUR1BncTZEMENDOWhsZmZiX08xTWZzWUZrTko2Rzd1bzl3YTAwbEdOSGVaYlZob3pjZHdrNFZ3dVZ0TFVUWWlxa0cyVHBLX0Vqb1EyZWV3VUVJSk5mcWZLMWlmWHRtRWZuZzkyZDA0d0NEV2hZWnRIZzJzWlFxcG9mdw?oc=5",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 1
-  },
-  {
-   "id": "6f30961ddc61",
-   "date": "2026-12-11",
-   "title": "Plano de Contratações Anual",
-   "resumo": "PLANO DE CONTRATAÇÕES ANUAL - 2026 PCA 2026 09 12 2026 (.pdf 133,37 KBytes) Publicado e disponibilizado no site do CGIBS em 11/12/2026 PLANO DE CONTRATAÇÕES ANUAL - 2027 Plano de Contratações Anual 2027 20261211 (.pdf 371,12 KBytes) P...",
-   "link": "https://www.cgibs.gov.br/plano-de-contratacoes-anual",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 1
-  },
-  {
-   "id": "1b4bc8fe89cc",
-   "date": "2026-12-11",
-   "title": "Editais de Credenciamento",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/editais-de",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 2
-  },
-  {
-   "id": "e12773ac7fb8",
-   "date": "2026-12-11",
-   "title": "Quem pagará menos na Reforma Tributária? Veja setores com desconto na CBS",
-   "resumo": "Com alíquota de referência fixada em 10,5% pelo Senado para 2027, lei prevê cortes de 30% a 70% e imposto zerado",
-   "link": "https://www.band.com.br/economia/quem-pagara-menos-na-reforma-tributaria-veja-setores-com-desconto-na-cbs",
-   "source": "Band",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T02:57:21Z",
-   "tries": 1
-  },
-  {
-   "id": "c61cdd32f7f0",
-   "date": "2026-12-11",
-   "title": "Liberadas novas APIs para Apuração de CBS — Receita Federal",
-   "resumo": "Soluções para consulta de dados e emissão de DARF relativas à apuração de CBS já podem ser acessadas.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "9f8572d158e9",
-   "date": "2026-12-11",
-   "title": "Crédito de CBS em estoques pode afetar empresas do Simples",
-   "resumo": "Empresas do Simples que optarem pelo regime regular de IBS e CBS podem não ter crédito sobre estoques de 2026, aponta artigo.",
-   "link": "https://www.contabeis.com.br/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "52ed4fa7a4c7",
-   "date": "2026-12-11",
-   "title": "Reforma tributária: nova alíquota é definida e prazo de dezembro se aproxima",
-   "resumo": "Reforma tributária entra em nova etapa em 15 de dezembro. Veja os prazos, a alíquota da CBS e as mudanças previstas para 2027.",
-   "link": "https://www.suno.com.br/noticias/reforma-tributaria-impostos-2027/",
-   "source": "Suno - Investimentos Inteligentes",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "b41826d75973",
-   "date": "2026-12-11",
-   "title": "Questionável limitação da compensação cruzada da CBS pretendida pela Receita",
-   "resumo": "Para compensação do CBS, Receita Federal tem dado indícios de que apenas saldos credores de PIS e Cofins poderão ser utilizados",
-   "link": "https://conjur.com.br/2026-dez-11/questionavel-limitacao-da-compensacao-cruzada-da-cbs-pretendida-pela-receita/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 2
-  },
-  {
-   "id": "560cd2160f74",
-   "date": "2026-12-11",
-   "title": "Reforma tributária e agronegócio: omissões que restam, ADI 8.053 e PLP 337/26",
-   "resumo": "A poucos dias do início da cobrança integral da CBS, a reforma tributária do consumo ainda não está pronta para o agronegócio",
-   "link": "https://conjur.com.br/2026-dez-11/reforma-tributaria-e-agronegocio-as-omissoes-que-restam-a-adi-8053-e-o-plp-337-2026/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
   }
  ],
  "decisivo": [

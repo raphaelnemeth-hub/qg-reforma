@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-17T02:57:21Z",
- "lastCheckBr": "16/12/2026 23:57",
- "added": 26,
+ "lastCheckAt": "2026-12-17T09:20:33Z",
+ "lastCheckBr": "17/12/2026 06:20",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,17 +42,81 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 12
+   "found": 89,
+   "new": 9
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 21,
+   "found": 20,
    "new": 13
   }
  ],
  "items": [
+  {
+   "id": "cd9af2b02f49",
+   "date": "2026-12-17",
+   "title": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+   "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às…",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+   "source": "Senado Federal",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-17T09:20:33Z"
+  },
+  {
+   "id": "374f78f5451b",
+   "date": "2026-12-17",
+   "title": "Governo vê alíquota de 10,5% da CBS como insuficiente para garantir meta de arrecadação",
+   "resumo": "Nova contribuição pode ser reduzida por medida provisória se reforma tributária arrecadar mais que o previsto",
+   "link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-ve-aliquota-de-105-da-cbs-como-insuficiente-para-garantir-meta-de-arrecadacao.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
+   "id": "fe8ab30cd94c",
+   "date": "2026-12-17",
+   "title": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas...",
+   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
+   "id": "b5362e74df3a",
+   "date": "2026-12-17",
+   "title": "O custo social do adiamento da reforma tributária",
+   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
+   "id": "fd6fc46bb20e",
+   "date": "2026-12-17",
+   "title": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpIVXh0cThmaDhFTkNiUG9JaXRMRzU1YkI2VThlWC1xWTVfYVVnTml0N0JxMXBUdEZ1Q0NvV0MtdjRUQk1LRFcxV0FmWXFsdzlNS0I3b2V2T2VhbE9WZk9YdjVIM3Z3MEc5WTRtWGVFMHVqYUlVY0RRWG9hbW4ybVQ5NjBnb042YjQzYVRqeW1oVlRaZnUzRF9DMTBYOU1ZbFZZNDFHancxZldaNTQ4QXhYaW96MlkxVnR1bWhR0gHMAUFVX3lxTFB5QnJTckYzRjIxeU9TbFZ6S0FlcFJZSTJtWUFka2FFY3cwanhSVTFJUWJuRTNwT1RqMmN4YVFicVZNbnJoRG1ScDhLYXRZUTZzWUlJbG9JOEZJWWVqOHVWUFpNRnhzcU1NYm5abVVmLVJSOWZMSGF3XzNWMFl4WUFRN01xb3lmQTF3TWRYd3l1aGZfX1pzR3FKNDRrOVY4TXFsaDNSNVlsZE9zLVhqWk1SS3hNRzR5WHcwVk5XMTVSek9DQ1lfbXFpU3psUw?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
   {
    "id": "2c438f6b25e4",
    "date": "2026-12-16",
@@ -108,14 +172,14 @@
    "id": "9d1b83922293",
    "date": "2026-12-16",
    "title": "Reforma tributária muda regras de IBS e CBS para pequeno e médio produtor rural a partir de 2027",
-   "resumo": "",
+   "resumo": "Artigo no Globo Rural explica o que muda para pequeno e médio produtor com IBS e CBS em 2027, segundo a LC 214/2025: limite de R$ 3,6 milhões.",
    "link": "https://www.webtvparacatu.com.br/noticias/reforma-tributaria-muda-regras-de-ibs-e-cbs-para-pequeno-e-medio-produtor-rural-a-partir-de-2027",
    "source": "WebTV Paracatu",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T02:57:21Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8c1cfc8e19fb",
@@ -793,6 +857,19 @@
    "tries": 1
   },
   {
+   "id": "2c9233b26d2e",
+   "date": "2026-12-14",
+   "title": "OAB-GO lança cartilha sobre os impactos da reforma tributária na advocacia",
+   "resumo": "A Ordem dos Advogados do Brasil – Seção Goiás (OAB-GO) lançou, nesta segunda-feira (14 de dezembro), durante a 10ª sessão do Conselho Seccional, a cartilha Reforma Tributária e Advocacia. Elaborado pela Comissão de Direito Tributário, o material reúne, em 33…",
+   "link": "https://www.oabgo.org.br/oab-go-lanca-cartilha-sobre-os-impactos-da-reforma-tributaria-na-advocacia/",
+   "source": "OAB Goiás",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
    "id": "5b11edab8a90",
    "date": "2026-12-14",
    "title": "ato conjunto rfb/cgibs nº 14, de 14 de dezembro de 2026",
@@ -803,7 +880,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T02:57:21Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f9d2b282c536",
@@ -1597,6 +1674,32 @@
    "tries": 1
   },
   {
+   "id": "6f30961ddc61",
+   "date": "2026-12-11",
+   "title": "Plano de Contratações Anual",
+   "resumo": "PLANO DE CONTRATAÇÕES ANUAL - 2026 PCA 2026 09 12 2026 (.pdf 133,37 KBytes) Publicado e disponibilizado no site do CGIBS em 11/12/2026 PLANO DE CONTRATAÇÕES ANUAL - 2027 Plano de Contratações Anual 2027 20261211 (.pdf 371,12 KBytes) P...",
+   "link": "https://www.cgibs.gov.br/plano-de-contratacoes-anual",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
+   "id": "1b4bc8fe89cc",
+   "date": "2026-12-11",
+   "title": "Editais de Credenciamento",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/editais-de",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-17T09:20:33Z",
+   "tries": 1
+  },
+  {
    "id": "e12773ac7fb8",
    "date": "2026-12-11",
    "title": "Quem pagará menos na Reforma Tributária? Veja setores com desconto na CBS",
@@ -1862,110 +1965,6 @@
    "tag": "Legislação",
    "addedAt": "2026-12-12T02:59:38Z",
    "tries": 1
-  },
-  {
-   "id": "521a494b411a",
-   "date": "2026-12-11",
-   "title": "CNS pede ao Supremo adiamento e noventena para a CBS em 2027",
-   "resumo": "A cobrança integral do novo tributo está prevista para 1º de janeiro de 2027",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/cns-pede-ao-supremo-adiamento-e-noventena-para-a-cbs-em-2027",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "e146e7bacf7d",
-   "date": "2026-12-11",
-   "title": "Reforma Tributária: a alíquota da CBS mudou. A preparação das empresas não pode esperar.",
-   "resumo": "",
-   "link": "https://www.crowe.com/br/crowemacro/insights/reforma-tributaria-a-aliquota-da-cbs-mudou",
-   "source": "Crowe",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 2
-  },
-  {
-   "id": "cc2564b60453",
-   "date": "2026-12-11",
-   "title": "Reforma Tributária: Liberadas novas APIs para Apuração de CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "33d45bacf0d2",
-   "date": "2026-12-11",
-   "title": "Fisco e Comitê do IBS atualizam regras da nota fiscal de serviços",
-   "resumo": "Ato publicado no DOU aprova novas especificações técnicas relacionadas aos tributos da reforma tributária. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-diario-oficial/fisco-e-comite-do-ibs-atualizam-regras-da-nota-fiscal-de-servicos/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "1426cb77ad25",
-   "date": "2026-12-11",
-   "title": "Reforma tributária eleva imposto da água mineral a 10,5% em 2027, diz Abinam",
-   "resumo": "Associação Brasileira da Indústria de Águas Minerais informa que, atualmente, o produto tem alíquota zero e alerta para o aumento expressivo da carga tributária",
-   "link": "https://www.band.com.br/economia/reforma-tributaria-eleva-imposto-da-agua-mineral-a-105-em-2027-diz-abinam",
-   "source": "Band",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "e9c3da54f7b5",
-   "date": "2026-12-11",
-   "title": "Senado fixa CBS em 10,5% e redutor de 39,7% para compras públicas",
-   "resumo": "Resolução com a alíquota do imposto foi publicada no “Diário Oficial da União” desta 6ª feira. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-congresso/senado-fixa-cbs-em-105-e-redutor-de-397-para-compras-publicas/",
-   "source": "Poder360",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "c3ffacd4ab77",
-   "date": "2026-12-11",
-   "title": "Pesquisa da CNI: 77% das indústrias querem adiar início do novo imposto da reforma tributária",
-   "resumo": "Empresários defendem ao menos seis meses a mais para a CBS, que começa em janeiro de 2027; 71% veem risco à produção e às vendas",
-   "link": "https://acritica.net/economia/cni-pesquisa-industria-adiamento-cbs-reforma-tributaria/",
-   "source": "A Crítica de Campo Grande",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 1
-  },
-  {
-   "id": "de4e0844dceb",
-   "date": "2026-12-11",
-   "title": "Reforma Tributária: Receita Federal divulga manual para utilização de créditos de PIS e Cofins na compensação com a CBS",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/11/reforma-tributaria-receita-federal-divulga-manual-para-utilizacao-de-creditos-de-pis-e-cofins-na-compensacao-com-a-cbs.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-12T02:59:38Z",
-   "tries": 2
   }
  ],
  "decisivo": [

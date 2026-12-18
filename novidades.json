@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-18T16:25:27Z",
- "lastCheckBr": "18/12/2026 13:25",
- "added": 23,
+ "lastCheckAt": "2026-12-18T20:41:41Z",
+ "lastCheckBr": "18/12/2026 17:41",
+ "added": 25,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -42,8 +42,8 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 14
+   "found": 90,
+   "new": 15
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,95 @@
   }
  ],
  "items": [
+  {
+   "id": "6be60ade854f",
+   "date": "2026-12-18",
+   "title": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+   "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z"
+  },
+  {
+   "id": "5cc65ddf2290",
+   "date": "2026-12-18",
+   "title": "STF mantém cronograma da CBS e do IBS para 2027",
+   "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z"
+  },
+  {
+   "id": "fa965258daee",
+   "date": "2026-12-18",
+   "title": "STF forma maioria para manter cobrança de IBS e CBS em 2027",
+   "resumo": "Ações questionam a observância da anterioridade nonagesimal e apontam pendências na regulamentação dos novos tributos.",
+   "link": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "9f75f43b7094",
+   "date": "2026-12-18",
+   "title": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS",
+   "resumo": "Por Iuri Vilas Boas, Sofia Pazini Galiano. Reforma tributária pode reproduzir a tributação sobre tributos durante o período de transição. A controvérsia sobre a inclusão do IBS e da CBS na base de ...",
+   "link": "https://www.migalhas.com.br/depeso/470906/o-paradoxo-da-reforma-tributaria-ibs-e-cbs-na-base-de-calculo-do-icms",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "b5833632d309",
+   "date": "2026-12-18",
+   "title": "STF mantém início da reforma tributária em janeiro de 2027",
+   "resumo": "Por 7 votos a 3, plenário referendou decisão de Dias Toffoli; divergência inaugurada por Luiz Fux defendia a observância da noventena para a cobrança da CBS.",
+   "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "2105200c8985",
+   "date": "2026-12-18",
+   "title": "Split payment: o que as empresas precisam fazer antes da nova etapa da Reforma Tributária?",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/18/split-payment-o-que-as-empresas-precisam-fazer-antes-da-nova-etapa-da-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "a8b1cfe6b92d",
+   "date": "2026-12-18",
+   "title": "O que é split payment, quando começa e o que muda com a reforma tributária?",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/o-que-e-split-payment-quando-comeca-e-o-que-muda-com-a-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
   {
    "id": "026e24e67fe4",
    "date": "2026-12-18",
@@ -115,7 +204,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d05755a6bc81",
@@ -154,6 +243,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T10:15:28Z",
+   "tries": 1
+  },
+  {
+   "id": "a4c2079ea3c4",
+   "date": "2026-12-17",
+   "title": "Optantes do Simples Nacional poderão aproveitar crédito presumido de CBS sobre estoques",
+   "resumo": "Ato Declaratório Interpretativo RFB nº 10/2026 esclarece que empresas que optarem pela apuração da contribuição pelo regime regular poderão aproveitar créditos sobre estoques existentes em 1º de janeiro de 2027,...",
+   "link": "https://fenacon.org.br/reforma-tributaria/optantes-do-simples-nacional-poderao-aproveitar-credito-presumido-de-cbs-sobre-estoques/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-18T20:41:41Z",
    "tries": 1
   },
   {
@@ -625,7 +727,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "abd6acf2401b",
@@ -1471,6 +1573,97 @@
    "tries": 1
   },
   {
+   "id": "c8bae19d1e6f",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm5McHVTYnc1b1BIVWZDTXFncXVGakhoQ3E5ZEdubGJtMHpfWkwyZmtDMmhiZWFzZ0d4TVU2enAtYXZHSWQ2S3RqenMwekdUUnNjYU9Id09nU2JERnIzTXVveWlzM1hVQkdiM1B5OXp0ajBqV0tTXy10MTJ0MFJZaTNFTWQ5aTNGVzNCb3hJcFRUaE4temFlNHNsd0xJc2JBUFN0OU56dWdqLW9kbFBDYzZnQWPSAcMBQVVfeXFMTkhTTVJqei1EQUdEMnVLS19nM1FKd2xGTi1kcXhPclJRa1hYb2hsN2pOeUtYaERnM1ZIeDlKZkltQkQ3aTJsSkIyU2g0Q2JfSzhqcWt4V1VZLTRiOEpLTDRSTU5OSnFyZG54aDJpZUl5QkI2QmJDU2VCOERCZV9tS0R4am45T2dLbW5tSUpyOWZRYjJlWHlXYVJySm1VakpPX20wWHFCYm9iSmF1OVdPVjd3RHBjZldUTVFoZWRIOUFmemxn?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "00d7940e16be",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
+   "resumo": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11). As normas estabelecem critérios para a estimativa do valor de mercado de imóveis para fins de definição do…",
+   "link": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "74dda154aa8d",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: crédito da CBS sobre estoques",
+   "resumo": "Entenda como o crédito presumido da CBS sobre estoques de veículos pode afetar o fluxo de caixa das empresas na transição tributária.",
+   "link": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "1f8c33484d2a",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: Receita Federal regulamenta o uso de créditos de PIS e Cofins para compensação com a CBS",
+   "resumo": "Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e define as condições para o aproveitamento dos saldos remanescentes após a extinção das contribuições",
+   "link": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "ccd2b519e453",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
+   "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
+   "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "0a4420ef6293",
+   "date": "2026-12-14",
+   "title": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Magnific Por Comunicação Fenacon...",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
+   "id": "270fea7c4c7a",
+   "date": "2026-12-14",
+   "title": "OAB SP orienta advogados autônomos sobre CNPJ obrigatório e cobrança da CBS em 2027",
+   "resumo": "A partir de janeiro, profissionais que atuam em nome próprio deverão se inscrever no Cadastro Nacional da Pessoa Jurídica; Comissão de Direito Tributário explica as mudanças e recomenda providências",
+   "link": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-14-1654-oab-sp-orienta-advogados-autonomos-sobre-cnpj-obrigatorio-e-cobranca-da-cbs-em",
+   "source": "oabsp.org.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T20:41:41Z",
+   "tries": 1
+  },
+  {
    "id": "728c9e487560",
    "date": "2026-12-14",
    "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
@@ -1776,194 +1969,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "597436affba1",
-   "date": "2026-12-14",
-   "title": "IBS e CBS: cancelamentos mudam só em 2028",
-   "resumo": "Ato conjunto uniformiza regras fiscais, mas nove prazos de cancelamento só terão efeitos em 2028. Leia mais em https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
-   "link": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "089a3d559f34",
-   "date": "2026-12-14",
-   "title": "NFC-e: quando informar CPF, CNPJ e endereço",
-   "resumo": "Nova regra da NFC-e define quando informar CPF ou CNPJ do adquirente e o endereço do destinatário nas operações com IBS e CBS . Veja os casos. Leia mais em https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
-   "link": "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "2e16691f7f26",
-   "date": "2026-12-14",
-   "title": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
-   "resumo": "Foto: Alan Martins / Unsplash · Licença Unsplash Emenda Constitucional 143 preserva compensação de créditos antigos com a CBS , mas prevê restrição a outras compensações cruzadas se houver gatilho fiscal. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "76ec4f9015a0",
-   "date": "2026-12-14",
-   "title": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "6e8e2de47c33",
-   "date": "2026-12-14",
-   "title": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
-   "resumo": "Nova versão do Guia Prático altera orientações sobre a Reforma Tributária e atualiza o preenchimento e a validação dos registros C100, C190 e E310. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "4b811d9669d0",
-   "date": "2026-12-14",
-   "title": "CBS: Receita libera APIs para emitir DARF e consultar dados",
-   "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "eb676e88eeda",
-   "date": "2026-12-14",
-   "title": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
-   "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash A Receita Federal desativa o Ambiente Beta da CBS a partir desta segunda-feira (14) para preparar os sistemas da Reforma Tributária para 2027. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "2a143dfefa72",
-   "date": "2026-12-14",
-   "title": "Jurídico Informa - Reforma Tributária: Senado fixa alíquota de referência da CBS em 10,5% para 2027",
-   "resumo": "Com a aplicação das regras de transição, a alíquota-padrão da CBS será de 10,4% em 2027. A definição do percentual é fundamental para o planejamento tributário e financeiro das empresas. Foi publicada no Diário Oficial da União da última sexta-feira (11/12) a…",
-   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/",
-   "source": "Fecomércio MG",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "201dcb1fec01",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "457b31fdc051",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: prorrogado o IPI sobre bens sujeitos ao Imposto Seletivo até que o novo imposto comece a ser cobrado",
-   "resumo": "EC nº 143/2026 mantém o IPI sobre bens sujeitos ao Imposto Seletivo e condiciona sua extinção à cobrança do novo tributo.",
-   "link": "https://www.mattosfilho.com.br/unico/reforma-tributaria-ipi-imposto-seletivo/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "e0fae3b753a0",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: ato regulamenta a emissão de documentos fiscais eletrônicos do IBS e da CBS",
-   "resumo": "A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) divulgaram Ato Conjunto RFB/CGIBS 12/2026, que disciplina a emissão e os demais procedimentos aplicáveis aos documentos fiscais el",
-   "link": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-ato-regulamenta-a-emissao-de-documentos-fiscais-eletronicos-do-ibs-e-da-cbs",
-   "source": "Confederação Nacional de Municípios (CNM)",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "39128dfb03d3",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
-   "resumo": "Ato conjunto consolida regras de emissão, eventos e ajustes de 18 documentos fiscais relativos ao IBS e à CBS",
-   "link": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "b74ca3298058",
-   "date": "2026-12-14",
-   "title": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
-   "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "22f8c4a5b0e2",
-   "date": "2026-12-14",
-   "title": "Reforma: Emenda 143 mantém o IPI até o início do Imposto Seletivo",
-   "resumo": "Emenda 143 mantém o IPI até o Imposto Seletivo entrar em vigor, em 2/2/2027. Veja por que a redução a zero das alíquotas foi adiada.",
-   "link": "https://noticias.iob.com.br/reforma-emenda-143-ipi-imposto-seletivo/",
-   "source": "IOB Notícias",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "c29880aa438b",
-   "date": "2026-12-14",
-   "title": "Ação no STF cita noventena e pede adiamento da cobrança da CBS para março",
-   "resumo": "Confederação Nacional de Serviços argumenta que prazo legal de 90 dias desde fixação da alíquota, na semana passada, não pode ser descumprido",
-   "link": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
   }
  ],
  "decisivo": [

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-18T03:40:02Z",
- "lastCheckBr": "18/12/2026 00:40",
- "added": 23,
+ "lastCheckAt": "2026-12-18T10:15:28Z",
+ "lastCheckBr": "18/12/2026 07:15",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,23 +36,36 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 92,
-   "new": 11
+   "new": 9
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 20,
-   "new": 11
+   "found": 17,
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "26bffdd5239e",
+   "date": "2026-12-18",
+   "title": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T10:15:28Z",
+   "tries": 1
+  },
   {
    "id": "fc810e7a2905",
    "date": "2026-12-17",
@@ -1009,7 +1022,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T03:40:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8d5a1f8cc146",
@@ -1326,6 +1339,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-15T08:12:32Z",
+   "tries": 1
+  },
+  {
+   "id": "728c9e487560",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T10:15:28Z",
+   "tries": 1
+  },
+  {
+   "id": "b9ceec923e8f",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: menos pressa, mais sensatez",
+   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T10:15:28Z",
    "tries": 1
   },
   {
@@ -1921,45 +1960,6 @@
    "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
    "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
    "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "b2adf290f78a",
-   "date": "2026-12-14",
-   "title": "As Áreas de Livre Comércio na Reforma Tributária",
-   "resumo": "Por Gustavo Vaz Faviero. O que o Congresso protegeu e a tributação da CBS sobre produtos rurais.",
-   "link": "https://www.congressoemfoco.com.br/artigo/132431/as-areas-de-livre-comercio-na-reforma-tributaria",
-   "source": "Congresso em Foco",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "f83192568661",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Regras e Procedimentos para emissão de Documentos Fiscais",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "a0d38c14db6c",
-   "date": "2026-12-14",
-   "title": "Receita Federal prepara sistemas para início da cobrança da CBS em 2027",
-   "resumo": "Medida prepara sistemas da reforma tributária para 2027; ambiente piloto segue aberto para testes de contribuintes. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/receita-federal-prepara-sistemas-para-inicio-da-cobranca-da-cbs-em-2027/",
-   "source": "Poder360",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

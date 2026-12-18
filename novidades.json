@@ -1,13 +1,13 @@
 {
- "lastCheckAt": "2026-12-17T23:44:50Z",
- "lastCheckBr": "17/12/2026 20:44",
- "added": 25,
+ "lastCheckAt": "2026-12-18T03:40:02Z",
+ "lastCheckBr": "18/12/2026 00:40",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Agência Câmara",
@@ -17,10 +17,9 @@
   },
   {
    "name": "Receita Federal",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Agência Brasil",
@@ -32,28 +31,66 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 7,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 91,
-   "new": 8
+   "found": 92,
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 23,
-   "new": 15
+   "found": 20,
+   "new": 11
   }
  ],
  "items": [
+  {
+   "id": "fc810e7a2905",
+   "date": "2026-12-17",
+   "title": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+   "resumo": "Estátua da Justiça em frente ao edifício-sede do Supremo Tribunal Federal (STF) (Foto: Marcello Casal Jr./Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/02/justica-stf.png?fit=1170%2C700&quality=70&strip=all\" />Se…",
+   "link": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T03:40:02Z"
+  },
+  {
+   "id": "71596b4e7963",
+   "date": "2026-12-17",
+   "title": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
+   "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T03:40:02Z",
+   "tries": 1
+  },
+  {
+   "id": "f9f275c6eff8",
+   "date": "2026-12-17",
+   "title": "Supremo tem maioria contra adiamento da reforma tributária",
+   "resumo": "Seis ministros já acompanharam a decisão de Dias Toffoli que negou pedidos de prorrogação dos prazos para cobrança da CBS e do IBS",
+   "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T03:40:02Z",
+   "tries": 1
+  },
   {
    "id": "37bcd9e20fe8",
    "date": "2026-12-17",
@@ -89,7 +126,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f8e2bff34bcb",
@@ -449,6 +486,19 @@
    "tries": 2
   },
   {
+   "id": "abd6acf2401b",
+   "date": "2026-12-16",
+   "title": "CNS pede ao Supremo adiamento da cobrança da CBS em respeito à noventena",
+   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
+   "link": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T03:40:02Z",
+   "tries": 1
+  },
+  {
    "id": "5ca4abdc2ea4",
    "date": "2026-12-16",
    "title": "ATO CONJUNTO RFB/CGIBS Nº 18, DE 15 DE DEZEMBRO DE 2026 Dispõe sobre a autorização para transferência de propriedade de ben",
@@ -459,7 +509,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "630d40f79f58",
@@ -472,7 +522,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d2a11b95e93a",
@@ -949,6 +999,19 @@
    "tries": 1
   },
   {
+   "id": "98e25522dea5",
+   "date": "2026-12-15",
+   "title": "Versões dos esquemas XSD da DeRE",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/15181551-06-versoes-dos-esquemas-xsd-da-dere-15-12-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T03:40:02Z",
+   "tries": 1
+  },
+  {
    "id": "8d5a1f8cc146",
    "date": "2026-12-15",
    "title": "ATO CONJUNTO RFB/CGIBS Nº 17, DE 15 DE DEZEMBRO DE 2026 Dispõe sobre a dispensa de habilitação de que tratam os arts. 161,",
@@ -959,7 +1022,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0bfde6bf24b6",
@@ -1901,71 +1964,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "345ed4d05209",
-   "date": "2026-12-14",
-   "title": "Reforma tributária fecha ambiente beta da CBS hoje, mas testes para empresas continuam",
-   "resumo": "Receita prepara sistemas para 2027 e mantém piloto de produção restrita disponível aos contribuintes",
-   "link": "https://www.administradores.com.br/noticias/reforma-tributaria-fecha-ambiente-beta-da-cbs-hoje-mas-testes-para-empresas-continuam",
-   "source": "Administradores",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "2868bbf8a034",
-   "date": "2026-12-14",
-   "title": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-   "resumo": "Ato Conjunto RFB/CGIBS nº 12 reúne as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "b9ceec923e8f",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: menos pressa, mais sensatez",
-   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-14T10:37:48Z",
-   "tries": 1
-  },
-  {
-   "id": "728c9e487560",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-14T10:37:48Z",
-   "tries": 2
-  },
-  {
-   "id": "0a4420ef6293",
-   "date": "2026-12-14",
-   "title": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
-   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Magnific Por Comunicação Fenacon...",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-14T10:37:48Z",
    "tries": 1
   }
  ],

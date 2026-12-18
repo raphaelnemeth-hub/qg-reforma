@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-18T10:15:28Z",
- "lastCheckBr": "18/12/2026 07:15",
- "added": 17,
+ "lastCheckAt": "2026-12-18T16:25:27Z",
+ "lastCheckBr": "18/12/2026 13:25",
+ "added": 23,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 7,
-   "new": 0
+   "found": 5,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,107 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 9
+   "found": 91,
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 17,
+   "found": 20,
    "new": 8
   }
  ],
  "items": [
+  {
+   "id": "026e24e67fe4",
+   "date": "2026-12-18",
+   "title": "Reporto: Receita e CGIBS regulamentam transferência de bens",
+   "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+   "link": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-18T16:25:27Z"
+  },
+  {
+   "id": "03e402c03c0b",
+   "date": "2026-12-18",
+   "title": "O split payment na reforma tributária brasileira: um comparativo com experiências internacionais",
+   "resumo": "Em artigo, a advogada tributarista Anna Tereza Landgraf e o vice-presidente do Gefin, Augusto Monteiro, comparam o split payment brasileiro",
+   "link": "https://comsefaz.org.br/novo/o-split-payment-na-reforma-tributaria-brasileira-um-comparativo-com-experiencias-internacionais/",
+   "source": "- Comsefaz",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "f77c961d9ae2",
+   "date": "2026-12-18",
+   "title": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "cf0e1be11e22",
+   "date": "2026-12-18",
+   "title": "Reforma Tributária reparte IBS de consórcios públicos entre municípios",
+   "resumo": "Por Carlos Eduardo Alves da Silva. A partir de janeiro, o tributo das compras feitas por consórcios públicos deve ser dividido entre os municípios que as financiam, sem que a Receita Federal e o ...",
+   "link": "https://www.congressoemfoco.com.br/artigo/132616/reforma-tributaria-reparte-ibs-de-consorcios-publicos-entre-municipios",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "3c3b21f1e0cb",
+   "date": "2026-12-18",
+   "title": "Nota técnica orienta sobre previsão de receitas do novo imposto da Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.tce.rn.gov.br/Noticias/NoticiaDetalhada/8198",
+   "source": "TCE RN",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "d05755a6bc81",
+   "date": "2026-12-18",
+   "title": "Setor de saneamento teme bitributação e aumento de preços com a reforma tributária em 2027",
+   "resumo": "Associação envia ofícios ao governo e pede medidas emergenciais sobre cashback e cobrança da CBS em janeiro",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/setor-de-saneamento-teme-bitributacao-e-aumento-de-precos-com-a-reforma-tributaria-em-2027",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "e983dc4cb281",
+   "date": "2026-12-18",
+   "title": "Split payment: entenda o que é e se Pix será taxado na Reforma Tributária",
+   "resumo": "Mudança altera apenas a forma de pagamento do tributo já devido em uma compra comercial",
+   "link": "https://www.band.com.br/economia/split-payment-entenda-o-que-e-e-se-pix-sera-taxado-na-reforma-tributaria",
+   "source": "Band",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
   {
    "id": "26bffdd5239e",
    "date": "2026-12-18",
@@ -64,6 +154,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T10:15:28Z",
+   "tries": 1
+  },
+  {
+   "id": "8334dec29b8a",
+   "date": "2026-12-17",
+   "title": "STF forma maioria para rejeitar adiamento da reforma tributária",
+   "resumo": "Com a decisão, está mantido para 1º de janeiro de 2027 o início da cobrança da Contribuição sobre Bens e Serviços (CBS)",
+   "link": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T16:25:27Z",
    "tries": 1
   },
   {
@@ -497,6 +600,32 @@
    "tag": "Legislação",
    "addedAt": "2026-12-17T09:20:33Z",
    "tries": 2
+  },
+  {
+   "id": "72e63e780ed1",
+   "date": "2026-12-16",
+   "title": "Reforma Tributária: Simples Nacional Hibrido - Crédito Presumido de CBS",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
+  },
+  {
+   "id": "68ec9e57d1e3",
+   "date": "2026-12-16",
+   "title": "Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.machadoassociados.com.br/en/publicacoes/reforma-tributaria-suspensao-ibr-cbs-aquisicoes-bens-exportacao/",
+   "source": "Machado Associados Advogados e Consultores",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-18T16:25:27Z",
+   "tries": 1
   },
   {
    "id": "abd6acf2401b",
@@ -1352,7 +1481,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T10:15:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b9ceec923e8f",
@@ -1830,136 +1959,6 @@
    "resumo": "Confederação Nacional de Serviços argumenta que prazo legal de 90 dias desde fixação da alíquota, na semana passada, não pode ser descumprido",
    "link": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/",
    "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "bd9654bd0b75",
-   "date": "2026-12-14",
-   "title": "Receita e Comitê Gestor do IBS consolidam documentos da reforma tributária",
-   "resumo": "A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram um ato conjunto que consolida, detalha e uniformiza nacionalmente as regras relativas à emissão e à utilização dos documentos fiscais eletrônicos no contexto da…",
-   "link": "https://teletime.com.br/14/12/2026/reforma-tributaria-regras/",
-   "source": "TELETIME News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "1f8c33484d2a",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal regulamenta o uso de créditos de PIS e Cofins para compensação com a CBS",
-   "resumo": "Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e define as condições para o aproveitamento dos saldos remanescentes após a extinção das contribuições",
-   "link": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "00d7940e16be",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
-   "resumo": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11). As normas estabelecem critérios para a estimativa do valor de mercado de imóveis para fins de definição do…",
-   "link": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "08695620dab5",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal cria o PUC (Pedido de Utilização de Crédito) para abatimento de débitos da CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "92179039e880",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: crédito da CBS sobre estoques",
-   "resumo": "Entenda como o crédito presumido da CBS sobre estoques de veículos pode afetar o fluxo de caixa das empresas na transição tributária.",
-   "link": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
-   "source": "Portal Contabeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "c8bae19d1e6f",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
-   "resumo": "Mudança na sistemática de cobrança do imposto, que deixará de ser após a emissão da nota fiscal, impede comparação direta com PIS e Cofins. Com crédito tributário, impacto é diferente para cada empresa",
-   "link": "https://oglobo.globo.com/economia/noticia/2026/12/14/empresas-vao-pagar-mais-ou-menos-imposto-com-a-nova-cbs.ghtml",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "068c10635ac5",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "270fea7c4c7a",
-   "date": "2026-12-14",
-   "title": "OAB SP orienta advogados autônomos sobre CNPJ obrigatório e cobrança da CBS em 2027",
-   "resumo": "A partir de janeiro, profissionais que atuam em nome próprio deverão se inscrever no Cadastro Nacional da Pessoa Jurídica; Comissão de Direito Tributário explica as mudanças e recomenda providências",
-   "link": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-14-1654-oab-sp-orienta-advogados-autonomos-sobre-cnpj-obrigatorio-e-cobranca-da-cbs-em",
-   "source": "oabsp.org.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "518ad8727f02",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Ambiente beta da CBS fecha para limpeza da base de dados",
-   "resumo": "A Receita Federal fechou o Ambiente Beta da CBS a partir desta segunda-feira, 14 de dezembro, para a",
-   "link": "https://convergenciadigital.com.br/governo/reforma-tributaria-ambiente-beta-da-cbs-fecha-para-limpeza-da-base-de-dados/",
-   "source": "ConvergenciaDigital",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "ccd2b519e453",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
-   "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
-   "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
-   "source": "Estadão",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

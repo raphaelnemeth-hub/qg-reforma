@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-19T15:59:06Z",
- "lastCheckBr": "19/12/2026 12:59",
- "added": 14,
+ "lastCheckAt": "2026-12-19T19:38:28Z",
+ "lastCheckBr": "19/12/2026 16:38",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,28 +31,79 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 92,
-   "new": 3
+   "found": 93,
+   "new": 10
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 21,
-   "new": 10
+   "found": 22,
+   "new": 8
   }
  ],
  "items": [
+  {
+   "id": "93176f9baddd",
+   "date": "2026-12-19",
+   "title": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
+   "resumo": "Prédio do Ministério da Fazenda em Brasília 14/02/2023 REUTERS/Adriano Machado \"…",
+   "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T19:38:28Z"
+  },
+  {
+   "id": "f123b9420bad",
+   "date": "2026-12-19",
+   "title": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "aea221d28228",
+   "date": "2026-12-19",
+   "title": "Governo propõe adiar cobrança da reforma tributária para março",
+   "resumo": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os tributos atuais até fevereiro. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "f7ecf15d6e43",
+   "date": "2026-12-19",
+   "title": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027",
+   "resumo": "Texto nas ADIs 8.053 e 8.071 mantém PIS, Cofins, ICMS e ISS em janeiro e fevereiro; acordo ainda precisa ser homologado pelo STF",
+   "link": "https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/",
+   "source": "A Crítica de Campo Grande",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
   {
    "id": "289c63793404",
    "date": "2026-12-19",
@@ -79,6 +130,19 @@
    "tries": 1
   },
   {
+   "id": "cc2804d2da23",
+   "date": "2026-12-18",
+   "title": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGhLb3lvR0E2RFBieS1rNkoyeDR6bG1NSDFxUi1LVWxDUHBTLVRpdUNOUU41SFRZQzFEUjBqd3FidE9iUjBILXljbEZuN18wM3VXUjJ6V1BXZVMycG1aTEIwZ2lyY3hxcnJKVnJYODZIV0pfS2JuYllkaE9ad1o2bTI3Vm9HNFdPQ3BTQVJWeklKYm5zUlhaY194S1hsTUlKNWJSWjUxQWYzMkdZbGFvWURpVC1YcEFPQmhGYTNjYXZqMThuamZycWN5VVNTX0lPcHhycmF30gHkAUFVX3lxTE1QeklBNThENDZGXzBxNGV5VmJEdm1DM2pJNFFfQjRzQ2F2elo4bmdrMGFUN3oyRVhkRnV6Zkk4Skdici1LMWYwU1Q1azVaX204M2pfNVFaOGVzTzVMcS13bFBpa1FWSWxwX2FvNWl0YjlTTnB5bjYwWlo5WUVsQzV4aDhJVHVqOTZ2ejhBNzlZel9kSzNZU0c3b2Q5VU5TamtNa3ZhUnRkOEQwcXNWQVlmcHRtc0U3dHFQTTZqWXJ4OWpwcDZSTjdtd2VYcUVfYzFxeHltNFFYRWg0RklRM2VGcndmeQ?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
    "id": "58d1777e38fa",
    "date": "2026-12-18",
    "title": "Pix vai ser taxado em 2027? Entenda o que é split payment e o que muda para empresas",
@@ -89,7 +153,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "823bf4be65a5",
@@ -805,6 +869,19 @@
    "tag": "Legislação",
    "addedAt": "2026-12-17T09:20:33Z",
    "tries": 2
+  },
+  {
+   "id": "a57e5f754f3f",
+   "date": "2026-12-16",
+   "title": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
+   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
+   "link": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
   },
   {
    "id": "72e63e780ed1",
@@ -1702,6 +1779,71 @@
    "tries": 1
   },
   {
+   "id": "00d7940e16be",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
+   "resumo": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11). As normas estabelecem critérios para a estimativa do valor de mercado de imóveis para fins de definição do…",
+   "link": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/",
+   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "74dda154aa8d",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: crédito da CBS sobre estoques",
+   "resumo": "Entenda como o crédito presumido da CBS sobre estoques de veículos pode afetar o fluxo de caixa das empresas na transição tributária.",
+   "link": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "728c9e487560",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "ccd2b519e453",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
+   "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
+   "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
+   "id": "270fea7c4c7a",
+   "date": "2026-12-14",
+   "title": "OAB SP orienta advogados autônomos sobre CNPJ obrigatório e cobrança da CBS em 2027",
+   "resumo": "A partir de janeiro, profissionais que atuam em nome próprio deverão se inscrever no Cadastro Nacional da Pessoa Jurídica; Comissão de Direito Tributário explica as mudanças e recomenda providências",
+   "link": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-14-1654-oab-sp-orienta-advogados-autonomos-sobre-cnpj-obrigatorio-e-cobranca-da-cbs-em",
+   "source": "oabsp.org.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T19:38:28Z",
+   "tries": 1
+  },
+  {
    "id": "b9ceec923e8f",
    "date": "2026-12-14",
    "title": "Reforma tributária: menos pressa, mais sensatez",
@@ -1719,13 +1861,13 @@
    "date": "2026-12-14",
    "title": "ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026 Fixa os fatores de redução e as margens presumidas aplicáveis à bas",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWMyRl9ubE1rZEhmYlliZDcwbnlDYzZwZGhwUGF2WWpaN0Nya3VxZlZvcDRJYXFRcjdnVjBJNWM0TGRrZUtQWUlYdDRXOV9xMEJxWjJ2WmlxVnpVbzdObTBQUW1nbFNZYUZxLVJ1QUhIOUVpeHlWamdEcjZsSEx3MGxmOGQ2ZEpZb0E?oc=5",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "dd5e84ad4b5d",
@@ -1751,7 +1893,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "119fc144a241",
@@ -1830,149 +1972,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-19T11:23:19Z",
    "tries": 1
-  },
-  {
-   "id": "f6986bca1d37",
-   "date": "2026-12-14",
-   "title": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
-   "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário.",
-   "link": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-19T05:33:17Z",
-   "tries": 1
-  },
-  {
-   "id": "f5658ae6ffa9",
-   "date": "2026-12-14",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 13, DE 14 DE DEZEMBRO DE 2026 Dispõe sobre a aplicação do Índice Nacional de Preços ao Consumido",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T05:33:17Z",
-   "tries": 2
-  },
-  {
-   "id": "6cd312f311c5",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária do Consumo – Adequações NF-e / NFC-e",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T05:33:17Z",
-   "tries": 2
-  },
-  {
-   "id": "201dcb1fec01",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "e0fae3b753a0",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: ato regulamenta a emissão de documentos fiscais eletrônicos do IBS e da CBS",
-   "resumo": "A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) divulgaram Ato Conjunto RFB/CGIBS 12/2026, que disciplina a emissão e os demais procedimentos aplicáveis aos documentos fiscais el",
-   "link": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-ato-regulamenta-a-emissao-de-documentos-fiscais-eletronicos-do-ibs-e-da-cbs",
-   "source": "Confederação Nacional de Municípios (CNM)",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "39128dfb03d3",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
-   "resumo": "Ato conjunto consolida regras de emissão, eventos e ajustes de 18 documentos fiscais relativos ao IBS e à CBS",
-   "link": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "2a143dfefa72",
-   "date": "2026-12-14",
-   "title": "Jurídico Informa - Reforma Tributária: Senado fixa alíquota de referência da CBS em 10,5% para 2027",
-   "resumo": "Com a aplicação das regras de transição, a alíquota-padrão da CBS será de 10,4% em 2027. A definição do percentual é fundamental para o planejamento tributário e financeiro das empresas. Foi publicada no Diário Oficial da União da última sexta-feira (11/12) a…",
-   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/",
-   "source": "Fecomércio MG",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "b74ca3298058",
-   "date": "2026-12-14",
-   "title": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
-   "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "8db84467fed6",
-   "date": "2026-12-14",
-   "title": "CBS: Receita libera APIs para emitir DARF e consultar dados",
-   "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes.",
-   "link": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "a7971026b4e2",
-   "date": "2026-12-14",
-   "title": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS/Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento.",
-   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 1
-  },
-  {
-   "id": "c8bae19d1e6f",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm5McHVTYnc1b1BIVWZDTXFncXVGakhoQ3E5ZEdubGJtMHpfWkwyZmtDMmhiZWFzZ0d4TVU2enAtYXZHSWQ2S3RqenMwekdUUnNjYU9Id09nU2JERnIzTXVveWlzM1hVQkdiM1B5OXp0ajBqV0tTXy10MTJ0MFJZaTNFTWQ5aTNGVzNCb3hJcFRUaE4temFlNHNsd0xJc2JBUFN0OU56dWdqLW9kbFBDYzZnQWPSAcMBQVVfeXFMTkhTTVJqei1EQUdEMnVLS19nM1FKd2xGTi1kcXhPclJRa1hYb2hsN2pOeUtYaERnM1ZIeDlKZkltQkQ3aTJsSkIyU2g0Q2JfSzhqcWt4V1VZLTRiOEpLTDRSTU5OSnFyZG54aDJpZUl5QkI2QmJDU2VCOERCZV9tS0R4am45T2dLbW5tSUpyOWZRYjJlWHlXYVJySm1VakpPX20wWHFCYm9iSmF1OVdPVjd3RHBjZldUTVFoZWRIOUFmemxn?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 2
   }
  ],
  "decisivo": [

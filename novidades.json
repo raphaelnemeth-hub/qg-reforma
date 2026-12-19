@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-18T20:41:41Z",
- "lastCheckBr": "18/12/2026 17:41",
- "added": 25,
+ "lastCheckAt": "2026-12-19T00:03:12Z",
+ "lastCheckBr": "18/12/2026 21:03",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,56 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 90,
-   "new": 15
+   "found": 91,
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 20,
-   "new": 8
+   "found": 22,
+   "new": 10
   }
  ],
  "items": [
+  {
+   "id": "af52e15444e1",
+   "date": "2026-12-18",
+   "title": "Curso de Especialização – Reforma Tributária: IBS e CBS na constituição e na lei complementar – 09/03/2027- (Ter e Qui) – APET",
+   "resumo": "",
+   "link": "https://apet.org.br/courses/curso-de-especializacao-reforma-tributaria-ibs-e-cbs-na-constituicao-e-na-lei-complementar-09-03-2027-ter-e-qui/",
+   "source": "APET – Associação Paulista de Estudos Tributários",
+   "official": false,
+   "category": "cap",
+   "tag": "Capacitação",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "6430f83acc33",
+   "date": "2026-12-18",
+   "title": "Advogada aponta riscos em vedação à compensação de créditos da CBS",
+   "resumo": "Segundo Luiza Lacerda, a norma limita compensações entre tributos e pode afetar empresas que possuem créditos reconhecidos judicialmente e questiona a segurança jurídica na reforma tributária.",
+   "link": "https://www.migalhas.com.br/quentes/470934/advogada-aponta-riscos-em-vedacao-a-compensacao-de-creditos-da-cbs",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "0c81412e989a",
+   "date": "2026-12-18",
+   "title": "Receita Federal limita uso de outros tributos para compensar CBS",
+   "resumo": "Entendimento faz parte de parecer sobre reforma tributária que afasta regras válidas para outros impostos e contribuições",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
   {
    "id": "6be60ade854f",
    "date": "2026-12-18",
@@ -127,7 +166,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a8b1cfe6b92d",
@@ -140,7 +179,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "026e24e67fe4",
@@ -1243,6 +1282,32 @@
    "tries": 1
   },
   {
+   "id": "e67d33ab87dd",
+   "date": "2026-12-15",
+   "title": "Nota Técnica 2026.013-RTC – Imposto Seletivo na NF-e e na NFC-e – Versão 1.00",
+   "resumo": "",
+   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
+   "source": "Portal da Nota Fiscal Eletrônica",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "c4d21505ab9a",
+   "date": "2026-12-15",
+   "title": "Informe Técnico 2026.004 – Tabelas do Imposto Seletivo (cClassTribIS e NCMIS) – Versão 1.00",
+   "resumo": "",
+   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
+   "source": "Portal da Nota Fiscal Eletrônica",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
    "id": "98e25522dea5",
    "date": "2026-12-15",
    "title": "Versões dos esquemas XSD da DeRE",
@@ -1573,6 +1638,97 @@
    "tries": 1
   },
   {
+   "id": "201dcb1fec01",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "e0fae3b753a0",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: ato regulamenta a emissão de documentos fiscais eletrônicos do IBS e da CBS",
+   "resumo": "A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) divulgaram Ato Conjunto RFB/CGIBS 12/2026, que disciplina a emissão e os demais procedimentos aplicáveis aos documentos fiscais el",
+   "link": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-ato-regulamenta-a-emissao-de-documentos-fiscais-eletronicos-do-ibs-e-da-cbs",
+   "source": "Confederação Nacional de Municípios (CNM)",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "39128dfb03d3",
+   "date": "2026-12-14",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
+   "resumo": "Ato conjunto consolida regras de emissão, eventos e ajustes de 18 documentos fiscais relativos ao IBS e à CBS",
+   "link": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/",
+   "source": "Mattos Filho",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "2a143dfefa72",
+   "date": "2026-12-14",
+   "title": "Jurídico Informa - Reforma Tributária: Senado fixa alíquota de referência da CBS em 10,5% para 2027",
+   "resumo": "Com a aplicação das regras de transição, a alíquota-padrão da CBS será de 10,4% em 2027. A definição do percentual é fundamental para o planejamento tributário e financeiro das empresas. Foi publicada no Diário Oficial da União da última sexta-feira (11/12) a…",
+   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/",
+   "source": "Fecomércio MG",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "b74ca3298058",
+   "date": "2026-12-14",
+   "title": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+   "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "8db84467fed6",
+   "date": "2026-12-14",
+   "title": "CBS: Receita libera APIs para emitir DARF e consultar dados",
+   "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes.",
+   "link": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
+   "id": "a7971026b4e2",
+   "date": "2026-12-14",
+   "title": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
+   "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS/Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento.",
+   "link": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T00:03:12Z",
+   "tries": 1
+  },
+  {
    "id": "c8bae19d1e6f",
    "date": "2026-12-14",
    "title": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
@@ -1583,7 +1739,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "00d7940e16be",
@@ -1818,157 +1974,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-16T03:51:01Z",
    "tries": 1
-  },
-  {
-   "id": "f6986bca1d37",
-   "date": "2026-12-14",
-   "title": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
-   "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário.",
-   "link": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "93ca81621db9",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: o que muda para o produtor em 2027",
-   "resumo": "Produtores rurais de todo o país terão novas regras para comprar insumos, vender a produção e recolher tributos a partir de 1º de janeiro de 2027. Com o avanço da Reforma Tributária, o PIS e a Cofins serão substituídos pela Contribuição sobre Bens e Serviços…",
-   "link": "https://www.agrolink.com.br/noticias/a-reforma-tributaria-vem-ai--o-que-muda-para-o-produtor-rural-_522304.html",
-   "source": "Agrolink",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "4dbf7e054a36",
-   "date": "2026-12-14",
-   "title": "Servidores aprendem sobre Reforma Tributária nas compras municipais",
-   "resumo": "Treinamento reúne equipes de todas as secretarias a fim de estarem preparadas para análise de contratos e licitações",
-   "link": "https://www.riopreto.sp.gov.br/noticias/servidores-aprendem-sobre-reforma-tributaria-nas-compras-municipais",
-   "source": "Prefeitura de São José do Rio Preto",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "86bbb25fdd94",
-   "date": "2026-12-14",
-   "title": "Veja o que muda para quem tem imóvel alugado, já em 2027, com a reforma tributária - Capital S/A",
-   "resumo": "Parte dos proprietários passará a recolher os novos impostos IBS e CBS Por SAMANTA SALLUM Com a chegada de 2027, começa uma nova fase da Reforma Tributária do consumo, e alocação de imóveis passa a ter regras próprias para os novos tributos, o IBS e a CBS. A…",
-   "link": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/14/veja-o-que-muda-para-quem-tem-imovel-alugado-ja-em-2027-com-a-reforma-tributaria/",
-   "source": "Correio Braziliense",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "4e84571ac14f",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Fixadas As Alíquotas Do Imposto Seletivo Para 2027",
-   "resumo": "A Medida Provisória nº 1.399/2026 estabelece as alíquotas e normas complementares do Imposto Seletivo para 2027, incidindo sobre bens prejudiciais à saúde e ao…",
-   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-fixadas-as-al%C3%ADquotas-do-imposto-seletivo-para-2027",
-   "source": "Legal 500",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "f5658ae6ffa9",
-   "date": "2026-12-14",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 13, DE 14 DE DEZEMBRO DE 2026 Dispõe sobre a aplicação do Índice Nacional de Preços ao Consumido",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 2
-  },
-  {
-   "id": "6cd312f311c5",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária do Consumo – Adequações NF-e / NFC-e",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 2
-  },
-  {
-   "id": "24d8c081ee6e",
-   "date": "2026-12-14",
-   "title": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-   "resumo": "Renato Araújo / Câmara dos Deputados Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária A Comissão de Finanças e Tributação da Câmara dos Deputados debate, na terça-feira (15), os impactos do Projeto de Lei Complementar (PLP) 16/25 na…",
-   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-   "source": "Agência Câmara",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "4b0ebb66da28",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária exige modernização dos sistemas",
-   "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "ac8a8d9ccdd9",
-   "date": "2026-12-14",
-   "title": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
-   "resumo": "Evento 211128 condiciona o crédito do fornecedor quando a correção reduz IBS e CBS de operação que gerou crédito ao adquirente. Leia mais em https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
-   "link": "https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "36083e26a67e",
-   "date": "2026-12-14",
-   "title": "Nota do produtor rural terá regras de transição até 2027 e 2028",
-   "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-   "link": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-15T08:12:32Z"
-  },
-  {
-   "id": "1c124ead9177",
-   "date": "2026-12-14",
-   "title": "CNPJ técnico: regras e impacto em 2027",
-   "resumo": "Entenda quem precisa do CNPJ técnico em 2027, como IBS e CBS afetam a renda dos autônomos e quais são as regras para MEI e nanoempreendedor. Leia mais em https://www.contabeis.com.br/noticias/81773/cnpj-tecnico-regras-e-impacto-em-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81773/cnpj-tecnico-regras-e-impacto-em-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z"
   }
  ],
  "decisivo": [

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-19T11:23:19Z",
- "lastCheckBr": "19/12/2026 08:23",
- "added": 16,
+ "lastCheckAt": "2026-12-19T15:59:06Z",
+ "lastCheckBr": "19/12/2026 12:59",
+ "added": 14,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
-   "new": 0
+   "found": 6,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,55 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 8
+   "found": 92,
+   "new": 3
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 22,
-   "new": 8
+   "found": 21,
+   "new": 10
   }
  ],
  "items": [
+  {
+   "id": "289c63793404",
+   "date": "2026-12-19",
+   "title": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+   "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-19T15:59:06Z"
+  },
+  {
+   "id": "09737529a5d6",
+   "date": "2026-12-19",
+   "title": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
+   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS; tributaristas alertam para judicialização",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "58d1777e38fa",
+   "date": "2026-12-18",
+   "title": "Pix vai ser taxado em 2027? Entenda o que é split payment e o que muda para empresas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYUJ2NzNTaHNSaDQ2aUxlb1Z2QUhvQ2l5VzFhQjZlYmlyNXJsUWMzTF9QaEZxZldUc0J5WGtTazJRRXcyOVJpV3NrekpUdHNfZ3hYX2kzblJmVVRCWjlyNF9UdV9rRW94VDFQdzY4M0g0azBGXzNJbjVyQXpBUzJvQWJIZWhaV0sydDZQQ241UFlNbWN3U3F4cENsd2xIUnlJaWd1Ri1YTFMxdDBYRE9DbEVzQ2FNazhOQUdaUEU4MWd5TVJseFV0Z3hZaFdselhfNWliZ0JZbzBreVFZTWR1M0FYUDJBQzE0QU5HZkdUQzNDX2fSAYICQVVfeXFMTjVwV0dCOVBkSW9OLVYyY2FHR1NCWDVUajZyOFNvdmZDUjhkeWFyMXNvcGdWcXJnQVNWMmt0OXZncW9zZndjb255ZnB5bzNqZXhoNUlUOE9ZRHpMOGJ2VDM1czBLV3FScnhxR0VhVV9RekNVUnZwenpidmZRQURKMWI4U2ZTTURZY0RvUTcxd0R4N09iTjVCTkZyQ1lmdkdUUndicUw1NV81V1lNTFBLSnU1MXFnR0FuNGZOWlhWWHJjSkRmRFFsX3J0ZEhpSWlGQnJSdE9YT0Y1aGxsMDhQWFpZZEltWkFZR3FYcno4b0FiZGEtckdhaHpkTDZ3SXk3Tnpn?oc=5",
+   "source": "Pequenas Empresas & Grandes Negócios",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
   {
    "id": "823bf4be65a5",
    "date": "2026-12-18",
@@ -64,7 +102,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T11:23:19Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "dacec99f4393",
@@ -1664,6 +1702,58 @@
    "tries": 1
   },
   {
+   "id": "b9ceec923e8f",
+   "date": "2026-12-14",
+   "title": "Reforma tributária: menos pressa, mais sensatez",
+   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "bd832f4401c3",
+   "date": "2026-12-14",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026 Fixa os fatores de redução e as margens presumidas aplicáveis à bas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWMyRl9ubE1rZEhmYlliZDcwbnlDYzZwZGhwUGF2WWpaN0Nya3VxZlZvcDRJYXFRcjdnVjBJNWM0TGRrZUtQWUlYdDRXOV9xMEJxWjJ2WmlxVnpVbzdObTBQUW1nbFNZYUZxLVJ1QUhIOUVpeHlWamdEcjZsSEx3MGxmOGQ2ZEpZb0E?oc=5",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "dd5e84ad4b5d",
+   "date": "2026-12-14",
+   "title": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único - CGIBS",
+   "resumo": "Ato Conjunto RFB/CGIBS nº 12 reúne as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica da Reforma",
+   "link": "https://cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "4c81baa0e072",
+   "date": "2026-12-14",
+   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
    "id": "119fc144a241",
    "date": "2026-12-14",
    "title": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
@@ -1882,97 +1972,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 2
-  },
-  {
-   "id": "00d7940e16be",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
-   "resumo": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11). As normas estabelecem critérios para a estimativa do valor de mercado de imóveis para fins de definição do…",
-   "link": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "74dda154aa8d",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: crédito da CBS sobre estoques",
-   "resumo": "Entenda como o crédito presumido da CBS sobre estoques de veículos pode afetar o fluxo de caixa das empresas na transição tributária.",
-   "link": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "1f8c33484d2a",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal regulamenta o uso de créditos de PIS e Cofins para compensação com a CBS",
-   "resumo": "Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e define as condições para o aproveitamento dos saldos remanescentes após a extinção das contribuições",
-   "link": "https://www.mattosfilho.com.br/unico/creditos-pis-cofins-cbs/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "ccd2b519e453",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
-   "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
-   "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "0a4420ef6293",
-   "date": "2026-12-14",
-   "title": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
-   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Magnific Por Comunicação Fenacon...",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "270fea7c4c7a",
-   "date": "2026-12-14",
-   "title": "OAB SP orienta advogados autônomos sobre CNPJ obrigatório e cobrança da CBS em 2027",
-   "resumo": "A partir de janeiro, profissionais que atuam em nome próprio deverão se inscrever no Cadastro Nacional da Pessoa Jurídica; Comissão de Direito Tributário explica as mudanças e recomenda providências",
-   "link": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-14-1654-oab-sp-orienta-advogados-autonomos-sobre-cnpj-obrigatorio-e-cobranca-da-cbs-em",
-   "source": "oabsp.org.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "728c9e487560",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T10:15:28Z",
    "tries": 2
   }
  ],

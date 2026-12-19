@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-19T19:38:28Z",
- "lastCheckBr": "19/12/2026 16:38",
- "added": 19,
+ "lastCheckAt": "2026-12-19T22:43:09Z",
+ "lastCheckBr": "19/12/2026 19:43",
+ "added": 35,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -24,8 +24,8 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 2,
+   "new": 2
   },
   {
    "name": "Portal Contábeis",
@@ -36,23 +36,176 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
+   "found": 2,
    "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 93,
-   "new": 10
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 22,
-   "new": 8
+   "new": 11
   }
  ],
  "items": [
+  {
+   "id": "df802b0b9a5b",
+   "date": "2026-12-19",
+   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T22:43:09Z"
+  },
+  {
+   "id": "898cc89dd4b5",
+   "date": "2026-12-19",
+   "title": "Governo aceita aumentar período de testes da reforma tributária",
+   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T22:43:09Z"
+  },
+  {
+   "id": "eb29299c8511",
+   "date": "2026-12-19",
+   "title": "Os argumentos das empresas para convencer o governo a adiar a reforma tributária",
+   "resumo": "Foto de Jakub Żerdzicki na Unsplash \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png?fit=1169%2C780&quality=70&strip=all\" />Na quinta-feira, 18, o STF havia rejeitado o pedido das confederações para adiar o…",
+   "link": "https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-19T22:43:09Z"
+  },
+  {
+   "id": "fd0fa2b71480",
+   "date": "2026-12-19",
+   "title": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+   "resumo": "Governo federal e estados atenderam a um pedido de confederações empresariais e propuseram adiar para março a cobrança dos novos tributos sobre o consumo. Mudança depende de aval do STF.",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "20829b017694",
+   "date": "2026-12-19",
+   "title": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcUs3TEhNMThaNk5hYm9sWDFiZ0VCM19Qb0tZbkE2cW5DME4tZ2ZXVjBRSVJVdU1GMmFLRDc1OXNPX1FKNW13OVVTd01pdTl3UWJ3ZnhIbU1IWGtHN2hTblRzUF9zclkxMmlEekNZZmFQdzdUQkt4dUpYQ1dBMVFDbTltUHJra0QwdmxsekFoWS16YUk5TzBiLTZhMW9pYkREVzlNWmZFODdYWnZhRVNtRnVYTi0xaENzMVI0SDdERmtHUEtYR2JVLW9SRkR2OGlrNTlidHVjV2VyR2NuWklOZFJqOGg5ZzhCU3VkNDloQjJkVk5PdUtySHppemNMRFE3RHBUaU1FQzFrUWJGanRUeUY0UHXSAaMCQVVfeXFMTzU3aV9uaVBCOWExMjgzQ0NzT19FdDlDRjh2SWlxUGUybnczYnhFMVdBVHBZTHBRVGsxMzByOHZyU0pSOVhQYlAtRzRBM0dfX1FaVDlKNldNLWtDS1RGOG56NE1VQnBMa1JDdXBjMndtV09nWTJSRlJqeDg0dkQtVk5LM1Z0NWlpTklVYWNDbXJ3dkRCeWE4eUZyVnVvdW04NWVuY0pJTXNxR2pKYlR6QTN1cllmaDZnbk0tZUhUVTlGVGl2R1pGUVNBak1haXI1MGpFbjNTQXQzOUR5Y2o5aDJmZU8wQ2tpV0Q0cjRmM2VlQk9nZjc3Y1ByS0FqUHBNUnRENzVSeG9tcktUSm5KY3FFZE1MSy1FRl9td3dnS2w1d3Ew?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "68a0db057c8e",
+   "date": "2026-12-19",
+   "title": "Governo fecha proposta que adia para março nova fase da reforma tributária",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/governo-quer-adiar-para-marco-nova-fase-da-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "9ef4db9482af",
+   "date": "2026-12-19",
+   "title": "Governo aceita acordo e pede ao STF para adiar início da reforma tributária",
+   "resumo": "Se o Acordo Judicial for homologado pelo STF, a mudança tributária pode ficar para 1º de março de 2027",
+   "link": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco",
+   "source": "Metrópoles",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "8a2671659825",
+   "date": "2026-12-19",
+   "title": "Governo aceita adiar nova fase da reforma tributária para março de 2027",
+   "resumo": "Iniciativa atende a pedido de confederações nacionais de setores econômicos e estende o período de testes até 1º de março",
+   "link": "https://veja.abril.com.br/economia/governo-aceita-adiar-nova-fase-da-reforma-tributaria-para-marco-de-2027/",
+   "source": "VEJA",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "6bde61fe41ba",
+   "date": "2026-12-19",
+   "title": "Entenda o que mudará nos impostos a partir de 2027 com a reforma tributária",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/entenda-o-que-mudara-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "ea74c127a0d7",
+   "date": "2026-12-19",
+   "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
+   "resumo": "Futuro ministro da Fazenda Luiz Carlos Trabuco participou da construção da proposta",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "c9a329b1662c",
+   "date": "2026-12-19",
+   "title": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/19/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027.htm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
+   "id": "222a32f7719e",
+   "date": "2026-12-19",
+   "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
+   "link": "https://cgibs.gov.br/mni",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
   {
    "id": "93176f9baddd",
    "date": "2026-12-19",
@@ -76,7 +229,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "aea221d28228",
@@ -130,6 +283,19 @@
    "tries": 1
   },
   {
+   "id": "ba498c979eb2",
+   "date": "2026-12-18",
+   "title": "STF mantém cronograma de implementação da reforma tributária",
+   "resumo": "Por 7 votos a 3, ministros decidiram que a cobrança dos novos tributos sobre o consumo deve iniciar em 1º janeiro",
+   "link": "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-19T22:43:09Z",
+   "tries": 1
+  },
+  {
    "id": "cc2804d2da23",
    "date": "2026-12-18",
    "title": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
@@ -140,7 +306,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "58d1777e38fa",
@@ -1779,198 +1945,29 @@
    "tries": 1
   },
   {
-   "id": "00d7940e16be",
+   "id": "201dcb1fec01",
    "date": "2026-12-14",
-   "title": "Reforma Tributária: novas medidas definem regras para imóveis e alíquota de referência da CBS em 2027",
-   "resumo": "A implementação da Reforma Tributária avançou com a publicação de duas medidas de interesse da indústria da construção na última sexta-feira (11). As normas estabelecem critérios para a estimativa do valor de mercado de imóveis para fins de definição do…",
-   "link": "https://cbic.org.br/reforma-tributaria-novas-medidas-definem-regras-para-imoveis-e-aliquota-de-referencia-da-cbs-em-2027/",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "74dda154aa8d",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: crédito da CBS sobre estoques",
-   "resumo": "Entenda como o crédito presumido da CBS sobre estoques de veículos pode afetar o fluxo de caixa das empresas na transição tributária.",
-   "link": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "728c9e487560",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: o que sua empresa precisa fazer para se adaptar",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/14/reforma-tributaria-o-que-sua-empresa-precisa-fazer-para-se-adaptar.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "ccd2b519e453",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: quem pagará a nova CBS e quem ficará de fora?",
-   "resumo": "No programa ‘Não vou passar raiva sozinha’ desta semana, a Duquesa de Tax explica como fica a cobrança da contribuição a partir de janeiro",
-   "link": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-quem-pagara-nova-cbs/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "270fea7c4c7a",
-   "date": "2026-12-14",
-   "title": "OAB SP orienta advogados autônomos sobre CNPJ obrigatório e cobrança da CBS em 2027",
-   "resumo": "A partir de janeiro, profissionais que atuam em nome próprio deverão se inscrever no Cadastro Nacional da Pessoa Jurídica; Comissão de Direito Tributário explica as mudanças e recomenda providências",
-   "link": "https://www.oabsp.org.br/jornaldaadvocacia/26-12-14-1654-oab-sp-orienta-advogados-autonomos-sobre-cnpj-obrigatorio-e-cobranca-da-cbs-em",
-   "source": "oabsp.org.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "b9ceec923e8f",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: menos pressa, mais sensatez",
-   "resumo": "A poucos dias da cobrança da CBS, alíquota indefinida expõe correria do governo e risco à segurança jurídica",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/reforma-tributaria-menos-pressa-mais-sensatez",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
-  },
-  {
-   "id": "bd832f4401c3",
-   "date": "2026-12-14",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 14, DE 14 DE DEZEMBRO DE 2026 Fixa os fatores de redução e as margens presumidas aplicáveis à bas",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 2
-  },
-  {
-   "id": "dd5e84ad4b5d",
-   "date": "2026-12-14",
-   "title": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único - CGIBS",
-   "resumo": "Ato Conjunto RFB/CGIBS nº 12 reúne as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica da Reforma",
-   "link": "https://cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
-  },
-  {
-   "id": "4c81baa0e072",
-   "date": "2026-12-14",
-   "title": "ATO TÉCNICO CONJUNTO RFB/SUFIS/CGIBS/DIRETORIA-EXECUTIVA Nº 13, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre a aprovação, pela Se",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 2
-  },
-  {
-   "id": "119fc144a241",
-   "date": "2026-12-14",
-   "title": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-   "resumo": "Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária - Foto: Renato Araújo / Câmara dos Deputados",
-   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-   "source": "Portal da Câmara dos Deputados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-19T11:23:19Z",
-   "tries": 1
-  },
-  {
-   "id": "457b31fdc051",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: prorrogado o IPI sobre bens sujeitos ao Imposto Seletivo até que o novo imposto comece a ser cobrado",
-   "resumo": "EC nº 143/2026 mantém o IPI sobre bens sujeitos ao Imposto Seletivo e condiciona sua extinção à cobrança do novo tributo.",
-   "link": "https://www.mattosfilho.com.br/unico/reforma-tributaria-ipi-imposto-seletivo/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-19T11:23:19Z",
-   "tries": 1
-  },
-  {
-   "id": "b49fad096ab3",
-   "date": "2026-12-14",
-   "title": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS) — Receita Federal",
-   "resumo": "Orientações operacionais para implementação da devolução personalizada da Contribuição sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água…",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
    "source": "Governo Federal",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-19T11:23:19Z",
+   "addedAt": "2026-12-19T22:43:09Z",
    "tries": 1
   },
   {
-   "id": "3b9eb919f6ad",
+   "id": "39128dfb03d3",
    "date": "2026-12-14",
-   "title": "Reforma Tributária: TCE-MS orienta gestores a preparar contratos públicos para a CBS",
-   "resumo": "Medidas recomendadas antes do encerramento de 2026 buscam prevenir prejuízos financeiros e assegurar o equilíbrio dos contratos administrativos",
-   "link": "https://www.tce.ms.gov.br/noticias/detalhes/8488/reforma-tributaria-tce-ms-orienta-gestores-a-preparar-contratos-publicos-para-a-cbs",
-   "source": "TCE-MS",
+   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
+   "resumo": "Ato conjunto consolida regras de emissão, eventos e ajustes de 18 documentos fiscais relativos ao IBS e à CBS",
+   "link": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/",
+   "source": "Mattos Filho",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-19T11:23:19Z",
-   "tries": 1
-  },
-  {
-   "id": "88d3dedf7112",
-   "date": "2026-12-14",
-   "title": "Reforma tributária: como estimar o valor de imóveis",
-   "resumo": "Ato refere-se àqueles sem valor de referência no Sinter",
-   "link": "https://sindusconsp.com.br/reforma-tributaria-como-estimar-o-valor-de-imoveis/",
-   "source": "Sinduscon-SP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T11:23:19Z",
-   "tries": 1
-  },
-  {
-   "id": "893439f3fcc2",
-   "date": "2026-12-14",
-   "title": "Mendonça vê risco de ‘enxurrada de processos’ com a reforma tributária",
-   "resumo": "André Mendonça fala em enxurrada de processos de milhões de empresas por falta de definições na transição da reforma tributária",
-   "link": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T11:23:19Z",
+   "addedAt": "2026-12-19T22:43:09Z",
    "tries": 1
   }
  ],

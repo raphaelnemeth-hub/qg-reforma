@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-19T22:43:09Z",
- "lastCheckBr": "19/12/2026 19:43",
- "added": 35,
+ "lastCheckAt": "2026-12-20T01:38:36Z",
+ "lastCheckBr": "19/12/2026 22:38",
+ "added": 39,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,7 +25,7 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 2,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
@@ -36,23 +36,100 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 21
+   "found": 92,
+   "new": 25
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 22,
-   "new": 11
+   "found": 23,
+   "new": 13
   }
  ],
  "items": [
+  {
+   "id": "3531ccc4cf12",
+   "date": "2026-12-19",
+   "title": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
+   "resumo": "O deputado federal Luiz Carlos Hauly (Podemos-PR) participa de audiência pública (Cleia Viana/Câmara dos Deputados) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2023/06/img20230524200141442MED.jpg?fit=1000%2C667&quality=70&strip=all\"…",
+   "link": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-20T01:38:36Z"
+  },
+  {
+   "id": "964c48ce623b",
+   "date": "2026-12-19",
+   "title": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-20T01:38:36Z",
+   "tries": 1
+  },
+  {
+   "id": "a9c610975b92",
+   "date": "2026-12-19",
+   "title": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTHJLcHl3dU1fb2tRcU5vRXRjeWlqcXRUV2lwWlFjS19NVGl3SVRFTjNiVElncFhla0ctcU1TMUdDWWtidnZmcUNyNVk3dzRFZ2htRVdzS0tKbDl6OGYxTG1GaGY1WE9wT0ZFNTJPempxQU1CYjAwak9aYVdXU3Z4NnN3M0FaRWE4VjhKYmZXNWpWWDVmandHX0ZfWG1TRXlxUmVVelQydU5QWWVZbzVpVzBuVVlpOEtFTG1BYl91VzlTamt5bmF5aGF2R1dMMllLSXdqRFNLQkdzRU9yWkVyUDc5MDVHTVc0SXpCMVRBd2Z1YUp4ejNtWWpHcnFSeHfSAY4CQVVfeXFMT0RkTFd3azZDZVI0bWhaOTVRcElremRrNnFwWnQyOFBGeDZJLU1rYVUyVmxIWjBXaFJtME9fSGFsdjFPd0dpUnNTcHdhaVdlRkg4TmZPVWlMOVlROGFpUHQxVTdiUWREaGlOUkFEbWJJcEl3M2tQbkJ2N2U2VDRFSHdBU3VnT0hyd0hYUEp2eVptbkpaaTRZOG1DNVpqSDdXSU5LTHg2ZHpWUW9MU0lOcW50S3dpY3VIR01FQ0dZVk9DUVpUenRMWmgzUlljVVBLQVZDZzQ1dDhBQ1IyWlU2cVRkcGhHTkxlVmMzNG9ydmtvaGFHdGlQS2N4MUxONU1Gc3kxMWpiTDBmZzgzN2pn?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T01:38:36Z",
+   "tries": 1
+  },
+  {
+   "id": "639701cf8659",
+   "date": "2026-12-19",
+   "title": "Governo pede ao STF para adiar início da reforma tributária",
+   "resumo": "",
+   "link": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco",
+   "source": "Metrópoles",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T01:38:36Z",
+   "tries": 1
+  },
+  {
+   "id": "3a3b53c0b2cc",
+   "date": "2026-12-19",
+   "title": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+   "resumo": "Fazenda propõe ao STF prorrogar período de testes até 1º de março; mudança ainda depende de homologação da Corte, e calendário atual segue válido até decisão",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T01:38:36Z",
+   "tries": 1
+  },
+  {
+   "id": "195de5e1383d",
+   "date": "2026-12-19",
+   "title": "Juíza concede liminar a empresa e suspende cobrança da CBS por 90 dias",
+   "resumo": "Magistrada reconheceu a aplicação da noventena à contribuição. Dois dias depois, plenário do STF confirmou, por 7 votos a 3, decisão de Toffoli que manteve a cobrança a partir de janeiro de 2027.",
+   "link": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T01:38:36Z",
+   "tries": 1
+  },
   {
    "id": "df802b0b9a5b",
    "date": "2026-12-19",
@@ -113,7 +190,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "68a0db057c8e",
@@ -126,7 +203,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9ef4db9482af",
@@ -165,7 +242,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ea74c127a0d7",
@@ -191,7 +268,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "222a32f7719e",
@@ -1890,84 +1967,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "df67cb32a563",
-   "date": "2026-12-15",
-   "title": "CNPJ para pessoa física: o que muda com a Reforma Tributária em 2027",
-   "resumo": "A partir de 2027, algumas pessoas físicas terão de usar CNPJ para IBS e CBS. Entenda quem entra, prazos, exceções e como se cadastrar.",
-   "link": "https://oespecialista.safra.com.br/reforma-tributaria-cnpj-pessoa-fisica-2027/",
-   "source": "Safra",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "a66ebea37d42",
-   "date": "2026-12-15",
-   "title": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
-   "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
-   "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "1f9e9e7cd232",
-   "date": "2026-12-15",
-   "title": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-   "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo. Não há impacto no cumprimento da obrigação Totalização da DeRE nos períodos de 2026",
-   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "74cc99ff9dc1",
-   "date": "2026-12-15",
-   "title": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
-   "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Magnific Por Silvia Pimentel A reforma tributária promete reestruturar as operações...",
-   "link": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-15T08:12:32Z",
-   "tries": 1
-  },
-  {
-   "id": "201dcb1fec01",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
-  },
-  {
-   "id": "39128dfb03d3",
-   "date": "2026-12-14",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS disciplinam a emissão dos documentos fiscais eletrônicos",
-   "resumo": "Ato conjunto consolida regras de emissão, eventos e ajustes de 18 documentos fiscais relativos ao IBS e à CBS",
-   "link": "https://www.mattosfilho.com.br/unico/emissao-documentos-fiscais-eletronicos/",
-   "source": "Mattos Filho",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T22:43:09Z",
    "tries": 1
   }
  ],

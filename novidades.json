@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-20T01:38:36Z",
- "lastCheckBr": "19/12/2026 22:38",
- "added": 39,
+ "lastCheckAt": "2026-12-20T07:30:07Z",
+ "lastCheckBr": "20/12/2026 04:30",
+ "added": 36,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -37,22 +37,61 @@
    "name": "InfoMoney",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 92,
-   "new": 25
+   "new": 23
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 23,
+   "found": 22,
    "new": 13
   }
  ],
  "items": [
+  {
+   "id": "2e9a83375ce5",
+   "date": "2026-12-20",
+   "title": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaTNvbDVwOGNIem9NZ09iTzRjbWpLRGdtaWdQXzZsU283aHRxc3ZCdDJpLXlHWTBfR1pCNGRQeXM1ZGQ2Q0NJOTRmZVd1Q2hhVm5xYzdkNXVSRWZ4THQ1YnZtWUpqUXF3TDkzbWJyNEhOTm0zZmNCbF9OTUVJS01BVTBuT0VUaGFCUk42eUZ4Wjg2aE9JUUFsQWZaN3RUQW1xQ2tOQk5nd3lXSVdUYnVoVXRVelJOUUxwYkdGVm5ZeWw3MXYwOGllNDU0YzItZTBjSnNGbkpn0gHkAUFVX3lxTFBHMlotZk9OUGNiWFRTNUU4Q3lQZVVRQ3ZXa1JDMTZNbXM0SUZOc28tNU5tcTJfeWMySkZETzBZeXdOSlU2S1RRbldNdEI1ZnZSalI4RS1zV1JubTlRRE1iQ3dCSTJqa1pDQWJxU2R2YXhUZFREZ0dkMHZqeWp3UXhEbGlyVktaZ0g0R2VENmg1S2ZydndpcHpTZGszQzVrdFZYeEdLS0ZNaWhNZ0ZPb1dsSXpScWQ1Z3FaOWRmTHg5RFZ2RUdTNVdqQlA4NzU4V01qekZBbnFDSzVsR0gzY1dnYllLRA?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T07:30:07Z",
+   "tries": 1
+  },
+  {
+   "id": "00da5a99125b",
+   "date": "2026-12-19",
+   "title": "Governo aceita adiar início da reforma tributária para março de 2027",
+   "resumo": "Mudança depende de aval do STF; proposta prevê prorrogação do período de testes e manutenção dos tributos atuais até 28 de fevereiro",
+   "link": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027",
+   "source": "SBT News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T07:30:07Z",
+   "tries": 1
+  },
+  {
+   "id": "03313b56ef31",
+   "date": "2026-12-19",
+   "title": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+   "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T07:30:07Z",
+   "tries": 1
+  },
   {
    "id": "3531ccc4cf12",
    "date": "2026-12-19",
@@ -76,7 +115,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a9c610975b92",
@@ -89,7 +128,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "639701cf8659",
@@ -102,7 +141,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3a3b53c0b2cc",
@@ -653,6 +692,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T10:15:28Z",
+   "tries": 1
+  },
+  {
+   "id": "0d9626f86441",
+   "date": "2026-12-17",
+   "title": "Reforma Tributária: Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T07:30:07Z",
    "tries": 1
   },
   {
@@ -1666,6 +1718,19 @@
    "tries": 1
   },
   {
+   "id": "1f9e9e7cd232",
+   "date": "2026-12-15",
+   "title": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+   "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo. Não há impacto no cumprimento da obrigação Totalização da DeRE nos períodos de 2026",
+   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T07:30:07Z",
+   "tries": 1
+  },
+  {
    "id": "e67d33ab87dd",
    "date": "2026-12-15",
    "title": "Nota Técnica 2026.013-RTC – Imposto Seletivo na NF-e e na NFC-e – Versão 1.00",
@@ -1898,71 +1963,6 @@
    "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
    "link": "https://www.legisweb.com.br/noticia/?id",
    "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "bb2d4373864a",
-   "date": "2026-12-15",
-   "title": "Governo define correção pelo IPCA de valores da reforma tributária",
-   "resumo": "Medida estabelece que 10 tipos de valores usados nos regulamentos da CBS e do IBS serão atualizados com base na variação do IPCA. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "8ddbb985e991",
-   "date": "2026-12-15",
-   "title": "Comissão da Câmara debate hoje exclusão de IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Projeto de lei complementar 16/25 busca evitar a cobrança de tributo sobre tributo durante o período de transição da reforma tributária.",
-   "link": "https://www.migalhas.com.br/quentes/470583/comissao-debate-hoje-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "ff00d6b71a12",
-   "date": "2026-12-15",
-   "title": "Reforma Tributária: Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "f36e00722200",
-   "date": "2026-12-15",
-   "title": "Comissão debate a regulamentação da reforma tributária",
-   "resumo": "Deputados vão tirar dúvidas com secretário da Receita Federal - Foto: Marcelo Camargo/Agência Brasil",
-   "link": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
-   "source": "Portal da Câmara dos Deputados",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-16T03:51:01Z",
-   "tries": 1
-  },
-  {
-   "id": "a0c098bdcd50",
-   "date": "2026-12-15",
-   "title": "IRPF 2027: quem precisa cadastrar o CNPJ técnico da Reforma Tributária",
-   "resumo": "O CNPJ técnico é a inscrição de pessoa física contribuinte do IBS e da CBS a partir de 2027. Veja se precisa se cadastrar e como fazer.",
-   "link": "https://oespecialista.safra.com.br/cnpj-tecnico-pessoa-fisica-reforma-tributaria/",
-   "source": "Safra",
    "official": false,
    "category": "outros",
    "tag": "Atualização",

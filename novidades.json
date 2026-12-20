@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-20T18:06:54Z",
- "lastCheckBr": "20/12/2026 15:06",
- "added": 36,
+ "lastCheckAt": "2026-12-20T21:50:15Z",
+ "lastCheckBr": "20/12/2026 18:50",
+ "added": 40,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -31,19 +31,19 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 93,
-   "new": 21
+   "found": 94,
+   "new": 25
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,57 @@
   }
  ],
  "items": [
+  {
+   "id": "d8fef7617ac0",
+   "date": "2026-12-20",
+   "title": "Adiamento da reforma tributária: veja o que muda para as empresas",
+   "resumo": "Foto de Jakub Żerdzicki na Unsplash \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png?fit=1169%2C780&quality=70&strip=all\" />Governo aceitou levar ao Supremo proposta que estende os testes até 1º de março e…",
+   "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T21:50:15Z"
+  },
+  {
+   "id": "5892a62a71ec",
+   "date": "2026-12-20",
+   "title": "Desconto no Pix vai acabar? O efeito do split payment, da reforma tributária, no seu bolso",
+   "resumo": "",
+   "link": "https://exame.com/invest/minhas-financas/desconto-no-pix-vai-acabar-entenda-o-efeito-do-split-payment-da-reforma-tributaria/",
+   "source": "Exame",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-20T21:50:15Z",
+   "tries": 1
+  },
+  {
+   "id": "4cc9be9aa927",
+   "date": "2026-12-20",
+   "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUQzR2VPTjBPb3ZNa3JWU080LXJ4ckxaUWt4ZnhzbUx5MmxLTF9iem5zZTNJYW1fdUhkZmtEUGp6ZlJ5Z2tKZXFLNEE2Wi1ocTlDam1vcEFicUU3R2xDWlZGX2FuWEVjckpLUlY0YjZuVVVFWFVGNHlmNmwxUENrYTRUbmh3Ykp2YjhBckYyOHZNVVZTSl80c0Z3dkd1eXBlcHJsZ0U1OTJzOGlENVQtd3FzSkR2UE9NLUhN0gHKAUFVX3lxTE9mdUx2UGVkNWtpR1pwdVJCeDdZeDktSUs4YkJVaEtMSXhpc2pyZFZITXlRY2YtTmlqZndHVWFtaHlISUREakhCS0MyaVdoeTdYX2swMFdTemdnNlhiZFBnOFBTTGV6T1FiNmJORXBWYkFWbkFjeXA5Q3A4MDdUc0Y4UGJuZDk0aE5HeU5ZczdLUl9kMmJ5eGYwMVNnUERsc2pjdF9kWTFkUkpCOFBWQ2tfbldvZlltdDlJQ1d5Zm9uLThMdHI2Z1A1TFE?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-20T21:50:15Z",
+   "tries": 1
+  },
+  {
+   "id": "83c723587561",
+   "date": "2026-12-20",
+   "title": "ABBD, de bebidas destiladas, saúda proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQeWNrTE1RWDBpVjRMMjFqODk3b3YyeVpHeGhtQzlraW05aDVDUkI4UVJfdUl5U0pmXzdpT1o3ZVJLV3hvQkNvSFBLUFR3d1RmX2lUYWVqZUF5X19Cei1rNC1mcTJDV1N0QWxVdXpUQk13LXVRWTJKOWp4OHV6ZXZjTGVYZFZaeC14TzhNQkxmSlZpQmVFTFdIMUNLbG1PcDlDUEFPOFVGcjQ4Z01UZDhhS0E0ZllkZ0w1MngxVVg0REQ1d0dGYko2emdGZjFTZkFYTVV1UkVGVmJ3RVFXRkRPX0VnSG1pZGJsMlFYMFUxTU5FMkFoVFA5b0c2Znpya2lsR2ZmQTgtNNIBlgJBVV95cUxOSlprQjFoSHUxd3hMZV9mUWYwbjVDY2w5VkZoZnVBM1VtM085dDlZWENUMk54Q2Z0WnBpZUhyUkxqaDdldjUyLWhsUVNTUE9OdmhCYjVpZ1VKTFZGeGJvUnE2X3lpRFRrTEowYUxkaEk5cG9CempXNG1qa3QwZzBrTjdVWjluU3ZMcWpEOE1FSV81dHVxZXpNOEdRaURiblI0VlQzcURpYmlzYjlCT2g0eVQ1Wm9SUHpRODdYbjZkM2pmRkh2dThZYVVpeU5rT2hrZE5Uck40VXZUbDVLM2k4VXNNRnRVZThDRzZCTG5LY2ZJYmpnZkN1MjZJUVFmdHRTME0yNkp6VTNKTU4yeGppclJVRkNzdw?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-20T21:50:15Z",
+   "tries": 1
+  },
   {
    "id": "c1941ef326f4",
    "date": "2026-12-20",
@@ -485,6 +536,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "db11b1f5d6ba",
+   "date": "2026-12-18",
+   "title": "Reforma Tributária do Consumo é tema de formação da EJEF para magistrados e assessores",
+   "resumo": "Publicado em 18/12/2026 A Escola Judicial Desembargador Edésio Fernandes (EJEF) concluiu, em 14 de dezembro, a primeira turma do curso “A Reforma Tributária do Consumo e o Processo Judicial Tributário”, ação educacional que preparou magistrados e assessores…",
+   "link": "https://ejef.tjmg.jus.br/reforma-tributaria-consumo-tema-formacao-magistrados-assessores/",
+   "source": "Ejef - Escola Judicial Desembargador Edésio Fernandes",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-20T21:50:15Z",
    "tries": 1
   },
   {
@@ -1909,71 +1973,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-17T23:44:50Z",
    "tries": 2
-  },
-  {
-   "id": "0bfde6bf24b6",
-   "date": "2026-12-15",
-   "title": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
-   "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon...",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-publicacao-detalha-emissao-e-procedimentos-de-documentos-fiscais-eletronicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "388a15d23700",
-   "date": "2026-12-15",
-   "title": "Adiantamento de clientes no IBS e na CBS (parte 1 de 3)",
-   "resumo": "Por Adauto Lúcio S. Dutra. A antecipação na LC 214/25 e as mudanças do decreto 13.194/26.",
-   "link": "https://www.migalhas.com.br/depeso/470528/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-1-de-3",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "53341eb241f9",
-   "date": "2026-12-15",
-   "title": "Reforma tributária em 2027: o que muda para Simples, MEI e nanoempreendedor",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/reforma-tributaria-em-2027-o-que-muda-para-simples-mei-e-nanoempreendedor.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-16T22:42:56Z",
-   "tries": 2
-  },
-  {
-   "id": "de45bdfad12c",
-   "date": "2026-12-15",
-   "title": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal",
-   "resumo": "Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-16T15:00:11Z",
-   "tries": 1
-  },
-  {
-   "id": "7cb3eb430270",
-   "date": "2026-12-15",
-   "title": "Início da reforma tributária pode ficar para abril de 2027",
-   "resumo": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS. Leia no Poder360",
-   "link": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-16T15:00:11Z",
-   "tries": 1
   }
  ],
  "decisivo": [

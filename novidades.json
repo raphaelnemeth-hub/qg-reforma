@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-21T00:52:50Z",
- "lastCheckBr": "20/12/2026 21:52",
- "added": 41,
+ "lastCheckAt": "2026-12-21T06:45:36Z",
+ "lastCheckBr": "21/12/2026 03:45",
+ "added": 40,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -11,9 +11,10 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
@@ -42,17 +43,30 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 94,
-   "new": 27
+   "found": 95,
+   "new": 23
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 23,
-   "new": 14
+   "found": 21,
+   "new": 17
   }
  ],
  "items": [
+  {
+   "id": "88d4e12254bc",
+   "date": "2026-12-21",
+   "title": "Governo propõe adiar início da CBS e do IBS para março de 2027",
+   "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo Magnific O governo federal acolheu o pedido...",
+   "link": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
+   "source": "Sistema FENACON",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-21T06:45:36Z",
+   "tries": 1
+  },
   {
    "id": "f8a89ce8b63a",
    "date": "2026-12-20",
@@ -575,6 +589,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "5725122720da",
+   "date": "2026-12-18",
+   "title": "STF mantém início da reforma tributária após ofensiva judicial",
+   "resumo": "O STF (Supremo Tribunal Federal) manteve, nesta sexta-feira (18), o início da nova etapa da reforma tributária em 1º de janeiro de 2027, apesar da mobilizaçã...",
+   "link": "https://www.campograndenews.com.br/economia/stf-mantem-inicio-da-reforma-tributaria-apos-ofensiva-judicial",
+   "source": "Campo Grande News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-21T06:45:36Z",
    "tries": 1
   },
   {
@@ -1923,55 +1950,29 @@
    "tries": 1
   },
   {
-   "id": "de45bdfad12c",
+   "id": "bb2d4373864a",
    "date": "2026-12-15",
-   "title": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal",
-   "resumo": "Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-21T00:52:50Z",
-   "tries": 1
-  },
-  {
-   "id": "53341eb241f9",
-   "date": "2026-12-15",
-   "title": "Reforma tributária em 2027: o que muda para Simples, MEI e nanoempreendedor",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/reforma-tributaria-em-2027-o-que-muda-para-simples-mei-e-nanoempreendedor.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-21T00:52:50Z",
-   "tries": 1
-  },
-  {
-   "id": "7cb3eb430270",
-   "date": "2026-12-15",
-   "title": "Início da reforma tributária pode ficar para abril de 2027",
-   "resumo": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS. Leia no Poder360",
-   "link": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
+   "title": "Governo define correção pelo IPCA de valores da reforma tributária",
+   "resumo": "Medida estabelece que 10 tipos de valores usados nos regulamentos da CBS e do IBS serão atualizados com base na variação do IPCA. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
    "source": "Poder360",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-21T00:52:50Z",
+   "addedAt": "2026-12-21T06:45:36Z",
    "tries": 1
   },
   {
-   "id": "a66ebea37d42",
+   "id": "8ddbb985e991",
    "date": "2026-12-15",
-   "title": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
-   "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
-   "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
-   "source": "JOTA Info",
+   "title": "Comissão da Câmara debate hoje exclusão de IBS e CBS da base de cálculo do ICMS",
+   "resumo": "Projeto de lei complementar 16/25 busca evitar a cobrança de tributo sobre tributo durante o período de transição da reforma tributária.",
+   "link": "https://www.migalhas.com.br/quentes/470583/comissao-debate-hoje-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "source": "Migalhas",
    "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-21T00:52:50Z",
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-21T06:45:36Z",
    "tries": 1
   }
  ],

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-20T21:50:15Z",
- "lastCheckBr": "20/12/2026 18:50",
- "added": 40,
+ "lastCheckAt": "2026-12-21T00:52:50Z",
+ "lastCheckBr": "20/12/2026 21:52",
+ "added": 41,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,14 +36,14 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
-   "new": 1
+   "found": 0,
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 94,
-   "new": 25
+   "new": 27
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -53,6 +53,32 @@
   }
  ],
  "items": [
+  {
+   "id": "f8a89ce8b63a",
+   "date": "2026-12-20",
+   "title": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
+   "resumo": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária.",
+   "link": "https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/",
+   "source": "Brasil de Fato",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
+  },
+  {
+   "id": "b2c8fb634205",
+   "date": "2026-12-20",
+   "title": "Fazenda acolhe pedido para adiar reforma tributária para março | Radioagência Nacional",
+   "resumo": "Ministério da Fazenda acolheu pedido das Confederações Nacionais que representam os setores econômicos do país para adiar o início da reforma tributária para 1º de março. Mas a mudança ainda depende de aprovação do Supremo Tribunal Federal. Em nota divulgada…",
+   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/fazenda-acolhe-pedido-para-adiar-reforma-tributaria-para-marco",
+   "source": "Agência Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
+  },
   {
    "id": "d8fef7617ac0",
    "date": "2026-12-20",
@@ -76,7 +102,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4cc9be9aa927",
@@ -89,7 +115,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "83c723587561",
@@ -102,7 +128,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c1941ef326f4",
@@ -192,6 +218,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-20T07:30:07Z",
    "tries": 2
+  },
+  {
+   "id": "05370ce15d2c",
+   "date": "2026-12-19",
+   "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS",
+   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
+   "link": "https://cgibs.gov.br/mni",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
   },
   {
    "id": "236a3712677f",
@@ -1884,95 +1923,56 @@
    "tries": 1
   },
   {
-   "id": "bb2d4373864a",
+   "id": "de45bdfad12c",
    "date": "2026-12-15",
-   "title": "Governo define correção pelo IPCA de valores da reforma tributária",
-   "resumo": "Medida estabelece que 10 tipos de valores usados nos regulamentos da CBS e do IBS serão atualizados com base na variação do IPCA. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/reforma-tributaria-2027/governo-define-correcao-pelo-ipca-de-valores-da-reforma-tributaria/",
+   "title": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal",
+   "resumo": "Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
+  },
+  {
+   "id": "53341eb241f9",
+   "date": "2026-12-15",
+   "title": "Reforma tributária em 2027: o que muda para Simples, MEI e nanoempreendedor",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/15/reforma-tributaria-em-2027-o-que-muda-para-simples-mei-e-nanoempreendedor.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
+  },
+  {
+   "id": "7cb3eb430270",
+   "date": "2026-12-15",
+   "title": "Início da reforma tributária pode ficar para abril de 2027",
+   "resumo": "Advogado tributarista Heleno Torres defende aprovação de PEC ou decisão do STF para mudar início da cobrança da CBS. Leia no Poder360",
+   "link": "https://www.poder360.com.br/poder-economia/inicio-da-reforma-tributaria-pode-ficar-para-abril-de-2027/",
    "source": "Poder360",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z",
+   "addedAt": "2026-12-21T00:52:50Z",
    "tries": 1
   },
   {
-   "id": "8ddbb985e991",
+   "id": "a66ebea37d42",
    "date": "2026-12-15",
-   "title": "Comissão da Câmara debate hoje exclusão de IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Projeto de lei complementar 16/25 busca evitar a cobrança de tributo sobre tributo durante o período de transição da reforma tributária.",
-   "link": "https://www.migalhas.com.br/quentes/470583/comissao-debate-hoje-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 1
-  },
-  {
-   "id": "1f9e9e7cd232",
-   "date": "2026-12-15",
-   "title": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-   "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo. Não há impacto no cumprimento da obrigação Totalização da DeRE nos períodos de 2026",
-   "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T07:30:07Z",
-   "tries": 1
-  },
-  {
-   "id": "e67d33ab87dd",
-   "date": "2026-12-15",
-   "title": "Nota Técnica 2026.013-RTC – Imposto Seletivo na NF-e e na NFC-e – Versão 1.00",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 2
-  },
-  {
-   "id": "c4d21505ab9a",
-   "date": "2026-12-15",
-   "title": "Informe Técnico 2026.004 – Tabelas do Imposto Seletivo (cClassTribIS e NCMIS) – Versão 1.00",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
+   "title": "Imposto Seletivo pode favorecer equilíbrio fiscal entre diferentes setores",
+   "resumo": "Encontro promovido pela ACT Promoção da Saúde aponta que o tributo pode reduzir a carga de outros produtos",
+   "link": "https://www.jota.info/coberturas-especiais/imposto-seletivo-pode-favorecer-equilibrio-fiscal-entre-diferentes-setores",
+   "source": "JOTA Info",
    "official": false,
    "category": "aliq",
    "tag": "Alíquotas",
-   "addedAt": "2026-12-19T00:03:12Z",
-   "tries": 2
-  },
-  {
-   "id": "98e25522dea5",
-   "date": "2026-12-15",
-   "title": "Versões dos esquemas XSD da DeRE",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/15181551-06-versoes-dos-esquemas-xsd-da-dere-15-12-2026.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T03:40:02Z",
-   "tries": 2
-  },
-  {
-   "id": "8d5a1f8cc146",
-   "date": "2026-12-15",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 17, DE 15 DE DEZEMBRO DE 2026 Dispõe sobre a dispensa de habilitação de que tratam os arts. 161,",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 2
+   "addedAt": "2026-12-21T00:52:50Z",
+   "tries": 1
   }
  ],
  "decisivo": [

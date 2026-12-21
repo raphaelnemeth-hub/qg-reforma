@@ -1,13 +1,14 @@
 {
- "lastCheckAt": "2026-12-21T06:45:36Z",
- "lastCheckBr": "21/12/2026 03:45",
- "added": 40,
+ "lastCheckAt": "2026-12-21T16:31:24Z",
+ "lastCheckBr": "21/12/2026 13:31",
+ "added": 1,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Câmara",
@@ -18,9 +19,10 @@
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -31,8 +33,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
-   "new": 0
+   "found": 6,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,18 +44,32 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": true,
-   "found": 95,
-   "new": 23
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": true,
-   "found": 21,
-   "new": 17
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   }
  ],
  "items": [
+  {
+   "id": "a77e47121e51",
+   "date": "2026-12-21",
+   "title": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
+   "resumo": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-21T16:31:24Z"
+  },
   {
    "id": "88d4e12254bc",
    "date": "2026-12-21",
@@ -1959,19 +1975,6 @@
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-21T06:45:36Z",
-   "tries": 1
-  },
-  {
-   "id": "8ddbb985e991",
-   "date": "2026-12-15",
-   "title": "Comissão da Câmara debate hoje exclusão de IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Projeto de lei complementar 16/25 busca evitar a cobrança de tributo sobre tributo durante o período de transição da reforma tributária.",
-   "link": "https://www.migalhas.com.br/quentes/470583/comissao-debate-hoje-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
    "addedAt": "2026-12-21T06:45:36Z",
    "tries": 1
   }

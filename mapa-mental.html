@@ -30,6 +30,7 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-seri
 .cmp .c b{display:block;font-size:34px;line-height:1.1;color:var(--navy);margin:4px 0 6px}
 .cmp .c.s b{color:#8a6a12}
 .cmp .c span{display:block;font-size:12.5px;color:#33435a;line-height:1.5}
+.cmp .hd{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.cmp .hd h2{margin:0}.cmp .sm{display:none;font-size:12.5px;color:var(--mut);font-weight:700}.cmp.cl .sm{display:inline}.cmp .tg{margin-left:auto;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--gold);background:#fffaf0;color:#8a6a12;font-size:18px;font-weight:800;line-height:1;cursor:pointer}.cmp .bd{margin-top:10px}.cmp.cl .bd{display:none}.cmp.cl{padding:8px 18px}
 .cmp .d{margin:10px 0 0;font-size:13px;font-weight:800;color:var(--navy)}
 .cmp .n{margin:4px 0 0;font-size:12px;color:var(--mut)}
 .pg .cmp{border:0;padding:0;width:900px}.pg .cmp .c b{font-size:44px}.pg .cmp .c span{font-size:14px}.pg .cmp h2{font-size:19px}.pg .cmp .d{font-size:16px}.pg .cmp .n{font-size:13px}
@@ -138,8 +139,9 @@ function cmpNode(pr){var w=el('div','cmp');w.appendChild(el('h2','','CBS em 2027
  function card(cls,k,v,l){var c=el('div','c'+cls);c.appendChild(el('small','',k));c.appendChild(el('b','',v));l.forEach(function(x){c.appendChild(el('span','',x))});return c}
  g.appendChild(card('','Proposta do TCU · 28/10/2026','11,3468%',['≈ 11,3% de alíquota de referência','Hiato de conformidade: 15,9%','Redutor de compras públicas: 44,2%']));
  g.appendChild(card(' s','Aprovada pelo Senado · Plenário, 09/12/2026','10,5%',['Alíquota de referência (10,4859% segundo a Exame)','Hiato de conformidade: 12,5%','Redutor de compras públicas: 39,7%','Retirou PIS, Cofins e IPI de 2023 do cálculo; acertada com Fazenda e Receita']));
- w.appendChild(g);w.appendChild(el('p','d','Diferença: 0,8 ponto percentual a menos. Alíquota efetiva média de 7,1% para a cesta padrão das famílias (Agência Senado).'));
- w.appendChild(el('p','n','Status: aprovada pelo Plenário do Senado em 09/12/2026, em votação simbólica (PRS 76/2026), e publicada em resolução em 11/12/2026 (nº 61/2026 segundo o portal Reforma Tributária; conferir no DOU). Alíquota-padrão de 2027 após a redução de 0,1 ponto do IBS de teste: 10,4%. Fontes: Agência Senado, CNN Brasil, Reforma Tributária.'));
+ var bd=el('div','bd');bd.appendChild(g);w.appendChild(bd);bd.appendChild(el('p','d','Diferença: 0,8 ponto percentual a menos. Alíquota efetiva média de 7,1% para a cesta padrão das famílias (Agência Senado).'));
+ bd.appendChild(el('p','n','Status: aprovada pelo Plenário do Senado em 09/12/2026, em votação simbólica (PRS 76/2026), e publicada em resolução em 11/12/2026 (nº 61/2026 segundo o portal Reforma Tributária; conferir no DOU). Alíquota-padrão de 2027 após a redução de 0,1 ponto do IBS de teste: 10,4%. Fontes: Agência Senado, CNN Brasil, Reforma Tributária.'));
+ if(!pr){var hd=el('div','hd');var h=w.querySelector('h2');w.insertBefore(hd,h);hd.appendChild(h);hd.appendChild(el('span','sm','TCU 11,3468% × Senado 10,5% · padrão 10,4%'));var bt=el('button','tg','+');bt.type='button';bt.title='Mostrar detalhes';bt.setAttribute('aria-expanded','false');hd.appendChild(bt);w.classList.add('cl');bt.onclick=function(){var o=w.classList.toggle('cl');bt.textContent=o?'+':'\u2212';bt.title=o?'Mostrar detalhes':'Ocultar detalhes';bt.setAttribute('aria-expanded',o?'false':'true')}}
  return w}
 document.getElementById('cmp').appendChild(cmpNode(false));
 var tree=document.getElementById('tree'),cv=document.getElementById('canvas'),zm=document.getElementById('zoomer');

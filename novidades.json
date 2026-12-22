@@ -1,25 +1,28 @@
 {
- "lastCheckAt": "2026-12-22T04:02:06Z",
- "lastCheckBr": "22/12/2026 01:02",
- "added": 41,
+ "lastCheckAt": "2026-12-22T11:55:24Z",
+ "lastCheckBr": "22/12/2026 08:55",
+ "added": 46,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -36,23 +39,87 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 21
+   "found": 96,
+   "new": 18
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 28,
-   "new": 20
+   "found": 32,
+   "new": 27
   }
  ],
  "items": [
+  {
+   "id": "1666ca0ad6c8",
+   "date": "2026-12-22",
+   "title": "Receita e CGIBS publicam 5 atos para operacionalizar reforma tributária",
+   "resumo": "(Foto: Marcelo Camargo/Agência Brasil) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2024/11/receita-federal.webp?fit=1170%2C700&quality=70&strip=all\" />Toffoli validou na segunda acordo e adiou cobrança CBS e IBS da reforma tributária…",
+   "link": "https://www.infomoney.com.br/economia/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-22T11:55:24Z"
+  },
+  {
+   "id": "8243a5e780eb",
+   "date": "2026-12-22",
+   "title": "Dino leva adiamento da reforma tributária ao Plenário físico do STF",
+   "resumo": "Ministro questiona mudança no calendário sem participação do Congresso e aponta risco de insegurança jurídica. Decisão de Toffoli, que estava em julgamento no Plenário virtual, permanece em vigor.",
+   "link": "https://www.congressoemfoco.com.br/noticia/132712/dino-leva-adiamento-da-reforma-tributaria-ao-plenario-fisico-do-stf",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "1169498a2629",
+   "date": "2026-12-22",
+   "title": "Reforma tributária não é neutra e CBS vai arrecadar R$ 65 bilhões a mais, diz Bichara",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaTkwcWFJRmV3dHhVQTM2NDlGVWVYSVJnWmwtcFZwMVB0WnEzc2pKYktzZXU2TUxSZXYzcFJCdVF2RjQ2RGlUanF3Yks3QWRRZkRyTmxJNlRFT1FpbVJXSW93bkg1aDV0d2RKMFJ0MXpfU1FrX2JkTHpJY3BTa0toRlpOUld0RTd2NWMwTmwyVlV6NUIyZFpITDNCNGxsXzQ2bkNQeFVpZ1lUYllZR21IbUFmbmJyTl9ydDZ2Z09IUTE2VERjVVJ3Zjdua2Q3bnRmcDFYRDZHd1YzQQ?oc=5",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "1e8cb4499f66",
+   "date": "2026-12-22",
+   "title": "Adiamento da reforma tributária por acordo gera insegurança jurídica",
+   "resumo": "Para especialista do Demarest Advogados, prazo adicional deve ser aproveitado pelas empresas para concluir adaptações ao novo sistema tributário. Escritório promove webinar sobre o tema.",
+   "link": "https://www.migalhas.com.br/quentes/471047/adiamento-da-reforma-tributaria-por-acordo-gera-inseguranca-juridica",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "6eee5ee96371",
+   "date": "2026-12-22",
+   "title": "Fazenda vê noventena na CBS contrariar STF e deve recorrer de decisão",
+   "resumo": "Ministério da Fazenda afirma que julgamento em primeira instância não deve prevalecer por estar em desacordo com STF",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/fazenda-ve-noventena-na-cbs-contrariar-stf-e-deve-recorrer-de-decisao",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
   {
    "id": "57b9947399f5",
    "date": "2026-12-22",
@@ -64,6 +131,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 2
+  },
+  {
+   "id": "887d330d39ef",
+   "date": "2026-12-21",
+   "title": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/21/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-22T11:55:24Z",
    "tries": 1
   },
   {
@@ -71,39 +151,39 @@
    "date": "2026-12-21",
    "title": "Ministro Toffoli homologa acordo e adia início da reforma tributária — Advocacia-Geral da União",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3dBb25mZjhkdGc1ck9XVXZZazJUZ09RdGQ5WVBubjBHWnMzaHh1aXR5YTBZQ2thaVZ2TXoxbkc1a2lmcWxxdWJsdkpTeTZsUHRvWklTQjJjZXJaSkJUUmJ2Tk5SWXlidjhGWkVMOE9RdnlGWUZGZ1ItWlJOR3Q2Q1ZySWhZbFMxZEF1ZHg5dWk0OTlCc2x5SHBfdmtMdERFWTc1RWZXbGtFWUV4OHFfMzZVblpPdUp4aXp5UQ?oc=5",
+   "link": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
    "source": "Governo Federal",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "41bfadee2d7e",
    "date": "2026-12-21",
    "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmg5NzVBWDRaMFdQSFEtekdCd3dONmM1UFpwTE9OVGNfYUNaZ3NGV0hnYW9Kbkk5M2M1V2E1aEsxYXBacnllSDliUUJYTTNqMjhPZWthdVBReVdsZlJ1MG9tMWo3ZGo3ZmlkQk1qOUFJNVdUdlp2RFRha3V5VDJKUWNZVkdQalJPdDdYMDh2d3ltb2U4Ni1BYW1ONW55RTEzXzNMakZKQWplTHEtbEUzcE41Yy13c1ljcVkzZVlxcjN6dU9J?oc=5",
+   "resumo": "Antes da interrupção, três ministros haviam votado a favor do adiamento dos novos tributos Toffoli, Luiz Fux e André Mendonça.",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
    "source": "Agência Brasil",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "54a2ac6e3759",
    "date": "2026-12-21",
    "title": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR1Eyam9QX3lKbGZ3ZTFMRF9uQXY5dFlRUElMQkI2cWNkaTV2ZlotWU9ybHJYNGh2RU04TmxVQW5QMlhGVUo3UTB1ZGl3MVNNdDVVWGY4QVQ0bHl2NXhVTXdmY2JXLTJqUkNlNzc1NVkybzVIWVk0aW9KUTJ0VW4zNklsX3J3QnIyaFl5LVVtNGxRRGluM0xTNDBqU0hSb2ZtNDJ5aWJhUXg3WDFSbGtFcnRaclZIS2ZvT0k4Y2xDaHlPOFYwUzdyYms3c2w5UTYxblA1MndzSzRqV3NUVDh2ZXoxd3FlbFV6NVQzYQ?oc=5",
+   "resumo": "Segundo o acordo, de 1º de janeiro a 28 de fevereiro de 2027 ainda serão cobrados PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS, como vigentes em 2026",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dino-paralisa-julgamento-sobre-adiamento-da-reforma-tributaria-mas-data-de-1o-de-marco-permanece",
    "source": "JOTA Info",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e2cb44321ad0",
@@ -116,33 +196,33 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "7841a1ff0b80",
    "date": "2026-12-21",
    "title": "STF julga acordo que adia cobrança de tributos da reforma tributária",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHhkb2QwYmJRNC05SV9YZXk0bGJLU1E0eEVhMGFQbXBYTnY4R0wxejFVdV9WbUZWMjRTOG9OOTZTcmMySWhwMTRkN1k2RnpKUnVyc1ZKeVRZWjZXS1QwMXEybHZ0c0MyTTJHMHlOSzA2bkljcGFVN1pleEFFdk5oQ2xZQXRjLVc5ZEpwWUVwLXE0YzhiWXNrbnJaaklnUjBJbTBsZmR2VmhtdlVJeUpYcQ?oc=5",
+   "resumo": "Toffoli, Fux e Mendonça votaram pela confirmação do acordo que adia para março de 2027 a cobrança dos novos tributos.",
+   "link": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria",
    "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "12ad0d738d13",
    "date": "2026-12-21",
    "title": "Saiba o que muda com o adiamento da reforma tributária",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTERKbEVHRWwyNDY4UXc3WHdyOUdpMDY4c1U1VU03TE1mUncyVXRKV2ZBVWxRWUZ5Z3MtNndWbFZXRng3SHd0VHlqRXJCVnNnZnBYaWtJcVQzVGZpakxlckRjRjBUdFJsVlIycHdoRXlyay1jZ0R1T1E0a3FBM1l4MHRGeEMtcVY2TThFaDVTUUFOVDVQZnBuU0lfU1BMSGM?oc=5",
+   "resumo": "Com a decisão de Toffoli, a cobrança da CBS, do IBS e do IS, prevista para 1º de janeiro, passa para 1º de março de 2027. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/saiba-o-que-muda-com-o-adiamento-da-reforma-tributaria/",
    "source": "Poder360",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "054d3cbf1ffd",
@@ -800,6 +880,19 @@
    "tries": 2
   },
   {
+   "id": "cc830c47e38f",
+   "date": "2026-12-19",
+   "title": "Ministério da Fazenda, AGU e Comitê Gestor do IBS preparam acordo para adiamento da Reforma Tributária",
+   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
+   "link": "https://www.cgibs.gov.br/mni",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
    "id": "05370ce15d2c",
    "date": "2026-12-19",
    "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS",
@@ -1155,6 +1248,71 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
+   "tries": 1
+  },
+  {
+   "id": "095d5ad9db0d",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o procedimento de recálculo da Contribuição Social sob",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "8170c92fd8f1",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o laudo de avaliação para comprovação da deficiência",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "0e9c6322e703",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre a alocação de créditos da Contribuição Social sobre",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "aae6644a0958",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre os critérios para determinação da base de cálculo da",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
+   "tries": 1
+  },
+  {
+   "id": "e06ab94718e4",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 19, DE 18 DE DEZEMBRO DE 2026 Especifica componentes da base de cálculo da Contribuição Social sob",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T11:55:24Z",
    "tries": 1
   },
   {
@@ -1820,161 +1978,6 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-17T15:56:43Z"
-  },
-  {
-   "id": "06cdca3b1209",
-   "date": "2026-12-17",
-   "title": "STF julga decisão que negou adiamento da reforma tributária",
-   "resumo": "Ministros decidem se mantêm decisão de Dias Toffoli que negou pedidos de quatro entidades setoriais. Cronograma para 2027 fica mantido",
-   "link": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "e6afe7351c98",
-   "date": "2026-12-17",
-   "title": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/reforma-tributaria-o-que-muda-para-o-profissional-liberal-a-partir-de-2027.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "adbc465b4c6b",
-   "date": "2026-12-17",
-   "title": "IVA dual da reforma tributária: o que muda em 2027",
-   "resumo": "IVA dual da reforma tributária avança em 2027 com CBS, IBS e Imposto Seletivo. Entenda o cronograma, os impactos e as novas regras.",
-   "link": "https://oespecialista.safra.com.br/iva-dual-reforma-tributaria-o-que-muda/",
-   "source": "Safra",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "f419dd9f76aa",
-   "date": "2026-12-17",
-   "title": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027",
-   "resumo": "Regime transitório prevê calendário escalonado de vencimentos, recolhimento por saldo estimado e compensação de créditos entre períodos de apuração.",
-   "link": "https://www.migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "aa9ee3eaa17a",
-   "date": "2026-12-17",
-   "title": "FALA, DUQUESA | O início da reforma tributária, com a cobrança da CBS em 1.º de janeiro de 2027, tem provocado uma série de boatos no mercado e criado pânico entre os brasileiros. Na coluna desta quinta, Maria Carolina G",
-   "resumo": "2,839 likes, 115 comments - estadao no December 17, 2026: \"FALA, DUQUESA | O início da reforma tributária, com a cobrança da CBS em 1.º de janeiro de 2027, tem provocado uma série de boatos no mercado e criado pânico entre os brasileiros. Na coluna desta…",
-   "link": "https://www.instagram.com/reel/DhDPFbZBK9D/",
-   "source": "Instagram",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "c495aa996dd8",
-   "date": "2026-12-17",
-   "title": "Jurídico Informa - Reforma Tributária: novas regras estabelecem prazos diferenciados para recolhimento do IBS e da CBS em 2027",
-   "resumo": "Medida amplia o prazo para pagamento do saldo a recolher dos novos tributos, mantendo, em regra, a obrigatoriedade de recolhimento mensal do saldo estimado. Foi publicado, no Diário Oficial da União (DOU) de 15 de dezembro de 2026, o Ato Conjunto RFB/CGIBS nº…",
-   "link": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-novas-regras-estabelecem-prazos-diferenciados-para-recolhimento-do-ibs-e-da-cbs-em-2027/",
-   "source": "Fecomércio MG",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T15:56:43Z",
-   "tries": 2
-  },
-  {
-   "id": "cd9af2b02f49",
-   "date": "2026-12-17",
-   "title": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
-   "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às…",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
-   "source": "Senado Federal",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-17T09:20:33Z"
-  },
-  {
-   "id": "374f78f5451b",
-   "date": "2026-12-17",
-   "title": "Governo vê alíquota de 10,5% da CBS como insuficiente para garantir meta de arrecadação",
-   "resumo": "Nova contribuição pode ser reduzida por medida provisória se reforma tributária arrecadar mais que o previsto",
-   "link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-ve-aliquota-de-105-da-cbs-como-insuficiente-para-garantir-meta-de-arrecadacao.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 1
-  },
-  {
-   "id": "fe8ab30cd94c",
-   "date": "2026-12-17",
-   "title": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas...",
-   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 1
-  },
-  {
-   "id": "b5362e74df3a",
-   "date": "2026-12-17",
-   "title": "O custo social do adiamento da reforma tributária",
-   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 1
-  },
-  {
-   "id": "fd6fc46bb20e",
-   "date": "2026-12-17",
-   "title": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpIVXh0cThmaDhFTkNiUG9JaXRMRzU1YkI2VThlWC1xWTVfYVVnTml0N0JxMXBUdEZ1Q0NvV0MtdjRUQk1LRFcxV0FmWXFsdzlNS0I3b2V2T2VhbE9WZk9YdjVIM3Z3MEc5WTRtWGVFMHVqYUlVY0RRWG9hbW4ybVQ5NjBnb042YjQzYVRqeW1oVlRaZnUzRF9DMTBYOU1ZbFZZNDFHancxZldaNTQ4QXhYaW96MlkxVnR1bWhR0gHMAUFVX3lxTFB5QnJTckYzRjIxeU9TbFZ6S0FlcFJZSTJtWUFka2FFY3cwanhSVTFJUWJuRTNwT1RqMmN4YVFicVZNbnJoRG1ScDhLYXRZUTZzWUlJbG9JOEZJWWVqOHVWUFpNRnhzcU1NYm5abVVmLVJSOWZMSGF3XzNWMFl4WUFRN01xb3lmQTF3TWRYd3l1aGZfX1pzR3FKNDRrOVY4TXFsaDNSNVlsZE9zLVhqWk1SS3hNRzR5WHcwVk5XMTVSek9DQ1lfbXFpU3psUw?oc=5",
-   "source": "G1",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-17T09:20:33Z",
-   "tries": 2
-  },
-  {
-   "id": "5b1af0ef613e",
-   "date": "2026-12-16",
-   "title": "Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro",
-   "resumo": "Ministro entendeu que a anterioridade anual assegura proteção mínima aos contribuintes e solicitou julgamento extraordinário para referendo da decisão.",
-   "link": "https://www.migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T04:02:06Z",
-   "tries": 1
   }
  ],
  "decisivo": []

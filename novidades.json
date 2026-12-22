@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-21T23:24:03Z",
- "lastCheckBr": "21/12/2026 20:24",
- "added": 64,
+ "lastCheckAt": "2026-12-22T04:02:06Z",
+ "lastCheckBr": "22/12/2026 01:02",
+ "added": 41,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,13 +25,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 4,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 7,
-   "new": 2
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,108 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
-   "new": 37
+   "found": 95,
+   "new": 21
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 28,
-   "new": 23
+   "new": 20
   }
  ],
  "items": [
+  {
+   "id": "57b9947399f5",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3ladVlGSk5Ddmp1UWF3bC1DZktJNEFObF9KaG0xZ2NTZXJkbk9zdVRsVEhreWhSZXNzMkwyeFc4a0FWcVlhOFlNbmw0akRWbUs0T3E0RUVudUtReUhtVEhTUG5SaXFCeF80SjZpcE50LWdtWXNGdnhZb0RxQXp6X1ZzN0tRM0J1Y2lEUDB6MFIzSVZEUXNwTlBRSW9jaVM1bmtzVDlWSE1QTDZ2MDBqcFlPSlNGbXkwblhJWHlTU0x6Ujlxcjg3eHZWYmZZc0JrYUgtUDdKeTkxVFlRNUxpbHV6NEE4UdIB9AFBVV95cUxNb1lxTjJqWUJkcE5HemkzS004akdKdjk5bGtUWXBVOThWSXZfS2Uxa1lTXzhYYnFIRnliMlU2aUFOOTRfVUlackVOUllRdmU3ZUl4TEo5ZER3ZjFVOEt4YVhhRzAtRlg1aE5UZTZLRHExODRDNlZ3QTRhZVd3dE1wa2xlMFJQRmoyUGxvYWEyVXF3SnZybV9XUl9TakMyQ0xzcnRrV0traVJGVkdEdHFKSzRGdW13MGZERUhGQTVNcy1qaTBkYjlzTElQdmtvZEItMGdzMnViZ0hFUkRiTGxZLVFtVkNOWURuVFlFdHVMVV8yV2JC?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "922924a6eed9",
+   "date": "2026-12-21",
+   "title": "Ministro Toffoli homologa acordo e adia início da reforma tributária — Advocacia-Geral da União",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3dBb25mZjhkdGc1ck9XVXZZazJUZ09RdGQ5WVBubjBHWnMzaHh1aXR5YTBZQ2thaVZ2TXoxbkc1a2lmcWxxdWJsdkpTeTZsUHRvWklTQjJjZXJaSkJUUmJ2Tk5SWXlidjhGWkVMOE9RdnlGWUZGZ1ItWlJOR3Q2Q1ZySWhZbFMxZEF1ZHg5dWk0OTlCc2x5SHBfdmtMdERFWTc1RWZXbGtFWUV4OHFfMzZVblpPdUp4aXp5UQ?oc=5",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "41bfadee2d7e",
+   "date": "2026-12-21",
+   "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZmg5NzVBWDRaMFdQSFEtekdCd3dONmM1UFpwTE9OVGNfYUNaZ3NGV0hnYW9Kbkk5M2M1V2E1aEsxYXBacnllSDliUUJYTTNqMjhPZWthdVBReVdsZlJ1MG9tMWo3ZGo3ZmlkQk1qOUFJNVdUdlp2RFRha3V5VDJKUWNZVkdQalJPdDdYMDh2d3ltb2U4Ni1BYW1ONW55RTEzXzNMakZKQWplTHEtbEUzcE41Yy13c1ljcVkzZVlxcjN6dU9J?oc=5",
+   "source": "Agência Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "54a2ac6e3759",
+   "date": "2026-12-21",
+   "title": "Dino paralisa julgamento sobre adiamento da reforma tributária, mas data de 1º de março permanece",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR1Eyam9QX3lKbGZ3ZTFMRF9uQXY5dFlRUElMQkI2cWNkaTV2ZlotWU9ybHJYNGh2RU04TmxVQW5QMlhGVUo3UTB1ZGl3MVNNdDVVWGY4QVQ0bHl2NXhVTXdmY2JXLTJqUkNlNzc1NVkybzVIWVk0aW9KUTJ0VW4zNklsX3J3QnIyaFl5LVVtNGxRRGluM0xTNDBqU0hSb2ZtNDJ5aWJhUXg3WDFSbGtFcnRaclZIS2ZvT0k4Y2xDaHlPOFYwUzdyYms3c2w5UTYxblA1MndzSzRqV3NUVDh2ZXoxd3FlbFV6NVQzYQ?oc=5",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "e2cb44321ad0",
+   "date": "2026-12-21",
+   "title": "STF deve analisar adiamento da Reforma Tributária após acordo com confederações",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLThVT1pVOUh1Ump4TnNqNllrR3JTeThXZ2szbjNBY1hVVEpQSGptbzdHblk3NDYwQXdobmpmeVpHZFVNb3VVRXZZODRyOV84RWt1TmRKZzVBVzNZTDZrTGk0cnBkUjhJNURaVlZuSTNZdEtaWUVLcHYxMGg5TGxmSnpYVEhkUWVhcm5DV3Nwb0FyWktuRzZjdWw2MHU2UnhTVVVLa0FKTUp0SUQ2OUU0OEdsbFdTNEo0dWfSAb8BQVVfeXFMTldMUEptZ0VoMHhONVFXNmVvMFcyaHFWTGp4ZkdTSXlDT25OdHAza3hSMlR2X19zYU82d2lJMzhZNldGUld3UHFVUTRsVTlsMTNBQUNseUdrWHlzWGZnRHRYX3J6eXZRZnllUlE3emNnbkdnMjEyMmlIWHkyYVVjRUtsMDdJUGZpWF9XNVJTZDI2cG1hSF9HeVhnRDNueFNrYXc4b0REci11bWpIWmZLUTdoektJRWFLQU5XbmRFS0E?oc=5",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "7841a1ff0b80",
+   "date": "2026-12-21",
+   "title": "STF julga acordo que adia cobrança de tributos da reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHhkb2QwYmJRNC05SV9YZXk0bGJLU1E0eEVhMGFQbXBYTnY4R0wxejFVdV9WbUZWMjRTOG9OOTZTcmMySWhwMTRkN1k2RnpKUnVyc1ZKeVRZWjZXS1QwMXEybHZ0c0MyTTJHMHlOSzA2bkljcGFVN1pleEFFdk5oQ2xZQXRjLVc5ZEpwWUVwLXE0YzhiWXNrbnJaaklnUjBJbTBsZmR2VmhtdlVJeUpYcQ?oc=5",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
+  {
+   "id": "12ad0d738d13",
+   "date": "2026-12-21",
+   "title": "Saiba o que muda com o adiamento da reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTERKbEVHRWwyNDY4UXc3WHdyOUdpMDY4c1U1VU03TE1mUncyVXRKV2ZBVWxRWUZ5Z3MtNndWbFZXRng3SHd0VHlqRXJCVnNnZnBYaWtJcVQzVGZpakxlckRjRjBUdFJsVlIycHdoRXlyay1jZ0R1T1E0a3FBM1l4MHRGeEMtcVY2TThFaDVTUUFOVDVQZnBuU0lfU1BMSGM?oc=5",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-22T04:02:06Z",
+   "tries": 1
+  },
   {
    "id": "054d3cbf1ffd",
    "date": "2026-12-21",
@@ -177,7 +268,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9de11a22a0e2",
@@ -190,7 +281,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "00779bc1e365",
@@ -203,7 +294,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1a3579f58841",
@@ -333,7 +424,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "cb580e16bebb",
@@ -346,7 +437,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f8cb19a5ce28",
@@ -359,7 +450,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3d78e5388039",
@@ -385,7 +476,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "da2cf71e78ef",
@@ -398,7 +489,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5ac8cc80a362",
@@ -411,7 +502,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "7b0f7d0d731c",
@@ -502,7 +593,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9bee9c45f8ce",
@@ -515,7 +606,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a77e47121e51",
@@ -1399,7 +1490,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0d9626f86441",
@@ -1873,107 +1964,16 @@
    "tries": 2
   },
   {
-   "id": "104f1d6953f5",
+   "id": "5b1af0ef613e",
    "date": "2026-12-16",
-   "title": "Inconstitucionalidade na incidência de IBS e CBS sobre prestação de serviços por pessoas físicas",
-   "resumo": "Próprio artigo 2º da Lei Complementar 214/2025 estabelece que o IBS/CBS são informados pelo princípio da neutralidade",
-   "link": "https://conjur.com.br/2026-dez-16/incidencia-de-ibs-e-cbs-sobre-a-prestacao-de-servicos-por-pessoas-fisicas-inconstitucionalidade/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 1
-  },
-  {
-   "id": "a57e5f754f3f",
-   "date": "2026-12-16",
-   "title": "Toffoli nega adiamento da reforma tributária e pede sessão extraordinária",
-   "resumo": "Para o ministro, afastamento da noventena para início da nova tributação não viola núcleo essencial da garantia constitucional",
-   "link": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "72e63e780ed1",
-   "date": "2026-12-16",
-   "title": "Reforma Tributária: Simples Nacional Hibrido - Crédito Presumido de CBS",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "68ec9e57d1e3",
-   "date": "2026-12-16",
-   "title": "Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.machadoassociados.com.br/en/publicacoes/reforma-tributaria-suspensao-ibr-cbs-aquisicoes-bens-exportacao/",
-   "source": "Machado Associados Advogados e Consultores",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 2
-  },
-  {
-   "id": "abd6acf2401b",
-   "date": "2026-12-16",
-   "title": "CNS pede ao Supremo adiamento da cobrança da CBS em respeito à noventena",
-   "resumo": "Entidade sustenta que contribuição somente poderá ser exigida após 90 dias da publicação do ato que definir a alíquota efetivamente aplicável.",
-   "link": "https://www.migalhas.com.br/quentes/470423/cns-pede-ao-stf-adiamento-da-cobranca-da-cbs-em-respeito-a-noventena",
+   "title": "Reforma tributária: Toffoli mantém cobrança de IBS e CBS em janeiro",
+   "resumo": "Ministro entendeu que a anterioridade anual assegura proteção mínima aos contribuintes e solicitou julgamento extraordinário para referendo da decisão.",
+   "link": "https://www.migalhas.com.br/quentes/470665/reforma-tributaria-toffoli-mantem-cobranca-de-ibs-e-cbs-em-janeiro",
    "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-18T03:40:02Z",
-   "tries": 1
-  },
-  {
-   "id": "5ca4abdc2ea4",
-   "date": "2026-12-16",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 18, DE 15 DE DEZEMBRO DE 2026 Dispõe sobre a autorização para transferência de propriedade de ben",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 2
-  },
-  {
-   "id": "630d40f79f58",
-   "date": "2026-12-16",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 16, DE 15 DE DEZEMBRO DE 2026 Disciplina a justificação do retorno de bens materiais ao País nas h",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T23:44:50Z",
-   "tries": 2
-  },
-  {
-   "id": "d2a11b95e93a",
-   "date": "2026-12-16",
-   "title": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 - CGIBS",
-   "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração. Confira o Ato Conjunto nº 15",
-   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-17T20:17:24Z",
+   "addedAt": "2026-12-22T04:02:06Z",
    "tries": 1
   }
  ],

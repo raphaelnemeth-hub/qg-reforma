@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-23T11:45:37Z",
- "lastCheckBr": "23/12/2026 08:45",
- "added": 28,
+ "lastCheckAt": "2026-12-23T18:34:17Z",
+ "lastCheckBr": "23/12/2026 15:34",
+ "added": 31,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 2,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 5,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,67 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 96,
+   "found": 97,
    "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 25,
-   "new": 14
+   "new": 15
   }
  ],
  "items": [
+  {
+   "id": "3dff1d31b132",
+   "date": "2026-12-23",
+   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais com experiência no setor público, no…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-23T18:34:17Z"
+  },
+  {
+   "id": "394473a8a3af",
+   "date": "2026-12-23",
+   "title": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
+   "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-23T18:34:17Z"
+  },
+  {
+   "id": "dc6a10ba039d",
+   "date": "2026-12-23",
+   "title": "Professor de Ciências Contábeis lança livro sobre reforma tributária",
+   "resumo": "",
+   "link": "https://www.ufac.br/site/noticias/2026/professor-de-ciencias-contabeis-lanca-livro-sobre-reforma-tributaria",
+   "source": "UFAC",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
+  },
+  {
+   "id": "3363c1cb74e6",
+   "date": "2026-12-23",
+   "title": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
+   "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
+  },
   {
    "id": "9d1138372ed1",
    "date": "2026-12-23",
@@ -64,6 +114,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "e81f29b3dbac",
+   "date": "2026-12-22",
+   "title": "O preço de adiar a reforma tributária",
+   "resumo": "Entrada em vigor de CBS e IBS foi adiada de janeiro para março e deve custar ao governo mais de R$ 10 bilhões",
+   "link": "https://www.seudinheiro.com/2026/colunistas/o-preco-de-adiar-a-reforma-tributaria-julw/",
+   "source": "Seu Dinheiro",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
+  },
+  {
+   "id": "7736afcba035",
+   "date": "2026-12-22",
+   "title": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - CGIBS",
+   "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética dentro da entidade, sem prejuízo da competência deliberativa do Conselho Superior",
+   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-23T18:34:17Z",
    "tries": 1
   },
   {
@@ -363,6 +439,45 @@
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
    "tries": 2
+  },
+  {
+   "id": "72ac63739205",
+   "date": "2026-12-21",
+   "title": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+   "resumo": "Sebrae orienta que pequenos negócios mantenham cronograma de adaptação de sistemas para evitar contratempos",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+   "source": "Agência Sebrae de Notícias",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
+  },
+  {
+   "id": "7719f5438d4b",
+   "date": "2026-12-21",
+   "title": "Toffoli, Fux e Mendonça votam para adiar início da reforma tributária para março",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/stf-primeiros-votos-adiamento-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
+  },
+  {
+   "id": "312ef399cc32",
+   "date": "2026-12-21",
+   "title": "Reforma tributária em 2027: como a CBS altera a importação de máquinas agrícolas",
+   "resumo": "Com a substituição do PIS e da Cofins, o novo tributo impõe revisões no desembolso inicial, no enquadramento fiscal dos equipamentos e no planejamento financeiro de produtores rurais, empresas e cooperativas.",
+   "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/reforma-tributaria-em-2027-como-a-cbs-altera-a-importacao-de-maquinas-agricolas-243385/",
+   "source": "MilkPoint",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T18:34:17Z",
+   "tries": 1
   },
   {
    "id": "4d3b78cb780a",
@@ -1867,123 +1982,6 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-18T16:25:27Z"
-  },
-  {
-   "id": "03e402c03c0b",
-   "date": "2026-12-18",
-   "title": "O split payment na reforma tributária brasileira: um comparativo com experiências internacionais",
-   "resumo": "Em artigo, a advogada tributarista Anna Tereza Landgraf e o vice-presidente do Gefin, Augusto Monteiro, comparam o split payment brasileiro",
-   "link": "https://comsefaz.org.br/novo/o-split-payment-na-reforma-tributaria-brasileira-um-comparativo-com-experiencias-internacionais/",
-   "source": "- Comsefaz",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "f77c961d9ae2",
-   "date": "2026-12-18",
-   "title": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "cf0e1be11e22",
-   "date": "2026-12-18",
-   "title": "Reforma Tributária reparte IBS de consórcios públicos entre municípios",
-   "resumo": "Por Carlos Eduardo Alves da Silva. A partir de janeiro, o tributo das compras feitas por consórcios públicos deve ser dividido entre os municípios que as financiam, sem que a Receita Federal e o ...",
-   "link": "https://www.congressoemfoco.com.br/artigo/132616/reforma-tributaria-reparte-ibs-de-consorcios-publicos-entre-municipios",
-   "source": "Congresso em Foco",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "3c3b21f1e0cb",
-   "date": "2026-12-18",
-   "title": "Nota técnica orienta sobre previsão de receitas do novo imposto da Reforma Tributária",
-   "resumo": "",
-   "link": "https://www.tce.rn.gov.br/Noticias/NoticiaDetalhada/8198",
-   "source": "TCE RN",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 2
-  },
-  {
-   "id": "d05755a6bc81",
-   "date": "2026-12-18",
-   "title": "Setor de saneamento teme bitributação e aumento de preços com a reforma tributária em 2027",
-   "resumo": "Associação envia ofícios ao governo e pede medidas emergenciais sobre cashback e cobrança da CBS em janeiro",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/setor-de-saneamento-teme-bitributacao-e-aumento-de-precos-com-a-reforma-tributaria-em-2027",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "e983dc4cb281",
-   "date": "2026-12-18",
-   "title": "Split payment: entenda o que é e se Pix será taxado na Reforma Tributária",
-   "resumo": "Mudança altera apenas a forma de pagamento do tributo já devido em uma compra comercial",
-   "link": "https://www.band.com.br/economia/split-payment-entenda-o-que-e-e-se-pix-sera-taxado-na-reforma-tributaria",
-   "source": "Band",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-18T16:25:27Z",
-   "tries": 1
-  },
-  {
-   "id": "26bffdd5239e",
-   "date": "2026-12-18",
-   "title": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
-   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T10:15:28Z",
-   "tries": 1
-  },
-  {
-   "id": "e6afe7351c98",
-   "date": "2026-12-17",
-   "title": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/reforma-tributaria-o-que-muda-para-o-profissional-liberal-a-partir-de-2027.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T11:45:37Z",
-   "tries": 1
-  },
-  {
-   "id": "fe8ab30cd94c",
-   "date": "2026-12-17",
-   "title": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas...",
-   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-23T11:45:37Z",
-   "tries": 1
   }
  ],
  "decisivo": []

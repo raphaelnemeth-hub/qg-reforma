@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-23T18:34:17Z",
- "lastCheckBr": "23/12/2026 15:34",
- "added": 31,
+ "lastCheckAt": "2026-12-23T23:37:44Z",
+ "lastCheckBr": "23/12/2026 20:37",
+ "added": 29,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,13 +25,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,16 +43,42 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 97,
-   "new": 14
+   "new": 16
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 25,
-   "new": 15
+   "new": 13
   }
  ],
  "items": [
+  {
+   "id": "3dabd3755ab0",
+   "date": "2026-12-23",
+   "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "resumo": "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores tendo em vista o cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas",
+   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
+  {
+   "id": "32af36e35353",
+   "date": "2026-12-23",
+   "title": "Em comunicado, Receita e Comitê Gestor do IBS detalham transição para novos impostos da Reforma Tributária após adiamento",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT09GRVpKc0RsR0Y5NF9GWXRxaTRXV1ZKaEVNYTVDb2t4ODdNRXRfLUZPWUU1RnlGNjFDNWpxQTJIa2JxUnROaXNzTXI3Z2dDQU84dlh1bHpjZnYtb01vUTN4dFdicGlyTS1lTE9URWpkQjJvdWhsaVpLMGVybFNxeFBmYTlZOHVGVGtGSWRzbllYWWhXM1NNaVE0aFVSd01sbjNYX2s3eFY1NGVuNWQtWDVESTJPUHo3SlZLZjU0NmNXMmxzM1gzMUJHZUJ5VHpkcjhOWUYyenVOM1c0U0RWWllmU21zRUVrLWFEZDU3SkdDV1hsUzdBMFRWQ0xPSlhkTlpaWG9fcHQxY3PSAZoCQVVfeXFMUHB2TTREa09ZYlloLS0tOHY2MlZJVTNZOHNNRFNNMHI4dUJFMjg5TjhQVUhqNzRaZjlHaVlxYXJjNGRmdF93YW4wdXRyUno0c050MWlaZEczMTBnMVRMUkVqc0RBd21NLWpxUmp5clFmVU9kS0tZbndvcEJZdk5hdlRaN3Z0Ymw2dmRNeS04ZV9CalVOcTk4aktqcTV3NUJSRGxrTnEtU1ZkRlhDNnltT0cwdm4xNjBvR3hMNzM1YUdVSHdtWGhZcE94R0xnTEI0TlNHZHVGREhPOUl4eXp4SVJlUVJYeTRUZGhLV2xZbmdub0Fwd0w5anpqVHNzaGxrTkp3dzd0NXhZUjduNTZtT3AtaVBjR3JxSzVR?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
   {
    "id": "3dff1d31b132",
    "date": "2026-12-23",
@@ -88,7 +114,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T18:34:17Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3363c1cb74e6",
@@ -114,6 +140,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "7fa93f3ea448",
+   "date": "2026-12-22",
+   "title": "Reforma tributária: as razões de Flávio Dino para interromper o referendo do acordo de adiamento",
+   "resumo": "Ministro pondera que, há apenas três dias, o colegiado do STF referendou uma liminar no sentido de não adiar o início da reforma",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/reforma-tributaria-as-razoes-de-flavio-dino-para-interromper-o-referendo-do-acordo-de-adiamento",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
+  {
+   "id": "d8be591e5481",
+   "date": "2026-12-22",
+   "title": "Reforma tributária: como preparar contratos e gestão das locações",
+   "resumo": "Preparação das locações deve partir da análise individualizada do enquadramento tributário dos proprietários",
+   "link": "https://conjur.com.br/2026-dez-22/reforma-tributaria-como-preparar-os-contratos-e-a-gestao-das-locacoes-para-2027/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T23:37:44Z",
    "tries": 1
   },
   {
@@ -464,7 +516,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T18:34:17Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "312ef399cc32",
@@ -1649,6 +1701,45 @@
    "tries": 1
   },
   {
+   "id": "03e402c03c0b",
+   "date": "2026-12-18",
+   "title": "O split payment na reforma tributária brasileira: um comparativo com experiências internacionais",
+   "resumo": "Em artigo, a advogada tributarista Anna Tereza Landgraf e o vice-presidente do Gefin, Augusto Monteiro, comparam o split payment brasileiro",
+   "link": "https://comsefaz.org.br/novo/o-split-payment-na-reforma-tributaria-brasileira-um-comparativo-com-experiencias-internacionais/",
+   "source": "- Comsefaz",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
+  {
+   "id": "f77c961d9ae2",
+   "date": "2026-12-18",
+   "title": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
+  {
+   "id": "26bffdd5239e",
+   "date": "2026-12-18",
+   "title": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
+   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T23:37:44Z",
+   "tries": 1
+  },
+  {
    "id": "c287fef2c03f",
    "date": "2026-12-18",
    "title": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
@@ -1893,95 +1984,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-18T20:41:41Z"
-  },
-  {
-   "id": "5cc65ddf2290",
-   "date": "2026-12-18",
-   "title": "STF mantém cronograma da CBS e do IBS para 2027",
-   "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-   "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z"
-  },
-  {
-   "id": "fa965258daee",
-   "date": "2026-12-18",
-   "title": "STF forma maioria para manter cobrança de IBS e CBS em 2027",
-   "resumo": "Ações questionam a observância da anterioridade nonagesimal e apontam pendências na regulamentação dos novos tributos.",
-   "link": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "9f75f43b7094",
-   "date": "2026-12-18",
-   "title": "O paradoxo da reforma tributária: IBS e CBS na base de cálculo do ICMS",
-   "resumo": "Por Iuri Vilas Boas, Sofia Pazini Galiano. Reforma tributária pode reproduzir a tributação sobre tributos durante o período de transição. A controvérsia sobre a inclusão do IBS e da CBS na base de ...",
-   "link": "https://www.migalhas.com.br/depeso/470906/o-paradoxo-da-reforma-tributaria-ibs-e-cbs-na-base-de-calculo-do-icms",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "b5833632d309",
-   "date": "2026-12-18",
-   "title": "STF mantém início da reforma tributária em janeiro de 2027",
-   "resumo": "Por 7 votos a 3, plenário referendou decisão de Dias Toffoli; divergência inaugurada por Luiz Fux defendia a observância da noventena para a cobrança da CBS.",
-   "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 1
-  },
-  {
-   "id": "2105200c8985",
-   "date": "2026-12-18",
-   "title": "Split payment: o que as empresas precisam fazer antes da nova etapa da Reforma Tributária?",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/18/split-payment-o-que-as-empresas-precisam-fazer-antes-da-nova-etapa-da-reforma-tributaria.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 2
-  },
-  {
-   "id": "a8b1cfe6b92d",
-   "date": "2026-12-18",
-   "title": "O que é split payment, quando começa e o que muda com a reforma tributária?",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/o-que-e-split-payment-quando-comeca-e-o-que-muda-com-a-reforma-tributaria.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-18T20:41:41Z",
-   "tries": 2
-  },
-  {
-   "id": "026e24e67fe4",
-   "date": "2026-12-18",
-   "title": "Reporto: Receita e CGIBS regulamentam transferência de bens",
-   "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-   "link": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-18T16:25:27Z"
   }
  ],
  "decisivo": []

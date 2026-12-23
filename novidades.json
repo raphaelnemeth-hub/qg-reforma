@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-22T23:38:31Z",
- "lastCheckBr": "22/12/2026 20:38",
- "added": 36,
+ "lastCheckAt": "2026-12-23T04:30:06Z",
+ "lastCheckBr": "23/12/2026 01:30",
+ "added": 31,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,14 +42,14 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 95,
-   "new": 15
+   "found": 96,
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 31,
-   "new": 21
+   "found": 29,
+   "new": 20
   }
  ],
  "items": [
@@ -103,7 +103,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-22T23:38:31Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bfb0a09d6ca8",
@@ -337,6 +337,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
    "tries": 2
+  },
+  {
+   "id": "4d3b78cb780a",
+   "date": "2026-12-21",
+   "title": "Port. Conj. MF - CGIBS nº 16-2026",
+   "resumo": "",
+   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
+   "source": "Portal da Nota Fiscal Eletrônica",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T04:30:06Z",
+   "tries": 1
   },
   {
    "id": "d6ac13c7f7cd",
@@ -1921,68 +1934,55 @@
    "tries": 1
   },
   {
-   "id": "406d2f91be98",
+   "id": "71596b4e7963",
    "date": "2026-12-17",
-   "title": "Por ausência de previsão legal, Justiça exclui IBS e CBS da base de cálculo do ICMS",
-   "resumo": "Juíza entendeu não haver previsão legal para a inclusão dos novos tributos na base do imposto estadual durante a transição da reforma tributária.",
-   "link": "https://www.migalhas.com.br/quentes/470802/justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms",
+   "title": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
+   "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T04:30:06Z",
+   "tries": 1
+  },
+  {
+   "id": "f419dd9f76aa",
+   "date": "2026-12-17",
+   "title": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027",
+   "resumo": "Regime transitório prevê calendário escalonado de vencimentos, recolhimento por saldo estimado e compensação de créditos entre períodos de apuração.",
+   "link": "https://www.migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
    "source": "Migalhas",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-22T23:38:31Z",
+   "addedAt": "2026-12-23T04:30:06Z",
    "tries": 1
   },
   {
-   "id": "4635e1371b6d",
+   "id": "b5362e74df3a",
    "date": "2026-12-17",
-   "title": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTEotZ25WYjhSd20wcjBkSDc1YXBoODhMZnZvSDVpMnNZRzJDbjhfSkZVbE1raHZuMnBJWjRjSWVwbWxuUDViQTd5TWxuYlZ0M3d6c2N4YTNzN21PNlBSUDdnaDhydGtTTDJYRmdIQURWaTF1TjFFdkdxZE52QWI2akFrY0FBencwVWVLSVM4RWJ3V1NIS3kyU3FNRzBWdkpTcXFXVjExTWs4QVNORDJ6bDZQR3VpSWZNYUM5TNIBwgFBVV95cUxPNGctem5JaVlKZHJUVWt3VUY1Q3oyMW9aWGk5Q0xSNnVUR1U0WjZNaFQ3VEVtWXFxYXpwQ2tuVjFhTW1fdWNNOVIxdHJhekRsLXYtYmhrVTBBUE96TDFuUW50ZDJQUXdQaElhYnl6enFTWXdYYWpOcWlfZ1NteGJ6SWphaE9kWWwzVXJYY3Bpc0RVRkJTbm95SnBpWHJXV0xlN3I1WU1SVHZQckVoaDZoWnVxN0NrOHRZQV9Ud3JqbU5WUQ?oc=5",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-22T23:38:31Z",
-   "tries": 1
-  },
-  {
-   "id": "e6afe7351c98",
-   "date": "2026-12-17",
-   "title": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/reforma-tributaria-o-que-muda-para-o-profissional-liberal-a-partir-de-2027.ghtm",
-   "source": "UOL Economia",
+   "title": "O custo social do adiamento da reforma tributária",
+   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
+   "source": "JOTA Info",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 2
-  },
-  {
-   "id": "fe8ab30cd94c",
-   "date": "2026-12-17",
-   "title": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas...",
-   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-22T18:39:09Z",
+   "addedAt": "2026-12-23T04:30:06Z",
    "tries": 1
   },
   {
-   "id": "374f78f5451b",
+   "id": "8334dec29b8a",
    "date": "2026-12-17",
-   "title": "Governo vê alíquota de 10,5% da CBS como insuficiente para garantir meta de arrecadação",
-   "resumo": "Nova contribuição pode ser reduzida por medida provisória se reforma tributária arrecadar mais que o previsto",
-   "link": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-ve-aliquota-de-105-da-cbs-como-insuficiente-para-garantir-meta-de-arrecadacao.shtml",
-   "source": "Folha de S.Paulo",
+   "title": "STF forma maioria para rejeitar adiamento da reforma tributária",
+   "resumo": "Com a decisão, está mantido para 1º de janeiro de 2027 o início da cobrança da Contribuição sobre Bens e Serviços (CBS)",
+   "link": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/",
+   "source": "CartaCapital",
    "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-22T18:39:09Z",
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T04:30:06Z",
    "tries": 1
   }
  ],

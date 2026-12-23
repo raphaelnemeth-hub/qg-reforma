@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-23T04:30:06Z",
- "lastCheckBr": "23/12/2026 01:30",
- "added": 31,
+ "lastCheckAt": "2026-12-23T11:45:37Z",
+ "lastCheckBr": "23/12/2026 08:45",
+ "added": 28,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,16 +43,42 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 96,
-   "new": 11
+   "new": 14
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 29,
-   "new": 20
+   "found": 25,
+   "new": 14
   }
  ],
  "items": [
+  {
+   "id": "9d1138372ed1",
+   "date": "2026-12-23",
+   "title": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
+   "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "86da9bcb3fd8",
+   "date": "2026-12-22",
+   "title": "Adiamento da reforma tributária por acordo judicial suscita dúvidas sobre segurança jurídica",
+   "resumo": "Para especialista do Demarest Advogados, prazo adicional deve ser aproveitado pelas empresas para concluir adaptações ao novo sistema tributário. Escritório promove webinar sobre o tema.",
+   "link": "https://www.migalhas.com.br/quentes/471047/adiamento-da-reforma-tributaria-por-acordo-gera-inseguranca-juridica",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
   {
    "id": "4901e205cf4e",
    "date": "2026-12-22",
@@ -349,7 +375,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T04:30:06Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d6ac13c7f7cd",
@@ -1934,55 +1960,29 @@
    "tries": 1
   },
   {
-   "id": "71596b4e7963",
+   "id": "e6afe7351c98",
    "date": "2026-12-17",
-   "title": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
-   "resumo": "Ministros validaram a liminar do ministro Dias Toffoli; com o resultado, CBS começa a valer em 1º de janeiro",
-   "link": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-   "source": "JOTA Info",
+   "title": "Reforma tributária: o que muda para o profissional liberal a partir de 2027",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/17/reforma-tributaria-o-que-muda-para-o-profissional-liberal-a-partir-de-2027.ghtm",
+   "source": "UOL Economia",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-23T04:30:06Z",
+   "addedAt": "2026-12-23T11:45:37Z",
    "tries": 1
   },
   {
-   "id": "f419dd9f76aa",
+   "id": "fe8ab30cd94c",
    "date": "2026-12-17",
-   "title": "Receita e CGIBS flexibilizam pagamento de IBS e CBS em 2027",
-   "resumo": "Regime transitório prevê calendário escalonado de vencimentos, recolhimento por saldo estimado e compensação de créditos entre períodos de apuração.",
-   "link": "https://www.migalhas.com.br/quentes/470742/receita-e-cgibs-flexibilizam-pagamento-de-ibs-e-cbs-em-2027",
-   "source": "Migalhas",
+   "title": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas...",
+   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
+   "source": "Sistema FENACON",
    "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T04:30:06Z",
-   "tries": 1
-  },
-  {
-   "id": "b5362e74df3a",
-   "date": "2026-12-17",
-   "title": "O custo social do adiamento da reforma tributária",
-   "resumo": "Debate sobre prazos de adaptação do setor produtivo precisa incorporar impacto redistributivo da devolução de impostos aos mais pobres",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-custo-social-do-adiamento-da-reforma-tributaria",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T04:30:06Z",
-   "tries": 1
-  },
-  {
-   "id": "8334dec29b8a",
-   "date": "2026-12-17",
-   "title": "STF forma maioria para rejeitar adiamento da reforma tributária",
-   "resumo": "Com a decisão, está mantido para 1º de janeiro de 2027 o início da cobrança da Contribuição sobre Bens e Serviços (CBS)",
-   "link": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/",
-   "source": "CartaCapital",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T04:30:06Z",
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-23T11:45:37Z",
    "tries": 1
   }
  ],

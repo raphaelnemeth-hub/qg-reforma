@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-24T04:37:25Z",
- "lastCheckBr": "24/12/2026 01:37",
- "added": 32,
+ "lastCheckAt": "2026-12-24T12:03:52Z",
+ "lastCheckBr": "24/12/2026 09:03",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 98,
-   "new": 15
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 29,
-   "new": 17
+   "found": 30,
+   "new": 13
   }
  ],
  "items": [
+  {
+   "id": "016fec941875",
+   "date": "2026-12-24",
+   "title": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "resumo": "",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T12:03:52Z",
+   "tries": 1
+  },
   {
    "id": "89487f0abded",
    "date": "2026-12-23",
@@ -77,7 +90,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3dabd3755ab0",
@@ -192,7 +205,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4133543931ba",
@@ -205,7 +218,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a8b5e75d9572",
@@ -218,7 +231,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "acc373af66cd",
@@ -231,7 +244,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "7fa93f3ea448",
@@ -1792,6 +1805,19 @@
    "tries": 1
   },
   {
+   "id": "cc2804d2da23",
+   "date": "2026-12-18",
+   "title": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGhLb3lvR0E2RFBieS1rNkoyeDR6bG1NSDFxUi1LVWxDUHBTLVRpdUNOUU41SFRZQzFEUjBqd3FidE9iUjBILXljbEZuN18wM3VXUjJ6V1BXZVMycG1aTEIwZ2lyY3hxcnJKVnJYODZIV0pfS2JuYllkaE9ad1o2bTI3Vm9HNFdPQ3BTQVJWeklKYm5zUlhaY194S1hsTUlKNWJSWjUxQWYzMkdZbGFvWURpVC1YcEFPQmhGYTNjYXZqMThuamZycWN5VVNTX0lPcHhycmF30gHkAUFVX3lxTE1QeklBNThENDZGXzBxNGV5VmJEdm1DM2pJNFFfQjRzQ2F2elo4bmdrMGFUN3oyRVhkRnV6Zkk4Skdici1LMWYwU1Q1azVaX204M2pfNVFaOGVzTzVMcS13bFBpa1FWSWxwX2FvNWl0YjlTTnB5bjYwWlo5WUVsQzV4aDhJVHVqOTZ2ejhBNzlZel9kSzNZU0c3b2Q5VU5TamtNa3ZhUnRkOEQwcXNWQVlmcHRtc0U3dHFQTTZqWXJ4OWpwcDZSTjdtd2VYcUVfYzFxeHltNFFYRWg0RklRM2VGcndmeQ?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T12:03:52Z",
+   "tries": 1
+  },
+  {
    "id": "b5833632d309",
    "date": "2026-12-18",
    "title": "STF mantém início da reforma tributária em janeiro de 2027",
@@ -1854,7 +1880,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "03e402c03c0b",
@@ -1953,32 +1979,6 @@
    "title": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o laudo de avaliação para comprovação da deficiência",
    "resumo": "",
    "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T11:55:24Z",
-   "tries": 2
-  },
-  {
-   "id": "0e9c6322e703",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre a alocação de créditos da Contribuição Social sobre",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T11:55:24Z",
-   "tries": 2
-  },
-  {
-   "id": "aae6644a0958",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre os critérios para determinação da base de cálculo da",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",

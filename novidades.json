@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-24T12:03:52Z",
- "lastCheckBr": "24/12/2026 09:03",
- "added": 19,
+ "lastCheckAt": "2026-12-24T19:03:34Z",
+ "lastCheckBr": "24/12/2026 16:03",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 5,
-   "new": 0
+   "found": 6,
+   "new": 2
   },
   {
    "name": "InfoMoney",
@@ -43,16 +43,53 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 98,
-   "new": 6
+   "new": 7
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 30,
-   "new": 13
+   "new": 15
   }
  ],
  "items": [
+  {
+   "id": "ffb5e192a9eb",
+   "date": "2026-12-24",
+   "title": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
+   "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z"
+  },
+  {
+   "id": "ca3d0d892b3f",
+   "date": "2026-12-24",
+   "title": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
+   "resumo": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-24T19:03:34Z"
+  },
+  {
+   "id": "e76617096f00",
+   "date": "2026-12-24",
+   "title": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027",
+   "resumo": "",
+   "link": "https://www.plural.jor.br/reforma-tributaria-cbs-ibs-adiada-1-de-marco-2027/",
+   "source": "Jornal Plural",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z",
+   "tries": 1
+  },
   {
    "id": "016fec941875",
    "date": "2026-12-24",
@@ -64,6 +101,45 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T12:03:52Z",
+   "tries": 2
+  },
+  {
+   "id": "1c5900bb10c1",
+   "date": "2026-12-23",
+   "title": "Reforma tributária: OAB orienta advocacia sobre novas obrigações fiscais previstas para 2027",
+   "resumo": "A Ordem dos Advogados do Brasil é a entidade de representação e regulamentação da advocacia e defensora da Constituição Federal",
+   "link": "https://www.oab.org.br/noticia/64998/reforma-tributaria-oab-orienta-advocacia-sobre-novas-obrigacoes-fiscais-previstas-para-2027",
+   "source": "OAB",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z",
+   "tries": 1
+  },
+  {
+   "id": "05103d16c841",
+   "date": "2026-12-23",
+   "title": "Reforma tributária: cobrança da CBS, IBS e Imposto Seletivo são adiados para março",
+   "resumo": "Empresas ganham dois meses para adaptar sistemas e rotinas fiscais; PIS, Cofins, IPI, ICMS e ISS seguem valendo até 28 de fevereiro.",
+   "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/reforma-tributaria-cobranca-da-cbs-e-imposto-seletivo-e-adiado-para-marco-243404/",
+   "source": "MilkPoint",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-24T19:03:34Z",
+   "tries": 1
+  },
+  {
+   "id": "f1ef5ab47914",
+   "date": "2026-12-23",
+   "title": "IBS e CBS: o que muda para empresas com adiamento?",
+   "resumo": "IBS e CBS só começam a ser cobrados em março; empresas devem aproveitar os dois meses para testar sistemas e corrigir notas fiscais",
+   "link": "https://investnews.com.br/negocios/ibs-e-cbs-adiamento/",
+   "source": "InvestNews",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z",
    "tries": 1
   },
   {
@@ -1805,6 +1881,32 @@
    "tries": 1
   },
   {
+   "id": "0e9c6322e703",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre a alocação de créditos da Contribuição Social sobre",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z",
+   "tries": 1
+  },
+  {
+   "id": "aae6644a0958",
+   "date": "2026-12-18",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre os critérios para determinação da base de cálculo da",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-24T19:03:34Z",
+   "tries": 1
+  },
+  {
    "id": "cc2804d2da23",
    "date": "2026-12-18",
    "title": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
@@ -1815,7 +1917,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T12:03:52Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b5833632d309",
@@ -1880,110 +1982,6 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 2
-  },
-  {
-   "id": "03e402c03c0b",
-   "date": "2026-12-18",
-   "title": "O split payment na reforma tributária brasileira: um comparativo com experiências internacionais",
-   "resumo": "Em artigo, a advogada tributarista Anna Tereza Landgraf e o vice-presidente do Gefin, Augusto Monteiro, comparam o split payment brasileiro",
-   "link": "https://comsefaz.org.br/novo/o-split-payment-na-reforma-tributaria-brasileira-um-comparativo-com-experiencias-internacionais/",
-   "source": "- Comsefaz",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-23T23:37:44Z",
-   "tries": 1
-  },
-  {
-   "id": "f77c961d9ae2",
-   "date": "2026-12-18",
-   "title": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-23T23:37:44Z",
-   "tries": 1
-  },
-  {
-   "id": "26bffdd5239e",
-   "date": "2026-12-18",
-   "title": "Reforma tributária e contratos públicos: o desafio do reequilíbrio",
-   "resumo": "LC 214/2025 fixa critérios e prazo de 90 dias para a revisão de contratos diante da reforma",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/women-in-tax-brazil/reforma-tributaria-e-contratos-publicos-o-desafio-do-reequilibrio",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T23:37:44Z",
-   "tries": 1
-  },
-  {
-   "id": "c287fef2c03f",
-   "date": "2026-12-18",
-   "title": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-   "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Foto: Vinicius Loures / Câmara dos Deputados Em audiência pública...",
-   "link": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "bdbac98036a2",
-   "date": "2026-12-18",
-   "title": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
-   "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Magnific Por...",
-   "link": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "4d46a01df71d",
-   "date": "2026-12-18",
-   "title": "ato conjunto rfb/cgibs nº 19, de 18 de dezembro de 2026",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 2
-  },
-  {
-   "id": "095d5ad9db0d",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o procedimento de recálculo da Contribuição Social sob",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T11:55:24Z",
-   "tries": 2
-  },
-  {
-   "id": "8170c92fd8f1",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o laudo de avaliação para comprovação da deficiência",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T11:55:24Z",
    "tries": 2
   }
  ],

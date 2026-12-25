@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-25T18:13:41Z",
- "lastCheckBr": "25/12/2026 15:13",
+ "lastCheckAt": "2026-12-25T23:07:13Z",
+ "lastCheckBr": "25/12/2026 20:07",
  "added": 20,
  "feeds": [
   {
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -43,13 +43,13 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 99,
-   "new": 6
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 28,
-   "new": 13
+   "found": 26,
+   "new": 15
   }
  ],
  "items": [
@@ -64,6 +64,19 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "72dea7fb0812",
+   "date": "2026-12-24",
+   "title": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal?",
+   "resumo": "Por Caio Gama Mascarenhas, José Maurício Conti. Previsão de aumento da arrecadação federal com a CBS coloca em debate a neutralidade tributária e os objetivos originais da reforma.",
+   "link": "https://www.congressoemfoco.com.br/artigo/132767/reforma-tributaria-e-ajuste-fiscal-para-quem-vai-o-presente-de-natal",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T23:07:13Z",
+   "tries": 1
   },
   {
    "id": "355d454d808f",
@@ -129,6 +142,45 @@
    "tries": 2
   },
   {
+   "id": "d6c063b2030a",
+   "date": "2026-12-23",
+   "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+   "resumo": "PIS, Cofins, IPI e IOF-Seguros permanecem em vigor nos dois primeiros meses de 2027",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T23:07:13Z",
+   "tries": 1
+  },
+  {
+   "id": "0338f11e8af6",
+   "date": "2026-12-23",
+   "title": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/23/reforma-tributaria-receita-comite-gestor-prazo-adaptacao.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T23:07:13Z",
+   "tries": 1
+  },
+  {
+   "id": "602a6c932d4d",
+   "date": "2026-12-23",
+   "title": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
+   "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
+   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T23:07:13Z",
+   "tries": 1
+  },
+  {
    "id": "98786ce46d56",
    "date": "2026-12-23",
    "title": "Receita e Comitê do IBS detalham adiamento da reforma tributária para março",
@@ -152,7 +204,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-25T18:13:41Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2ccd30e1727a",
@@ -763,6 +815,19 @@
    "tries": 2
   },
   {
+   "id": "357c0f04909c",
+   "date": "2026-12-21",
+   "title": "Reforma tributária: afinal, quem vai pagar mais e quem vai pagar menos imposto?",
+   "resumo": "",
+   "link": "https://exame.com/economia/reforma-tributaria-afinal-quem-vai-pagar-mais-e-quem-vai-pagar-menos-imposto/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T23:07:13Z",
+   "tries": 1
+  },
+  {
    "id": "4069ba782204",
    "date": "2026-12-21",
    "title": "Detalhes do Acordo que adia para março de 2027 o início da CBS, do IBS e do IS",
@@ -773,7 +838,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-25T18:13:41Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "72ac63739205",
@@ -1918,70 +1983,6 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-19T19:38:28Z"
-  },
-  {
-   "id": "f123b9420bad",
-   "date": "2026-12-19",
-   "title": "Governo anuncia acordo para adiar entrada em vigor de novos impostos da Reforma Tributária para março",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 2
-  },
-  {
-   "id": "aea221d28228",
-   "date": "2026-12-19",
-   "title": "Governo propõe adiar cobrança da reforma tributária para março",
-   "resumo": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os tributos atuais até fevereiro. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "f7ecf15d6e43",
-   "date": "2026-12-19",
-   "title": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027",
-   "resumo": "Texto nas ADIs 8.053 e 8.071 mantém PIS, Cofins, ICMS e ISS em janeiro e fevereiro; acordo ainda precisa ser homologado pelo STF",
-   "link": "https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/",
-   "source": "A Crítica de Campo Grande",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T19:38:28Z",
-   "tries": 1
-  },
-  {
-   "id": "289c63793404",
-   "date": "2026-12-19",
-   "title": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
-   "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-   "link": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-19T15:59:06Z"
-  },
-  {
-   "id": "09737529a5d6",
-   "date": "2026-12-19",
-   "title": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
-   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS; tributaristas alertam para judicialização",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
   }
  ],
  "decisivo": []

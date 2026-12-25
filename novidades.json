@@ -1,25 +1,28 @@
 {
- "lastCheckAt": "2026-12-24T23:40:16Z",
- "lastCheckBr": "24/12/2026 20:40",
- "added": 23,
+ "lastCheckAt": "2026-12-25T04:17:41Z",
+ "lastCheckBr": "25/12/2026 01:17",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Agência Brasil",
@@ -48,8 +51,8 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 31,
-   "new": 17
+   "found": 30,
+   "new": 16
   }
  ],
  "items": [
@@ -268,6 +271,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "7ef3870d1649",
+   "date": "2026-12-22",
+   "title": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+   "resumo": "Decisão do ministro Toffoli adia início para 1º de março de 2027 e vale até votação do plenário do STF. Sebrae recomenda continuidade no processo de adaptação",
+   "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+   "source": "Agência Sebrae de Notícias",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T04:17:41Z",
    "tries": 1
   },
   {
@@ -1907,81 +1923,68 @@
    "tries": 1
   },
   {
-   "id": "03e402c03c0b",
+   "id": "b5833632d309",
    "date": "2026-12-18",
-   "title": "O split payment na reforma tributária brasileira: um comparativo com experiências internacionais",
+   "title": "STF mantém início da reforma tributária em janeiro de 2027",
+   "resumo": "Por 7 votos a 3, plenário referendou decisão de Dias Toffoli; divergência inaugurada por Luiz Fux defendia a observância da noventena para a cobrança da CBS.",
+   "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T04:17:41Z",
+   "tries": 1
+  },
+  {
+   "id": "fa965258daee",
+   "date": "2026-12-18",
+   "title": "STF forma maioria para manter cobrança de IBS e CBS em 2027",
+   "resumo": "Ações questionam a observância da anterioridade nonagesimal e apontam pendências na regulamentação dos novos tributos.",
+   "link": "https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T04:17:41Z",
+   "tries": 1
+  },
+  {
+   "id": "6852d72cfaf2",
+   "date": "2026-12-18",
+   "title": "STF mantém cronograma da CBS e do IBS para 2027",
+   "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027.",
+   "link": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T04:17:41Z",
+   "tries": 1
+  },
+  {
+   "id": "cc2804d2da23",
+   "date": "2026-12-18",
+   "title": "STF mantém Reforma Tributária em janeiro e rejeita adiamento pedido por empresas",
    "resumo": "",
-   "link": "https://comsefaz.org.br/novo/o-split-payment-na-reforma-tributaria-brasileira-um-comparativo-com-experiencias-internacionais/",
-   "source": "- Comsefaz",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGhLb3lvR0E2RFBieS1rNkoyeDR6bG1NSDFxUi1LVWxDUHBTLVRpdUNOUU41SFRZQzFEUjBqd3FidE9iUjBILXljbEZuN18wM3VXUjJ6V1BXZVMycG1aTEIwZ2lyY3hxcnJKVnJYODZIV0pfS2JuYllkaE9ad1o2bTI3Vm9HNFdPQ3BTQVJWeklKYm5zUlhaY194S1hsTUlKNWJSWjUxQWYzMkdZbGFvWURpVC1YcEFPQmhGYTNjYXZqMThuamZycWN5VVNTX0lPcHhycmF30gHkAUFVX3lxTE1QeklBNThENDZGXzBxNGV5VmJEdm1DM2pJNFFfQjRzQ2F2elo4bmdrMGFUN3oyRVhkRnV6Zkk4Skdici1LMWYwU1Q1azVaX204M2pfNVFaOGVzTzVMcS13bFBpa1FWSWxwX2FvNWl0YjlTTnB5bjYwWlo5WUVsQzV4aDhJVHVqOTZ2ejhBNzlZel9kSzNZU0c3b2Q5VU5TamtNa3ZhUnRkOEQwcXNWQVlmcHRtc0U3dHFQTTZqWXJ4OWpwcDZSTjdtd2VYcUVfYzFxeHltNFFYRWg0RklRM2VGcndmeQ?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T04:17:41Z",
+   "tries": 1
+  },
+  {
+   "id": "a8b1cfe6b92d",
+   "date": "2026-12-18",
+   "title": "O que é split payment, quando começa e o que muda com a reforma tributária?",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/18/o-que-e-split-payment-quando-comeca-e-o-que-muda-com-a-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
    "official": false,
    "category": "pag",
    "tag": "Split payment",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "f77c961d9ae2",
-   "date": "2026-12-18",
-   "title": "Reforma Tributária: Definida as Alíquotas de IBS/CBS do Frete Tomados de Autônomo não Contribuinte ou Enquadrados como MEI",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "bdbac98036a2",
-   "date": "2026-12-18",
-   "title": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
-   "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Magnific Por...",
-   "link": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "095d5ad9db0d",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o procedimento de recálculo da Contribuição Social sob",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "8170c92fd8f1",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o laudo de avaliação para comprovação da deficiência",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "4d46a01df71d",
-   "date": "2026-12-18",
-   "title": "ato conjunto rfb/cgibs nº 19, de 18 de dezembro de 2026",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064506-ato-conjunto-rfb-cgibs-19-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T23:40:16Z",
+   "addedAt": "2026-12-25T04:17:41Z",
    "tries": 1
   }
  ],

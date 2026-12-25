@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-25T11:42:17Z",
- "lastCheckBr": "25/12/2026 08:42",
- "added": 17,
+ "lastCheckAt": "2026-12-25T18:13:41Z",
+ "lastCheckBr": "25/12/2026 15:13",
+ "added": 20,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -30,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 4,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -41,19 +41,30 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": false,
-   "found": 0,
-   "new": 0,
-   "error": "HTTPError"
+   "ok": true,
+   "found": 99,
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 27,
-   "new": 17
+   "found": 28,
+   "new": 13
   }
  ],
  "items": [
+  {
+   "id": "3a8b0e72d535",
+   "date": "2026-12-25",
+   "title": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-25T18:13:41Z"
+  },
   {
    "id": "355d454d808f",
    "date": "2026-12-24",
@@ -118,17 +129,43 @@
    "tries": 2
   },
   {
+   "id": "98786ce46d56",
+   "date": "2026-12-23",
+   "title": "Receita e Comitê do IBS detalham adiamento da reforma tributária para março",
+   "resumo": "Cobrança de novos impostos começa em 1º de março de 2027, mas notas fiscais seguem com preenchimento em teste em janeiro",
+   "link": "https://www.band.com.br/economia/receita-e-comite-do-ibs-detalham-adiamento-da-reforma-tributaria-para-marco",
+   "source": "Band",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T18:13:41Z",
+   "tries": 1
+  },
+  {
+   "id": "a1febeed179c",
+   "date": "2026-12-23",
+   "title": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSTVEUWQ2NkJwVDZpaWIwNjNSWVR5VEZabktzdFNmVnpGYWtXWnJMSlIwdDVnRlBSaFdXZW5MeHJFMk13ZS1Zay05RHdQdkVxQ2NIbVpZbWwtTF9PUl90NXZIM2JSQTlfbS1leTNnaVRZM2dWTTVYaFdMZmZwaWgwSDJlZTdUR1VzUXE5QllRa2xrMU9DNGlyRnoyemM1bkhKc2VRLTNFN1Z0Z1Q3YU8xdF81TGxKdF8tWDg1bFNJYlBXWlRpZW1wQ3o2TnRWR1FwR05r0gHiAUFVX3lxTE9MS3puSDZJNF9TVm92V1dZN0JWYlBWd0tRS3d3U2hIYTh4X09iN0J0M3dVOElxTE9FQW1FVzJrVExid19kNmlPSlRDdnF2QVJWZmxldjh2TTB0N1c2MFJiOVQ5NU8tbDN5TmVzWEtONlhUOEtYc1NGYzFZTHJkZFJRVEVpWEZWNUZkVzY1V2JGelJFOExsRG9iUjNGUXZuZG5tLXI0Z3pSX3U3T29PZnhuRkh4MnZYNFc2cUFtaFFMYnVBYmZvdC1uY0Q4RUdUVHhSMkg0S3JoeTRLWUNxNTNnRVE?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T18:13:41Z",
+   "tries": 1
+  },
+  {
    "id": "2ccd30e1727a",
    "date": "2026-12-23",
    "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária - CGIBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkxCTlI2R2RwOG02N0dLRFlqcHkyTVRIVWNLaHQ2X2o5Ynd4Y2xTOG15MWhMR1paQ3YtWmFZN0Q0MlVFNlMzdEtQM01QOXJIckwybGJkMVlPY0F5RTVfTmV4ZktuYnNOaE5BZEpMaERvN1BLaG9mcWNqLW15V2pTYm1rUU9fRkYwSFFnM1hHMWJQNFJPMG5KdGdNUnl6Q2lqdzBHckJjZkZnRGFfNkRlSkJRcW50bWpfOTBPR0ZGbDJrdw?oc=5",
+   "resumo": "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores tendo em vista o cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas",
+   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
    "source": "Comitê Gestor do IBS",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-25T11:42:17Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1c5900bb10c1",
@@ -724,6 +761,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
    "tries": 2
+  },
+  {
+   "id": "4069ba782204",
+   "date": "2026-12-21",
+   "title": "Detalhes do Acordo que adia para março de 2027 o início da CBS, do IBS e do IS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQVA1X3llaVpkQzF5R2phWlhhckFkNkdVQmY4N09Tai1BbVFXeHR1V0pkRnZnN1RXT290SUNFek9vZ2VZSXNpbEh2ckZZNlZ5cUpWOWk2ZkRfWWVRLU1PR2tiNG50b3RZQVhhaGVrRlJHWEhVc2ZJbkh4Mk1aSW8tTVB3eXY1TWZJekx2Yk1fSTZXZ3MyVkJJLWlZMFlRSC1aaWFBNDItOEVxc1hkaDBKRk1hNmVnaUdKc1RiaFRtZ0NvMWxoSVR0QdIBzgFBVV95cUxNajM3bVBaWVkwdFk3UEk4dDI1VThNUkRVaV91eEpIM1hoMHFrT3VPVXBrWXN2T1FTdGlqdi1GSDBqYzNoanRuUXUwWmg5SVN2QUFsazRjVUVUT2tsSEZ0X2xsYlRKVU94YVkwVl9oNWRsc2lVXzhfQ1VCSVdWUmgza3Z5TVhxTUhIVEUtSzJRVWJuOGJuSkFmcnVwcHF4T0k2YlFCTFpldzgwenZGS0ozQTlJZG9VcUNqMmdYajJUeUFfUFltSENXaEI0UVc1QQ?oc=5",
+   "source": "Tributário nos Bastidores",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-25T18:13:41Z",
+   "tries": 1
   },
   {
    "id": "72ac63739205",
@@ -1931,58 +1981,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-19T15:59:06Z",
-   "tries": 1
-  },
-  {
-   "id": "095d5ad9db0d",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 21, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o procedimento de recálculo da Contribuição Social sob",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-21-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T11:42:17Z",
-   "tries": 1
-  },
-  {
-   "id": "8170c92fd8f1",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 22, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre o laudo de avaliação para comprovação da deficiência",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/22064509-ato-conjunto-rfb-cgibs-22-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T11:42:17Z",
-   "tries": 1
-  },
-  {
-   "id": "0e9c6322e703",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 20, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre a alocação de créditos da Contribuição Social sobre",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/22064508-ato-conjunto-rfb-cgibs-20-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T11:42:17Z",
-   "tries": 1
-  },
-  {
-   "id": "aae6644a0958",
-   "date": "2026-12-18",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 23, DE 18 DE DEZEMBRO DE 2026 Dispõe sobre os critérios para determinação da base de cálculo da",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/22064510-ato-conjunto-rfb-cgibs-23-18-12-dou-1.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T11:42:17Z",
    "tries": 1
   }
  ],

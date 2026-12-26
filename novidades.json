@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-26T16:35:09Z",
- "lastCheckBr": "26/12/2026 13:35",
- "added": 22,
+ "lastCheckAt": "2026-12-26T20:37:06Z",
+ "lastCheckBr": "26/12/2026 17:37",
+ "added": 24,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,12 +43,12 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 99,
-   "new": 9
+   "new": 11
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 24,
+   "found": 23,
    "new": 13
   }
  ],
@@ -90,6 +90,45 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "d5e5f4a185f5",
+   "date": "2026-12-24",
+   "title": "Reforma Tributária pode afetar o capital de giro",
+   "resumo": "Impacto depende do ciclo financeiro, dos créditos e dos prazos de cada empresa",
+   "link": "https://www.contabeis.com.br/artigos/81566/reforma-tributaria-pode-afetar-o-capital-de-giro/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "7a1c345f21c4",
+   "date": "2026-12-24",
+   "title": "Receita abre canal para sugestões técnicas sobre reforma tributária",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/24/receita-canal-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "015841bda2ad",
+   "date": "2026-12-24",
+   "title": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXY2R3hjQ2UyUUt0VEVQcVlmdU1kZkMyQWhlN09qWnVTQTVjNVY1U2Q3dUhLTWJYSDhMbzhpbDlnRzJCMzRFY2hwTDdYZEI3bHFqTEhwMThOaXoyZDV0YkhVSzc5MV92WDQ1R0VveGVpaUxLSUZ6cUlDRzRqeU53OEZ5cGVQZ2FodTlPb2tzbkZPdTI2a0cyLXlvUXA5cFlYdXUteTdPdWRGeHBwNGRubGNDemZabDQ4SEkteVJEZl9uc0w4VnNFaFZiSlVqUW5hR3l1UtIB4wFBVV95cUxQS1hGM2xkMTRUZzJtdmxVX2ZlbTk1STBiUmRBcDJoSExyUXUteTg3X2xzNzFqUHVzSHhYRFJpN3BOUjc4MlR1NXdSTzBPalpGUTBpX0x1UHk2ZW0ydzdCaDFVWGc5YUZhcV91UmJOYmdycmFyNFUzUV9IUWQ5N0VBWnZZU2pjRHdRVURyaXhjbGhBVUt5UjgwVkVjQm9QMnlMaGY0Zk1jYW93SjJiMDdZTjlmUzg4M1BGUFBSdW5qNWNGeDZ2VDZ6bFNXeVk4OWxNbHlTdmlXQS1xUWFOOGdLb1VrNA?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
   },
   {
    "id": "6426f3ee9eef",
@@ -204,7 +243,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d6c063b2030a",
@@ -436,6 +475,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "85c1ada93a7b",
+   "date": "2026-12-22",
+   "title": "Dino pede destaque em análise sobre reforma tributária; início segue adiado",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
    "tries": 1
   },
   {
@@ -945,6 +997,71 @@
    "tries": 2
   },
   {
+   "id": "20c7bd801d24",
+   "date": "2026-12-21",
+   "title": "Reforma Tributária: Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da RTC",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "12a6995da414",
+   "date": "2026-12-21",
+   "title": "Sobre o acordo da Reforma Tributária no STF",
+   "resumo": "Por Ricardo Godoi, Saul Tourinho Leal. A possibilidade de homologação de acordo pelo STF na ADIn 8.071 busca garantir segurança jurídica na transição para o novo regime tributário.",
+   "link": "https://www.migalhas.com.br/depeso/471009/sobre-o-acordo-da-reforma-tributaria-no-stf",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "19e908426b6a",
+   "date": "2026-12-21",
+   "title": "STF: Toffoli oficializa adiamento da reforma tributária",
+   "resumo": "Cobrança dos novos tributos sobre o consumo começará em março de 2027; decisão tem efeito imediato e será submetida ao plenário da Corte",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
+   "source": "SBT News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "1a9790b5f6fc",
+   "date": "2026-12-21",
+   "title": "Toffoli adia reforma tributária para março; STF julga no virtual hoje",
+   "resumo": "",
+   "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm",
+   "source": "UOL Notícias",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
+   "id": "f7318d01fba6",
+   "date": "2026-12-21",
+   "title": "Opinião: O que o adiamento da reforma tributária revelou",
+   "resumo": "Transição assimétrica com o IVA da União (CBS) entrando em vigor antes do IVA de Estados e Municípios (IBS) trará consequências graves",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml",
+   "source": "Folha de S.Paulo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T20:37:06Z",
+   "tries": 1
+  },
+  {
    "id": "14ecc3ed1beb",
    "date": "2026-12-21",
    "title": "Reforma tributária muda a lógica de compras dos restaurantes em 2027",
@@ -968,7 +1085,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "8b47c4e6942d",
@@ -1860,133 +1977,16 @@
    "tries": 2
   },
   {
-   "id": "fd0fa2b71480",
+   "id": "e6e33c80780d",
    "date": "2026-12-19",
-   "title": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-   "resumo": "Governo federal e estados atenderam a um pedido de confederações empresariais e propuseram adiar para março a cobrança dos novos tributos sobre o consumo. Mudança depende de aval do STF.",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
-   "source": "G1",
+   "title": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+   "resumo": "A medida foi tomada pelo governo após o Supremo Tribunal Federal (STF) ter rejeitado um pedido das mesmas confederações para que o início da reforma, previsto para 1º de janeiro de 2027, fosse adiado.",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "source": "Agência Brasil",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
-   "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
-  },
-  {
-   "id": "6bde61fe41ba",
-   "date": "2026-12-19",
-   "title": "Entenda o que mudará nos impostos a partir de 2027 com a reforma tributária",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/entenda-o-que-mudara-reforma-tributaria.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
-  },
-  {
-   "id": "09737529a5d6",
-   "date": "2026-12-19",
-   "title": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
-   "resumo": "Entre as capitais, apenas São Paulo se manifestou pela inclusão dos novos tributos na base do ISS; tributaristas alertam para judicialização",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/sete-unidades-federativas-defendem-inclusao-do-ibs-e-da-cbs-na-base-do-icms-em-2027",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
-  },
-  {
-   "id": "ea74c127a0d7",
-   "date": "2026-12-19",
-   "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
-   "resumo": "Futuro ministro da Fazenda Luiz Carlos Trabuco participou da construção da proposta",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
-  },
-  {
-   "id": "f7ecf15d6e43",
-   "date": "2026-12-19",
-   "title": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027",
-   "resumo": "Texto nas ADIs 8.053 e 8.071 mantém PIS, Cofins, ICMS e ISS em janeiro e fevereiro; acordo ainda precisa ser homologado pelo STF",
-   "link": "https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/",
-   "source": "A Crítica de Campo Grande",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T03:13:38Z",
-   "tries": 1
-  },
-  {
-   "id": "aea221d28228",
-   "date": "2026-12-19",
-   "title": "Governo propõe adiar cobrança da reforma tributária para março",
-   "resumo": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os tributos atuais até fevereiro. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T03:13:38Z",
-   "tries": 1
-  },
-  {
-   "id": "cc830c47e38f",
-   "date": "2026-12-19",
-   "title": "Ministério da Fazenda, AGU e Comitê Gestor do IBS preparam acordo para adiamento da Reforma Tributária",
-   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
-   "link": "https://www.cgibs.gov.br/mni",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T11:55:24Z",
-   "tries": 1
-  },
-  {
-   "id": "05370ce15d2c",
-   "date": "2026-12-19",
-   "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS",
-   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
-   "link": "https://cgibs.gov.br/mni",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T00:52:50Z",
-   "tries": 1
-  },
-  {
-   "id": "236a3712677f",
-   "date": "2026-12-19",
-   "title": "Reforma tributária: entenda o impasse entre governo, empresários e STF sobre o início da cobrança em 2027",
-   "resumo": "Ministério da Fazenda aceitou acordo e pediu adiamento da vigência das novas regras para março",
-   "link": "https://gauchazh.clicrbs.com.br/politica/noticia/2026/12/reforma-tributaria-entenda-o-impasse-entre-governo-empresarios-e-stf-sobre-o-inicio-da-cobranca-em-2027-cmxuw4kkl021p0189rjpq87tf.html",
-   "source": "GZH",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 1
-  },
-  {
-   "id": "00da5a99125b",
-   "date": "2026-12-19",
-   "title": "Governo aceita adiar início da reforma tributária para março de 2027",
-   "resumo": "Mudança depende de aval do STF; proposta prevê prorrogação do período de testes e manutenção dos tributos atuais até 28 de fevereiro",
-   "link": "https://sbtnews.sbt.com.br/noticia/politica/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027",
-   "source": "SBT News",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T07:30:07Z",
+   "addedAt": "2026-12-26T20:37:06Z",
    "tries": 1
   }
  ],

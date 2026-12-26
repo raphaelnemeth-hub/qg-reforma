@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-25T23:07:13Z",
- "lastCheckBr": "25/12/2026 20:07",
- "added": 20,
+ "lastCheckAt": "2026-12-26T03:13:38Z",
+ "lastCheckBr": "26/12/2026 00:13",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,13 +43,13 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 99,
-   "new": 5
+   "new": 4
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 26,
-   "new": 15
+   "found": 23,
+   "new": 12
   }
  ],
  "items": [
@@ -64,6 +64,19 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "12e67b12ca04",
+   "date": "2026-12-24",
+   "title": "Reforma Tributária: Habilitação para suspensão do IBS e da CBS em operações destinadas à exportação",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T03:13:38Z",
+   "tries": 1
   },
   {
    "id": "72dea7fb0812",
@@ -165,7 +178,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "602a6c932d4d",
@@ -371,6 +384,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "c3930ee019f9",
+   "date": "2026-12-22",
+   "title": "IBS e CBS na base do ICMS: a transição recria o tributo sobre tributo",
+   "resumo": "Por João Pedro Ramos. A reforma prometeu acabar com o tributo sobre tributo. A leitura das Fazendas o recria na base do ICMS a partir de 2027. O artigo mostra onde está a divergência e o que a ...",
+   "link": "https://www.migalhas.com.br/depeso/470315/ibs-e-cbs-na-base-do-icms-a-transicao-recria-o-tributo-sobre-tributo",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T03:13:38Z",
    "tries": 1
   },
   {
@@ -825,7 +851,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4069ba782204",
@@ -1678,6 +1704,32 @@
    "tries": 2
   },
   {
+   "id": "f7ecf15d6e43",
+   "date": "2026-12-19",
+   "title": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027",
+   "resumo": "Texto nas ADIs 8.053 e 8.071 mantém PIS, Cofins, ICMS e ISS em janeiro e fevereiro; acordo ainda precisa ser homologado pelo STF",
+   "link": "https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/",
+   "source": "A Crítica de Campo Grande",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T03:13:38Z",
+   "tries": 1
+  },
+  {
+   "id": "aea221d28228",
+   "date": "2026-12-19",
+   "title": "Governo propõe adiar cobrança da reforma tributária para março",
+   "resumo": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os tributos atuais até fevereiro. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T03:13:38Z",
+   "tries": 1
+  },
+  {
    "id": "cc830c47e38f",
    "date": "2026-12-19",
    "title": "Ministério da Fazenda, AGU e Comitê Gestor do IBS preparam acordo para adiamento da Reforma Tributária",
@@ -1932,57 +1984,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-19T22:43:09Z",
    "tries": 2
-  },
-  {
-   "id": "ea74c127a0d7",
-   "date": "2026-12-19",
-   "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
-   "resumo": "Futuro ministro da Fazenda Luiz Carlos Trabuco participou da construção da proposta",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
-  },
-  {
-   "id": "c9a329b1662c",
-   "date": "2026-12-19",
-   "title": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/19/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027.htm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 2
-  },
-  {
-   "id": "222a32f7719e",
-   "date": "2026-12-19",
-   "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-   "resumo": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite, permanece valendo o calendário de início da Reforma em 1º de janeiro e empresas devem se preparar para essa data",
-   "link": "https://cgibs.gov.br/mni",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-19T22:43:09Z",
-   "tries": 1
-  },
-  {
-   "id": "93176f9baddd",
-   "date": "2026-12-19",
-   "title": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-   "resumo": "Prédio do Ministério da Fazenda em Brasília 14/02/2023 REUTERS/Adriano Machado \"…",
-   "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T19:38:28Z"
   }
  ],
  "decisivo": []

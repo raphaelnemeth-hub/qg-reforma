@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-26T10:27:18Z",
- "lastCheckBr": "26/12/2026 07:27",
- "added": 20,
+ "lastCheckAt": "2026-12-26T16:35:09Z",
+ "lastCheckBr": "26/12/2026 13:35",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,7 +43,7 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 99,
-   "new": 7
+   "new": 9
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
@@ -64,7 +64,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f61d46e76625",
@@ -90,6 +90,19 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "6426f3ee9eef",
+   "date": "2026-12-24",
+   "title": "O IVA dual não pode virar conta de somar no restaurante",
+   "resumo": "Cálculo do IBS e da CBS é regra de apuração, não de exibição: cardápio deve continuar mostrando o preço final",
+   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-iva-dual-nao-pode-virar-conta-de-somar-no-restaurante",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
   },
   {
    "id": "12e67b12ca04",
@@ -179,6 +192,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-24T12:03:52Z",
    "tries": 2
+  },
+  {
+   "id": "2871c998fc7c",
+   "date": "2026-12-23",
+   "title": "Prefeitura de Caçador esclarece mudanças no cálculo do ISS durante a transição da Reforma Tributária",
+   "resumo": "",
+   "link": "https://cacador.sc.gov.br/prefeitura-de-cacador-esclarece-mudancas-no-calculo-do-iss-durante-a-transicao-da-reforma-tributaria/",
+   "source": "Prefeitura de Caçador |",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
   },
   {
    "id": "d6c063b2030a",
@@ -410,6 +436,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "a8181d700639",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: prazo de inscrição do CNPJ técnico poderá ser impactado pelo adiamento da cobrança dos novos tributos",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
+  },
+  {
+   "id": "41a4559411b7",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: Governo anuncia novas medidas de transição para implementação da CBS e do IBS em 2027",
+   "resumo": "A Receita Federal anunciou um conjunto de medidas para facilitar a implementação da Reforma Tributária do Consumo, incluindo regulamentação complementar…",
+   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-governo-anuncia-novas-medidas-de-transi%C3%A7%C3%A3o-para-implementa%C3%A7%C3%A3o-da-cbs-e-do-ibs-em-2027",
+   "source": "Legal 500",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
    "tries": 1
   },
   {
@@ -891,6 +943,45 @@
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
    "tries": 2
+  },
+  {
+   "id": "14ecc3ed1beb",
+   "date": "2026-12-21",
+   "title": "Reforma tributária muda a lógica de compras dos restaurantes em 2027",
+   "resumo": "Com a CBS em 2027, preço da nota deixa de valer sozinho; a Foozi, que movimenta R$ 400 milhões em insumos, diz que o crédito tributário define a margem.",
+   "link": "https://www.cartacapital.com.br/do-micro-ao-macro/restaurantes-compras-reforma-tributaria-cbs-2027/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
+  },
+  {
+   "id": "40262e303c49",
+   "date": "2026-12-21",
+   "title": "Justiça Federal adia por 90 dias pagamento da CBS",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFN0eFdGdkJQNXBCZGsxTDVFOXJtT3UyNmp3WUNiZkNVOTJ5dXloRkdsTGVvN0JTTURQT2VSMXlvd3BNSFpRSmhnRHpha1ZtWTZvSjJ3cEJtZmJoSHVJcUpZWlFyb3M5Qk1ERXhxQTF3OVhzLUFCempoWkhmcDBaajFXMVplNUNLRWRVcWdGaTd1b1JINDF0Q1Q0WDZBNEU5NUZNb19tWTRoQk5Jd3fSAbwBQVVfeXFMUFZvU05kSUtYMEVJb3VIcGhmYWxQeGhDR2tzT0NVTUw2Z0x6N1AzaFd5bTVKUTNmNFFpMkt3aDd5OE1COU4wMElJWUZnbTRlY3V3Zlk4TlhYTjdfNU5fYVNacGp6RlJOV3F3Y0lKQlQwTWd0UkdlZ2plRmRiYUtVaUF2T296THRyYmhTZTFEMzJWNUJRV0VRUUtFV1cwY2llemNFVHpBN3d1aVhxVmw5MXhjY2FtLWtYdmdlZUc?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
+  },
+  {
+   "id": "8b47c4e6942d",
+   "date": "2026-12-21",
+   "title": "Dino pede destaque, e julgamento sobre adiamento da reforma tributária recomeçará no plenário físico do STF",
+   "resumo": "Corte somava três votos a favor da postergação do prazo para implementação dos novos impostos",
+   "link": "https://veja.abril.com.br/brasil/stf-adiamento-reforma-tributaria/",
+   "source": "VEJA",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
   },
   {
    "id": "3842259e2d3d",
@@ -1769,6 +1860,32 @@
    "tries": 2
   },
   {
+   "id": "fd0fa2b71480",
+   "date": "2026-12-19",
+   "title": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+   "resumo": "Governo federal e estados atenderam a um pedido de confederações empresariais e propuseram adiar para março a cobrança dos novos tributos sobre o consumo. Mudança depende de aval do STF.",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
+  },
+  {
+   "id": "6bde61fe41ba",
+   "date": "2026-12-19",
+   "title": "Entenda o que mudará nos impostos a partir de 2027 com a reforma tributária",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/entenda-o-que-mudara-reforma-tributaria.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-26T16:35:09Z",
+   "tries": 1
+  },
+  {
    "id": "09737529a5d6",
    "date": "2026-12-19",
    "title": "Sete unidades federativas defendem inclusão do IBS e da CBS na base do ICMS em 2027",
@@ -1871,120 +1988,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-20T07:30:07Z",
    "tries": 1
-  },
-  {
-   "id": "03313b56ef31",
-   "date": "2026-12-19",
-   "title": "Receita e Comitê ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-   "resumo": "Tributaristas avaliam que medida dá fôlego ao caixa das empresas, mas apontam dúvidas sobre o uso de créditos",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/receita-e-comite-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T07:30:07Z",
-   "tries": 1
-  },
-  {
-   "id": "3531ccc4cf12",
-   "date": "2026-12-19",
-   "title": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos",
-   "resumo": "O deputado federal Luiz Carlos Hauly (Podemos-PR) participa de audiência pública (Cleia Viana/Câmara dos Deputados) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2023/06/img20230524200141442MED.jpg?fit=1000%2C667&quality=70&strip=all\"…",
-   "link": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-20T01:38:36Z"
-  },
-  {
-   "id": "964c48ce623b",
-   "date": "2026-12-19",
-   "title": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 2
-  },
-  {
-   "id": "a9c610975b92",
-   "date": "2026-12-19",
-   "title": "Especialistas veem como positivo o acordo para adiar Reforma Tributária, mas alertam para instabilidade jurídica",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTHJLcHl3dU1fb2tRcU5vRXRjeWlqcXRUV2lwWlFjS19NVGl3SVRFTjNiVElncFhla0ctcU1TMUdDWWtidnZmcUNyNVk3dzRFZ2htRVdzS0tKbDl6OGYxTG1GaGY1WE9wT0ZFNTJPempxQU1CYjAwak9aYVdXU3Z4NnN3M0FaRWE4VjhKYmZXNWpWWDVmandHX0ZfWG1TRXlxUmVVelQydU5QWWVZbzVpVzBuVVlpOEtFTG1BYl91VzlTamt5bmF5aGF2R1dMMllLSXdqRFNLQkdzRU9yWkVyUDc5MDVHTVc0SXpCMVRBd2Z1YUp4ejNtWWpHcnFSeHfSAY4CQVVfeXFMT0RkTFd3azZDZVI0bWhaOTVRcElremRrNnFwWnQyOFBGeDZJLU1rYVUyVmxIWjBXaFJtME9fSGFsdjFPd0dpUnNTcHdhaVdlRkg4TmZPVWlMOVlROGFpUHQxVTdiUWREaGlOUkFEbWJJcEl3M2tQbkJ2N2U2VDRFSHdBU3VnT0hyd0hYUEp2eVptbkpaaTRZOG1DNVpqSDdXSU5LTHg2ZHpWUW9MU0lOcW50S3dpY3VIR01FQ0dZVk9DUVpUenRMWmgzUlljVVBLQVZDZzQ1dDhBQ1IyWlU2cVRkcGhHTkxlVmMzNG9ydmtvaGFHdGlQS2N4MUxONU1Gc3kxMWpiTDBmZzgzN2pn?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 2
-  },
-  {
-   "id": "639701cf8659",
-   "date": "2026-12-19",
-   "title": "Governo pede ao STF para adiar início da reforma tributária",
-   "resumo": "",
-   "link": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco",
-   "source": "Metrópoles",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 2
-  },
-  {
-   "id": "3a3b53c0b2cc",
-   "date": "2026-12-19",
-   "title": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
-   "resumo": "Fazenda propõe ao STF prorrogar período de testes até 1º de março; mudança ainda depende de homologação da Corte, e calendário atual segue válido até decisão",
-   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
-   "source": "CNN Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 1
-  },
-  {
-   "id": "195de5e1383d",
-   "date": "2026-12-19",
-   "title": "Juíza concede liminar a empresa e suspende cobrança da CBS por 90 dias",
-   "resumo": "Magistrada reconheceu a aplicação da noventena à contribuição. Dois dias depois, plenário do STF confirmou, por 7 votos a 3, decisão de Toffoli que manteve a cobrança a partir de janeiro de 2027.",
-   "link": "https://www.migalhas.com.br/quentes/470949/juiza-concede-liminar-a-empresa-e-suspende-cobranca-da-cbs-por-90-dias",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T01:38:36Z",
-   "tries": 1
-  },
-  {
-   "id": "df802b0b9a5b",
-   "date": "2026-12-19",
-   "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T22:43:09Z"
-  },
-  {
-   "id": "898cc89dd4b5",
-   "date": "2026-12-19",
-   "title": "Governo aceita aumentar período de testes da reforma tributária",
-   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-19T22:43:09Z"
   }
  ],
  "decisivo": []

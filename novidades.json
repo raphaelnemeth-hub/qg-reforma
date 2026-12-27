@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-27T13:47:39Z",
- "lastCheckBr": "27/12/2026 10:47",
+ "lastCheckAt": "2026-12-27T18:40:39Z",
+ "lastCheckBr": "27/12/2026 15:40",
  "added": 18,
  "feeds": [
   {
@@ -25,7 +25,7 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 1,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
@@ -42,17 +42,29 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 100,
-   "new": 8
+   "found": 99,
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 21,
-   "new": 10
+   "found": 23,
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "5eb5d5820b18",
+   "date": "2026-12-27",
+   "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-27T18:40:39Z"
+  },
   {
    "id": "fe40039dd023",
    "date": "2026-12-26",
@@ -78,6 +90,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-26T10:27:18Z",
    "tries": 2
+  },
+  {
+   "id": "d0cc775fc66c",
+   "date": "2026-12-25",
+   "title": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
+   "resumo": "Receita Federal explica as novas regras de notas fiscais, créditos tributários e Simples Nacional com o adiamento da reforma para março",
+   "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+   "source": "Seu Dinheiro",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T18:40:39Z",
+   "tries": 1
   },
   {
    "id": "f61d46e76625",
@@ -543,6 +568,45 @@
    "tries": 1
   },
   {
+   "id": "da2f8b72e578",
+   "date": "2026-12-22",
+   "title": "Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
+   "resumo": "Nessa primeira etapa, o PIS e a Cofins deixam de existir e dão lugar à Contribuição sobre Bens e Serviços (CBS)",
+   "link": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-27T18:40:39Z",
+   "tries": 1
+  },
+  {
+   "id": "23aec65d5541",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária adiada para março: o que muda para o mercado imobiliário?",
+   "resumo": "Especialistas explicam os efeitos do adiamento da reforma tributária sobre a compra, venda e locação de imóveis e orientam corretores e imobiliárias sobre os prazos que continuam valendo",
+   "link": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/",
+   "source": "portas.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T18:40:39Z",
+   "tries": 1
+  },
+  {
+   "id": "269f596618d6",
+   "date": "2026-12-22",
+   "title": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
+   "resumo": "Justiça Federal de São Paulo suspendeu cobrança da CBS pelo prazo de 90 dias a contar da publicação da alíquota de referência.",
+   "link": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T18:40:39Z",
+   "tries": 1
+  },
+  {
    "id": "9852f51f2071",
    "date": "2026-12-22",
    "title": "Reforma tributária: governo propõe adiar início da cobrança de CBS e IBS para 1º de março de 2027",
@@ -566,7 +630,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-27T13:47:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2a59fd152fe9",
@@ -1127,6 +1191,19 @@
    "tries": 2
   },
   {
+   "id": "4c7a8bfa0107",
+   "date": "2026-12-21",
+   "title": "Adiamento da reforma tributária: veja o que muda para as empresas",
+   "resumo": "O ministro Dias Toffoli, do STF, homologou a proposta que estende os testes até 1º de março e mantém PIS, Cofins e IPI em janeiro e fevereiro; a nova data é definitiva, sem possibilidade de prorrogação",
+   "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T18:40:39Z",
+   "tries": 1
+  },
+  {
    "id": "54bcf1eea3d6",
    "date": "2026-12-21",
    "title": "Reforma tributária: Toffoli analisa acordo e pode levar a plenário virtual",
@@ -1137,7 +1214,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T13:47:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2e9a83375ce5",
@@ -1913,83 +1990,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "7fed436cf08f",
-   "date": "2026-12-21",
-   "title": "Adiamento da Reforma Tributária pode ampliar prazo para empresas se adaptarem",
-   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou um acordo que adia a implementação das cobranças dos impostos previstos na Reforma Tributária por mais dois meses",
-   "link": "https://asserj.com.br/web/asserj/w/adiamento-da-reforma-tributaria-pode-ampliar-prazo-para-empresas-se-adaptarem",
-   "source": "ASSERJ",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "f60a7599e96e",
-   "date": "2026-12-21",
-   "title": "Fixa alíquota de referência da CBS e o redutor de compras governamentais",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/consulta.aspx?tipoConteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 2
-  },
-  {
-   "id": "9bee9c45f8ce",
-   "date": "2026-12-21",
-   "title": "AT Conj. Sufis - CGIBS nº 16-2026",
-   "resumo": "",
-   "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo",
-   "source": "Portal da Nota Fiscal Eletrônica",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 2
-  },
-  {
-   "id": "a77e47121e51",
-   "date": "2026-12-21",
-   "title": "Simples Nacional e MEI em 2027: o que muda com a Reforma Tributária",
-   "resumo": "Foto: Microsoft 365 / Unsplash · Licença Unsplash Entenda como IBS e CBS entram no Simples Nacional em 2027, quando podem ser recolhidos fora do DAS e quais são as novas regras para o MEI . Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-21T16:31:24Z"
-  },
-  {
-   "id": "88d4e12254bc",
-   "date": "2026-12-21",
-   "title": "Governo propõe adiar início da CBS e do IBS para março de 2027",
-   "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo Magnific O governo federal acolheu o pedido...",
-   "link": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T06:45:36Z",
-   "tries": 1
-  },
-  {
-   "id": "b56392a95539",
-   "date": "2026-12-20",
-   "title": "O que se sabe sobre o possível adiamento da reforma tributária",
-   "resumo": "Após defender a cobrança imediata no STF, governo Lula muda de posição e negocia o adiamento da reforma tributária para março.",
-   "link": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T13:47:39Z",
    "tries": 1
   }
  ],

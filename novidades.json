@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-27T00:18:35Z",
- "lastCheckBr": "26/12/2026 21:18",
- "added": 17,
+ "lastCheckAt": "2026-12-27T06:15:20Z",
+ "lastCheckBr": "27/12/2026 03:15",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,14 +42,14 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 99,
-   "new": 2
+   "found": 100,
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 24,
-   "new": 15
+   "new": 13
   }
  ],
  "items": [
@@ -243,7 +243,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T00:18:35Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2871c998fc7c",
@@ -488,6 +488,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "2a59fd152fe9",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: Alienações de Unidades Imobiliárias - Incorporação Imobiliária",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T06:15:20Z",
+   "tries": 1
+  },
+  {
+   "id": "213efd3b2fa1",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: STF adia novos tributos para março de 2027",
+   "resumo": "Decisão posterga em dois meses a cobrança de CBS, IBS e Imposto Seletivo; regras atuais continuam válidas em janeiro e fevereiro. (Foto: Adobe Stock)",
+   "link": "https://www.trendsce.com.br/2026/12/22/reforma-tributaria-cobranca-marco-2027/",
+   "source": "TrendsCE",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T06:15:20Z",
    "tries": 1
   },
   {
@@ -1021,6 +1047,32 @@
    "tag": "Atualização",
    "addedAt": "2026-12-22T04:02:06Z",
    "tries": 2
+  },
+  {
+   "id": "2e9a83375ce5",
+   "date": "2026-12-21",
+   "title": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaTNvbDVwOGNIem9NZ09iTzRjbWpLRGdtaWdQXzZsU283aHRxc3ZCdDJpLXlHWTBfR1pCNGRQeXM1ZGQ2Q0NJOTRmZVd1Q2hhVm5xYzdkNXVSRWZ4THQ1YnZtWUpqUXF3TDkzbWJyNEhOTm0zZmNCbF9OTUVJS01BVTBuT0VUaGFCUk42eUZ4Wjg2aE9JUUFsQWZaN3RUQW1xQ2tOQk5nd3lXSVdUYnVoVXRVelJOUUxwYkdGVm5ZeWw3MXYwOGllNDU0YzItZTBjSnNGbkpn0gHkAUFVX3lxTFBHMlotZk9OUGNiWFRTNUU4Q3lQZVVRQ3ZXa1JDMTZNbXM0SUZOc28tNU5tcTJfeWMySkZETzBZeXdOSlU2S1RRbldNdEI1ZnZSalI4RS1zV1JubTlRRE1iQ3dCSTJqa1pDQWJxU2R2YXhUZFREZ0dkMHZqeWp3UXhEbGlyVktaZ0g0R2VENmg1S2ZydndpcHpTZGszQzVrdFZYeEdLS0ZNaWhNZ0ZPb1dsSXpScWQ1Z3FaOWRmTHg5RFZ2RUdTNVdqQlA4NzU4V01qekZBbnFDSzVsR0gzY1dnYllLRA?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T06:15:20Z",
+   "tries": 1
+  },
+  {
+   "id": "b32fb54cb84a",
+   "date": "2026-12-21",
+   "title": "STF: Dino suspende julgamento sobre reforma tributária",
+   "resumo": "Ministros votam para validar acordo que posterga para março de 2027 a cobrança dos novos tributos; julgamento termina nesta terça-feira (22)",
+   "link": "https://sbtnews.sbt.com.br/noticia/economia/stf-fux-segue-toffoli-por-adiamento-da-reforma-tributaria",
+   "source": "SBT News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T06:15:20Z",
+   "tries": 1
   },
   {
    "id": "20c7bd801d24",
@@ -1837,6 +1889,19 @@
    "tries": 1
   },
   {
+   "id": "63e5fd54801d",
+   "date": "2026-12-20",
+   "title": "Pix entre pessoas físicas vai ser taxado com o split payment? Veja quando há imposto",
+   "resumo": "",
+   "link": "https://exame.com/invest/minhas-financas/pix-entre-pessoas-fisicas-vai-ser-taxado-com-o-split-payment-veja-quando-ha-imposto/",
+   "source": "Exame",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-27T06:15:20Z",
+   "tries": 1
+  },
+  {
    "id": "f8a89ce8b63a",
    "date": "2026-12-20",
    "title": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
@@ -1924,70 +1989,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-20T18:06:54Z"
-  },
-  {
-   "id": "d910ba139d57",
-   "date": "2026-12-20",
-   "title": "Fazenda acolhe pedido para adiar reforma tributária para março",
-   "resumo": "Ministério da Fazenda acolheu pedido das Confederações Nacionais que representam os setores econômicos do país para adiar o início da reforma tributária para 1º de março. Mas a mudança ainda depende de aprovação do Supremo Tribunal Federal. Em nota divulgada…",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/fazenda-acolhe-pedido-para-adiar-reforma-tributaria-para-marco",
-   "source": "Agência Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T18:06:54Z",
-   "tries": 1
-  },
-  {
-   "id": "e61ad6ac299e",
-   "date": "2026-12-20",
-   "title": "Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log",
-   "resumo": "Sergio Fischer, CEO da LOG CP (Foto: Divulgação | Marcus Desimoni) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2025/03/sergio-fischer-ceo-log.jpg?fit=1280%2C854&quality=70&strip=all\" />Sergio Fischer diz que falta galpão no Brasil…",
-   "link": "https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z"
-  },
-  {
-   "id": "804580c9c7e6",
-   "date": "2026-12-20",
-   "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRVRmNi00NlVwR0otdENia3k1Y0ticDQ4dF9WRTBCRGRYREZTVWowTDJXalB2UTBPUGtWRnNPZkNxN01WbkZiMkpvRDNlcU1sbmlzaERYM19rOVRQYjRUVjFYX3ZBX2QxWmRLdkJrYXRQQVRLY1pOdHJCUUhCMTU3djBwUmY3TllNY0dfVncxU1ZPWHYwMzhIUldCZmxSODItNFdkY3pFSVFYMTdqTnZGRG1rQUhUSDJhUy1qM203X3RCRGkzN1I1OWExWFJkVFFHZEo0ZzJGekVqZnQ4YjF5ckNYOUlQT0l3blNsd2NfVERIYmtBRmtLOHlPNlpReHJIeERSdTEzRWtiQ0VWYTZF0gGeAkFVX3lxTE1Oa2tzc1licjNpM3pHeGJEcGZmenZ3OGtiWFpFZEtoNnB3ZVdfM0ZMTzg2TWw4MWZNMDROVkZPQW0wUHROblFpeDRDX1hRdVh1X3Ixd2RpTUVld2Mzd2dpWFd3dWVrOFo5cHRyb0R0ajB1ZDdMV3YzZ3d0Qnl6em1VUVZSQVlINzVNejI3aDNFLWQ1WXVSbGdjSGt5bHNoWkJtak5mUzFiNVJhYkZYUVVTRGdHSnJVZjRJaV9Gd0tMU3pSWWoyYnpPWklSVmpvbnp0VW52REFHOURBMEYzSU9wM0ZHWTBlZDBZbnBaWVk1V0hiS3k3SkxoQ1kxZFJ1SjRYUUZpSkxZZXFTZS1UOEJHTTRaaWI5ZVpaMFRXSVE?oc=5",
-   "source": "G1",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 2
-  },
-  {
-   "id": "ae50e072b318",
-   "date": "2026-12-20",
-   "title": "O que ainda falta ser definido na reforma tributária. Entenda",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGI0T2RZY1duS0pCU3JHbGh0R2NNbWVfUTVnZmI2cXdDbXZXc0hianVLcENQRjItSWZxcWtpTmQ1OU1SN0pnWDFYbVFzb0tTM3YzUDIxbVJTbDN2djgtbzE1OTBLQ2xFd0xZaXJ2MEJLc2ZmYXJRaG1KWFFGZTdOX0xYeWFwUEhnNklfbkYzb0VLOHNldXotT2Z6dTJYbTdHcHhweTZGWFFVVW9zUmF2Ml95RHpzOFNFU0pYedIBywFBVV95cUxOOUhGQU5aNFpBV0t4LWpRUnhoUVg4aWlYNjU4ZXFEZ0lPc05lZGI4MkI0R3NSZ2ctS0pfM3RtRkRBNDBzbk43d19vOUo5MGhZNmdUNGllcnFlNnQ3YXdmY0xDdG1UWFUwcC1OQjNDTWxleTZPTS1fUWtuX2FrQmtlOFJHSHRSRzdER3BKdHBQaU80dWhGdE5IQUFXbzdpczF0WlVsX3FxbnQtLXN5aGZhVENlaGNnYlM0Ukg3WU96VTlhcDZ1MWhjOUVVRQ?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 2
-  },
-  {
-   "id": "24208b17c0b9",
-   "date": "2026-12-20",
-   "title": "Desconto no Pix vai acabar? Entenda o efeito do split payment, da reforma tributária",
-   "resumo": "",
-   "link": "https://exame.com/invest/minhas-financas/desconto-no-pix-vai-acabar-entenda-o-efeito-do-split-payment-da-reforma-tributaria/",
-   "source": "Exame",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-20T13:41:08Z",
-   "tries": 2
   }
  ],
  "decisivo": []

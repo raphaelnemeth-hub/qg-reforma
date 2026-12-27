@@ -1,6 +1,6 @@
 {
- "lastCheckAt": "2026-12-27T06:15:20Z",
- "lastCheckBr": "27/12/2026 03:15",
+ "lastCheckAt": "2026-12-27T13:47:39Z",
+ "lastCheckBr": "27/12/2026 10:47",
  "added": 18,
  "feeds": [
   {
@@ -43,16 +43,29 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 100,
-   "new": 5
+   "new": 8
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 24,
-   "new": 13
+   "found": 21,
+   "new": 10
   }
  ],
  "items": [
+  {
+   "id": "fe40039dd023",
+   "date": "2026-12-26",
+   "title": "Reforma tributária ganha dois meses, mas créditos de PIS e Cofins já pedem atenção",
+   "resumo": "CBS e Imposto Seletivo passam para 1º de março, e prazo permite testar notas, conferir saldos de PIS e Cofins e rever preços e contratos",
+   "link": "https://www.cartacapital.com.br/do-micro-ao-macro/reforma-tributaria-marco-creditos-pis-cofins/",
+   "source": "CartaCapital",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
+  },
   {
    "id": "c47d76bc6616",
    "date": "2026-12-26",
@@ -90,6 +103,32 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "3cec1790793e",
+   "date": "2026-12-24",
+   "title": "Carro PcD em 2027: reforma tributária exige atenção aos impostos, documentos e limites para isenção",
+   "resumo": "Novas regras podem alterar o preço dos veículos para pessoas com deficiência. Simulações apontam diferenças de milhares de reais, enquanto reajustes das montadoras podem comprometer benefícios fiscais. A compra de um automóvel com benefícios para pessoas com…",
+   "link": "https://diariopcd.com.br/carro-pcd-em-2027-reforma-tributaria-exige-atencao-aos-impostos-documentos-e-limites-para-isencao/",
+   "source": "Diário PcD",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
+  },
+  {
+   "id": "bff4be74c98c",
+   "date": "2026-12-24",
+   "title": "Reforma Tributária: Nota Técnica 2027.001 v1.0 - Valor Final do Serviço",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
   },
   {
    "id": "d5e5f4a185f5",
@@ -231,6 +270,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-24T12:03:52Z",
    "tries": 2
+  },
+  {
+   "id": "6534ed76275c",
+   "date": "2026-12-23",
+   "title": "O risco que justificou adiar a reforma tributária",
+   "resumo": "Boa governança recomenda não assumir um risco desse porte sem controles testados",
+   "link": "https://www.estadao.com.br/economia/o-risco-que-justificou-adiar-a-reforma-tributaria/",
+   "source": "Estadão",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
   },
   {
    "id": "98e25522dea5",
@@ -488,6 +540,32 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "9852f51f2071",
+   "date": "2026-12-22",
+   "title": "Reforma tributária: governo propõe adiar início da cobrança de CBS e IBS para 1º de março de 2027",
+   "resumo": "A proposta de acordo será levada ao STF e tem apoio de CNI, CNC, CNA e CNT. Até a homologação, vale a data de 1º de janeiro.",
+   "link": "https://www.cachorraotv.com.br/post/reforma-tribut%C3%A1ria-governo-prop%C3%B5e-adiar-in%C3%ADcio-da-cobran%C3%A7a-de-cbs-e-ibs-para-1%C2%BA-de-mar%C3%A7o-de-2027",
+   "source": "cachorraotv.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
+  },
+  {
+   "id": "0e7a01c0837f",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária em 2027: como ficam as empresas do Simples e os MEIs?",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/reforma-tributaria-em-2027-como-ficam-as-empresas-do-simples-e-os-meis.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-27T13:47:39Z",
    "tries": 1
   },
   {
@@ -1049,6 +1127,19 @@
    "tries": 2
   },
   {
+   "id": "54bcf1eea3d6",
+   "date": "2026-12-21",
+   "title": "Reforma tributária: Toffoli analisa acordo e pode levar a plenário virtual",
+   "resumo": "",
+   "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-analisa-acordo-da-tributaria-e-pode-levar-a-plenario-virtual.ghtm",
+   "source": "UOL Notícias",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
+   "tries": 1
+  },
+  {
    "id": "2e9a83375ce5",
    "date": "2026-12-21",
    "title": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
@@ -1059,7 +1150,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T06:15:20Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b32fb54cb84a",
@@ -1889,106 +1980,17 @@
    "tries": 1
   },
   {
-   "id": "63e5fd54801d",
+   "id": "b56392a95539",
    "date": "2026-12-20",
-   "title": "Pix entre pessoas físicas vai ser taxado com o split payment? Veja quando há imposto",
-   "resumo": "",
-   "link": "https://exame.com/invest/minhas-financas/pix-entre-pessoas-fisicas-vai-ser-taxado-com-o-split-payment-veja-quando-ha-imposto/",
-   "source": "Exame",
+   "title": "O que se sabe sobre o possível adiamento da reforma tributária",
+   "resumo": "Após defender a cobrança imediata no STF, governo Lula muda de posição e negocia o adiamento da reforma tributária para março.",
+   "link": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
+   "source": "Gazeta do Povo",
    "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-27T06:15:20Z",
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-27T13:47:39Z",
    "tries": 1
-  },
-  {
-   "id": "f8a89ce8b63a",
-   "date": "2026-12-20",
-   "title": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
-   "resumo": "O Ministério da Fazenda informou, nesse sábado (19), que vai propor ao Supremo Tribunal Federal (STF) um acordo para adiar em dois meses o início da implementação da reforma tributária.",
-   "link": "https://www.brasildefato.com.br/2026/12/20/governo-federal-propoe-adiar-inicio-da-reforma-tributaria-apos-pressao-de-setores-economicos/",
-   "source": "Brasil de Fato",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T00:52:50Z",
-   "tries": 1
-  },
-  {
-   "id": "b2c8fb634205",
-   "date": "2026-12-20",
-   "title": "Fazenda acolhe pedido para adiar reforma tributária para março | Radioagência Nacional",
-   "resumo": "Ministério da Fazenda acolheu pedido das Confederações Nacionais que representam os setores econômicos do país para adiar o início da reforma tributária para 1º de março. Mas a mudança ainda depende de aprovação do Supremo Tribunal Federal. Em nota divulgada…",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/fazenda-acolhe-pedido-para-adiar-reforma-tributaria-para-marco",
-   "source": "Agência Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T00:52:50Z",
-   "tries": 1
-  },
-  {
-   "id": "d8fef7617ac0",
-   "date": "2026-12-20",
-   "title": "Adiamento da reforma tributária: veja o que muda para as empresas",
-   "resumo": "Foto de Jakub Żerdzicki na Unsplash \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png?fit=1169%2C780&quality=70&strip=all\" />Governo aceitou levar ao Supremo proposta que estende os testes até 1º de março e…",
-   "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T21:50:15Z"
-  },
-  {
-   "id": "5892a62a71ec",
-   "date": "2026-12-20",
-   "title": "Desconto no Pix vai acabar? O efeito do split payment, da reforma tributária, no seu bolso",
-   "resumo": "",
-   "link": "https://exame.com/invest/minhas-financas/desconto-no-pix-vai-acabar-entenda-o-efeito-do-split-payment-da-reforma-tributaria/",
-   "source": "Exame",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 2
-  },
-  {
-   "id": "4cc9be9aa927",
-   "date": "2026-12-20",
-   "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQUQzR2VPTjBPb3ZNa3JWU080LXJ4ckxaUWt4ZnhzbUx5MmxLTF9iem5zZTNJYW1fdUhkZmtEUGp6ZlJ5Z2tKZXFLNEE2Wi1ocTlDam1vcEFicUU3R2xDWlZGX2FuWEVjckpLUlY0YjZuVVVFWFVGNHlmNmwxUENrYTRUbmh3Ykp2YjhBckYyOHZNVVZTSl80c0Z3dkd1eXBlcHJsZ0U1OTJzOGlENVQtd3FzSkR2UE9NLUhN0gHKAUFVX3lxTE9mdUx2UGVkNWtpR1pwdVJCeDdZeDktSUs4YkJVaEtMSXhpc2pyZFZITXlRY2YtTmlqZndHVWFtaHlISUREakhCS0MyaVdoeTdYX2swMFdTemdnNlhiZFBnOFBTTGV6T1FiNmJORXBWYkFWbkFjeXA5Q3A4MDdUc0Y4UGJuZDk0aE5HeU5ZczdLUl9kMmJ5eGYwMVNnUERsc2pjdF9kWTFkUkpCOFBWQ2tfbldvZlltdDlJQ1d5Zm9uLThMdHI2Z1A1TFE?oc=5",
-   "source": "G1",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 2
-  },
-  {
-   "id": "83c723587561",
-   "date": "2026-12-20",
-   "title": "ABBD, de bebidas destiladas, saúda proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQeWNrTE1RWDBpVjRMMjFqODk3b3YyeVpHeGhtQzlraW05aDVDUkI4UVJfdUl5U0pmXzdpT1o3ZVJLV3hvQkNvSFBLUFR3d1RmX2lUYWVqZUF5X19Cei1rNC1mcTJDV1N0QWxVdXpUQk13LXVRWTJKOWp4OHV6ZXZjTGVYZFZaeC14TzhNQkxmSlZpQmVFTFdIMUNLbG1PcDlDUEFPOFVGcjQ4Z01UZDhhS0E0ZllkZ0w1MngxVVg0REQ1d0dGYko2emdGZjFTZkFYTVV1UkVGVmJ3RVFXRkRPX0VnSG1pZGJsMlFYMFUxTU5FMkFoVFA5b0c2Znpya2lsR2ZmQTgtNNIBlgJBVV95cUxOSlprQjFoSHUxd3hMZV9mUWYwbjVDY2w5VkZoZnVBM1VtM085dDlZWENUMk54Q2Z0WnBpZUhyUkxqaDdldjUyLWhsUVNTUE9OdmhCYjVpZ1VKTFZGeGJvUnE2X3lpRFRrTEowYUxkaEk5cG9CempXNG1qa3QwZzBrTjdVWjluU3ZMcWpEOE1FSV81dHVxZXpNOEdRaURiblI0VlQzcURpYmlzYjlCT2g0eVQ1Wm9SUHpRODdYbjZkM2pmRkh2dThZYVVpeU5rT2hrZE5Uck40VXZUbDVLM2k4VXNNRnRVZThDRzZCTG5LY2ZJYmpnZkN1MjZJUVFmdHRTME0yNkp6VTNKTU4yeGppclJVRkNzdw?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-20T21:50:15Z",
-   "tries": 2
-  },
-  {
-   "id": "c1941ef326f4",
-   "date": "2026-12-20",
-   "title": "IBS e CBS por fora: como recalcular preço e margem",
-   "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-   "link": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-20T18:06:54Z"
   }
  ],
  "decisivo": []

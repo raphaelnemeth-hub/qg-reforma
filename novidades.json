@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-28T02:37:14Z",
- "lastCheckBr": "27/12/2026 23:37",
- "added": 22,
+ "lastCheckAt": "2026-12-28T10:45:43Z",
+ "lastCheckBr": "28/12/2026 07:45",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -36,23 +36,75 @@
   {
    "name": "InfoMoney",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 98,
-   "new": 9
+   "found": 96,
+   "new": 8
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 24,
-   "new": 13
+   "found": 20,
+   "new": 9
   }
  ],
  "items": [
+  {
+   "id": "00ba47ab5fb1",
+   "date": "2026-12-28",
+   "title": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
+   "resumo": "Acordo por adiamento do novo sistema tributário segue válido até que novo julgamento seja marcado pelo presidente do STF, Edson Fachin; CBS, IBS e Imposto Seletivo começam a ser cobrados em março",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
+   "id": "7bc04dea5aaf",
+   "date": "2026-12-28",
+   "title": "Mesmo com adiamento da reforma tributária para março, empresas deverão destacar CBS e IBS nas notas fiscais a partir de janeiro",
+   "resumo": "",
+   "link": "https://www.rotajuridica.com.br/mesmo-com-adiamento-da-reforma-tributaria-para-marco-empresas-deverao-destacar-cbs-e-ibs-nas-notas-fiscais-a-partir-de-janeiro/",
+   "source": "Rota Jurídica",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
+   "id": "48961c30ff74",
+   "date": "2026-12-28",
+   "title": "Empresas terão que destacar CBS e IBS em janeiro e fevereiro mesmo com adiamento da tributária",
+   "resumo": "Governo informou que a partir 2027, os destaques dos novos tributos nos documentos fiscais deverão ser realizados com indicação das alíquotas reais da CBS (10,4%) e do IBS (0,1%)",
+   "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/",
+   "source": "CNN Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
+   "id": "2938b9418ae3",
+   "date": "2026-12-27",
+   "title": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
+   "resumo": "Entidade aponta risco de decisões judiciais conflitantes sobre os novos tributos, além de indefinição sobre como serão julgados os litígios",
+   "link": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
   {
    "id": "0018c48f8c2e",
    "date": "2026-12-27",
@@ -359,6 +411,19 @@
    "tag": "Atualização",
    "addedAt": "2026-12-24T12:03:52Z",
    "tries": 2
+  },
+  {
+   "id": "8c55b04d107c",
+   "date": "2026-12-23",
+   "title": "Reforma Tributária acende alerta no varejo para impactos do split payment sobre o caixa",
+   "resumo": "",
+   "link": "https://economiasp.com/2026/12/23/reforma-tributaria-acende-alerta-no-varejo-para-impactos-do-split-payment-sobre-o-caixa/",
+   "source": "Economia SP",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
   },
   {
    "id": "3e6def6ab9ae",
@@ -668,7 +733,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "78a52c6cc845",
@@ -1307,6 +1372,45 @@
    "tries": 2
   },
   {
+   "id": "2ea2f6b78efb",
+   "date": "2026-12-21",
+   "title": "Reforma Tributária é adiada para 1º de março, sem possibilidade de nova prorrogação, decide Toffoli",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMEZxZEZjbU9zakZ2VExtQ3YtNW81aEQ1Z2hRT3lCdjBnU2hqWVlPSS01SFVoazVjSG9zb3M5RjB2SXNhYkJXRy1TLTMzWnVaM3VqaC1aOVhtaUlNWEwyVHo0dHBaRGhqUW1ISEFEOXJIZ0lpZEVNdDZld1BDNkE5TXhVc1VCbGJfLVROMUx6SW9CVUllUHRMLXpEbzRlY19YXzA3U2pKOGRzdVI3OFFLcmNxTFpVamtoRjBUMGw4M0NOVEdCN1RHZUE1U2hLNkhsUHVz0gHiAUFVX3lxTE1SRVYteWVJb3FnVzlKcTlscWpTMnpxYTlRMzdxZUU5VXdOSjVrRmVlRHg4NjhrQTNqdFNSdjB1LXRrODBhS3JPZW5jbzNSaGpsaVYxX3Vzc0RpY1doYUJzMEd5akczQ0V2eEdfbnpBUWppU2lvLTVhUmVlQTdzeG0xQ2wzN1VJaV9ZZTRYeV9yV2ZjYWNxVU1Rby1WejFoRnhBbnZ6NW9sT3RFZFJsb3dKUXJLRm8wWWhsT0twaEtvLVBkY2JZSjQzT2UtODNSTm9takpYNjJkb0hKQVc1SV9UM2c?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
+   "id": "619260c9203d",
+   "date": "2026-12-21",
+   "title": "Toffoli homologa acordo e adia início da reforma tributária para março",
+   "resumo": "Decisãoi suspende por 2 meses a entrada em vigor da CBS, do IBS e do Imposto Seletivo; Plenário ainda terá de referendar medida. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
+   "id": "981e7fa33750",
+   "date": "2026-12-21",
+   "title": "Toffoli homologa acordo e adia início de nova etapa da reforma tributária para março de 2027",
+   "resumo": "Ministro do STF acolheu pedido do governo federal e de entidades do setor produtivo; decisão tem efeito imediato, mas ainda será submetida ao plenário da Corte",
+   "link": "https://jovempan.com.br/politica/toffoli-homologa-acordo-e-adia-inicio-de-nova-etapa-da-reforma-tributaria-para-marco-de-2027/",
+   "source": "Jovem Pan",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T10:45:43Z",
+   "tries": 1
+  },
+  {
    "id": "f633e511735c",
    "date": "2026-12-21",
    "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
@@ -1330,7 +1434,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "cb580e16bebb",
@@ -1343,7 +1447,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3d78e5388039",
@@ -1369,7 +1473,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "27be869d8530",
@@ -1395,7 +1499,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2aab98b8c8e9",
@@ -1886,110 +1990,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z"
-  },
-  {
-   "id": "f6970224e0bd",
-   "date": "2026-12-21",
-   "title": "STF adia para 1º de março de 2027 cobrança da CBS, do IBS e do Imposto Seletivo; confira as orientações da CNM",
-   "resumo": "O ministro Dias Toffoli, relator das Ações Diretas de Inconstitucionalidade (ADIs) 8.053 e 8.071 no Supremo Tribunal Federal (STF), homologou nesta segunda-feira, 21 de dezembro, o acordo que adia para 1º de março de 2027 o",
-   "link": "https://cnm.org.br/comunicacao/noticias/stf-adia-para-1o-de-marco-de-2027-cobranca-da-cbs-do-ibs-e-do-imposto-seletivo-confira-as-orientacoes-da-cnm",
-   "source": "Confederação Nacional de Municípios (CNM)",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "1bfb84ed1a87",
-   "date": "2026-12-21",
-   "title": "Reforma: STF adia cobrança de CBS e IBS para 1º de março",
-   "resumo": "STF adia a cobrança de CBS e IBS para 1º de março de 2027. Entenda o que muda para as empresas com a mudança no início da Reforma Tributária.",
-   "link": "https://noticias.iob.com.br/governo-stf-inicio-reforma-tributaria/",
-   "source": "IOB Notícias",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "112f94514c7c",
-   "date": "2026-12-21",
-   "title": "Dias Toffoli homologa acordo para que CBS seja cobrada a partir de 1º de março",
-   "resumo": "Decisão será analisada pelos demais ministros entre essa segunda-feira (21/12) e terça-feira (22/12)",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-homologa-acordo-para-que-cbs-seja-cobrada-a-partir-de-1o-de-marco",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "8ac9bc986dc4",
-   "date": "2026-12-21",
-   "title": "Toffoli homologa acordo e adia reforma tributária para março de 2027",
-   "resumo": "Ministro homologou acordo entre União, Comitê Gestor e entidades empresariais; decisão tem efeito imediato e será submetida ao plenário.",
-   "link": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "611285901ddd",
-   "date": "2026-12-21",
-   "title": "Reforma Tributária: Imposto Seletivo (Nota Técnica 2026.013)",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "6aafe5eca947",
-   "date": "2026-12-21",
-   "title": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
-   "resumo": "",
-   "link": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/",
-   "source": "STF",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 2
-  },
-  {
-   "id": "9de11a22a0e2",
-   "date": "2026-12-21",
-   "title": "Toffoli valida acordo e adia cobrança CBS e IBS da reforma tributária para março",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1Z0MlJZWTd4aGFMVjNpd2RJUGREQ1JFQk1kN19uVjRzaGhSVGVBMmxfVVdrWGJYb1dWdFBjaWQ2OEd0bVJQU1liaEJkdmdIajFCaDMtRWlubWlDTDVIXzVFWElHWlZvZjJiUTlncHlXTUtjTmoyQi1ORDU4RTdXUFNhRE12TjJYX2s2OE1qVXc5TUFZMUdhTlBSWDlFSGFiS2xRVmlrcGdGZzU5UW5GNTNPVEhLeU5MYV9z0gHAAUFVX3lxTE9aZUczdVBRdkRtU3ZITVZnNFIyT1dkeVFULUZsc1k0TVpIZFdGMXMwQlRNQXl2WWxXUjkwY3IxTEZ6LWJzZGtuXy1xRFhXMWxneHc3TXhaRm8tdXBfcmgxbGIwcDhCSVhjT3hVbGVKNXdXRkI3UUpmZlptYnRZVkdwRWt0UXhxSmNGUVoxWkpVTENiTUg4dlZrS295eXV5RkpBYktWZXJKdGFQZU5Mb3BxM0t6MWxCWGQwa0tIdjJvdw?oc=5",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 2
-  },
-  {
-   "id": "00779bc1e365",
-   "date": "2026-12-21",
-   "title": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
-   "resumo": "",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
-   "source": "Agência Gov",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 2
   }
  ],
  "decisivo": []

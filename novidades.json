@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-27T22:44:51Z",
- "lastCheckBr": "27/12/2026 19:44",
- "added": 26,
+ "lastCheckAt": "2026-12-28T02:37:14Z",
+ "lastCheckBr": "27/12/2026 23:37",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -37,7 +37,7 @@
    "name": "InfoMoney",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Imprensa (Google Notícias)",
@@ -48,8 +48,8 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 25,
-   "new": 16
+   "found": 24,
+   "new": 13
   }
  ],
  "items": [
@@ -89,7 +89,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5eb5d5820b18",
@@ -191,7 +191,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "3cec1790793e",
@@ -655,6 +655,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-23T11:45:37Z",
+   "tries": 1
+  },
+  {
+   "id": "fc9987e4833d",
+   "date": "2026-12-22",
+   "title": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUpYWUxoQnNqM2l5VThkSnBjVUxPQ1RxczBrX3BvTjd2YjZ0RnFsams4aHFtX0ZkVGxLUXZIbGYzVkFnUDE0NG14WVItc21kajdwM1pma0dGSGFuQXBWakdieDJKS1Y5ZDNjWlZxdnRMWWxJcHlOb2wzQmQ5aGNVR21qTG0zYkY2VC1VaXJ0QnFxc2pPUlp2aVpxOEFoWjZwbTZpOGFYZi1seVnSAbABQVVfeXFMT0MxWjBhb0VmQmt5NFNoU0gyWFk2UjRXU3BfZXAzcXZSYTdfTjVUNEctNnNVUkowZm5memQwak1hTFBxMlZrQlhKUWpMWDZUTUxORjBWNmg4M3FGZVFaRGszMFFtd1JvUF80bjZzUTFQRGdETjJuZFFsRTFuWWlROVhMZHpQa3VxUUFNcjhseElEbC1kb2VkcmxmVkNVa29jOUo5dWRGek9xdkhyd3NWQ1A?oc=5",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-28T02:37:14Z",
    "tries": 1
   },
   {
@@ -1294,6 +1307,110 @@
    "tries": 2
   },
   {
+   "id": "f633e511735c",
+   "date": "2026-12-21",
+   "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+   "resumo": "Acordo transfere de 1º de janeiro para 1º de março de 2027 a cobrança da Contribuição sobre Bens e Serviços, do Imposto sobre Bens e Serviços e do Imposto Seletivo.",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+   "source": "Agência Brasil",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "c23ecd493d92",
+   "date": "2026-12-21",
+   "title": "Reforma tributária: o que ainda falta definir para a cobrança dos novos impostos?",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYm14UTdWaUppUzRKM0duNUxwYmxQbFAyZktIcGVTdTJXZ29VLUJuQm1nR1JWMGs0OWJ3VHc5blhQby1KeEZETHYxVzItSkRrOEUtWG5fOWxiZVdTOHNhTVVGeG1LQ2tJd2lqUmMxNW90N3RYNWdhQWVhYVRBR2lwaWFGR1ZzZ1lhQWpnYUVibGZsTDZrczRBajlPUFpGNTlsUlgwU1htelRDSi1YRVIyZHV3MUFneE9KRGfSAb8BQVVfeXFMUFdrX2VXQXNaRS1kNTRjdkRzR196TFhqXzh0LXVXdHFZWElHa2VaU2l4cklhLXBRTl9PZGpuU0VEeUNzMlFkZUNiSEQtWFFPdkdZSHFUc3pLWTB0VDBBUzNXT1g5SUVwN0NvUHJyZHNUbHRuRU1pZkVhNWhlckdObUp1aFZkWmpVZUQzeEFXLTEtNl9tSnV3Qlg1bXQtME5qWmVsU2tsWWlqTGo1ZDFyVEpodkhZaFJtM01mZ25GcTg?oc=5",
+   "source": "InfoMoney",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "cb580e16bebb",
+   "date": "2026-12-21",
+   "title": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUZtcU14UU5Iel83S29JaEluc05ocDhIX2dBNXpRUDFZTG1GMFRfNkNQTGhhS3BBNUx4SUhYVnlYZjRYZWdiRTVna0lmWEN1eVY4bnNrY3pWRHZRUGpCUkZHQXFaTWhWa2xmTTF0WndCSjZxa2lCcnBwdUdFYlJ0RkJOMDIwNTh2YVF4SHRublhOMEVILVVIdVJfR1A1Um9KMlhzVUtaOHBaQnVWYWRSbkpmRGF2Z1pk0gHHAUFVX3lxTE5YY1Awbmh3RG53OWY4VWt6R2Z5UXFVMXZNT0h2YU5NaUxaZEhoTnJQaElEdTdZZXRRVVFjd2l2N1hzbEVid2YwRk5rLVQtdjlfLVRvSlZGY3lQQU5aNnItMDlET0NZVDlPM3N5NTdyWnA1M1Q0eERMMXRjVWpEaTg2cWNSUnhVU1lwNW8tVG9BeGY5dHdLSjRQRVA2aXE3MWtROHBFa01EdjJTbHNqQ3JXa2NHcGlKWVZoaFFGODhEWTNTMl9HcUk?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "3d78e5388039",
+   "date": "2026-12-21",
+   "title": "Adiamento da reforma tributária pode custar R$ 11,3 bi em 2027",
+   "resumo": "Acordo entre governo e confederações empresariais adia por 2 meses a cobrança da CBS e do IBS; proposta depende de aval do STF. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-tributaria-pode-custar-r-113-bi-em-2027/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "adb49bfd9e45",
+   "date": "2026-12-21",
+   "title": "Adiamento da Reforma Tributária pode custar até R$ 11,3 bilhões em 2027",
+   "resumo": "",
+   "link": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "27be869d8530",
+   "date": "2026-12-21",
+   "title": "Desembargador afasta IBS e CBS da base de cálculo do ISS de empresa",
+   "resumo": "Decisão permite recolhimento sem os novos tributos a partir de janeiro de 2027, enquanto houver incidência concomitante.",
+   "link": "https://www.migalhas.com.br/quentes/471008/desembargador-afasta-ibs-e-cbs-da-base-de-calculo-do-iss-de-empresa",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "da2cf71e78ef",
+   "date": "2026-12-21",
+   "title": "Reforma tributária: adiamento pode ter impacto de até R$11,3 bilhões, diz o governo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWxTNUZBZ29uYnpWZDE0SGZOV1NxWmJSV2lpNW5YT3ViUVVUMm5BM1ZFVE9Ic3FZZnNBdHR3cTRfS0VVRm1xMFBYQlVTRzhOMG5ja29wZnhkenluMDVqTGdrU3Y3UlAwbWNNM1J1ODVYQWlMekxFNXg1N3J3VWN6aVJ2MGFEUFc4eXZnWWN0eGNLeU96UmZnVVRiME9md0tQV3FsYVJUaEItdkwtSkRDWndmOWU3M2tiWmNaaFFQMV9KNWVFTjcwQm9YMHJXd1lfS0d6RNIB4wFBVV95cUxNVmZPOWp0NUJfek1pVDRzQTJNMHNjcDVBNGpYSkpyUXcxZDhQY1ctNmkwYV9UYy0tZEZTSEZ5NXMtZ3hGS1FZN3hOOUVnd1ZmM0VfTUlycEpMdDVfUVY1VFhKcXE4Q25DWlNPT1ZvSGswblQyMFRodUxEeTdjVlNCOGg2SFIyRHZodmd0OEtQMzdjVV9MbHdpMnQwYkh6elF0N1gxeXhyWXJmbmNQakE2Q0kycmV1czBVTXgwUzBvNDdjQU1jeUJYbG1oN29XZWVrX01TN0NIT0dReVRXUjhGeUg3aw?oc=5",
+   "source": "G1",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
+   "id": "2aab98b8c8e9",
+   "date": "2026-12-21",
+   "title": "Dias Toffoli adia etapa da reforma tributária; STF vota até terça",
+   "resumo": "Ministro homologa acordo entre governo e setor produtivo para manter atuais regras de tributação até o fim de fevereiro. Fachin convoca julgamento extraordinário do STF para analisar a decisão.",
+   "link": "https://www.congressoemfoco.com.br/noticia/132691/dias-toffoli-adia-etapa-da-reforma-tributaria-stf-vota-ate-terca",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-28T02:37:14Z",
+   "tries": 1
+  },
+  {
    "id": "88d4e12254bc",
    "date": "2026-12-21",
    "title": "Governo propõe adiar início da CBS e do IBS para março de 2027",
@@ -1317,7 +1434,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f60a7599e96e",
@@ -1330,7 +1447,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9bee9c45f8ce",
@@ -1343,7 +1460,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4c7a8bfa0107",
@@ -1873,123 +1990,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-21T23:24:03Z",
    "tries": 2
-  },
-  {
-   "id": "1a3579f58841",
-   "date": "2026-12-21",
-   "title": "Desembargador suspende inclusão de IBS e CBS na base de cálculo do ISS de SP",
-   "resumo": "Decisão concedendo tutela antecipada é a primeira sobre o assunto em segunda instância que se tem conhecimento em SP",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/desembargador-suspende-inclusao-de-ibs-e-cbs-na-base-de-calculo-do-iss-de-sp",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "2ea2f6b78efb",
-   "date": "2026-12-21",
-   "title": "Reforma Tributária é adiada para 1º de março, sem possibilidade de nova prorrogação, decide Toffoli",
-   "resumo": "Ministro homologou acordo entre governo e entidades empresariais. Decisão tem efeito imediato, mas ainda precisa ser confirmada pelo plenário do STF",
-   "link": "https://oglobo.globo.com/economia/noticia/2026/12/21/toffoli-homologa-acordo-para-adiar-nova-etapa-da-reforma-tributaria-para-marco.ghtml",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "34644b4f0427",
-   "date": "2026-12-21",
-   "title": "Novos impostos, novos contratos: Como a reforma tributária afeta o bolso dos advogados",
-   "resumo": "Especialista orienta profissionais sobre as novas obrigações fiscais, a precificação dos serviços e a revisão dos contratos de honorários.",
-   "link": "https://www.migalhas.com.br/quentes/470832/novos-impostos-novos-contratos-como-a-reforma-afeta-os-advogados",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "619260c9203d",
-   "date": "2026-12-21",
-   "title": "Toffoli homologa acordo e adia início da reforma tributária para março",
-   "resumo": "Decisãoi suspende por 2 meses a entrada em vigor da CBS, do IBS e do Imposto Seletivo; Plenário ainda terá de referendar medida. Leia no Poder360.",
-   "link": "https://www.poder360.com.br/poder-economia/toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-marco/",
-   "source": "Poder360",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "2b760619988c",
-   "date": "2026-12-21",
-   "title": "Reforma tributária impacta a escolha do regime tributário na advocacia; entenda",
-   "resumo": "Incidência de IBS e CBS e mudanças na tributação da renda alteram a comparação entre a atuação autônoma e a constituição de sociedades de advocacia.",
-   "link": "https://www.migalhas.com.br/quentes/470903/reforma-impacta-a-escolha-do-regime-tributario-na-advocacia-entenda",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "980224aa40d3",
-   "date": "2026-12-21",
-   "title": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
-   "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal...",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "ef38bbc6b655",
-   "date": "2026-12-21",
-   "title": "Reforma Tributária: cobrança da CBS e novas alíquotas do IBS começam em 1º de março de 2027",
-   "resumo": "A implementação de uma nova etapa da Reforma Tributária do Consumo terá um prazo adicional de preparação. Em decisão publicada nesta segunda-feira (21), o minis",
-   "link": "https://crcma.org.br/noticias/reforma-tributaria-cobranca-da-cbs-e-novas-aliquotas-do-ibs-comecam-em-1o-de-marco-de-2027",
-   "source": "Conselho Regional de Contabilidade do Maranhão",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "74366d7f7a37",
-   "date": "2026-12-21",
-   "title": "Toffoli homologa acordo que adia implementação da reforma tributária para março",
-   "resumo": "Ministro manteve o atual regime de tributação até fevereiro de 2027; Plenário deve referendar adiamento em sessão que começa nesta segunda",
-   "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
-  },
-  {
-   "id": "b823bee1b58b",
-   "date": "2026-12-21",
-   "title": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
-   "resumo": "Ministro Dias Toffoli concordou com acordo, mas pediu aval de colegas da Corte.",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco",
-   "source": "Agência Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-21T23:24:03Z",
-   "tries": 1
   }
  ],
  "decisivo": []

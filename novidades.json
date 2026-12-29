@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-29T03:52:34Z",
- "lastCheckBr": "29/12/2026 00:52",
- "added": 29,
+ "lastCheckAt": "2026-12-29T11:56:32Z",
+ "lastCheckBr": "29/12/2026 08:56",
+ "added": 18,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,7 +25,7 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
@@ -42,17 +42,82 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 89,
-   "new": 16
+   "found": 88,
+   "new": 7
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 20,
-   "new": 12
+   "found": 18,
+   "new": 11
   }
  ],
  "items": [
+  {
+   "id": "f0d9a2f71fb4",
+   "date": "2026-12-29",
+   "title": "Adiamento da reforma tributária e segurança jurídica",
+   "resumo": "Paralisação de julgamento do STF sobre início da Reforma gera insegurança sobre tributos devidos em janeiro e fevereiro de 2027",
+   "link": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "36bc4e5b3a7c",
+   "date": "2026-12-29",
+   "title": "Reforma tributária: 80% das notas já destacam CBS, mas há desafios",
+   "resumo": "Mesmo com o adiamento da reforma para março de 2027, empresas precisam manter a adaptação ao novo sistema. Especialista alerta para dificuldades operacionais e riscos fiscais",
+   "link": "https://ohoje.com/2026/12/29/reforma-tributaria-80-das-notas-ja-destacam-cbs-mas-ha-desafios/",
+   "source": "O Hoje",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "2812be670b3d",
+   "date": "2026-12-29",
+   "title": "Reforma tributária em 2027: o que muda em janeiro e por que CBS e IBS só serão cobrados em março",
+   "resumo": "Receita Federal e Comitê Gestor esclarecem regras de emissão de notas, tributos atuais e cashback após o adiamento para 1º de março.",
+   "link": "https://glp4.com/noticia/reforma-tributaria-em-2027-o-que-muda-em-janeiro-e-por-que-cbs-e-ibs-so-serao-cobrados-em-marco",
+   "source": "Site GLP4",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "b21e4d4ea9c8",
+   "date": "2026-12-28",
+   "title": "Adiamento da reforma tributária não impactará receita do AM, afirma futuro secretário de Fazenda",
+   "resumo": "Adiamento da reforma tributária para março não vai impactar na arrecadação estadual, afirma futuro secretário de Fazenda do Amazonas",
+   "link": "https://radioriomarfm.com.br/adiamento-da-reforma-tributaria-para-marco-nao-impactara-receita-do-am-afirma-futuro-secretario-de-fazenda/",
+   "source": "Rádio Rio Mar",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "97fe0240f9d4",
+   "date": "2026-12-28",
+   "title": "CBS já aparece em 80,3% das notas fiscais, mostra Receita Federal",
+   "resumo": "Cobrança ficou para março, mas a partir de janeiro a nota deve trazer a alíquota cheia do novo tributo",
+   "link": "https://paraibabusiness.com.br/cbs-ja-aparece-em-803-das-notas-fiscais-mostra-receita-federal/",
+   "source": "Paraíba Business",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
   {
    "id": "44fb72d9313f",
    "date": "2026-12-28",
@@ -77,7 +142,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5d08234528b4",
@@ -109,14 +174,14 @@
    "id": "066fc03b219e",
    "date": "2026-12-28",
    "title": "Destaque de CBS aumenta apesar de adiamento",
-   "resumo": "",
+   "resumo": "Destaque de CBS em notas fiscais sobe para 80,3%, mesmo com adiamento da reforma tributária para 1º de março.",
    "link": "https://tododia.com.br/brasil-mundo/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria/",
    "source": "TODODIA",
    "official": false,
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "24dc56a44e74",
@@ -438,7 +503,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6b288e41cab1",
@@ -618,7 +683,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "062dcc490009",
@@ -631,7 +696,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e32b6470ff67",
@@ -725,6 +790,19 @@
    "tries": 2
   },
   {
+   "id": "290a78754342",
+   "date": "2026-12-25",
+   "title": "Cobrança de novos impostos da reforma tributária começa em março de 2027",
+   "resumo": "Reforma tributária adia cobrança da CBS, IBS e Imposto Seletivo para 1º de março de 2027; empresas ainda precisam registrar dados nos documentos fiscais.",
+   "link": "https://gazetadoparana.com.br/publico/cobranca-de-novos-impostos-da-reforma-tributaria-comeca-em-marco-de-2027",
+   "source": "Gazeta do Paraná",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
    "id": "9cb458e49b1c",
    "date": "2026-12-25",
    "title": "Sérgio All: adiamento da reforma tributária não elimina obrigações fiscais das empresas em janeiro",
@@ -761,7 +839,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "23b82723fa26",
@@ -826,6 +904,19 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-25T18:13:41Z"
+  },
+  {
+   "id": "c92a92bcf032",
+   "date": "2026-12-24",
+   "title": "Reforma tributária: cobrança começa em março de 2027",
+   "resumo": "",
+   "link": "https://guiadoinvestidor.com.br/economia/reforma-tributaria-cobranca-comeca-marco-2027/",
+   "source": "Guia do Investidor",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
   },
   {
    "id": "30bf892fb45d",
@@ -1435,6 +1526,19 @@
    "tries": 1
   },
   {
+   "id": "4edf9687a02b",
+   "date": "2026-12-22",
+   "title": "PORTARIA CGIBS Nº 15/2026, DE 22 DE DEZEMBRO DE 2026",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
    "id": "fc9987e4833d",
    "date": "2026-12-22",
    "title": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
@@ -1888,110 +1992,6 @@
    "tag": "Legislação",
    "addedAt": "2026-12-22T23:38:31Z",
    "tries": 1
-  },
-  {
-   "id": "3698fcb1f71c",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: atos da Receita e do CGIBS regulamentam CBS e IBS, com destaque para operações imobiliárias",
-   "resumo": "A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) editaram os Atos Conjuntos RFB/CGIBS 16 a 23/2026, que regulamentam aspectos da Contribuição Social sobre Bens e Serviços (",
-   "link": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-atos-da-receita-e-do-cgibs-regulamentam-cbs-e-ibs-com-destaque-para-operacoes-imobiliarias",
-   "source": "Confederação Nacional de Municípios (CNM)",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "bda6201cdfc7",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
-   "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal...",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
-   "source": "Sistema FENACON",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "171f18c95502",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: cobrança da CBS, do IBS e do Imposto Seletivo é adiada para março de 2027",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "c7732b78a586",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Split Payment: Fisco divulga novas orientações técnicas para implementação do sistema",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "f115b071c389",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Município do Rio de Janeiro determina a inclusão do IBS e da CBS na base de cálculo do ISS em 2027",
-   "resumo": "Foi publicada, no Diário Oficial do Município do Rio de Janeiro desta terça-feira (22), a Resolução SMF 3.443/2026, que determina a inclusão dos valores da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) na base de cálculo do…",
-   "link": "https://www.martinelli.adv.br/reforma-tributaria-municipio-do-rio-de-janeiro-determina-a-inclusao-do-ibs-e-da-cbs-na-base-de-calculo-do-iss-em-2027/",
-   "source": "Martinelli Advogados",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "83486f9f6487",
-   "date": "2026-12-22",
-   "title": "Reforma tributária: STF interrompe julgamento, mas adiamento para março permanece válido",
-   "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), interrompeu, na noite desta segunda-feira (21), o julgamento virtual das ADIs 8.053 e 8.071, nas quais se discute o adiamento da cobrança dos novos tributos da reforma tributária. O",
-   "link": "https://www.martinelli.adv.br/reforma-tributaria-stf-interrompe-julgamento-mas-adiamento-para-marco-permanece-valido/",
-   "source": "Martinelli Advogados",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "c4024b913b98",
-   "date": "2026-12-22",
-   "title": "Dino leva adiamento da reforma tributária ao Plenário físico",
-   "resumo": "Ministro apontou insegurança jurídica e questionou ausência do Congresso na celebração do acordo homologado por Toffoli",
-   "link": "https://conjur.com.br/2026-dez-22/dino-pede-destaque-e-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 1
-  },
-  {
-   "id": "481909626b00",
-   "date": "2026-12-22",
-   "title": "Impostos que acabam com a reforma tributária: veja o cronograma",
-   "resumo": "Veja quais impostos acabam com a reforma tributária, quando PIS, Cofins, ICMS, ISS e IPI deixam de valer e quais tributos entram.",
-   "link": "https://oespecialista.safra.com.br/impostos-que-acabam-com-a-reforma-tributaria/",
-   "source": "Safra",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-22T18:39:09Z",
-   "tries": 2
   }
  ],
  "decisivo": []

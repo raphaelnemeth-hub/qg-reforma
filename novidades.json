@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-30T08:13:00Z",
- "lastCheckBr": "30/12/2026 05:13",
- "added": 14,
+ "lastCheckAt": "2026-12-30T16:21:48Z",
+ "lastCheckBr": "30/12/2026 13:21",
+ "added": 22,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -11,10 +11,9 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "new": 0,
-   "error": "URLError"
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -31,8 +30,8 @@
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 3,
-   "new": 0
+   "found": 2,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -44,16 +43,171 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 89,
-   "new": 2
+   "new": 12
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 19,
-   "new": 12
+   "found": 18,
+   "new": 9
   }
  ],
  "items": [
+  {
+   "id": "0217446e0b2a",
+   "date": "2026-12-30",
+   "title": "Nota fiscal: veja o que muda para empresas em 2027",
+   "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+   "link": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z"
+  },
+  {
+   "id": "84252d0952d1",
+   "date": "2026-12-30",
+   "title": "A Receita Federal e o Comitê Gestor do IBS publicaram novo ato com as alíquotas dos tributos da reforma tributária para 2027. A CBS terá como referência 10,5%, com redução prevista na regra geral, e o IBS será dividido e",
+   "resumo": "5 likes, 0 comments - rotajuridica no December 30, 2026: \"A Receita Federal e o Comitê Gestor do IBS publicaram novo ato com as alíquotas dos tributos da reforma tributária para 2027. A CBS terá como referência 10,5%, com redução prevista na regra geral, e o…",
+   "link": "https://www.instagram.com/p/DhkqAFmFt7X/",
+   "source": "Instagram",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "d8066b871cf8",
+   "date": "2026-12-30",
+   "title": "Demarest Advogados debate Reforma Tributária",
+   "resumo": "Em 2º webinar sobre o acordo homologado no STF, sócios do Demarest Advogados analisam o novo calendário, os impactos da transição e o que as empresas devem fazer até 1º/3.",
+   "link": "https://www.migalhas.com.br/quentes/471329/demarest-advogados-debate-reforma-tributaria",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "39383abaabdc",
+   "date": "2026-12-30",
+   "title": "Opinião: reforma tributária deixa contribuinte sem salva-vidas",
+   "resumo": "",
+   "link": "https://exame.com/bussola/opiniao-a-reforma-tributaria-cria-ibs-e-cbs-mas-deixa-contribuinte-sem-salva-vidas/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "07955727fc95",
+   "date": "2026-12-30",
+   "title": "Reforma Tributária: veja o que muda em janeiro e em março de 2027",
+   "resumo": "",
+   "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/amp/",
+   "source": "Jornal Contábil",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "902437c820bd",
+   "date": "2026-12-30",
+   "title": "Reforma tributária só será cobrada em março de 2027 e contadores pedem ajustes em 20 pontos",
+   "resumo": "CFC e Fenacon enviaram ofícios à Receita e ao Comitê Gestor do IBS com pedidos de ajuste nas regras de estoque, retenções, notas fiscais, Simples Nacional e imóveis após o adiamento da cobrança para 1º de março de 2027.",
+   "link": "https://acritica.net/economia/cbs-marco-2027-cfc-fenacon-pedem-ajuste-regras-31-dezembro/",
+   "source": "A Crítica de Campo Grande",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "05b7cb5a4323",
+   "date": "2026-12-30",
+   "title": "Crédito presumido da reforma tributária e custos fixos pressionam margens em 2027",
+   "resumo": "Regras fiscais de IBS e CBS, alta acumulada do IGP-M e perda de mão de obra elevam custos agropecuários",
+   "link": "https://agrimidia.com.br/avicultura-industrial/2026/12/30/credito-presumido-da-reforma-tributaria-e-custos-fixos-pressionam-margens-em-2027/",
+   "source": "Agrimidia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "f3c6ca319bb9",
+   "date": "2026-12-30",
+   "title": "Adiamento da reforma tributária é segunda chance para adequação",
+   "resumo": "STF homologou acordo que empurra CBS, IBS e Imposto Seletivo para março de 2027. Confira na íntegra!",
+   "link": "https://panoramafarmaceutico.com.br/adiamento-da-reforma-tributaria-e-segunda-chance-para-adequacao/",
+   "source": "Panorama Farmacêutico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "1b991b3b6f5f",
+   "date": "2026-12-30",
+   "title": "A reforma tributária bate na portaria do seu prédio",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/colunas/2026/12/30/a-reforma-tributaria-bate-na-portaria-do-seu-predio.ghtm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "7b73ecdcb7cc",
+   "date": "2026-12-30",
+   "title": "Reforma tributária sai do teste: CBS começa a ser cobrada em 1º de janeiro",
+   "resumo": "PIS e Cofins são extintos, IBS entra com 0,1% e STF manteve o cronograma ao negar o adiamento pedido por confederações empresariais",
+   "link": "https://www.ultimahoraonline.com.br/noticia/reforma-tributaria-sai-do-teste-cbs-comeca-a-ser-cobrada-em-1-de-janeiro",
+   "source": "Ultima Hora Online",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "db3f83b53ec0",
+   "date": "2026-12-30",
+   "title": "Adiamento da reforma tributária amplia prazo e exige planejamento das empresas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTBWV2lpZmlCYlZ1ZUNKVnNxZ3U3dk1VLUI0dWZzQmJzSDBKbC1QM1VacTg0QU1ZWDJlOWRWdEMxbEQ3YVJlYmJDTXJwbkRRc2JzOXpESFRkR3YySkI3UDQwT0I5QlE3c0Z6bXU3bGtaVjFHTURBcEszbl92cHRfMDNQVlZEbEZyODg3b0duaEFNUTBaUXQzVHVMX0dZSG5Kbkc3dVktWDgtNGhDbDRyONIBtAFBVV95cUxQWmhVMmd2VzBwdHJONURQVmdmSklkM05YbFQzc0RXZE1SWF83Z0FUcklfemtFQlNDZjdNalpBcmRYcFlURHl0Zk9abjZYZmdzSU5vemFCSFdXYWgwZ2dnZjJZQ1prOUdoR2FjR0hQdXJ2Z3JVNWtFOWJmTEJIZVFsZ3lHTmhaU0g3dHNtZi1tTWdmR1JtdnN2alJqaWFTY3g0T1lRVGR5aXAyRjhOcml4QlNPZFc?oc=5",
+   "source": "Folha de Pernambuco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
+  {
+   "id": "5e8134eee138",
+   "date": "2026-12-29",
+   "title": "Reforma tributária: 80,3% das notas já destacam a CBS, diz Receita",
+   "resumo": "",
+   "link": "https://folhavideira.com.br/reforma-tributaria-803-das-notas-ja-destacam-a-cbs-diz-receita/",
+   "source": "folhavideira.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
+   "tries": 1
+  },
   {
    "id": "e560e10760f8",
    "date": "2026-12-29",
@@ -91,7 +245,7 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-30T08:13:00Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c0f7b4b5c6e8",
@@ -104,7 +258,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T08:13:00Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "6ef7218ffd47",
@@ -454,6 +608,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "a5fa6fc4953f",
+   "date": "2026-12-28",
+   "title": "Reforma Tributária: Informe Técnico 2026.002 - Versão 2.00",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T16:21:48Z",
    "tries": 1
   },
   {
@@ -1825,173 +1992,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-23T23:37:44Z",
    "tries": 1
-  },
-  {
-   "id": "32af36e35353",
-   "date": "2026-12-23",
-   "title": "Em comunicado, Receita e Comitê Gestor do IBS detalham transição para novos impostos da Reforma Tributária após adiamento",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT09GRVpKc0RsR0Y5NF9GWXRxaTRXV1ZKaEVNYTVDb2t4ODdNRXRfLUZPWUU1RnlGNjFDNWpxQTJIa2JxUnROaXNzTXI3Z2dDQU84dlh1bHpjZnYtb01vUTN4dFdicGlyTS1lTE9URWpkQjJvdWhsaVpLMGVybFNxeFBmYTlZOHVGVGtGSWRzbllYWWhXM1NNaVE0aFVSd01sbjNYX2s3eFY1NGVuNWQtWDVESTJPUHo3SlZLZjU0NmNXMmxzM1gzMUJHZUJ5VHpkcjhOWUYyenVOM1c0U0RWWllmU21zRUVrLWFEZDU3SkdDV1hsUzdBMFRWQ0xPSlhkTlpaWG9fcHQxY3PSAZoCQVVfeXFMUHB2TTREa09ZYlloLS0tOHY2MlZJVTNZOHNNRFNNMHI4dUJFMjg5TjhQVUhqNzRaZjlHaVlxYXJjNGRmdF93YW4wdXRyUno0c050MWlaZEczMTBnMVRMUkVqc0RBd21NLWpxUmp5clFmVU9kS0tZbndvcEJZdk5hdlRaN3Z0Ymw2dmRNeS04ZV9CalVOcTk4aktqcTV3NUJSRGxrTnEtU1ZkRlhDNnltT0cwdm4xNjBvR3hMNzM1YUdVSHdtWGhZcE94R0xnTEI0TlNHZHVGREhPOUl4eXp4SVJlUVJYeTRUZGhLV2xZbmdub0Fwd0w5anpqVHNzaGxrTkp3dzd0NXhZUjduNTZtT3AtaVBjR3JxSzVR?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T23:37:44Z",
-   "tries": 2
-  },
-  {
-   "id": "3dff1d31b132",
-   "date": "2026-12-23",
-   "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais com experiência no setor público, no…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-23T18:34:17Z"
-  },
-  {
-   "id": "394473a8a3af",
-   "date": "2026-12-23",
-   "title": "Simples Nacional: Resolução CGSN nº 199 define quando ajustar a apuração de IBS e CBS",
-   "resumo": "Resolução CGSN nº 199 define quando empresas do Simples devem ajustar IBS e CBS e como apurar os tributos enquanto faltarem dados de receita e folha em 2027. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-23T18:34:17Z"
-  },
-  {
-   "id": "dc6a10ba039d",
-   "date": "2026-12-23",
-   "title": "Professor de Ciências Contábeis lança livro sobre reforma tributária",
-   "resumo": "",
-   "link": "https://www.ufac.br/site/noticias/2026/professor-de-ciencias-contabeis-lanca-livro-sobre-reforma-tributaria",
-   "source": "UFAC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T18:34:17Z",
-   "tries": 2
-  },
-  {
-   "id": "3363c1cb74e6",
-   "date": "2026-12-23",
-   "title": "Juiz mantém IBS e CBS na base de cálculo do ICMS em Goiás",
-   "resumo": "Decisão liminar nega pedido da Acieg para excluir novos tributos da base do ICMS durante transição",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T18:34:17Z",
-   "tries": 1
-  },
-  {
-   "id": "9d1138372ed1",
-   "date": "2026-12-23",
-   "title": "Lucro presumido, crédito de CBS na transição tributária e a omissão da LC 214/25",
-   "resumo": "Regra de transição da CBS nega crédito de depreciação ao lucro presumido e repete distorção julgada pelo STF",
-   "link": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T11:45:37Z",
-   "tries": 1
-  },
-  {
-   "id": "a8b5e75d9572",
-   "date": "2026-12-22",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026 Dispõe sobre os limites percentuais mínimos e máximos e os parâmetr",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 2
-  },
-  {
-   "id": "acc373af66cd",
-   "date": "2026-12-22",
-   "title": "Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 2
-  },
-  {
-   "id": "781f8339e88c",
-   "date": "2026-12-22",
-   "title": "ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026 Estabelece os procedimentos de habilitação para fins de suspensão do",
-   "resumo": "",
-   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 2
-  },
-  {
-   "id": "4133543931ba",
-   "date": "2026-12-22",
-   "title": "Ato Conjunto RFB/CGIBS nº 26, de 22 de dezembro de 2026",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 2
-  },
-  {
-   "id": "7736afcba035",
-   "date": "2026-12-22",
-   "title": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - CGIBS",
-   "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética dentro da entidade, sem prejuízo da competência deliberativa do Conselho Superior",
-   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "lei",
-   "tag": "Legislação",
-   "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
-  },
-  {
-   "id": "4edf9687a02b",
-   "date": "2026-12-22",
-   "title": "PORTARIA CGIBS Nº 15/2026, DE 22 DE DEZEMBRO DE 2026",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/22091120-portaria-15-2026-cgibs-comissao-de-etica.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T11:56:32Z",
-   "tries": 2
-  },
-  {
-   "id": "fc9987e4833d",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: 6 controles que sua empresa precisa revisar agora",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUpYWUxoQnNqM2l5VThkSnBjVUxPQ1RxczBrX3BvTjd2YjZ0RnFsams4aHFtX0ZkVGxLUXZIbGYzVkFnUDE0NG14WVItc21kajdwM1pma0dGSGFuQXBWakdieDJKS1Y5ZDNjWlZxdnRMWWxJcHlOb2wzQmQ5aGNVR21qTG0zYkY2VC1VaXJ0QnFxc2pPUlp2aVpxOEFoWjZwbTZpOGFYZi1seVnSAbABQVVfeXFMT0MxWjBhb0VmQmt5NFNoU0gyWFk2UjRXU3BfZXAzcXZSYTdfTjVUNEctNnNVUkowZm5memQwak1hTFBxMlZrQlhKUWpMWDZUTUxORjBWNmg4M3FGZVFaRGszMFFtd1JvUF80bjZzUTFQRGdETjJuZFFsRTFuWWlROVhMZHpQa3VxUUFNcjhseElEbC1kb2VkcmxmVkNVa29jOUo5dWRGek9xdkhyd3NWQ1A?oc=5",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-28T02:37:14Z",
-   "tries": 2
   }
  ],
  "decisivo": []

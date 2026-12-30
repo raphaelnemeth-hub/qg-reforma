@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-30T16:21:48Z",
- "lastCheckBr": "30/12/2026 13:21",
- "added": 22,
+ "lastCheckAt": "2026-12-30T22:17:02Z",
+ "lastCheckBr": "30/12/2026 19:17",
+ "added": 32,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -12,8 +12,8 @@
   {
    "name": "Agência Câmara",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "name": "Receita Federal",
@@ -31,7 +31,7 @@
    "name": "Portal Contábeis",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,250 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 89,
-   "new": 12
+   "found": 88,
+   "new": 13
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 18,
-   "new": 9
+   "found": 22,
+   "new": 18
   }
  ],
  "items": [
+  {
+   "id": "7493fa2222e2",
+   "date": "2026-12-30",
+   "title": "Ajuste fiscal deve dominar o debate econômico em 2027",
+   "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+   "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+   "source": "Agência Câmara",
+   "official": true,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z"
+  },
+  {
+   "id": "d6d15a670ed6",
+   "date": "2026-12-30",
+   "title": "Reforma tributária: holdings podem preservar redutor do IBS e da CBS na transferência de imóveis",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVGdKUElUX3FmUm1VQU9oY1hJQUsxWGo2MjhLYVY5dzR5c0cxVjVuT19DOGtwU0xJejYyUXVVOE5nSy1OeENYNWZpdUlCUW9YUmc1eDRwWklrSEo0ZkNDdHRaeWxjb2NpTnlkdWs4SXpYeFJ4S3hQWHZqdFJtLU5SOGpZZFFrS0x3THZHXzZxem5JQ2tBOFRESWlON05PVGZGRDB4WElMYWY2UGt3cWxmWXZYU255SUl3OFJLWVZ0TkdUSkdVYXNEa0k1bkpCZ0FuTUxQd2pOMnNnS1NOOU1Pb0VVdXM3RkV0b3JvdVBZTGNEVGVqSVV5RHBXZkU0QdIBjAJBVV95cUxPM21DN0M2LUlMVklid0k4UE9SZmg1T245OWFaeGdtcFhMbC15Q1A3alpnSHUxNGlEaDAzM29aV0o4b2RHTWZLWDZRYWJCaXpsanBsR3hENXJqQWlVbXN4VldCNjNudXNMM3cybXF4b3lmOHRxOFd0dm00Y0NXVFU4aVJ6cHBxY2pKZ1JHaDNkZzNVVlhIb3hvd09Nc1hScU9Mam5vbk1oZzE0ZzZJQVd0dm5pNkxNMC12QjlXVEJYaWRSUWJDUVQ3SzYzTWZ3cEJOTEVxeXVtRVE2Smt2VVVrclNLY1J3LWw5T2ZON1RUWU5KNW4yMjBoSk1aRjlPUWJieEFLVmpIb0RPUXpF?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "e9ca0a3bbc59",
+   "date": "2026-12-30",
+   "title": "Reforma Tributária: Receita Federal esclarece regras para suspensão de IBS e CBS nas operações destinadas à exportação",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "3707f031a708",
+   "date": "2026-12-30",
+   "title": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+   "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "77a3dd060993",
+   "date": "2026-12-30",
+   "title": "Reforma tributária: Comitê suspende mudanças no Simples Nacional até março",
+   "resumo": "Norma adequa o regime simplificado ao novo calendário da reforma tributária, mas mantém mudanças que independem da cobrança do IBS e da CBS.",
+   "link": "https://www.migalhas.com.br/quentes/471363/reforma-tributaria-comite-suspende-mudancas-no-simples-ate-marco",
+   "source": "Migalhas",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "90c9942f25a4",
+   "date": "2026-12-30",
+   "title": "Receita confirma implantação gradual do split payment até 2028",
+   "resumo": "Mecanismo de recolhimento de tributos será inicialmente facultativo e restrito às operações entre empresas, sem afetar consumidores finais.",
+   "link": "https://www.migalhas.com.br/quentes/471387/receita-confirma-implantacao-gradual-do-split-payment-ate-2028",
+   "source": "Migalhas",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "c99be526b667",
+   "date": "2026-12-30",
+   "title": "Reforma tributária: Receita anuncia implantação gradual do split payment entre 2027 e 2028",
+   "resumo": "",
+   "link": "https://exame.com/brasil/reforma-tributaria-receita-anuncia-implantacao-gradual-do-split-payment-entre-2027-e-2028/",
+   "source": "Exame",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "ed6d9a8ae03b",
+   "date": "2026-12-30",
+   "title": "IFRS 18 e reforma tributária: Dois sistemas de tributação na mesma DRE",
+   "resumo": "Por Luísa Machado, Samira Shibata. A DRE terá nova estrutura e, entre 2027 e 2032, conviverá com os efeitos dos tributos do sistema antigo e do novo. Sem notas explicativas claras, a comparação dos ...",
+   "link": "https://www.migalhas.com.br/depeso/470333/ifrs-18-e-reforma-tributaria-dois-sistemas-de-tributacao-na-mesma-dre",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "8f34ad08dc0d",
+   "date": "2026-12-30",
+   "title": "Reforma Tributária: Receita e CGIBS disciplinam aplicação do redutor nas compras públicas",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "f4158a9afb60",
+   "date": "2026-12-30",
+   "title": "Adiamento da próxima fase da reforma tributária: Alívio operacional e insegurança jurídica",
+   "resumo": "Por André Luiz Andrade dos Santos. A mudança no calendário de implementação exige atenção das empresas e reacende o debate sobre os limites da flexibilização de prazos constitucionais.",
+   "link": "https://www.migalhas.com.br/depeso/471338/adiamento-da-proxima-fase-da-reforma-tributaria-alivio-operacional",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "ac25e4467ab7",
+   "date": "2026-12-30",
+   "title": "Split payment terá início gradual em 2027 e será opcional nas vendas entre empresas",
+   "resumo": "Sistema separa os tributos na hora do pagamento. Compras de pessoas físicas ficam fora da primeira etapa",
+   "link": "https://investnews.com.br/negocios/split-payment-comeco-opcional-empresas/",
+   "source": "InvestNews",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "ed228e4fb141",
+   "date": "2026-12-30",
+   "title": "Resolução CGSN nº 200/2026 suspensão temporária das regras da Reforma Tributária aplicáveis ao Simples Nacional",
+   "resumo": "A Resolução CGSN nº 200, de 28 de dezembro de 2026, suspende temporariamente, entre […]",
+   "link": "https://www.hondatar.com.br/resolucao-cgsn-no-200-2026-suspensao-temporaria-das-regras-da-reforma-tributaria-aplicaveis-ao-simples-nacional/",
+   "source": "HONDATAR Advogados",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "5577a7d99cea",
+   "date": "2026-12-30",
+   "title": "A reforma tributária introduz a cobrança da CBS em 2027 com alíquota de referência e regras de não cumulatividade",
+   "resumo": "Find verified tax attorneys, CPAs and advisors in 250+ locations, with continuously updated tax data and expert insights.",
+   "link": "https://tributario.com.br/a/a-reforma-tributaria-introduz-a-cobranca-da-cbs-em-2027-com-aliquota-de-referencia-e-regras-de-nao-cumulatividade",
+   "source": "Tributário",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "a286fc414cc2",
+   "date": "2026-12-30",
+   "title": "Grandes empresas intensificam revisão operacional e contratual para transição da reforma tributária",
+   "resumo": "Find verified tax attorneys, CPAs and advisors in 250+ locations, with continuously updated tax data and expert insights.",
+   "link": "https://tributario.com.br/a/grandes-empresas-intensificam-revisao-operacional-e-contratual-para-transicao-da-reforma-tributaria",
+   "source": "Tributário",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "36033ec658ac",
+   "date": "2026-12-30",
+   "title": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+   "resumo": "Primeira etapa será opcional e restrita às operações entre empresas e não afetará as compras dos consumidores finais. Cronograma garante uma transição segura, sem alterar os prazos de cobrança dos novos tributos ou o direito ao aproveitamento de créditos",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "e03e6fda4527",
+   "date": "2026-12-30",
+   "title": "Receita Federal e CGIBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma",
+   "resumo": "PNCT segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes na transição para o novo sistema tributário",
+   "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "f4ba36500feb",
+   "date": "2026-12-30",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 25, DE 30 DE DEZEMBRO DE 2026 Institui as vanta",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/30132808-resolucao-cgibs-25-2026-remuneracao-261230-132458.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
+  {
+   "id": "1f9a8968ef38",
+   "date": "2026-12-30",
+   "title": "COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS – CGIBS RESOLUÇÃO CGIBS Nº 26, DE 30 DE DEZEMBRO DE 2026 Regulamenta a con",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/30132807-resolucao-26-2026-diarias-1-261230-132511.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-30T22:17:02Z",
+   "tries": 1
+  },
   {
    "id": "0217446e0b2a",
    "date": "2026-12-30",
@@ -102,7 +335,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T16:21:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "07955727fc95",
@@ -115,7 +348,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-30T16:21:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "902437c820bd",
@@ -167,7 +400,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T16:21:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "7b73ecdcb7cc",
@@ -193,7 +426,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T16:21:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5e8134eee138",
@@ -206,7 +439,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T16:21:48Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e560e10760f8",
@@ -1758,240 +1991,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-28T21:18:56Z",
    "tries": 2
-  },
-  {
-   "id": "8c55b04d107c",
-   "date": "2026-12-23",
-   "title": "Reforma Tributária acende alerta no varejo para impactos do split payment sobre o caixa",
-   "resumo": "",
-   "link": "https://economiasp.com/2026/12/23/reforma-tributaria-acende-alerta-no-varejo-para-impactos-do-split-payment-sobre-o-caixa/",
-   "source": "Economia SP",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-28T10:45:43Z",
-   "tries": 2
-  },
-  {
-   "id": "3e6def6ab9ae",
-   "date": "2026-12-23",
-   "title": "Reforma tributária: Toffoli homologa acordo e adia cobrança da CBS e do IBS para 1º de março de 2027",
-   "resumo": "Janeiro e fevereiro seguem com as regras atuais de PIS, Cofins, ICMS e ISS. O ministro disse que a nova data é definitiva.",
-   "link": "https://www.cachorraotv.com.br/post/reforma-tribut%C3%A1ria-toffoli-homologa-acordo-e-adia-cobran%C3%A7a-da-cbs-e-do-ibs-para-1%C2%BA-de-mar%C3%A7o-de-2027",
-   "source": "cachorraotv.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
-  },
-  {
-   "id": "c10c3f23c43d",
-   "date": "2026-12-23",
-   "title": "O acordo da CBS evitou o caos, mas a insegurança jurídica tem dono: a União",
-   "resumo": "A homologação de Toffoli vale por decisão monocrática precária; só uma emenda constitucional dá segurança à transição",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
-  },
-  {
-   "id": "6534ed76275c",
-   "date": "2026-12-23",
-   "title": "O risco que justificou adiar a reforma tributária",
-   "resumo": "Boa governança recomenda não assumir um risco desse porte sem controles testados",
-   "link": "https://www.estadao.com.br/economia/o-risco-que-justificou-adiar-a-reforma-tributaria/",
-   "source": "Estadão",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T13:47:39Z",
-   "tries": 1
-  },
-  {
-   "id": "98e25522dea5",
-   "date": "2026-12-23",
-   "title": "Versões dos esquemas XSD da DeRE",
-   "resumo": "",
-   "link": "https://cgibs.gov.br/upload/arquivos/202612/23225034-06-versoes-dos-esquemas-xsd-da-dere-23-12-2026-1-261223-224916.pdf",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T00:18:35Z",
-   "tries": 2
-  },
-  {
-   "id": "2871c998fc7c",
-   "date": "2026-12-23",
-   "title": "Prefeitura de Caçador esclarece mudanças no cálculo do ISS durante a transição da Reforma Tributária",
-   "resumo": "",
-   "link": "https://cacador.sc.gov.br/prefeitura-de-cacador-esclarece-mudancas-no-calculo-do-iss-durante-a-transicao-da-reforma-tributaria/",
-   "source": "Prefeitura de Caçador |",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 2
-  },
-  {
-   "id": "d6c063b2030a",
-   "date": "2026-12-23",
-   "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
-   "resumo": "PIS, Cofins, IPI e IOF-Seguros permanecem em vigor nos dois primeiros meses de 2027",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
-   "source": "Folha de S.Paulo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 1
-  },
-  {
-   "id": "0338f11e8af6",
-   "date": "2026-12-23",
-   "title": "Receita e Comitê Gestor adiam prazo de adaptação da reforma tributária",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/23/reforma-tributaria-receita-comite-gestor-prazo-adaptacao.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 2
-  },
-  {
-   "id": "602a6c932d4d",
-   "date": "2026-12-23",
-   "title": "Diálogos da reforma tributária: mais prazo, mais pontas soltas",
-   "resumo": "Adiamento da reforma tributária do consumo acrescentou novas dúvidas a uma lista que já era longa",
-   "link": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 1
-  },
-  {
-   "id": "98786ce46d56",
-   "date": "2026-12-23",
-   "title": "Receita e Comitê do IBS detalham adiamento da reforma tributária para março",
-   "resumo": "Cobrança de novos impostos começa em 1º de março de 2027, mas notas fiscais seguem com preenchimento em teste em janeiro",
-   "link": "https://www.band.com.br/economia/receita-e-comite-do-ibs-detalham-adiamento-da-reforma-tributaria-para-marco",
-   "source": "Band",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T18:13:41Z",
-   "tries": 1
-  },
-  {
-   "id": "a1febeed179c",
-   "date": "2026-12-23",
-   "title": "Receita e Comitê Gestor ampliam prazo para empresas se adaptarem à reforma tributária",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSTVEUWQ2NkJwVDZpaWIwNjNSWVR5VEZabktzdFNmVnpGYWtXWnJMSlIwdDVnRlBSaFdXZW5MeHJFMk13ZS1Zay05RHdQdkVxQ2NIbVpZbWwtTF9PUl90NXZIM2JSQTlfbS1leTNnaVRZM2dWTTVYaFdMZmZwaWgwSDJlZTdUR1VzUXE5QllRa2xrMU9DNGlyRnoyemM1bkhKc2VRLTNFN1Z0Z1Q3YU8xdF81TGxKdF8tWDg1bFNJYlBXWlRpZW1wQ3o2TnRWR1FwR05r0gHiAUFVX3lxTE9MS3puSDZJNF9TVm92V1dZN0JWYlBWd0tRS3d3U2hIYTh4X09iN0J0M3dVOElxTE9FQW1FVzJrVExid19kNmlPSlRDdnF2QVJWZmxldjh2TTB0N1c2MFJiOVQ5NU8tbDN5TmVzWEtONlhUOEtYc1NGYzFZTHJkZFJRVEVpWEZWNUZkVzY1V2JGelJFOExsRG9iUjNGUXZuZG5tLXI0Z3pSX3U3T29PZnhuRkh4MnZYNFc2cUFtaFFMYnVBYmZvdC1uY0Q4RUdUVHhSMkg0S3JoeTRLWUNxNTNnRVE?oc=5",
-   "source": "Valor Econômico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T18:13:41Z",
-   "tries": 2
-  },
-  {
-   "id": "2ccd30e1727a",
-   "date": "2026-12-23",
-   "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária - CGIBS",
-   "resumo": "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores tendo em vista o cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas",
-   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T11:42:17Z",
-   "tries": 2
-  },
-  {
-   "id": "1c5900bb10c1",
-   "date": "2026-12-23",
-   "title": "Reforma tributária: OAB orienta advocacia sobre novas obrigações fiscais previstas para 2027",
-   "resumo": "A Ordem dos Advogados do Brasil é a entidade de representação e regulamentação da advocacia e defensora da Constituição Federal",
-   "link": "https://www.oab.org.br/noticia/64998/reforma-tributaria-oab-orienta-advocacia-sobre-novas-obrigacoes-fiscais-previstas-para-2027",
-   "source": "OAB",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T19:03:34Z",
-   "tries": 1
-  },
-  {
-   "id": "05103d16c841",
-   "date": "2026-12-23",
-   "title": "Reforma tributária: cobrança da CBS, IBS e Imposto Seletivo são adiados para março",
-   "resumo": "Empresas ganham dois meses para adaptar sistemas e rotinas fiscais; PIS, Cofins, IPI, ICMS e ISS seguem valendo até 28 de fevereiro.",
-   "link": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/reforma-tributaria-cobranca-da-cbs-e-imposto-seletivo-e-adiado-para-marco-243404/",
-   "source": "MilkPoint",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-24T19:03:34Z",
-   "tries": 1
-  },
-  {
-   "id": "f1ef5ab47914",
-   "date": "2026-12-23",
-   "title": "IBS e CBS: o que muda para empresas com adiamento?",
-   "resumo": "IBS e CBS só começam a ser cobrados em março; empresas devem aproveitar os dois meses para testar sistemas e corrigir notas fiscais",
-   "link": "https://investnews.com.br/negocios/ibs-e-cbs-adiamento/",
-   "source": "InvestNews",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T19:03:34Z",
-   "tries": 1
-  },
-  {
-   "id": "89487f0abded",
-   "date": "2026-12-23",
-   "title": "O que muda na Reforma Tributária em janeiro e o que só vale em março",
-   "resumo": "Veja o que muda na Reforma Tributária em janeiro e o que só vale em março, após o STF homologar o adiamento da cobrança da CBS e do IBS.",
-   "link": "https://noticias.iob.com.br/reforma-tributaria-o-que-muda-em-janeiro/",
-   "source": "IOB Notícias",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 1
-  },
-  {
-   "id": "93ea5efa0a55",
-   "date": "2026-12-23",
-   "title": "Reforma Tributária: apesar do adiamento para março, notas fiscais terão alíquotas de novos tributos a partir de janeiro",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT09GRVpKc0RsR0Y5NF9GWXRxaTRXV1ZKaEVNYTVDb2t4ODdNRXRfLUZPWUU1RnlGNjFDNWpxQTJIa2JxUnROaXNzTXI3Z2dDQU84dlh1bHpjZnYtb01vUTN4dFdicGlyTS1lTE9URWpkQjJvdWhsaVpLMGVybFNxeFBmYTlZOHVGVGtGSWRzbllYWWhXM1NNaVE0aFVSd01sbjNYX2s3eFY1NGVuNWQtWDVESTJPUHo3SlZLZjU0NmNXMmxzM1gzMUJHZUJ5VHpkcjhOWUYyenVOM1c0U0RWWllmU21zRUVrLWFEZDU3SkdDV1hsUzdBMFRWQ0xPSlhkTlpaWG9fcHQxY3PSAZoCQVVfeXFMUHB2TTREa09ZYlloLS0tOHY2MlZJVTNZOHNNRFNNMHI4dUJFMjg5TjhQVUhqNzRaZjlHaVlxYXJjNGRmdF93YW4wdXRyUno0c050MWlaZEczMTBnMVRMUkVqc0RBd21NLWpxUmp5clFmVU9kS0tZbndvcEJZdk5hdlRaN3Z0Ymw2dmRNeS04ZV9CalVOcTk4aktqcTV3NUJSRGxrTnEtU1ZkRlhDNnltT0cwdm4xNjBvR3hMNzM1YUdVSHdtWGhZcE94R0xnTEI0TlNHZHVGREhPOUl4eXp4SVJlUVJYeTRUZGhLV2xZbmdub0Fwd0w5anpqVHNzaGxrTkp3dzd0NXhZUjduNTZtT3AtaVBjR3JxSzVR?oc=5",
-   "source": "O GLOBO",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-24T04:37:25Z",
-   "tries": 2
-  },
-  {
-   "id": "3dabd3755ab0",
-   "date": "2026-12-23",
-   "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
-   "resumo": "Entidades trazem informes, apresentando respostas objetivas para orientação dos contribuintes e consumidores tendo em vista o cumprimento ao Acordo de Composição Judicial entre a União, o Comitê Gestor do IBS e as Confederações Nacionais representativas",
-   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
-   "source": "Comitê Gestor do IBS",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-23T23:37:44Z",
-   "tries": 1
   }
  ],
  "decisivo": []

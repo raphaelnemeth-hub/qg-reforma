@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-29T19:37:47Z",
- "lastCheckBr": "29/12/2026 16:37",
- "added": 29,
+ "lastCheckAt": "2026-12-30T01:07:16Z",
+ "lastCheckBr": "29/12/2026 22:07",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 2,
+   "found": 0,
    "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 3,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,82 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 87,
-   "new": 18
+   "found": 88,
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
    "found": 18,
-   "new": 10
+   "new": 15
   }
  ],
  "items": [
+  {
+   "id": "6ef7218ffd47",
+   "date": "2026-12-29",
+   "title": "Reforma Tributária/MA: cobrança dos novos tributos começa em março, mas cronograma dos documentos fiscais está mantido",
+   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
+   "link": "https://www.legisweb.com.br/noticia/?id",
+   "source": "LegisWeb",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "9cd534cacdf7",
+   "date": "2026-12-29",
+   "title": "Reforma Tributária: RFB orienta regularização do CNPJ de pessoas físicas até fevereiro de 2027",
+   "resumo": "A Receita Federal do Brasil (RFB) manterá disponíveis, de forma contínua, os sistemas de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) de Pessoas Físicas com Atividade Econômica (PFAE)",
+   "link": "https://cnm.org.br/comunicacao/noticias/reforma-tributaria-rfb-orienta-regularizacao-do-cnpj-de-pessoas-fisicas-ate-fevereiro-de-2027",
+   "source": "Confederação Nacional de Municípios",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "9133656e18c4",
+   "date": "2026-12-29",
+   "title": "Reforma Tributária e capital de giro: o impacto não será igual para todas as empresas",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/29/reforma-tributaria-e-capital-de-giro-o-impacto-nao-sera-igual-para-todas-as-empresas.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "bfa6cea01c87",
+   "date": "2026-12-29",
+   "title": "Reforma tributária leva empresas a rever benefícios e contratos de saúde",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ1BMbzEtT0tXbTdTQ1dXZ0htTEFLWENGcjRES3lULXF4UFI3RUpTRjNLRExjbGZveF9jbTEwWWpfLW9hR20tNUdHbkFhUWI3WnlsOEFSekdoa2NrY3RfVjRUTm5YOWhUMnYwT1V1TTg4T3EwWUdqNUNmUjBqc2xWSW9VSGFsUHpnQ3lTSHVCaXBTMmJwWWxSbFl2TVJnWXFRN19MU05WRzBkd25JS2hlcUc3a3BjU2hVRWhaSmVQMTR2MmgyYTFrVkw5U1ZRb0U5bTZxOE1kREN3YXR1cTJN0gHuAUFVX3lxTFBDc3FKRi01NFhJYm45S3dtV1U2Vk0ySGI3T29laGp2WGo2WWQ2aGI4cDB0V2ltRlVEZWk5aXM4ZS1Ga2ZKMTBRUmFsTGJDaVNqckFYbFpueFRnek5BNFBtTVJGdVRaX29MbFF6bnN1Z1Bqdkttb3lMemswUE40bEttMERYQm1WVzdlV21FRlR5SkVockRUd0ViQ24zVThtU3A4RDZ5MGJYYldRaldoUWdEcUY3X2N6blRvZFVIU2xnTVl3djZTdzVjR0ttdHFDQkxBRU9uNTBSSXpvOFh0MFQtaUZSaXlDaGF2NEdLUWc?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "20ef96920623",
+   "date": "2026-12-29",
+   "title": "Receita Federal detalha regras para suspensão do IBS e da CBS em operações de exportação",
+   "resumo": "Comerciais exportadoras terão habilitação automática até 31 de março; agroindústrias devem solicitar o benefício por processo eletrônico com exigência de patrimônio de R$ 1 milhão",
+   "link": "https://dcomercio.com.br/publicacao/s/receita-federal-detalha-regras-para-suspensao-do-ibs-e-da-cbs-em-operacoes-de-exportacao",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
   {
    "id": "b78d40cc646e",
    "date": "2026-12-29",
@@ -89,7 +154,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "95ab1fbba0f1",
@@ -102,7 +167,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c23f344d752b",
@@ -115,7 +180,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5a013d6dc704",
@@ -154,7 +219,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c627c7ae6ba7",
@@ -167,7 +232,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0a9bfa70ed9d",
@@ -206,7 +271,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f658ab6d7d8a",
@@ -219,7 +284,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d90b9401c7d5",
@@ -232,7 +297,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4e7a8371436d",
@@ -245,7 +310,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "51a260130327",
@@ -258,7 +323,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-29T19:37:47Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "cc2c4b704aae",
@@ -336,6 +401,19 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-29T11:56:32Z",
+   "tries": 1
+  },
+  {
+   "id": "4ddd6386e503",
+   "date": "2026-12-28",
+   "title": "Novo DANFE passa a detalhar IBS, CBS e Imposto Seletivo",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/projetos/25/noticias/tecnicas/2026/12/28/novo-danfe-passa-a-detalhar-ibs-cbs-e-imposto-seletivo.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2026-12-30T01:07:16Z",
    "tries": 1
   },
   {
@@ -1772,6 +1850,71 @@
    "tries": 1
   },
   {
+   "id": "a8b5e75d9572",
+   "date": "2026-12-22",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 25, DE 22 DE DEZEMBRO DE 2026 Dispõe sobre os limites percentuais mínimos e máximos e os parâmetr",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "acc373af66cd",
+   "date": "2026-12-22",
+   "title": "Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "781f8339e88c",
+   "date": "2026-12-22",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 24, DE 22 DE DEZEMBRO DE 2026 Estabelece os procedimentos de habilitação para fins de suspensão do",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "4133543931ba",
+   "date": "2026-12-22",
+   "title": "Ato Conjunto RFB/CGIBS nº 26, de 22 de dezembro de 2026",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
+   "id": "7736afcba035",
+   "date": "2026-12-22",
+   "title": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores - CGIBS",
+   "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética dentro da entidade, sem prejuízo da competência deliberativa do Conselho Superior",
+   "link": "https://cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-30T01:07:16Z",
+   "tries": 1
+  },
+  {
    "id": "4edf9687a02b",
    "date": "2026-12-22",
    "title": "PORTARIA CGIBS Nº 15/2026, DE 22 DE DEZEMBRO DE 2026",
@@ -1847,149 +1990,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T18:40:39Z",
-   "tries": 1
-  },
-  {
-   "id": "9852f51f2071",
-   "date": "2026-12-22",
-   "title": "Reforma tributária: governo propõe adiar início da cobrança de CBS e IBS para 1º de março de 2027",
-   "resumo": "A proposta de acordo será levada ao STF e tem apoio de CNI, CNC, CNA e CNT. Até a homologação, vale a data de 1º de janeiro.",
-   "link": "https://www.cachorraotv.com.br/post/reforma-tribut%C3%A1ria-governo-prop%C3%B5e-adiar-in%C3%ADcio-da-cobran%C3%A7a-de-cbs-e-ibs-para-1%C2%BA-de-mar%C3%A7o-de-2027",
-   "source": "cachorraotv.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T13:47:39Z",
-   "tries": 1
-  },
-  {
-   "id": "0e7a01c0837f",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária em 2027: como ficam as empresas do Simples e os MEIs?",
-   "resumo": "",
-   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/22/reforma-tributaria-em-2027-como-ficam-as-empresas-do-simples-e-os-meis.html",
-   "source": "Contadores.cnt.br",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-27T13:47:39Z",
-   "tries": 2
-  },
-  {
-   "id": "2a59fd152fe9",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Alienações de Unidades Imobiliárias - Incorporação Imobiliária",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T06:15:20Z",
-   "tries": 1
-  },
-  {
-   "id": "213efd3b2fa1",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: STF adia novos tributos para março de 2027",
-   "resumo": "Decisão posterga em dois meses a cobrança de CBS, IBS e Imposto Seletivo; regras atuais continuam válidas em janeiro e fevereiro. (Foto: Adobe Stock)",
-   "link": "https://www.trendsce.com.br/2026/12/22/reforma-tributaria-cobranca-marco-2027/",
-   "source": "TrendsCE",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T06:15:20Z",
-   "tries": 1
-  },
-  {
-   "id": "18bde8a1bd4b",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Ato Conjunto estabelece regras para créditos tributários em empreendimentos imobiliários",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T00:18:35Z",
-   "tries": 1
-  },
-  {
-   "id": "85c1ada93a7b",
-   "date": "2026-12-22",
-   "title": "Dino pede destaque em análise sobre reforma tributária; início segue adiado",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T20:37:06Z",
-   "tries": 2
-  },
-  {
-   "id": "a8181d700639",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: prazo de inscrição do CNPJ técnico poderá ser impactado pelo adiamento da cobrança dos novos tributos",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
-  },
-  {
-   "id": "41a4559411b7",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Governo anuncia novas medidas de transição para implementação da CBS e do IBS em 2027",
-   "resumo": "A Receita Federal anunciou um conjunto de medidas para facilitar a implementação da Reforma Tributária do Consumo, incluindo regulamentação complementar…",
-   "link": "https://www.legal500.com/intelligence/brazil/tax/reforma-tribut%C3%A1ria-governo-anuncia-novas-medidas-de-transi%C3%A7%C3%A3o-para-implementa%C3%A7%C3%A3o-da-cbs-e-do-ibs-em-2027",
-   "source": "Legal 500",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T16:35:09Z",
-   "tries": 1
-  },
-  {
-   "id": "6e766d8a4570",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Receita Federal e Comitê Gestor aprovam documentação técnica do Split Payment",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
-  },
-  {
-   "id": "1bb68de6e13a",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária: Ato Conjunto define taxas que compõem a base de cálculo do IBS e da CBS nas importações",
-   "resumo": "Agilize decisões seguras. Legislação, Comentários e Consultoria nas áreas de IR e Contribuições, ICMS, IPI, ISS, Contabilidade e Societário, Simples Nacional, Trabalhista e Previdenciária. Cálculos e Tabelas de Substituição Tributária. Agenda Tributária…",
-   "link": "https://www.legisweb.com.br/noticia/?id",
-   "source": "LegisWeb",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
-  },
-  {
-   "id": "c3930ee019f9",
-   "date": "2026-12-22",
-   "title": "IBS e CBS na base do ICMS: a transição recria o tributo sobre tributo",
-   "resumo": "Por João Pedro Ramos. A reforma prometeu acabar com o tributo sobre tributo. A leitura das Fazendas o recria na base do ICMS a partir de 2027. O artigo mostra onde está a divergência e o que a ...",
-   "link": "https://www.migalhas.com.br/depeso/470315/ibs-e-cbs-na-base-do-icms-a-transicao-recria-o-tributo-sobre-tributo",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T03:13:38Z",
    "tries": 1
   }
  ],

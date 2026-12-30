@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-30T01:07:16Z",
- "lastCheckBr": "29/12/2026 22:07",
- "added": 21,
+ "lastCheckAt": "2026-12-30T08:13:00Z",
+ "lastCheckBr": "30/12/2026 05:13",
+ "added": 14,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -11,9 +11,10 @@
   },
   {
    "name": "Agência Câmara",
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "new": 0
+   "new": 0,
+   "error": "URLError"
   },
   {
    "name": "Receita Federal",
@@ -42,17 +43,69 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 88,
-   "new": 6
+   "found": 89,
+   "new": 2
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 18,
-   "new": 15
+   "found": 19,
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "e560e10760f8",
+   "date": "2026-12-29",
+   "title": "Receita detalha como exportadoras podem suspender IBS e CBS a partir de 2027",
+   "resumo": "Receita Federal divulgou os procedimentos para que exportadoras e agroindústrias sejam habilitadas à suspensão do IBS e da CBS, com habilitação automática de janeiro a março de 2027.",
+   "link": "https://acritica.net/noticias/receita-federal-define-regras-para-suspensao-do-ibs-e-da-cbs-para-exportadoras/",
+   "source": "A Crítica de Campo Grande",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T08:13:00Z",
+   "tries": 1
+  },
+  {
+   "id": "9939ae2f3cf9",
+   "date": "2026-12-29",
+   "title": "Receita detalha regras para exportadoras suspenderem pagamento do IBS e da CBS",
+   "resumo": "Habilitação automática para exportadoras que atendam às exigências legais termina em março de 2027.",
+   "link": "https://www.fatosdematogrosso.com.br/agro/receita-detalha-regras-para-exportadoras-suspenderem-pagamento-do-ibs-e-da-cbs/21788",
+   "source": "Fatos de Mato Grosso",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T08:13:00Z",
+   "tries": 1
+  },
+  {
+   "id": "e24463f68550",
+   "date": "2026-12-29",
+   "title": "ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026 Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Servi",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "aliq",
+   "tag": "Alíquotas",
+   "addedAt": "2026-12-30T08:13:00Z",
+   "tries": 1
+  },
+  {
+   "id": "c0f7b4b5c6e8",
+   "date": "2026-12-29",
+   "title": "ato conjunto rfb/cgibs nº 28, de 29 de dezembro de 2026.",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-30T08:13:00Z",
+   "tries": 1
+  },
   {
    "id": "6ef7218ffd47",
    "date": "2026-12-29",
@@ -90,7 +143,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bfa6cea01c87",
@@ -103,7 +156,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "20ef96920623",
@@ -414,7 +467,7 @@
    "category": "nt",
    "tag": "Nota técnica",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "b21e4d4ea9c8",
@@ -1860,7 +1913,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "acc373af66cd",
@@ -1873,7 +1926,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "781f8339e88c",
@@ -1886,7 +1939,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "4133543931ba",
@@ -1899,7 +1952,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T01:07:16Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "7736afcba035",
@@ -1939,58 +1992,6 @@
    "tag": "Contabilidade",
    "addedAt": "2026-12-28T02:37:14Z",
    "tries": 2
-  },
-  {
-   "id": "78a52c6cc845",
-   "date": "2026-12-22",
-   "title": "Paula Gama: Carro para PCD terá novos valores com a reforma tributária; veja simulação",
-   "resumo": "Um carro de R$ 90 mil pode ficar quase R$ 1.800 mais barato para uma pessoa com deficiência (PcD) em 2027. Já quem pretende adquirir um veículo de R$ 180 mil pode desembolsar quase R$ 3 mil a mais, mesmo que a montadora não faça qualquer reajuste na ta",
-   "link": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/22/carro-pcd-pode-ficar-mais-barato-ou-mais-caro-em-2027-veja-simulacao.htm",
-   "source": "UOL",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
-  },
-  {
-   "id": "da2f8b72e578",
-   "date": "2026-12-22",
-   "title": "Orientações do TCU diante da substituição do PIS/Cofins pela CBS",
-   "resumo": "Nessa primeira etapa, o PIS e a Cofins deixam de existir e dão lugar à Contribuição sobre Bens e Serviços (CBS)",
-   "link": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-27T18:40:39Z",
-   "tries": 1
-  },
-  {
-   "id": "23aec65d5541",
-   "date": "2026-12-22",
-   "title": "Reforma Tributária adiada para março: o que muda para o mercado imobiliário?",
-   "resumo": "Especialistas explicam os efeitos do adiamento da reforma tributária sobre a compra, venda e locação de imóveis e orientam corretores e imobiliárias sobre os prazos que continuam valendo",
-   "link": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/",
-   "source": "portas.com.br",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T18:40:39Z",
-   "tries": 1
-  },
-  {
-   "id": "269f596618d6",
-   "date": "2026-12-22",
-   "title": "Cobrança da CBS deve respeitar anterioridade nonagesimal, decide juíza",
-   "resumo": "Justiça Federal de São Paulo suspendeu cobrança da CBS pelo prazo de 90 dias a contar da publicação da alíquota de referência.",
-   "link": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T18:40:39Z",
-   "tries": 1
   }
  ],
  "decisivo": []

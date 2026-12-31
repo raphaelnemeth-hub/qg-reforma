@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-30T22:17:02Z",
- "lastCheckBr": "30/12/2026 19:17",
- "added": 32,
+ "lastCheckAt": "2026-12-31T02:53:20Z",
+ "lastCheckBr": "30/12/2026 23:53",
+ "added": 19,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -13,7 +13,7 @@
    "name": "Agência Câmara",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Receita Federal",
@@ -43,16 +43,68 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 88,
-   "new": 13
+   "new": 4
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 22,
-   "new": 18
+   "found": 21,
+   "new": 15
   }
  ],
  "items": [
+  {
+   "id": "24d4caedea9f",
+   "date": "2026-12-30",
+   "title": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+   "resumo": "Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-31T02:53:20Z",
+   "tries": 1
+  },
+  {
+   "id": "db9b5310a2f7",
+   "date": "2026-12-30",
+   "title": "Reforma tributária em 2027: O que muda para quem possui, aluga ou vende imóveis?",
+   "resumo": "Por Beatriz Giansante Moquiute. Entenda quem terá novos impostos, o papel do CIB e quando a nota fiscal será obrigatória.",
+   "link": "https://www.migalhas.com.br/depeso/471342/reforma-tributaria-em-2027-o-que-muda-para-quem-possui-imoveis",
+   "source": "Migalhas",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T02:53:20Z",
+   "tries": 1
+  },
+  {
+   "id": "724c45722e85",
+   "date": "2026-12-30",
+   "title": "Comitê Gestor adia cobrança de IBS e CBS para o Simples, mas mantém fim do regime de caixa",
+   "resumo": "Resolução CGSN nº 200 congela até 28 de fevereiro as regras dos novos tributos para micro e pequenas empresas; fim do regime de caixa continua valendo em 2027",
+   "link": "https://dcomercio.com.br/publicacao/s/comite-gestor-adia-cobranca-de-ibs-e-cbs-para-o-simples-mas-mantem-fim-do-regime-de-caixa",
+   "source": "DComercio",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2026-12-31T02:53:20Z",
+   "tries": 1
+  },
+  {
+   "id": "6687238f1a86",
+   "date": "2026-12-30",
+   "title": "Reforma tributária: setor de tecnologia cobra RFB e CGIBS sobre 37 pendências críticas",
+   "resumo": "Entidades de TI alertam que o adiamento da CBS para março só terá efeito prático se regras, notas fiscais e ambientes de teste forem liberados antes de janeiro",
+   "link": "https://agenciadcnews.com.br/publicacao/s/reforma-tributaria-setor-de-tecnologia-cobra-rfb-e-cgibs-sobre-37-pendencias-criticas",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T02:53:20Z",
+   "tries": 1
+  },
   {
    "id": "7493fa2222e2",
    "date": "2026-12-30",
@@ -76,7 +128,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-30T22:17:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e9ca0a3bbc59",
@@ -141,7 +193,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-30T22:17:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ed6d9a8ae03b",
@@ -271,7 +323,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-30T22:17:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "1f9a8968ef38",
@@ -284,7 +336,7 @@
    "category": "lei",
    "tag": "Legislação",
    "addedAt": "2026-12-30T22:17:02Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "0217446e0b2a",
@@ -1940,57 +1992,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-24T19:03:34Z"
-  },
-  {
-   "id": "ca3d0d892b3f",
-   "date": "2026-12-24",
-   "title": "Simples Nacional: discussão do PLP 108/21 sobre os tetos fica para 2027, diz Motta",
-   "resumo": "Motta indica que a Câmara retomará em 2027 a discussão dos limites do Simples. Veja o que prevê o parecer e quais valores considerar no planejamento de janeiro. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "simples",
-   "tag": "Simples",
-   "addedAt": "2026-12-24T19:03:34Z"
-  },
-  {
-   "id": "e76617096f00",
-   "date": "2026-12-24",
-   "title": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março de 2027",
-   "resumo": "",
-   "link": "https://www.plural.jor.br/reforma-tributaria-cbs-ibs-adiada-1-de-marco-2027/",
-   "source": "Jornal Plural",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T19:03:34Z",
-   "tries": 2
-  },
-  {
-   "id": "016fec941875",
-   "date": "2026-12-24",
-   "title": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
-   "resumo": "",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T12:03:52Z",
-   "tries": 2
-  },
-  {
-   "id": "ac9357d213aa",
-   "date": "2026-12-23",
-   "title": "Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnZzTXhaaFFhbndMWmFobVN0eFNGeHczSzg4YVhFclNua3c0Vm5TbzZ0bm0yLTVHQ2s3ZzZqM3R1U01JVElWT1l6aXBUTnV0dlhsVl9FR1RZNFpfb1E5YlNBcVZnV0JlbVFxeHJkVWdzcGptdHpKS1dyMkYzMTNENko0b0hnbTRUaGxGY0RaRGZpNlFOd1pGVno4c25hWFRtdEVZQ1RTT21icWVNb2VOU09IaHdTR1gwZjUtMUxwUElQWVXSAcgBQVVfeXFMT0VsOWVSTUp5RE82a1djNDhSZlpvdDE5R1BsbGM3T05hZlBTUUdwdEhBNGE3RTdvaERyUmZzZ2FlcFl2dkFRY1YxX3V2Ul9TNjFhQXRjbDlsNzNpUGhaZ2t0ZHdDa09TOG41cXZOMEFMNGZ6MUlTTXdMa2ttQjFKY1N5V1dKdVZmQlI1N3dqbkVFajRuaUFjdDIzMVJUWWpBTy1heFFEU2hTTDFzdTN6NmI5TXd5cmZJdDdHRzl1T2JIamg0aEptcXE?oc=5",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 2
   }
  ],
  "decisivo": []

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-31T17:59:37Z",
- "lastCheckBr": "31/12/2026 14:59",
- "added": 28,
+ "lastCheckAt": "2026-12-31T23:22:03Z",
+ "lastCheckBr": "31/12/2026 20:22",
+ "added": 21,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,13 +25,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 3,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,108 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 88,
-   "new": 9
+   "found": 86,
+   "new": 6
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 23,
-   "new": 17
+   "found": 25,
+   "new": 15
   }
  ],
  "items": [
+  {
+   "id": "e89d85bd6d92",
+   "date": "2026-12-31",
+   "title": "Comitê da reforma tributária vai unificar regras do IBS e da CBS em todo o país",
+   "resumo": "Comitê instalado pela Receita e CGIBS vai uniformizar normas comuns do IBS e da CBS; veja como serão tomadas as decisões.",
+   "link": "https://www.fatosdematogrosso.com.br/sem-rotulo/comite-da-reforma-tributaria-vai-unificar-regras-do-ibs-e-da-cbs-em-todo-o-pais/21948",
+   "source": "Fatos de Mato Grosso",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "4cf1ae6f6069",
+   "date": "2026-12-31",
+   "title": "Receita divulga cartilhas de orientação sobre reforma tributária",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXVrejBYeFZSZTdlZlNKcDZJbmMzT2hnOWY3bng0RTh2c3JibTdVVThqWnRQVExoNVdwTkdMRWdqbklkNGxmM3lBLTZUbEFhZ1hhbTh2QlFxdzVEU3RxVDE4dGN4aVdOd1hMT0xMN2ZWOE04U0l2NWlBc2NibDAwc1FpcTBBSDNtWUpnSVB2VjdSOTV0M003ZFhOOVBENDlBNE41N0dIR0NkOEZfOGRYb0FoMDU5b0lrckJRY01n0gHMAUFVX3lxTFB1X2VmV3dHZEtpenB3eDhZNm9hS3lWejBzMmpWeHF5ZlRDZHUtUFUxR2Y1S2JzamU4eFhYUEo1aFlMOHloNHhwcEM3MG0zV3NWN1BZSVN4c3Z1dXVQQ0pJMjhnZURXVHBlaDRaVFJuMzhoamVoZ3Bnd3ExUXRDYUNJZzlIMGE0YTlKVkRGLUt3SzRTMjg0NnlZSVhoZ2tlRXlUc25lZlFxcndEblphOU5qRE5PWEZIX0pzMXZiVTc1cExTdl9zRWY5RWNpWQ?oc=5",
+   "source": "Valor Econômico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "d39338cdf3da",
+   "date": "2026-12-31",
+   "title": "Dúvidas sobre contencioso preocupam idealizadores da reforma tributária",
+   "resumo": "Procuradores da Fazenda que ajudaram a elaborar lei preveem dificuldades para interpretar normas e definir competências para julgar os casos",
+   "link": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "cd29fc4b353c",
+   "date": "2026-12-31",
+   "title": "Fazenda lança cartilhas sobre notas fiscais na reforma tributária",
+   "resumo": "No último do ano, governo divulga material sobre as novas obrigações; cobrança dos tributos começa em 1º de março de 2027. Leia no Poder360.",
+   "link": "https://www.poder360.com.br/reforma-tributaria-2027/fazenda-lanca-cartilhas-sobre-notas-fiscais-na-reforma-tributaria/",
+   "source": "Poder360",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "09b1d7a8c5c9",
+   "date": "2026-12-31",
+   "title": "Governo e estados instalam comitê nacional para uniformizar regras da reforma tributária",
+   "resumo": "Comitê de Harmonização das Administrações Tributárias (CHAT) terá decisões obrigatórias para a Receita Federal, estados e municípios na aplicação de regras do IBS e da CBS",
+   "link": "https://agenciadcnews.com.br/publicacao/s/governo-e-estados-instalam-comite-nacional-para-uniformizar-regras-da-reforma-tributaria",
+   "source": "DComercio",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "93c176803600",
+   "date": "2026-12-31",
+   "title": "DeRE: produção (beta) recebe os eventos transacionais em 1º de janeiro, e documentação técnica chega à versão 1.4.1",
+   "resumo": "Os 11 eventos usam as mesmas versões dos esquemas XSD da Produção Restrita. Os primeiros prazos de transmissão terminam em 10 e 14 de janeiro de 2027. Versão 1.4.1 da documentação técnica está disponível",
+   "link": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
+   "id": "a8432c6276c4",
+   "date": "2026-12-31",
+   "title": "Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país na Reforma",
+   "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+   "link": "https://www.cgibs.gov.br/brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais-na-reforma",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
   {
    "id": "7b822f8fe28f",
    "date": "2026-12-31",
@@ -179,7 +270,7 @@
    "category": "pag",
    "tag": "Split payment",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "f949d6adedb6",
@@ -195,6 +286,19 @@
    "tries": 1
   },
   {
+   "id": "3c9eced5f25f",
+   "date": "2026-12-30",
+   "title": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027 - CGIBS",
+   "resumo": "Primeira etapa será opcional e restrita às operações entre empresas e não afetará as compras dos consumidores finais. Cronograma garante uma transição segura, sem alterar os prazos de cobrança dos novos tributos ou o direito ao aproveitamento de créditos",
+   "link": "https://cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "pag",
+   "tag": "Split payment",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
    "id": "b807ef9b2213",
    "date": "2026-12-30",
    "title": "ato conjunto rfb/cgibs nº 30, de 30 de dezembro de 2026.",
@@ -205,7 +309,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "d57b3571ce47",
@@ -218,7 +322,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "2baa7488e001",
@@ -231,7 +335,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c7127767f2e7",
@@ -244,7 +348,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "15b548041a19",
@@ -687,6 +791,19 @@
    "tries": 2
   },
   {
+   "id": "85e9b6c03b7b",
+   "date": "2026-12-29",
+   "title": "Reforma Tributária: o que muda nas notas fiscais",
+   "resumo": "Empresas deverão informar as novas alíquotas de CBS e IBS",
+   "link": "https://www.correiodamanha.com.br/economia/2026/12/346491-reforma-tributaria-o-que-muda-nas-notas-fiscais.html",
+   "source": "www.correiodamanha.com.br",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
    "id": "3936935ac12b",
    "date": "2026-12-29",
    "title": "Ato Conj. RFB - CGIBS nº 27-2026",
@@ -697,7 +814,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "5e8134eee138",
@@ -1115,6 +1232,19 @@
    "tries": 1
   },
   {
+   "id": "a6ee0013b46f",
+   "date": "2026-12-28",
+   "title": "Comitê de Harmonização das Administrações Tributárias RESOLUÇÃO CHAT Nº 1, DE 28 DE DEZEMBRO DE 2026. Instala o Comitê",
+   "resumo": "",
+   "link": "https://cgibs.gov.br/upload/arquivos/202612/31141424-resolucao-chat-n-1-de-28-12-2026.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "lei",
+   "tag": "Legislação",
+   "addedAt": "2026-12-31T23:22:03Z",
+   "tries": 1
+  },
+  {
    "id": "82d5b92854b4",
    "date": "2026-12-28",
    "title": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
@@ -1125,7 +1255,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2026-12-31T17:59:37Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c7cd351d0e1c",
@@ -1861,135 +1991,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 2
-  },
-  {
-   "id": "290a78754342",
-   "date": "2026-12-25",
-   "title": "Cobrança de novos impostos da reforma tributária começa em março de 2027",
-   "resumo": "Reforma tributária adia cobrança da CBS, IBS e Imposto Seletivo para 1º de março de 2027; empresas ainda precisam registrar dados nos documentos fiscais.",
-   "link": "https://gazetadoparana.com.br/publico/cobranca-de-novos-impostos-da-reforma-tributaria-comeca-em-marco-de-2027",
-   "source": "Gazeta do Paraná",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T11:56:32Z",
-   "tries": 1
-  },
-  {
-   "id": "9cb458e49b1c",
-   "date": "2026-12-25",
-   "title": "Sérgio All: adiamento da reforma tributária não elimina obrigações fiscais das empresas em janeiro",
-   "resumo": "O adiamento da cobrança dos novos tributos da reforma tributária para março de 2027 não elimina as obrigações fiscais previstas para janeiro. A avaliação",
-   "link": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro/",
-   "source": "Times Brasil | CNBC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
-  },
-  {
-   "id": "a4afd31b94b3",
-   "date": "2026-12-25",
-   "title": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
-   "resumo": "A menos de um mês para o início da implementação da Reforma Tributária sobre o Consumo, uma novidade chegou para as pessoas físicas que precisam emitir",
-   "link": "https://ajn1.com.br/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
-   "source": "AJN1",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
-  },
-  {
-   "id": "4dbfaca5d810",
-   "date": "2026-12-25",
-   "title": "Receita Federal vai taxar o PIX com a Reforma Tributária de 2027?",
-   "resumo": "",
-   "link": "https://www.noticiasaominuto.com.br/economia/2439330/receita-federal-vai-taxar-o-pix-com-a-reforma-tributaria-de-2027",
-   "source": "Notícias ao Minuto Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 2
-  },
-  {
-   "id": "23b82723fa26",
-   "date": "2026-12-25",
-   "title": "Reforma Tributária fica para março de 2027; saiba o que muda para as empresas",
-   "resumo": "",
-   "link": "https://folhadoabc.com.br/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-as-empresas/",
-   "source": "Folha do ABC",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 2
-  },
-  {
-   "id": "078c8cc1584d",
-   "date": "2026-12-25",
-   "title": "Previsto na Reforma Tributária, saiba o que é split payment",
-   "resumo": "Previsto na reforma tributária, o split payment (pagamento dividido) é um mecanismo que permitirá o recolhimento automático de tributos no momento da",
-   "link": "https://ajn1.com.br/previsto-na-reforma-tributaria-saiba-o-que-e-split-payment/",
-   "source": "AJN1",
-   "official": false,
-   "category": "pag",
-   "tag": "Split payment",
-   "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
-  },
-  {
-   "id": "d0cc775fc66c",
-   "date": "2026-12-25",
-   "title": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
-   "resumo": "Receita Federal explica as novas regras de notas fiscais, créditos tributários e Simples Nacional com o adiamento da reforma para março",
-   "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
-   "source": "Seu Dinheiro",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T18:40:39Z",
-   "tries": 1
-  },
-  {
-   "id": "f61d46e76625",
-   "date": "2026-12-25",
-   "title": "OAB pede em ação no STF adiamento da reforma tributária para 2028",
-   "resumo": "Entidade aponta pendências na regulamentação, necessidade de testes e insegurança jurídica na transição para o novo sistema tributário.",
-   "link": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028",
-   "source": "Migalhas",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-26T10:27:18Z",
-   "tries": 1
-  },
-  {
-   "id": "3a8b0e72d535",
-   "date": "2026-12-25",
-   "title": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
-   "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-   "link": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "nt",
-   "tag": "Nota técnica",
-   "addedAt": "2026-12-25T18:13:41Z"
-  },
-  {
-   "id": "016fec941875",
-   "date": "2026-12-24",
-   "title": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
-   "resumo": "",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
-   "source": "Governo Federal",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-31T10:04:37Z",
    "tries": 2
   }
  ],

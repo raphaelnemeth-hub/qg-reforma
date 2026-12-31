@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2026-12-31T02:53:20Z",
- "lastCheckBr": "30/12/2026 23:53",
- "added": 19,
+ "lastCheckAt": "2026-12-31T10:04:37Z",
+ "lastCheckBr": "31/12/2026 07:04",
+ "added": 15,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -43,16 +43,42 @@
    "name": "Imprensa (Google Notícias)",
    "ok": true,
    "found": 88,
-   "new": 4
+   "new": 3
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 21,
-   "new": 15
+   "found": 17,
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "f949d6adedb6",
+   "date": "2026-12-31",
+   "title": "Receita dá até 28 de fevereiro para empresas corrigirem inconsistências de IBS e CBS",
+   "resumo": "Receita Federal e CGIBS estendem até 28 de fevereiro de 2027 o prazo de correção de inconsistências nos documentos fiscais de IBS e CBS.",
+   "link": "https://www.fatosdematogrosso.com.br/brasil/receita-da-ate-28-de-fevereiro-para-empresas-corrigirem-inconsistencias-de-ibs-e-cbs/21869",
+   "source": "Fatos de Mato Grosso",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T10:04:37Z",
+   "tries": 1
+  },
+  {
+   "id": "15b548041a19",
+   "date": "2026-12-30",
+   "title": "IBS e CBS na cessão gratuita de imóveis: avaliação tem de ser caso a caso",
+   "resumo": "A reforma tributária jogou as holdings patrimoniais numa zona de incerteza que exige avaliar se a cessão é, de fato, a melhor opção ou se outras estruturas, com tributação previsível, têm mais segurança jurídica.",
+   "link": "https://debatejuridico.com.br/ibs-e-cbs-na-cessao-gratuita-de-imoveis-avaliacao-tem-de-ser-caso-a-caso/",
+   "source": "Debate Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T10:04:37Z",
+   "tries": 1
+  },
   {
    "id": "24d4caedea9f",
    "date": "2026-12-30",
@@ -1735,6 +1761,19 @@
    "addedAt": "2026-12-25T18:13:41Z"
   },
   {
+   "id": "016fec941875",
+   "date": "2026-12-24",
+   "title": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "resumo": "",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "source": "Governo Federal",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2026-12-31T10:04:37Z",
+   "tries": 1
+  },
+  {
    "id": "c92a92bcf032",
    "date": "2026-12-24",
    "title": "Reforma tributária: cobrança começa em março de 2027",
@@ -1954,44 +1993,6 @@
    "tag": "Atualização",
    "addedAt": "2026-12-26T03:13:38Z",
    "tries": 1
-  },
-  {
-   "id": "72dea7fb0812",
-   "date": "2026-12-24",
-   "title": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal?",
-   "resumo": "Por Caio Gama Mascarenhas, José Maurício Conti. Previsão de aumento da arrecadação federal com a CBS coloca em debate a neutralidade tributária e os objetivos originais da reforma.",
-   "link": "https://www.congressoemfoco.com.br/artigo/132767/reforma-tributaria-e-ajuste-fiscal-para-quem-vai-o-presente-de-natal",
-   "source": "Congresso em Foco",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-25T23:07:13Z",
-   "tries": 1
-  },
-  {
-   "id": "355d454d808f",
-   "date": "2026-12-24",
-   "title": "OAB pede ao STF que a reforma tributária tenha início em 2028",
-   "resumo": "De acordo com a OAB, o prazo se justifica pelas providências ainda necessárias para o início da reforma, como edição de atos regulamentares e realização de testes",
-   "link": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/oab-pede-ao-stf-que-a-reforma-tributaria-tenha-inicio-em-2028",
-   "source": "JOTA Info",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T23:40:16Z",
-   "tries": 1
-  },
-  {
-   "id": "ffb5e192a9eb",
-   "date": "2026-12-24",
-   "title": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
-   "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em…",
-   "link": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
-   "source": "Portal Contábeis",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-24T19:03:34Z"
   }
  ],
  "decisivo": []

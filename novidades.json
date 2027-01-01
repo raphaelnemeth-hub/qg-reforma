@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2027-01-01T03:53:49Z",
- "lastCheckBr": "01/01/2027 00:53",
- "added": 14,
+ "lastCheckAt": "2027-01-01T12:04:39Z",
+ "lastCheckBr": "01/01/2027 09:04",
+ "added": 17,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -42,17 +42,95 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 86,
-   "new": 1
+   "found": 85,
+   "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 25,
-   "new": 13
+   "found": 26,
+   "new": 12
   }
  ],
  "items": [
+  {
+   "id": "48722f950273",
+   "date": "2027-01-01",
+   "title": "Reforma tributária: Veja sobre quais produtos incidirá o CBS",
+   "resumo": "Novo tributo federal substituirá o PIS e a Cofins, com mudanças na tributação de produtos, serviços e trabalhadores autônomos.",
+   "link": "https://www.congressoemfoco.com.br/noticia/132873/reforma-tributaria-veja-sobre-quais-produtos-incidira-o-cbs",
+   "source": "Congresso em Foco",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
+   "id": "02d0551a7a74",
+   "date": "2027-01-01",
+   "title": "Reforma Tributária: secretário da Receita esclarece as principais dúvidas",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT0dkUjZRazItbF94X2ZmWlF0a1JySFVqbF9BTXJyX3J2QVRUazhkQm11VGZadHp3WXJwLWFLaDlQVXZ2bUFmSXFDMENNaGRFSGZKOXpWUFF2Uk9VOHUzakYtbFVZa3VHeFZJTVFCcURiREdBRXF0cnFhQWJSQy02aTBvOE53T0Z5VnY5amFQZjF4X2pnQktISFlYblJCcS1reWVnZVNCcjBlLXpydFRaajZjSWk4d0ExUE1xZ1FzRlBPU1FNNVFrOXROZ9IB2gFBVV95cUxOMzRmWXZVbl93b1JLUm9PVURzRTdoUzUyenlJa1NFQm42YVVoZjNnSV8xY2trbWd6M2JQaEVFUjNiZXR2X2xqcjNuQWs4MVBuREV5eDJyWXM2dHBSM1FETEROUl93eWFhRUFtSkR1eUtPSlVOX1YxcHFjMHl0S0VmMDZUcktXSTc4TzdVOWczRFpqZEhnZHprWXJRRWNrQ2FlWkVLUmhkelRidE5oSjVpS2xBYmh5ZFBkZGY3elZ3YlZOV0R4YzVoOFZ3Q3FsOFlWd0k0S1pnOTRTZw?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
+   "id": "c6d8de9bf2a1",
+   "date": "2027-01-01",
+   "title": "O mercado de carbono entre a política climática e a reforma tributária",
+   "resumo": "Os caminhos para desoneração dos créditos de carbono",
+   "link": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria",
+   "source": "JOTA Info",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
+   "id": "f53135de719e",
+   "date": "2026-12-31",
+   "title": "Comitê vai harmonizar interpretação do IBS e da CBS",
+   "resumo": "",
+   "link": "https://www.jornalpontagrossa.com.br/noticia/200943/comite-vai-harmonizar-interpretacao-do-ibs-e-da-cbs",
+   "source": "Jornal Ponta Grossa",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
+   "id": "173f6107e33f",
+   "date": "2026-12-31",
+   "title": "PORTARIA CONJUNTA MF/CGIBS Nº 19, DE 31 DE DEZEMBRO DE 2026 Divulga a revisão da lista de insumos para fabricação de defensi",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/31222427-portaria-conjunta-mf-cgibs-n-19-261231-221304.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
+   "id": "9e872f460c92",
+   "date": "2026-12-31",
+   "title": "PORTARIA CONJUNTA MF/CGIBS Nº 20, DE 31 DE DEZEMBRO DE 2026 Divulga a lista dos medicamentos sujeitos à redução a zero das a",
+   "resumo": "",
+   "link": "https://www.cgibs.gov.br/upload/arquivos/202612/31221917-portaria-conjunta-mf-cgibs-n-20-261231-221317.pdf",
+   "source": "Comitê Gestor do IBS",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
   {
    "id": "032eb9e1c182",
    "date": "2026-12-31",
@@ -1864,6 +1942,19 @@
    "addedAt": "2026-12-27T18:40:39Z"
   },
   {
+   "id": "c47d76bc6616",
+   "date": "2026-12-26",
+   "title": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
+   "resumo": "",
+   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm",
+   "source": "UOL Economia",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T12:04:39Z",
+   "tries": 1
+  },
+  {
    "id": "ace6783cc42f",
    "date": "2026-12-26",
    "title": "Economia na venda de imóvel com reforma tributária",
@@ -1900,97 +1991,6 @@
    "category": "aliq",
    "tag": "Alíquotas",
    "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
-  },
-  {
-   "id": "62749a662e0f",
-   "date": "2026-12-26",
-   "title": "Reforma Tributária começa em 2027: o que as empresas precisam rever antes da virada do ano",
-   "resumo": "",
-   "link": "https://economiasp.com/2026/12/26/reforma-tributaria-comeca-em-2027-o-que-as-empresas-precisam-rever-antes-da-virada-do-ano-2/",
-   "source": "Economia SP",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 2
-  },
-  {
-   "id": "062dcc490009",
-   "date": "2026-12-26",
-   "title": "Entenda como a reforma tributária impactará o consumo e as empresas em 2027",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbWhQN2RQcnBsMUhhOW9STmhWZm1WYmJKakx3Vk5ZLVMxQ3h5Z0JQOVNtUlJTM0k1VlJXQVZ2Tm9rbjRqa29VY2xmSlg5dThxLWZmMXVXbXZrUHB3TjN5aE9wQmNONEhDWmxpUXRhbklkN1RnUmREaEJvbUp1SENiYjFWVmF1MHcyZkgteTVOZjFMbk9CS1MtM3RiUVBGaWVOMlNySjZ5dkxNSHRXQ3JUTkl4S3RVaHA30gHAAUFVX3lxTFBpYUxPUXdOYkZEc18xc2hoMEdxb2tGS0s0dWVzOUZLS2s1ZWRsUU80S0M1V3lvRldkd0hDY0hGV3Ayc1dPSjNDODR6X1hTOXR5bFpuSDg4SElzWWdzTE9KQW13RWliMEFiWU8wcElVdHBvVUI4RndqZFpWbFJfSG9odUJLQk1ic0ItWC1NdHYwLXJIWUh6T1dXS1o4d0M0R251bVBGMkIxWjNTZ2dVcjVVejVKU2piWWxVUDFxLUZlMA?oc=5",
-   "source": "DOL",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 2
-  },
-  {
-   "id": "e32b6470ff67",
-   "date": "2026-12-26",
-   "title": "Reforma tributária: complexidade e imposto alto. Valeu a pena?",
-   "resumo": "Acompanhe as últimas notícias do Brasil e do mundo sobre política, economia e esportes. Leia também análises, opinião, estilo de vida e mais.",
-   "link": "https://www.gazetadopovo.com.br/vozes/alan-ghani/reforma-tributaria-complexidade-e-imposto-alto-valeu-a-pena/",
-   "source": "Gazeta do Povo",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 1
-  },
-  {
-   "id": "fec6083e892c",
-   "date": "2026-12-26",
-   "title": "OAB pede adiamento dos novos tributos da reforma tributária para 2028",
-   "resumo": "O Conselho Federal da OAB protocolou a ADI 8078 pedindo o adiamento da cobrança dos novos tributos da reforma tributária para 1º de janeiro de 2028. Sem",
-   "link": "https://www.clickguarulhos.com.br/2026/12/26/oab-pede-adiamento-dos-novos-tributos-da-reforma-tributaria-para-2028/",
-   "source": "Click Guarulhos",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 1
-  },
-  {
-   "id": "18e6ae508cd9",
-   "date": "2026-12-26",
-   "title": "Receita abre canal para esclarecer dúvidas sobre aplicação da CBS em 2027",
-   "resumo": "Canal permitirá que entidades representativas e o Conselho Federal de Contabilidade apontem dúvidas sobre as novas regras para antecipar conflitos e evitar disputas administrativas e judiciais.",
-   "link": "https://agenciadcnews.com.br/publicacao/s/receita-abre-canal-para-esclarecer-duvidas-sobre-aplicacao-da-cbs-em-2027",
-   "source": "DComercio",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 1
-  },
-  {
-   "id": "82015940878b",
-   "date": "2026-12-26",
-   "title": "Reforma tributária: confira as providências para preparar sua empresa para 2027",
-   "resumo": "Guia da ACSP reúne checklist de adequações fiscais, revisão de contratos e atualização de sistemas para a entrada em vigor da CBS",
-   "link": "https://acusticafm.com.br/reforma-tributaria-confira-as-providencias-para-preparar-sua-empresa-para-2027/",
-   "source": "Rádio Acústica FM",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 1
-  },
-  {
-   "id": "f60a9ee96f1d",
-   "date": "2026-12-26",
-   "title": "Por que a reforma tributária deve pesar mais nos serviços",
-   "resumo": "A indústria paga quase o dobro da carga média hoje e deve pagar menos a partir de 2027. Os serviços podem ter alta de até 54,3%, segundo a CNC.",
-   "link": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/26/reforma-tributaria-deve-pesar-mais-nos-servicos",
-   "source": "TV Sim Brasil",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T21:18:56Z",
    "tries": 1
   }
  ],

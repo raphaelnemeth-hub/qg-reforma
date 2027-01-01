@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2027-01-01T12:04:39Z",
- "lastCheckBr": "01/01/2027 09:04",
- "added": 17,
+ "lastCheckAt": "2027-01-01T20:13:59Z",
+ "lastCheckBr": "01/01/2027 17:13",
+ "added": 16,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -24,14 +24,14 @@
   {
    "name": "Agência Brasil",
    "ok": true,
-   "found": 1,
-   "new": 0
+   "found": 2,
+   "new": 1
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
-   "found": 3,
-   "new": 0
+   "found": 4,
+   "new": 1
   },
   {
    "name": "InfoMoney",
@@ -42,17 +42,67 @@
   {
    "name": "Imprensa (Google Notícias)",
    "ok": true,
-   "found": 85,
+   "found": 84,
    "new": 5
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 26,
-   "new": 12
+   "found": 24,
+   "new": 9
   }
  ],
  "items": [
+  {
+   "id": "e2ecdc22aed0",
+   "date": "2027-01-01",
+   "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "resumo": "O ano de 2027 começa com novas regras para o controle das contas públicas federais. As mudanças fazem parte de três medidas aprovadas pelo Congresso Nacional no fim de 2026: a Lei Complementar 239/2026 , a Emenda Constitucional 143/2026 e a Lei 15.888 . O…",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+   "source": "Agência Brasil",
+   "official": true,
+   "category": "nt",
+   "tag": "Nota técnica",
+   "addedAt": "2027-01-01T20:13:59Z"
+  },
+  {
+   "id": "f2f6dbd5baba",
+   "date": "2027-01-01",
+   "title": "Carreira contábil em 2027: áreas em alta e principais desafios",
+   "resumo": "Reforma Tributária , inteligência artificial e uso de dados devem transformar a carreira contábil em 2027; veja oportunidades e competências exigidas. Leia mais em…",
+   "link": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+   "source": "Portal Contábeis",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2027-01-01T20:13:59Z"
+  },
+  {
+   "id": "a23ceb1422de",
+   "date": "2027-01-01",
+   "title": "Reforma Tributária: 77% das micro e pequenas empresas mantêm opção pelo Simples, diz pesquisa do Sebrae",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON1FqdEV3VEVlOF8tYzNkZllhZzVBdkd6X2Jmak5IcFpkRVhuZzRPalBMY0hKRGRoTXJ5S3dNSzZWQWYtc2hZRGZCaEVhWTNSTGlndE40aDk4dVJuQm1VMmFjSWROZW9kWV9vSnhKVjZCa3FTUm1VQ2xtRVVBSGJyWHRUbWMtbmg0SE0xZ2FSSVU1U1JFbVZJOEhpeHV5MGlUY0dUQ3puWTJ6TmZESVZLSHQtX0NEOFNUWWRXbm1reVk1UGFVQzdGRGxUY2hrVVJZeW9HeENrYzluaXFGWFc4UTJlTkE4WWc5dkdmMDk1elhYV2dwck9zRGxhcUh0LVZq0gGPAkFVX3lxTFB4WWVhQXNyS2xqd1J0d1BrVHIwV2M2cVRnVkdBeHptQ2k0QThLZ1ZQX1NRYUJ0ei1xVUE5NGRpdjFEaEhLdHRWU0Qxa1JreWh2cXFRcFdZSC11Y201dHB4dWVpdHpmeUZKaVA0alV5MEgxNlNRcE5nWllfUE1IS1hzVTUxUE0zR1V1dlNSN1JQRnpJbzdORkNXYmlBM3pwZjQ0OGFqUF9LV0FFY2hyTTJkNUFSOXhSeXpwZEhIX3VwNDhRcTZWdjEzSWVib09ZSmQ3SVltSDdhUXA5N1czUkNma3BBS2VWU3JoWnlVV0VHM19qcmUwbXU1WnJDbDVBdkVVNUt4dklMNUFjOHg2NE0?oc=5",
+   "source": "O GLOBO",
+   "official": false,
+   "category": "simples",
+   "tag": "Simples",
+   "addedAt": "2027-01-01T20:13:59Z",
+   "tries": 1
+  },
+  {
+   "id": "32c17152c9f2",
+   "date": "2027-01-01",
+   "title": "Como a reforma tributária pode mudar a negociação entre supermercados e indústria em 2027?",
+   "resumo": "Entenda o que pode mudar na negociação entre supermercados e indústria com a reforma tributária em 2027 e o impacto na operação",
+   "link": "https://www.supervarejo.com.br/economia/como-a-reforma-tributaria-pode-mudar-a-negociacao-entre-supermercados-e-industria-em-2027",
+   "source": "SuperVarejo",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T20:13:59Z",
+   "tries": 1
+  },
   {
    "id": "48722f950273",
    "date": "2027-01-01",
@@ -77,7 +127,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-01T12:04:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "c6d8de9bf2a1",
@@ -93,6 +143,32 @@
    "tries": 1
   },
   {
+   "id": "a2aaf45ff87b",
+   "date": "2026-12-31",
+   "title": "Membros da PGFN alertam sobre contencioso da reforma tributária",
+   "resumo": "Procuradores da Fazenda que ajudaram a elaborar lei preveem dificuldades para interpretar normas e definir competências para julgar os casos",
+   "link": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/",
+   "source": "Consultor Jurídico",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T20:13:59Z",
+   "tries": 1
+  },
+  {
+   "id": "0c2a60245b1c",
+   "date": "2026-12-31",
+   "title": "Governo Federal lança cartilhas e detalha regras da reforma tributária para 2027",
+   "resumo": "Na véspera do início de 2027, o Ministério da Fazenda lançou nesta quinta-feira (31) duas cartilhas para orientar empresas, profissionais autônomos e demais ...",
+   "link": "https://www.campograndenews.com.br/economia/governo-federal-lanca-cartilhas-e-detalha-regras-da-reforma-tributaria-para-2027",
+   "source": "Campo Grande News",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-01T20:13:59Z",
+   "tries": 1
+  },
+  {
    "id": "f53135de719e",
    "date": "2026-12-31",
    "title": "Comitê vai harmonizar interpretação do IBS e da CBS",
@@ -103,7 +179,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-01T12:04:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "173f6107e33f",
@@ -116,7 +192,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-01T12:04:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "9e872f460c92",
@@ -129,7 +205,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-01T12:04:39Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "032eb9e1c182",
@@ -1914,83 +1990,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 1
-  },
-  {
-   "id": "5237982288d0",
-   "date": "2026-12-27",
-   "title": "Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVndfeDl2SVRmeWZqcHQ3REJBVWk1dFBHZm1wNV9lSkhfTHZoSG5YWkgtTEdyY0pHdmd2MFl3NjQ0WjdQZmpvLUFiUE4yUW9JbUFSNmxqT2VpeFl5Rm5pNVZnbzRPMGVkc0Npd0hZU1RsaTY1STRZX1hwcE5LT05tTy05ZWhuR3hFemxPSGxmU0R4U1JEUDM4ak9rRUVhLU55WjdWY2R6bnlrUDBMaWM3TmwyNHNFZlM0WXpBWlk1RUNQdDJZdmJNU9IBzgFBVV95cUxNT1phaUp0WWN6TWMtTVFxQ1RLTlBNTUlldExNMXVEeElmTjZ6YmJjZXg1eGlac2YyY3pjbm9RYTNDLWVDUG1fY3A2NnlkZ1k2RV9iUnJsdDJ5LWZpWDQ1RFE4aVc4ZUI4RjhYZTZKWDluakdQQk9SZkZQS2JqdjR1QmRHWlAxN29FUmIwanE4Q2YwX3J6VGRHYUVMdW1yM3p1VG5pZGc4bDFiNTdGR0p4dWFvSHczT2xBbHdMZXlScVlTT2pLakl0TG45RkRNZw?oc=5",
-   "source": "Jornal Contábil",
-   "official": false,
-   "category": "cont",
-   "tag": "Contabilidade",
-   "addedAt": "2026-12-27T22:44:51Z",
-   "tries": 2
-  },
-  {
-   "id": "5eb5d5820b18",
-   "date": "2026-12-27",
-   "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-   "resumo": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia…",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-   "source": "Agência Brasil",
-   "official": true,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-27T18:40:39Z"
-  },
-  {
-   "id": "c47d76bc6616",
-   "date": "2026-12-26",
-   "title": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
-   "resumo": "",
-   "link": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm",
-   "source": "UOL Economia",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2027-01-01T12:04:39Z",
-   "tries": 1
-  },
-  {
-   "id": "ace6783cc42f",
-   "date": "2026-12-26",
-   "title": "Economia na venda de imóvel com reforma tributária",
-   "resumo": "Economia na venda de imóvel pode passar de R$ 100 mil com planejamento tributário e uso de holding patrimonial após a reforma tributária.",
-   "link": "https://tribunaonline.com.br/economia/economia-na-venda-de-imovel-reforma/",
-   "source": "Tribuna Online",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
-  },
-  {
-   "id": "a373dcbc5474",
-   "date": "2026-12-26",
-   "title": "Reforma tributária: o que muda na nota fiscal em janeiro",
-   "resumo": "Notas fiscais terão 10,4% de CBS e 0,1% de IBS em janeiro, sem cobrança até março. Veja o que muda para empresas e o que a OAB pede ao STF.",
-   "link": "https://agorarn.com.br/economia/cbs-ibs-nota-fiscal-janeiro-cobranca-marco-2027/",
-   "source": "Agora RN",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-29T03:52:34Z",
-   "tries": 1
-  },
-  {
-   "id": "5f8ea9171b5c",
-   "date": "2026-12-26",
-   "title": "Imposto Seletivo pode encarecer carros em 2027, inclusive elétricos",
-   "resumo": "Novo tributo começa a ser cobrado em fevereiro e terá alíquotas diferentes conforme as características de cada veículo",
-   "link": "https://entretenimento.r7.com/vivaavida/patricia-lages/imposto-seletivo-pode-encarecer-carros-em-2027-inclusive-eletricos-26122026/",
-   "source": "R7 Entretenimento",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-29T03:52:34Z",
    "tries": 1
   }
  ],

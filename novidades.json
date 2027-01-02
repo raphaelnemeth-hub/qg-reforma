@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2027-01-01T20:13:59Z",
- "lastCheckBr": "01/01/2027 17:13",
- "added": 16,
+ "lastCheckAt": "2027-01-02T01:25:10Z",
+ "lastCheckBr": "01/01/2027 22:25",
+ "added": 15,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -25,13 +25,13 @@
    "name": "Agência Brasil",
    "ok": true,
    "found": 2,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Portal Contábeis",
    "ok": true,
    "found": 4,
-   "new": 1
+   "new": 0
   },
   {
    "name": "InfoMoney",
@@ -48,11 +48,37 @@
   {
    "name": "CGIBS / NF-e (Google Notícias)",
    "ok": true,
-   "found": 24,
-   "new": 9
+   "found": 25,
+   "new": 10
   }
  ],
  "items": [
+  {
+   "id": "7b84eb997472",
+   "date": "2027-01-01",
+   "title": "‘Financial Times’ cita reforma tributária do Brasil como a mais complexa do mundo",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWNPcWxoY2FuNlRjdE0tVEpoSzItUUxYOV9vazBSN3NGNjhhcUlTSTgxcWtMN2pYdUhQdkpRV2VNYmFCaUJiaE5aUVlBV3kyTkZ2RFhPdFN0bTAzZzAyZ2FFWlZZQnpzMG1HaXFYbl90VGxlNjl1UVhCYy1oTDlzdUlCSXdmODQzRkItSU1TVlYxXzd3T2pOS0JCemVSYi03LTNNS1VLeEFUQ1l3UTlmNFBzS3BiU3Z5ckllZ0RSMEJYXzVERldnQzZFbGtzYWFCU1HSAdcBQVVfeXFMTWFjNHpXWVpWN180TGVOWkFZUlljUmRsWEhzaVRvdFptZzRIakZycUFTcklYY2tubFJGYnNGaW5CREZqbFlVcDJOdTRqSkRwY0YxZTBGWE5JU3cxOVlDeHc3ek1FOVZtX0VROHlOaks1eTFrd0sySlRFU3RpaDVCS09iV1RQM0pVS0dDcl82WDZZVlFwMlYySFNFVE9SMDBXd3R2VmtaTUhtZVVWQlAwZjhITkpvcGNrLVhTWEI4OTBKdVlsZ0hwY3VNRm9NX1Rvc2VIck10NjQ?oc=5",
+   "source": "Diário do Poder",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-02T01:25:10Z",
+   "tries": 1
+  },
+  {
+   "id": "db5a8c01a427",
+   "date": "2027-01-01",
+   "title": "Novo salário mínimo, jornada menor e reforma tributária: o que muda na economia em 2027",
+   "resumo": "",
+   "link": "https://exame.com/brasil/novo-salario-minimo-jornada-menor-e-reforma-tributaria-o-que-muda-em-2027/",
+   "source": "Exame",
+   "official": false,
+   "category": "outros",
+   "tag": "Atualização",
+   "addedAt": "2027-01-02T01:25:10Z",
+   "tries": 1
+  },
   {
    "id": "e2ecdc22aed0",
    "date": "2027-01-01",
@@ -88,7 +114,7 @@
    "category": "simples",
    "tag": "Simples",
    "addedAt": "2027-01-01T20:13:59Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "32c17152c9f2",
@@ -1412,6 +1438,19 @@
    "tries": 1
   },
   {
+   "id": "662b78743db5",
+   "date": "2026-12-28",
+   "title": "Brindes e doações entram na Reforma Tributária? Entenda quando haverá cobrança de IBS e CBS",
+   "resumo": "",
+   "link": "https://www.contadores.cnt.br/noticias/tecnicas/2026/12/28/brindes-e-doacoes-entram-na-reforma-tributaria-entenda-quando-havera-cobranca-de-ibs-e-cbs.html",
+   "source": "Contadores.cnt.br",
+   "official": false,
+   "category": "cont",
+   "tag": "Contabilidade",
+   "addedAt": "2027-01-02T01:25:10Z",
+   "tries": 1
+  },
+  {
    "id": "a6ee0013b46f",
    "date": "2026-12-28",
    "title": "Comitê de Harmonização das Administrações Tributárias RESOLUÇÃO CHAT Nº 1, DE 28 DE DEZEMBRO DE 2026. Instala o Comitê",
@@ -1952,44 +1991,6 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2026-12-28T21:18:56Z",
-   "tries": 1
-  },
-  {
-   "id": "2938b9418ae3",
-   "date": "2026-12-27",
-   "title": "OAB aciona STF para adiar implementação da reforma tributária para 2028",
-   "resumo": "Entidade aponta risco de decisões judiciais conflitantes sobre os novos tributos, além de indefinição sobre como serão julgados os litígios",
-   "link": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-28T10:45:43Z",
-   "tries": 1
-  },
-  {
-   "id": "0018c48f8c2e",
-   "date": "2026-12-27",
-   "title": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
-   "resumo": "Chevrolet Onix Joy Black \" data-image-caption=\" (divulgação) \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2020/08/chevrolet-onix-joy-preto.png?fit=1013%2C614&quality=70&strip=all\" />Incentivo fiscal termina em 31 de dezembro, enquanto…",
-   "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
-   "source": "InfoMoney",
-   "official": false,
-   "category": "aliq",
-   "tag": "Alíquotas",
-   "addedAt": "2026-12-27T22:44:51Z"
-  },
-  {
-   "id": "845747ace4ad",
-   "date": "2026-12-27",
-   "title": "OAB pede ao STF adiamento da reforma tributária para 2028",
-   "resumo": "Entidade aponta risco de decisões judiciais conflitantes sobre os novos tributos, além de indefinição sobre como serão julgados os litígios",
-   "link": "https://conjur.com.br/2026-dez-27/oab-aciona-stf-para-adiar-implementacao-da-reforma-tributaria-para-2028/",
-   "source": "Consultor Jurídico",
-   "official": false,
-   "category": "outros",
-   "tag": "Atualização",
-   "addedAt": "2026-12-27T22:44:51Z",
    "tries": 1
   }
  ],

@@ -1,7 +1,7 @@
 {
- "lastCheckAt": "2027-01-02T01:25:10Z",
- "lastCheckBr": "01/01/2027 22:25",
- "added": 15,
+ "lastCheckAt": "2027-01-02T08:02:00Z",
+ "lastCheckBr": "02/01/2027 05:02",
+ "added": 0,
  "feeds": [
   {
    "name": "Agência Senado",
@@ -41,15 +41,17 @@
   },
   {
    "name": "Imprensa (Google Notícias)",
-   "ok": true,
-   "found": 84,
-   "new": 5
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   },
   {
    "name": "CGIBS / NF-e (Google Notícias)",
-   "ok": true,
-   "found": 25,
-   "new": 10
+   "ok": false,
+   "found": 0,
+   "new": 0,
+   "error": "HTTPError"
   }
  ],
  "items": [
@@ -64,7 +66,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-02T01:25:10Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "db5a8c01a427",
@@ -77,7 +79,7 @@
    "category": "outros",
    "tag": "Atualização",
    "addedAt": "2027-01-02T01:25:10Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "e2ecdc22aed0",
@@ -1448,7 +1450,7 @@
    "category": "cont",
    "tag": "Contabilidade",
    "addedAt": "2027-01-02T01:25:10Z",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "a6ee0013b46f",
